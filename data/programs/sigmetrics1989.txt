@@ -1,0 +1,56 @@
+# SIGMETRICS 1989
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+The Placement Optimization Program: A Practical Solution to the Disk File Assignment Problem | Joel L. Wolf {Joel L. Wolf Dblpdcxddid}
+Diversity in Database Reference Behavior | John P. Kearns {John P. Kearns Dblpjgxcih}; Samuel DeFazio {Samuel DeFazio Dblpdgxgii}
+A Statistical Approach to Diagnosing Intermittent Performance-Problems Using Monotone Relationships | Joseph L. Hellerstein {Joseph L. Hellerstein Dblpdcxcefj}
+Bounding Availability of Repairable Computer Systems | Richard R. Muntz {Richard R. Muntz Dblpmxrichardrmuntz}; Edmundo de Souza e Silva {Edmundo de Souza e Silva Dblpjgxfbdh}; Ambuj Goyal {Ambuj Goyal Dblpbcxccbj}
+Performance of Optimistic Make | Rick Bubenik {Rick Bubenik Dblpbcfxbaej}; Willy Zwaenepoel {Willy Zwaenepoel Dblpzxwzwaenepoel}
+The Performance Implications of Thread Management Alternatives for Shared-Memory Multiprocessors | Thomas E. Anderson {Thomas E. Anderson Dblpaxthomaseanderson}; Edward D. Lazowska {Edward D. Lazowska Dblplxedlazowska}; Henry M. Levy {Henry M. Levy Dblplxhenrymlevy}
+Optimistic Implementation of Bulk Data Transfer Protocols | John B. Carter {John B. Carter Dblpcxjohnbcarter}; Willy Zwaenepoel {Willy Zwaenepoel Dblpzxwzwaenepoel}
+TRAPEDS: Producing Traces for Multicomputers Via Execution Driven Simulation | Craig B. Stunkel {Craig B. Stunkel Dblpsxcraigbstunkel}; W. Kent Fuchs {W. Kent Fuchs Dblpfxwkentfuchs}
+Behavioral Characterization of Multiprocessor Memory Systems: A Case Study | Kyle A. Gallivan {Kyle A. Gallivan Dblpgxkyleagallivan}; Dennis Gannon {Dennis Gannon Dblpgxdennisgannon}; William Jalby {William Jalby Dblpadxgcee}; Allen D. Malony {Allen D. Malony Dblpdfxehgb}; Harry A. G. Wijshoff {Harry A. G. Wijshoff Dblpwxharryagwijshoff}
+Mache: No-Loss Trace Compaction | A. Dain Samples {A. Dain Samples Dblpbexgfba}
+Evaluation of Retransmission Strategies in a Local Area Network Environment | Amarnath Mukherjee {Amarnath Mukherjee Dblpffxfjeb}; Lawrence H. Landweber {Lawrence H. Landweber Dblpjixgef}; John C. Strikwerda {John C. Strikwerda Dblpdexbacf}
+Finite Buffers and Fast Multicast | Peter B. Danzig {Peter B. Danzig Dblpdxpeterbdanzig}
+Performance of a Dual-Bus Unidirectional Broadcast Network Operating Under a Probabilistic Scheduling Strategy | Biswanath Mukherjee {Biswanath Mukherjee Dblpigxdjge}
+Solution of Closed, Product Form, Queueing Networks via the RECAL and Tree-RECAL Methods on a Shared Memory Multiprocessor | Albert G. Greenberg {Albert G. Greenberg Dblpgxalbertggreenberg}; James McKenna {James McKenna Dblpjhxeeha}
+Feedback Queues with Preemption-Distance Priorities | Martin Paterok {Martin Paterok Dblpbdxdhid}; O. Fischer {O. Fischer Dblpgfxbbig}; L. Opta
+Parallel Simulation of Queueing Networks: Limitations and Potentials | David B. Wagner {David B. Wagner Dblpdgxdaic}; Edward D. Lazowska {Edward D. Lazowska Dblplxedlazowska}
+Control and Coordination Policies for Systems with Buffers | Debasis Mitra {Debasis Mitra Dblpbibxbieeyb}; Isi Mitrani {Isi Mitrani Dblpjcxbcg}
+Accurate Modeling of Parallel Scientific Computations | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; James C. Townsend {James C. Townsend Dblpdaxbdie}
+Characterizations of Parallelism in Applications and Their Use In Scheduling | Kenneth C. Sevcik {Kenneth C. Sevcik Dblpsxkennethcsevcik}
+An Approximation to the Response Time for Shortest Queue Routing | Randolph D. Nelson {Randolph D. Nelson Dblpeexdgih}; Thomas K. Philips {Thomas K. Philips Dblpfgxeiji}
+Approximating Response Time Distributions | Kimmo E. E. Raatikainen {Kimmo E. E. Raatikainen Dblpehxfahh}
+A Closed Network with a Discriminatory Processor-Sharing Server | Debasis Mitra {Debasis Mitra Dblpbibxbieeyb}; Alan Weiss {Alan Weiss Dblpadxgjbh}
+@talk Workload Characterization for Tightly-Coupled and Loosely-Coupled Systems | Domenico Ferrari {Domenico Ferrari Dblpjixcfia}
+@talk UNIX Performance Evaluation | Ashok K. Thareja {Ashok K. Thareja Dblpigxcfgc}
+@talk Experimental Methods in Reliability Measurement | Ram Chillarege {Ram Chillarege Dblpfixfcej}
+@talk Modeling the Effect of Reliability on Performance | Andrew L. Reibman {Andrew L. Reibman Dblpccxghaj}
+@talk Performance Prediction Modeling: A Tutorial | Lawrence W. Dowdy {Lawrence W. Dowdy Dblpdxlwdowdy}
+@talk Introduction to Queueing Network Models | Yonathan Bard {Yonathan Bard Dblpeixeddd}
+@talk Congestiion Control in Computer Networks | Raj Jain {Raj Jain Dblpjxrajjain}
+@talk Network Protocol Performance | Marjory J. Johnson {Marjory J. Johnson Dblpbexdiff}
+@talk Measurement Techniques for Distributed Systems During Operation | Dieter Wybranietz {Dieter Wybranietz Dblphhxeega}
+@talk CPU Cache Memories | Alan Jay Smith {Alan Jay Smith Dblpsxalanjaysmith}
+@talk PC Workload Characterization | David R. Kaeli {David R. Kaeli Dblpkxdavidrkaeli}
+@talk Integrating Monitoring and Modeling for Evaluation of Multiprocessor Systems | Rainer Klar {Rainer Klar Dblpifxddgh}
+@poster An Example of Validation and Evaluation ofa Concurrent Program: Lamport's Fast Mutual Exclusion Algorithm | Gianfranco Balbo {Gianfranco Balbo Dblphaxegbh}; Giovanni Chiola {Giovanni Chiola Dblpcxgiovannichiola}; Steven C. Bruell {Steven C. Bruell Dblpjgxfhea}; Pozung Chen {Pozung Chen Dblpjhxjfj}
+@poster A Pseudoconservation Law for Service Systems with a Polling Table | Onno J. Boxma {Onno J. Boxma Dblpjjxfhff}; Wim P. Groenendijk {Wim P. Groenendijk Dblpihxjje}; Jan A. Weststrate {Jan A. Weststrate Dblpedxjag}
+@poster The Effect of High Performance Processors in Butterfly Multiprocessor System (Extended Abstract) | Arif Ghafoor {Arif Ghafoor Dblpibxbhba}; Paul R. Austin {Paul R. Austin Dblpjdxej}; Douglas L. Bray {Douglas L. Bray Dblpjdxecea}; Daniel Wong {Daniel Wong Dblpdaxejfe}
+@poster Performability Modelling Using Dynamic Queueing Networks | Boudewijn R. Haverkort {Boudewijn R. Haverkort Dblphxbrhaverkort}; Ignas G. Niemegeers {Ignas G. Niemegeers Dblpcdxdjcc}
+@poster Traffic Studies of Unbuffered Delta Networks | Philip Heidelberger {Philip Heidelberger Dblphxphilipheidelberger}; Peter A. Franaszek {Peter A. Franaszek Dblpcixgagb}
+@poster A Simulation Study of Simultaneous Vector Prefetch Performance in Multiprocessor Memory Subsystems (Extended Abstract) | Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}; Thomas M. Conte {Thomas M. Conte Dblpjbxbffh}
+@poster Modeling Multibus Interconnection Networks Using State Aggregation | Ahmed E. Kamal {Ahmed E. Kamal Dblpjexfgji}
+@poster File Migration in Distributed File Systems without Replication | Øivind Kure {Øivind Kure Dblpbfxfgcb}
+@poster Design and Evaluation of A Watermark-Based Lazy Buddy System | T. Paul Lee {T. Paul Lee Dblpcfxedfa}; Ronald E. Barkley {Ronald E. Barkley Dblpbjxcjca}
+@poster Some Applications of Gibbs Ensemble Theory to Systems Performance Analysis | Eugene Pinsky {Eugene Pinsky Dblpcdxhcc}
+@poster Memory Management for a Large Operating System | Antonio Pizzarello {Antonio Pizzarello Dblphaxejbe}; William J. Brophy {William J. Brophy Dblpifxchf}
+@poster Service Stage Petri Net Protocols with Product Form Solution | Irvin Y. Wang {Irvin Y. Wang Dblpggxfjhj}; Thomas G. Robertazzi {Thomas G. Robertazzi Dblpeixfbac}
+@poster Load Sharing in Distributed Real-Time Systems with Broadcast of State Changes | Kang G. Shin {Kang G. Shin Dblpsxkanggshin}; Yi-Chieh Chang {Yi-Chieh Chang Dblpfdxdgeh}
+@poster A Validated Cost Model for Main Memory Databases | Arun N. Swami {Arun N. Swami Dblpjixfij}
+@poster Analysis of Asymmetric Single-Buffer Polling and Priority Systems without Switchover Times | Tetsuya Takine {Tetsuya Takine Dblpbfxcdfa}; Hideaki Takagi {Hideaki Takagi Dblpbgxgaj}; Yutaka Takahashi {Yutaka Takahashi Dblptxyutakatakahashi}; Toshiharu Hasegawa {Toshiharu Hasegawa Dblphcxdeea}
+@poster Analysis of a Threshold Policy for Scheduling Readers and Writers | Alexander Thomasian {Alexander Thomasian Dblptxalexanderthomasian}
+@poster Performance Analysis of Optimistic Concurrency Control Schemes for Systems with Large Memory | Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}; Daniel M. Dias {Daniel M. Dias Dblpedxgedc}
+@poster Hybrid Performance Measurement Instrumentation for Loosely-Cpupled MIMD Architectures | John W. Roberts {John W. Roberts Dblphgxghhj}; John Antonishek {John Antonishek Dblphhxbefi}; Alan Mink {Alan Mink Dblpigxedjd}
+@poster Product Forms for Random Access Schemes | Nico M. van Dijk {Nico M. van Dijk Dblpgixgehc}

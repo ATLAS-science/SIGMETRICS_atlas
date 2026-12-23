@@ -1,0 +1,428 @@
+{
+ "year": 2011,
+ "source": "https://www.sigmetrics.org/sigmetrics2011/program.shtml",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Algorithmic challenges for greening IT (Rising Star Award talk)",
+     "authors": [
+      "Adam Wierman {Adam Wierman Dblpfgxeeeh}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Polling (Achievement Award talk)",
+     "authors": [
+      "Onno Boxma {Onno J. Boxma Dblpjjxfhff}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Multicore I",
+   "chairs": [
+    "Phil Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Modeling program resource demand using inherent program characteristics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "METE: meeting end-to-end QoS in multicores through system-wide resource management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multicore II",
+   "chairs": [
+    "Phil Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Studying inter-core data reuse in multicores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Studying the impact of hardware prefetching and bandwidth partitioning in chip-multiprocessors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Protocols",
+   "chairs": [
+    "Brighten Godfrey {Brighten Godfrey Dblpgxbrightengodfrey}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Stability analysis of QCN: the averaging principle",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic networks with multipath flow control: impact of resource pools on flow-level performance and network congestion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis of DCTCP: stability, convergence, and fairness",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Failure Analysis and Reliability",
+   "chairs": [
+    "Giuliano Casale {Giuliano Casale Dblpbgxcdgf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Soft error benchmarking of L2 caches with PARMA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network architecture for joint failure recovery and traffic engineering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Record and transplay: partial checkpointing for replay debugging across heterogeneous systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resource Allocation and Scheduling",
+   "chairs": [
+    "Adam Wierman {Adam Wierman Dblpfgxeeeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the power of (even a little) centralization in distributed processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Weighted proportional allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the optimal trade-off between SRPT and opportunistic scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Potpourri",
+   "chairs": [
+    "Jun Xu {Jun (Jim) Xu Dblpibxgfef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Structure-aware sampling on data streams",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gossip PCA",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Power Management",
+   "chairs": [
+    "Martin Arlitt {Martin F. Arlitt Dblphgxgddj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal power cost management using stored energy in data centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Greening geographical load balancing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Routing",
+   "chairs": [
+    "Y. Charlie Hu {Y. Charlie Hu Dblpjdxij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Slick packets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Geographic routing in d-dimensional spaces with guaranteed delivery and low stretch",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model-driven optimization of opportunistic routing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graphs",
+   "chairs": [
+    "Augustin Chaintreau {Augustin Chaintreau Dblpejxffdc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Walking on a graph with a magnifying glass: stratified sampling via weighted random walks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Topology discovery of sparse random graphs with few participants",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Characterization and Modeling",
+   "chairs": [
+    "Y. C. Tay {Y. C. Tay Dblptxyctay}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Characterizing and modeling internet traffic dynamics of cellular devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cellular data network infrastructure characterization and implication on mobile content placement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fine-grained latency and loss measurements in the presence of reordering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the stability and optimality of universal swarms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Posters",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "An FPGA-based experimental evaluation of microprocessor core error detection with Argus-2",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "The role of KL divergence in anomaly detection",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Applying idealized lower-bound runtime models to understand inefficiencies in data-intensive computing",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "How prevalent is content bundling in BitTorrent",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Self-adaptive provisioning of virtualized resources in cloud computing",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Characterizing and analyzing renewable energy driven data centers",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Tight moments-based bounds for queueing systems",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Scalable monitoring via threshold compression in a large operational 3G network",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "How do you 'Tube'",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "A control scheme for batching DRAM requests to improve power efficiency",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Optimal neighbor selection in BitTorrent-like peer-to-peer networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Towards understanding modern web traffic",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "De-ossifying internet routing through intrinsic support for end-network and ISP selfishness",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Dynamic server provisioning to minimize cost in an IaaS cloud",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "HeteroScouts: hardware assist for OS scheduling in heterogeneous CMPs",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Characterizing continuous-time random walks on dynamic networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Autocorrelation analysis: a new and improved method for measuring branch predictability",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "IP geolocation in metropolitan areas",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "TCP behavior in sub packet regimes",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Network link tomography and compressive sensing",
+     "authors": [],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Building accurate workload models using Markovian arrival processes",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Non-asymptotic capacity and delay analysis of mobile wireless networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Online Ad Serving: Theory and Practice",
+     "authors": [
+      "Aranyak Mehta {Aranyak Mehta Dblpcdxgddh}",
+      "Vahab S. Mirrokni {Vahab S. Mirrokni Dblpmxvahabsmirrokni}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Cloud data center networks: technologies, trends, and challenges",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Cloud Computing: Recent trends, challenges and open problems",
+     "authors": [
+      "Andres Lagar-Cavilla {Andrés Lagar-Cavilla Dblpedbxdbgj}",
+      "Kaustubh Joshi {Kaustubh R. Joshi Dblpddxccdc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Storage technologies, management and troubleshooting in virtualized datacenters",
+     "authors": [],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpfgxeeeh": "56/4447",
+  "Dblpjjxfhff": "99/5755",
+  "Dblpgxphillipbgibbons": "g/PhillipBGibbons",
+  "Dblpgxbrightengodfrey": "g/BrightenGodfrey",
+  "Dblpbgxcdgf": "16/2365",
+  "Dblpibxgfef": "81/6545",
+  "Dblphgxgddj": "76/6339",
+  "Dblpjdxij": "93/89",
+  "Dblpejxffdc": "49/5532",
+  "Dblptxyctay": "t/YCTay",
+  "Dblpcdxgddh": "23/6337",
+  "Dblpmxvahabsmirrokni": "m/VahabSMirrokni",
+  "Dblpedbxdbgj": "431/3169",
+  "Dblpddxccdc": "33/2232"
+ }
+}

@@ -1,0 +1,466 @@
+{
+ "year": 2015,
+ "source": "https://www.sigmetrics.org/sigmetrics2015/schedule.shtml",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Bounds Implied by Drift with Applications",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Message Passing Algorithms: Communication, Inference and Optimization (Rising Star Award talk)",
+     "authors": [
+      "Jinwoo Shin {Jinwoo Shin Dblpdbxhagc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Resource Allocation and Markets",
+   "chairs": [
+    "Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online Auctions in IaaS Clouds: Welfare and Profit Maximization with Server Costs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Proportional Fair Load Balancing in Heterogenous Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Resource Fairness: Objectives, Algorithms and Performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exchange of Services in Networks: Competition, Cooperation, and Fairness",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Wireless Networking",
+   "chairs": [
+    "Sewoong Oh {Sewoong Oh Dblpiaxedgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Whittle Index Approach to Size-aware Scheduling with Time-varying Channels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "60 GHz Indoor Networking through Flexible Beams: A Link-Level Profiling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sponsored Data Plan: A Two-Class Service Model in Wireless Data Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Queue-Proportional Rate Allocation with Per-Link Information in Multihop Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resource Allocation and Rate Gains in Practical Full-Duplex Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Systems",
+   "chairs": [
+    "Y. Charlie Hu {Y. Charlie Hu Dblpjdxij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Transient and Steady-state Regime of a Family of List-based Cache Replacement Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memory Row Reuse Distance and its Role in Optimizing Application Performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Smartphone Energy Drain in the Wild: Analysis and Implications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Newer Is Sometimes Better: An Evaluation of NFSv4.1",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Large-Scale Study of Flash Memory Failures in the Field",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning and Crowdsourcing",
+   "chairs": [
+    "Yi Lu {Yi Lu Dblpyxyilub}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online Convex Optimization Using Predictions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reliable Multiple-choice Iterative Algorithm for Crowdsourcing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Online Learning Approach to Improving the Quality of Crowd-Sourcing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Rank: Regret Lower Bounds and Efficient Algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Ads and Information Dissemination",
+   "chairs": [
+    "Florin Ciucu {Florin Ciucu Dblpgdxebfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bandits with Budgets: Regret Lower Bounds and Optimal Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Social Network Monetization via Sponsored Viral Marketing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spy vs. Spy: Rumor Source Obfuscation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Greedy-Bayes for Targeted News Dissemination",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Benchmarking with Traces",
+   "chairs": [
+    "Bill Lin {Bill Lin Dblplxbilllin}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DiskAccel: Accelerating Disk-Based Experiments by Representative Sampling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining Phase Identification and Statistic Modeling for Automated Parallel Benchmark Generation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Queueing and More",
+   "chairs": [
+    "Jun Xu {Jun (Jim) Xu Dblpibxgfef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Power of d Choices for Large-Scale Bin Packing: A Loss Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computable Bounds in Fork-Join Queueing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing Latency via Redundant Requests: Exact Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Joint Cyber and Physical Attacks on Power Grids: Graph Theoretical Approaches for Information Recovery",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networking",
+   "chairs": [
+    "Sudipta Sengupta {Sudipta Sengupta Dblpiixeiij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Impact of Fairness and Heterogeneity on Delays in Large-scale Content Delivery Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fisher Information-based Experiment Design for Network Tomography",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "When Virtual Meets Physical at the Edge: A Field Study on Datacenters' Virtual Traffic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hyper-Compact Virtual Estimators for Big Network Data Based on Register Sharing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Posters",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Investigating the Potential of the Inter-IXP Multigraph for the Provisioning of Guaranteed End-to-End Services",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "MaxWeight Scheduling: Asymptotic Behavior of Unscaled Queue-Differentials in Heavy Traffic",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Kraken: Towards Elastic Performance Guarantees in Multi-tenant Data Centers",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Latency in Software Defined Networks: Measurements and Mitigation Techniques",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Tree-structured Bloom Filters for Joint Optimization of False Positive Probability and Transmission Bandwidth",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Scheduling Storms and Streams in the Cloud",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Localized Epidemic Detection in Networks with Overwhelming Noise",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Pricing Bilateral Electricity Trade between Smart Grids and Hybrid Green Datacenters",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Detecting Sponsored Recommendations",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Understanding Parallel Performance Under Interferences in Multi-tenant Clouds",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Clustering and Inference From Pairwise Comparisons",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Deterministic Near-Optimal P2P Streaming",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Flexible Transformations For Learning Big Data",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Energy Coupon: A Mean Field Game Perspective on Demand Response in Smart Grids",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "DeltaTree: A Locality-aware Concurrent Search Tree",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Detecting and Localizing End-to-End Performance Degradation for Cellular Data Services",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Speeding up Glauber Dynamics for Random Generation of Independent Sets",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Online Electricity Cost Saving Algorithms for Co-Location Data Centers",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Revisiting Heterogeneous Storage Optimization in the Vector-Sum Model",
+     "authors": [
+      "Bojun Huang {Bojun Huang Dblpfexjdhg}",
+      "Thomas Moscibroda {Thomas Moscibroda Dblpmxthomasmoscibroda}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Web Transparency for Complex Targeting: Algorithms, Limits, and Tradeoffs",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Lagrangian-based Online Stochastic Bin Packing",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Towards Cooling Internet-Scale Distributed Networks on the Cheap",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Performance Modeling and Scalability Optimization of Distributed Deep Learning Systems",
+     "authors": [
+      "Feng Yan {Feng Yan Dblpgcxdjgayb}",
+      "Olatunji Ruwase {Olatunji Ruwase Dblphcxcidi}",
+      "Yuxiong He {Yuxiong He Dblpfaxbhe}",
+      "Trishul Chilimbi {Trishul M. Chilimbi Dblpjjxcjeb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "A Simple Model to Quantify the Impact of Memory Latency and Bandwidth on Performance",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Performance Characterization of Hyperscale Applicationson on NVMe SSDs",
+     "authors": [],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Bandit Optimization: Theory and Applications",
+     "authors": [
+      "Richard Combes {Richard Combes Dblpehxidfg}",
+      "Alexandre Proutiere {Alexandre Proutière Dblppxalexandreproutiere}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Social Search and Social Recommendations",
+     "authors": [
+      "Ashish Goel {Ashish Goel Dblpgxashishgoel}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Learning with Strategic Agents: From Adversarial Learning to Game-Theoretic Statistics",
+     "authors": [
+      "Patrick Loiseau {Patrick Loiseau Dblpbaxhagc}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpdbxhagc": "31/7062",
+  "Dblpabxdjgh": "01/3967",
+  "Dblpiaxedgg": "80/4366",
+  "Dblpjdxij": "93/89",
+  "Dblpyxyilub": "y/YiLu1",
+  "Dblpgdxebfd": "63/4153",
+  "Dblplxbilllin": "l/BillLin",
+  "Dblpibxgfef": "81/6545",
+  "Dblpiixeiij": "88/4889",
+  "Dblpfexjdhg": "54/9376",
+  "Dblpmxthomasmoscibroda": "m/ThomasMoscibroda",
+  "Dblpgcxdjgayb": "62/3960-1",
+  "Dblphcxcidi": "72/2838",
+  "Dblpfaxbhe": "50/174",
+  "Dblpjjxcjeb": "99/2941",
+  "Dblpehxidfg": "47/8356",
+  "Dblppxalexandreproutiere": "p/AlexandreProutiere",
+  "Dblpgxashishgoel": "g/AshishGoel",
+  "Dblpbaxhagc": "10/7062"
+ }
+}

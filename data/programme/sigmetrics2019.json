@@ -1,0 +1,445 @@
+{
+ "year": 2019,
+ "source": "https://www.sigmetrics.org/sigmetrics2019/program.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Achievement Award talk",
+     "authors": [
+      "Mary Vernon {Mary K. Vernon Dblpvxmarykvernon}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Rising Star Award talk",
+     "authors": [
+      "Anshul Gandhi {Anshul Gandhi Dblpgcxcead}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Graph Learning",
+   "chairs": [
+    "Devavrat Shah {Devavrat Shah Dblphdxdiib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Collaboratively Learning the Best Option on Graphs, Using Bounded Local Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Graphs from Noisy Epidemic Cascades",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Load Balancing and Multiserver Systems",
+   "chairs": [
+    "Siva Theja Maguluri {Siva Theja Maguluri Dblpeaxbbaef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Heavy-traffic Delay Optimality in Pull-based Load Balancing Systems: Necessary and Sufficient Conditions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Analysis of Workload Dependent Load Balancing Policies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Load Balancing Guardrails: Keeping Your Heavy Traffic on the Road to Low Response Times",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Random Walk Based Sampling for Load Balancing in Multi-Server Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Measurement and Performance",
+   "chairs": [
+    "Erich Nahum {Erich M. Nahum Dblpagxcaff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Network Resilience Assessment via QoS Degradation Metrics: An Algorithmic Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A TTL-based Approach for Data Aggregation in Geo-distributed Streaming Analytics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Retroactive Packet Sampling for Traffic Receipts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inferring Catchment in Internet Routing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computation and Memory Management",
+   "chairs": [
+    "Anshul Gandhi {Anshul Gandhi Dblpgcxcead}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Crystal Gazer: Profile-Driven Write-Rationing Garbage Collection for Hybrid Memories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Architecture-Aware Approximate Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantifying Data Locality in Dynamic Parallelism in GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computing with Near Data",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Online Optimization and Pricing",
+   "chairs": [
+    "Vijay Subramanian {Vijay G. Subramanian Dblpdgxdjhc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic Pricing of Relocating Resources in Large Networks: Extended Abstract",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Segmentation-Thickness Tradeoff in Online Marketplaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Value of Look-Ahead in Competitive Online Convex Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Competitive Online Optimization under Inventory Constraints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimal Control and Estimation",
+   "chairs": [
+    "Stefan Schmid {Stefan Schmid Dblpfixdcijyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Analyzing Location-Based Advertising for Vehicle Service Providers Using Effective Resistances",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Structural Result for Personalized PageRank and its Algorithmic Consequences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Control Renewal Processes with Bandit Feedback",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Highlights beyond SIGMETRICS",
+   "chairs": [
+    "Adam Wierman {Adam Wierman Dblpfgxeeeh}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Workload Optimization and Cache Management",
+   "chairs": [
+    "Arif Merchant {Arif Merchant Dblpeaxdcje}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Distributed Workload (Re-)Embedding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing the Cost of Executing Mixed Interactive and Batch Workloads on Transient VMs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Optimization in Cloud Resource Provisioning: Predictions, Regrets, and Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A New Flexible Multi-flow LRU Cache Management Paradigm for Minimizing Misses",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Control and Resource Allocation",
+   "chairs": [
+    "Siddhartha Banerjee {Siddhartha Banerjee Dblpiixjbie}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Axiomatizing Congestion Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Information, Memory and Capacity in Dynamic Resource Allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "mRSC: Multidimensional Robust Synthetic Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Distributed Algorithm to Calculate Max-Min Fair Rates Without Per-Flow State",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Queueing and Scheduling",
+   "chairs": [
+    "Giuliano Casale {Giuliano Casale Dblpbgxcdgf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Global Attraction of ODE-based Mean Field Models with Hyperexponential Job Sizes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hyper-Scalable JSQ with Sparse Feedback",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Two Extensions of Kingman's GI/G/1 Bound",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Queue and Loss Distributions in Finite-Buffer Queues",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved Queue-Size Scaling for Input-Queued Switches via Graph Factorization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory and Performance",
+   "chairs": [
+    "Y. C. Tay {Y. C. Tay Dblptxyctay}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "TeksDB: Weaving Data Structures for a High-Performance Key-Value Store",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PROFET: Modeling System Performance and Energy Without Simulating the CPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HyperBench: A Benchmark Suite for Virtualization Capabilities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "App in the Middle: Demystify Application Virtualization in Android and its Security Threats",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Everything You Should Know about Intel SGX Performance on Virtualized Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning, Detection and Forecasting",
+   "chairs": [
+    "Shaolei Ren {Shaolei Ren Dblpgaxefei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "QuickStop: A Markov Optimal Stopping Approach for Quickest Misinformation Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Bayesian Prophet: A Low-Regret Framework for Online Decision Making",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Securing Distributed Gradient Descent in High Dimensional Statistical Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model Agnostic Time Series Analysis via Matrix Estimation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Measurement and Management",
+   "chairs": [
+    "Carey Williamson {Carey L. Williamson Dblpgfxcjgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "What-If Analysis of Page Load Time in Web Browsers Using Causal Profiling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Proactive Caching for Low Access-Delay Services under Uncertain Predictions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding the Networking Performance of Wear OS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Demystifying Complex Workload-DRAM Interactions: An Experimental Study",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Analysis",
+   "chairs": [
+    "Weina Wang {Weina Wang Dblpiixccaa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Non-Markovian Monte Carlo on Directed Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis of a Canonical Labeling Algorithm for the Alignment of Correlated Erdős-Rényi Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computationally Efficient Estimation of the Spectral Gap of a Markov Chain",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Reconfigurable Networks: Enablers, Algorithms, Complexity (ReNets)",
+     "authors": [
+      "Ramakrishnan Durairajan {Ramakrishnan Durairajan Dblpbdexgdef}",
+      "Klaus-T. Foerster {Klaus-Tycho Foerster Dblpbcfxcjcc}",
+      "Stefan Schmid {Stefan Schmid Dblpfixdcijyb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: The Power of SOAP Scheduling",
+     "authors": [
+      "Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}",
+      "Ziv Scully {Ziv Scully Dblpbccxdaha}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Two-Sided Marketplaces: An Algorithmic Viewpoint",
+     "authors": [
+      "Siddhartha Banerjee {Siddhartha Banerjee Dblpiixjbie}",
+      "Yang Cai {Yang Cai Dblpbexfdfjyb}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpvxmarykvernon": "v/MaryKVernon",
+  "Dblpgcxcead": "62/2403",
+  "Dblphdxdiib": "73/3881",
+  "Dblpeaxbbaef": "40/11045",
+  "Dblpagxcaff": "06/2055",
+  "Dblpdgxdjhc": "36/3972",
+  "Dblpfixdcijyb": "58/3289-1",
+  "Dblpfgxeeeh": "56/4447",
+  "Dblpeaxdcje": "40/3294",
+  "Dblpiixjbie": "88/9184",
+  "Dblpbgxcdgf": "16/2365",
+  "Dblptxyctay": "t/YCTay",
+  "Dblpgaxefei": "60/4548",
+  "Dblpgfxcjgg": "65/2966",
+  "Dblpiixccaa": "88/2200",
+  "Dblpbdexgdef": "134/6345",
+  "Dblpbcfxcjcc": "125/2922",
+  "Dblpabxdjgh": "01/3967",
+  "Dblpbccxdaha": "122/3070",
+  "Dblpbexfdfjyb": "14/5359-1"
+ }
+}

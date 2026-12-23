@@ -1,0 +1,33 @@
+# SIGMETRICS 1996
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Bringing Real-Time Scheduling Theory and Practice Closer for Multimedia Computing | R. Gopalakrishnan {R. Gopalakrishnan Dblpijxfahb}; Guru M. Parulkar {Guru M. Parulkar Dblpfaxefhj}
+Exploiting Process Lifetime Distributions for Dynamic Load Balancing | Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}; Allen B. Downey {Allen B. Downey Dblpgcxghdf}
+Effective Distributed Scheduling of Parallel Workloads | Andrea C. Dusseau {Andrea C. Dusseau Dblpaxandreacarpacidusseau}; Remzi H. Arpaci {Remzi H. Arpaci Dblpaxremziharpacidusseau}; David E. Culler {David E. Culler Dblpcxdavideculler}
+Limits on the Performance Benefits of Multithreading and Prefetching | Beng-Hong Lim {Beng-Hong Lim Dblpgixdbjb}; Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}
+Fast Message Assembly Using Compact Address Relations | Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}; David R. O'Hallaron {David R. O'Hallaron Dblpcjxbgga}
+Coordinated Allocation of Memory and Processors in Multiprocessors | Eric W. Parsons {Eric W. Parsons Dblpeexfhii}; Kenneth C. Sevcik {Kenneth C. Sevcik Dblpsxkennethcsevcik}
+Embra: Fast and Flexible Machine Simulation | Emmett Witchel {Emmett Witchel Dblphgxgaic}; Mendel Rosenblum {Mendel Rosenblum Dblprxmendelrosenblum}
+Experiences with Network Simulation | Lawrence S. Brakmo {Lawrence S. Brakmo Dblphgxfagh}; Larry L. Peterson {Larry L. Peterson Dblppxllpeterson}
+Asynchronous Updates in Large Parallel Systems | Albert G. Greenberg {Albert G. Greenberg Dblpgxalbertggreenberg}; Scott Shenker {Scott Shenker Dblpdexffjd}; Alexander L. Stolyar {Alexander L. Stolyar Dblpgfxecch}
+Design and Analysis of Frame-Based Fair Queuing: A New Traffic Scheduling Algorithm for Packet Switched Networks | Dimitrios Stiliadis {Dimitrios Stiliadis Dblpgbxffhe}; Anujan Varma {Anujan Varma Dblpdhxgac}
+Networking Support for Large Scale Multiprocessor Servers | David J. Yates {David J. Yates Dblpyxdavidjyates}; Erich M. Nahum {Erich M. Nahum Dblpagxcaff}; James F. Kurose {James F. Kurose Dblpkxjamesfkurose}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+Web Server Workload Characterization: The Search for Invariants | Martin F. Arlitt {Martin F. Arlitt Dblphgxgddj}; Carey L. Williamson {Carey L. Williamson Dblpgfxcjgg}
+Integrating Performance Monitoring and Communication in Parallel Computers | Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}; David Ofelt {David Ofelt Dblpdjxifh}; Mark A. Heinrich {Mark A. Heinrich Dblpagxdbgd}
+Micro-Architecture Evaluation Using Performance Vectors | Umesh Krishnaswamy {Umesh Krishnaswamy Dblpegxdiha}; Isaac D. Scherson {Isaac D. Scherson Dblpsxisaacdscherson}
+Self-Similarity in World Wide Web Traffic: Evidence and Causes | Mark Crovella {Mark Crovella Dblpcxmarkcrovella}; Azer Bestavros {Azer Bestavros Dblpbxabestavros}
+On the Modeling and Performance Characteristics of a Serpentine Tape Drive | Bruce Hillyer {Bruce Hillyer Dblphxbrucehillyer}; Abraham Silberschatz {Abraham Silberschatz Dblpsxabrahamsilberschatz}
+An Analytic Model of Hierachical Mass Storage Systems with Network-Attached Storage Devices | Daniel A. Menascé {Daniel A. Menascé Dblpmxdamenasce}; Odysseas I. Pentakalos {Odysseas I. Pentakalos Dblpahxejci}; Yelena Yesha {Yelena Yesha Dblpyxyelenayesha}
+An Approximate Analysis of Waiting Time in Multi-Class M/G/1/./EDF Queues | Ken Chen {Ken Chen Dblpfdxfec}; Laurent Decreusefond {Laurent Decreusefond Dblpgfxgfgg}
+On Optimal Piggyback Merging Policies for Video-on-Demand Systems | Charu C. Aggarwal {Charu C. Aggarwal Dblpaxcharucaggarwal}; Joel L. Wolf {Joel L. Wolf Dblpdcxddid}; Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}
+Experiments with Digital Video Playback | Richard Gerber {Richard Gerber Dblpchxfebe}; Ladan Gharai {Ladan Gharai Dblpcjxfbhc}
+Supporting Stored Video: Reducing Rate Variability and End-to-End Resource Requirements through Optimal Smoothing | James D. Salehi {James D. Salehi Dblpfdxbiai}; Zhi-Li Zhang {Zhi-Li Zhang Dblpahxfjaf}; James F. Kurose {James F. Kurose Dblpkxjamesfkurose}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+Analysis of Balanced Fork-Join Queueing Networks | Elizabeth Varki {Elizabeth Varki Dblpeexggfb}; Lawrence W. Dowdy {Lawrence W. Dowdy Dblpdxlwdowdy}
+Efficient Exploration of Availability Models Guided by Failure Distances | Juan A. Carrasco {Juan A. Carrasco Dblphaxbjbd}; Javier Escribá {Javier Escribá Dblpggxbbci}; Angel Calderón {Angel Calderón Dblphbxdebc}
+Minimizing Completion Time of a Program by Checkpointing and Rejuvenation | Sachin Garg {Sachin Garg Dblpgxsachingarg}; Yennun Huang {Yennun Huang Dblpiexdbeh}; Chandra M. R. Kintala {Chandra M. R. Kintala Dblpdfxdiii}; Kishor S. Trivedi {Kishor S. Trivedi Dblptxkishorstrivedi}
+@poster Integrating Parallel Prefetching and Caching | Tracy Kimbrel {Tracy Kimbrel Dblpdixdacc}; Pei Cao {Pei Cao Dblpihxdghe}; Edward W. Felten {Edward W. Felten Dblpfxedwardwfelten}; Anna R. Karlin {Anna R. Karlin Dblpkxannarkarlin}; Kai Li {Kai Li Dblplxkailib}
+@poster A Buffer Model for Evaluating the Performance of R-Tree Packing Algorithms | Scott T. Leutenegger {Scott T. Leutenegger Dblplxstleutenegger}; Mario Alberto López {Mario Alberto López Dblplxmarioalopez}
+@poster An Approach to Selecting Metrics for detecting Performance Problems in Information Systems | Joseph L. Hellerstein {Joseph L. Hellerstein Dblpdcxcefj}
+@poster RAIDframe: Rapid Prototyping for Disk Arrays | William V. Courtright II {William V. Courtright II Dblpfhxbbbb}; Garth A. Gibson {Garth A. Gibson Dblpgxgarthagibson}; Mark Holland {Mark Holland Dblpgfxciae}; Jim Zelenka {Jim Zelenka Dblpbcxeidg}
+@poster Quantifying Achievable Routing Performance in Multiprocessor Interconnection Networks | Swaminathan Ramany {Swaminathan Ramany Dblpgbxdejf}; Derek L. Eager {Derek L. Eager Dblpfaxfdbe}
+@poster Analysis of the Early Workload on the Cornell Theory Center IBM SP2 | Steven Hotovy {Steven Hotovy Dblpcfxfcd}; David Schneider {David Schneider Dblpbgxejye}; Timothy J. O'Donnell {Timothy J. O'Donnell Dblpijxdbii}

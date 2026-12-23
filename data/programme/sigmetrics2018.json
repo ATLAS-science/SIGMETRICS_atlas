@@ -1,0 +1,439 @@
+{
+ "year": 2018,
+ "source": "https://www.sigmetrics.org/sigmetrics2018/schedule.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "New Metrics and Models for a Post-ISA Era: Managing Complexity and Scaling Performance in Heterogeneous Parallelism and Internet-of-Things",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Inherent Trade-Offs in Algorithmic Fairness",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Steady-state Approximations: Achievement Lecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Emerging Areas",
+   "chairs": [
+    "Siva Theja Maguluri {Siva Theja Maguluri Dblpeaxbbaef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "State Dependent Control of Closed Queueing Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dandelion++: Lightweight Cryptocurrency Networking with Formal Anonymity Guarantees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bootstrapped Graph Diffusions: Exposing the Power of Nonlinearity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Cost of Uncertainty in Curing Epidemics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Price of Fragmentation in Mobility-on-Demand Services",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Censored Demand Estimation in Retail",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resource Management I",
+   "chairs": [
+    "Vishal Misra {Vishal Misra Dblpcjxghce}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Delay Scaling in Many-Sources Wireless Networks without Queue State Information",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Practical Bounds on Optimal Caching with Variable Object Sizes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Resource Pooling and Separation for LRU Caching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Optimal Randomized Online Algorithm for QoS Buffer Management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling I",
+   "chairs": [
+    "Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Minimizing Queue Length Regret Under Adversarial Network Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Proportional Sharing: A Game-Theoretic Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SOAP: One Clean Analysis of All Age-Based Scheduling Policies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Whittle's Index Based Approach for QoE Optimization in Wireless Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning I",
+   "chairs": [
+    "Leana Golubchik {Leana Golubchik Dblpgxleanagolubchik}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Optimal Algorithm for Online Non-Convex Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asymptotic Optimal Control of Markov-Modulated Restless Bandits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Learning of Optimally Diverse Rankings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Proportionally Fair Allocations with Low Regret",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-armed Bandit with Additional Observations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Learning in Weakly Coupled Markov Decision Processes: A Convergence Time Study",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cloud",
+   "chairs": [
+    "Zhenhua Liu {Zhenhua Liu Dblpacxbicfyc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hound: Causal Learning for Datacenter-scale Straggler Diagnosis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Working Set Size Estimation Techniques in Virtualized Environments: One Size Does not Fit All",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PreFix: Switch Failure Prediction in Datacenter Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Non-Preemptive VM Scheduling in the Cloud",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Why Some Like It Loud: Timing Power Attacks in Multi-tenant Data Centers Using an Acoustic Side Channel",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ECI-Cache: A High-Endurance and Cost-Efficient I/O Caching Scheme for Virtualized Platforms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networking",
+   "chairs": [
+    "Benny Van Houdt {Benny Van Houdt Dblphxbennyvanhoudt}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Supporting Mobile VR in LTE Networks: How Close Are We?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tomographic Node Placement Strategies and the Impact of the Routing Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LTERadar: Towards LTE-Aware Wi-Fi Access Points",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network Resilience and the Length-Bounded Multicut Problem: Reaching the Dynamic Billion-Scale with Guarantees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predictive Impact Analysis for Designing a Resilient Cellular Backhaul Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesis of Fault-Tolerant Distributed Router Configurations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning II",
+   "chairs": [
+    "Devavrat Shah {Devavrat Shah Dblphdxdiib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reinforcement with Fading Memories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Convergence Rate of Distributed Gradient Methods for Finite-Sum Optimization under Communication Delays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Statistical Machine Learning in Adversarial Settings: Byzantine Gradient Descent",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neural Network Meets DCN: Traffic-driven Topology Adaptation with Deep Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Systems",
+   "chairs": [
+    "Shaolei Ren {Shaolei Ren Dblpgaxefei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The CSI Framework for Compiler-Inserted Program Instrumentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Quantitative Evaluation of Contemporary GPU Simulation Methodology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving 3D NAND Flash Memory Lifetime by Tolerating Early Retention Loss and Process Variation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fine-grained Event-based Modem Power Model for Enabling In-depth Modem Energy Drain Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What Your DRAM Power Models Are Not Telling You: Lessons from a Detailed Experimental Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Intel MPX Explained: A Cross-layer Analysis of the Intel MPX System Stack",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Load Balancing",
+   "chairs": [
+    "Adam Wierman {Adam Wierman Dblpfgxeeeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Refined Mean Field Approximation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Power-of-d-choices with Least Loaded Server Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Degree of Queue Imbalance: Overcoming the Limitation of Heavy-traffic Delay Optimality in Load Balancing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Optimality in Parallel Job Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On a Class of Stochastic Multilayer Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fork and Join Queueing Networks with Heavy Tails: Scaling Dimension and Throughput Limit",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resource Management II",
+   "chairs": [
+    "Nicolas Gast {Nicolas Gast Dblpgexedgh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance of Balanced Fairness in Resource Pools: A Recursive Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Designing Low-Complexity Heavy-Traffic Delay-Optimal Load Balancing Schemes: Theory to Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Fast-Convergence, Low-Delay and Low-Complexity Network Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The PDE Method for the Analysis of Randomized Load Balancing Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Safe Randomized Load-Balanced Switching by Diffusing Extra Loads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asymptotically Optimal Load Balancing Topologies",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: The Role of Tensors in Deep Learning",
+     "authors": [
+      "Animashree Anandkumar {Animashree Anandkumar Dblpcfxbfcj}",
+      "Furong Huang {Furong Huang Dblphcxifbd}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Techniques for Monitoring and Measuring Virtualized Networks",
+     "authors": [
+      "Aman Shaikh {Aman Shaikh Dblpsxamanshaikh}",
+      "Vijay Gopalakrishnan {Vijay Gopalakrishnan Dblpcjxbghg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Structured Markov Chains",
+     "authors": [
+      "Ivo J. B. F. Adan {Ivo J. B. F. Adan Dblpcdxddia}",
+      "Johan van Leeuwaarden {Johan S. H. van Leeuwaarden Dblpjxjohanvanleeuwaarden}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Performance Modeling and Analysis of Deep Learning Systems",
+     "authors": [
+      "Li Zhang {Li Zhang Dblpijxfjjcyc}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpeaxbbaef": "40/11045",
+  "Dblpcjxghce": "29/6724",
+  "Dblpabxdjgh": "01/3967",
+  "Dblpgxleanagolubchik": "g/LeanaGolubchik",
+  "Dblpacxbicfyc": "02/1825-2",
+  "Dblphxbennyvanhoudt": "h/BennyVanHoudt",
+  "Dblphdxdiib": "73/3881",
+  "Dblpgaxefei": "60/4548",
+  "Dblpfgxeeeh": "56/4447",
+  "Dblpgexedgh": "64/4367",
+  "Dblpcfxbfcj": "25/1529",
+  "Dblphcxifbd": "72/8513",
+  "Dblpsxamanshaikh": "s/AmanShaikh",
+  "Dblpcjxbghg": "29/1676",
+  "Dblpcdxddia": "23/3380",
+  "Dblpjxjohanvanleeuwaarden": "j/JohanvanLeeuwaarden",
+  "Dblpijxfjjcyc": "89/5992-2"
+ }
+}

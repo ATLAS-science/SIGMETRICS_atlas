@@ -1,0 +1,529 @@
+{
+ "year": 2022,
+ "source": "https://www.sigmetrics.org/sigmetrics2022/program.html",
+ "read": "2026-12-23",
+ "note": "The programme page shows no papers for Optimization I and Wireless and Mobile Networks: the eight remaining papers were put there by their topics.",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "AI for Social Impact: Results from Deployments for Public Health and Conservation",
+     "authors": [
+      "Milind Tambe {Milind Tambe Dblpghxcggh}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Inspiring Data Science Research through Collaboration with University Operations",
+     "authors": [
+      "Nick Duffield {Nick G. Duffield Dblpdxnickgduffield}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "The Unreasonable Effectiveness of Mathematical Methods in the Analysis of Networked Systems (Achievement Award talk)",
+     "authors": [
+      "Balaji Prabhakar {Balaji Prabhakar Dblpeixbhfa}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "From Epidemics to Blockchains: The Delicate Interplay between Networks and Distributed Systems (Rising Star Award talk)",
+     "authors": [
+      "Giulia Fanti {Giulia Fanti Dblpbebxjjba}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Optimization I",
+   "chairs": [
+    "Mohammad Hajiesmaili {Mohammad Hajiesmaili Dblpejxhjbb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On Multivariate Singular Spectrum Analysis and Its Variants",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Regret Minimization for Control of Non-stationary Linear Dynamical Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tensor Completion with Nearly Linear Samples Given Weak Side Information",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Differentially Private Reinforcement Learning with Linear Function Approximation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networking",
+   "chairs": [
+    "Shaileshh Bojja Venkatakrishnan {Shaileshh Bojja Venkatakrishnan Dblpbejxcgca}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Curvature-based Analysis of Network Connectivity in Private Backbone Infrastructures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Inference of BGP Location Communities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding I/O Direct Cache Access Performance for End Host Networking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Traffic Refinery: Cost-Aware Data Representation for Machine Learning on Network Traffic",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Topology Design and Load Balancing",
+   "chairs": [
+    "Miklos Telek {Miklós Telek Dblpfbxbgdg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Understanding the Performance Guarantee of Physical Topology Design for Optical Circuit Switched Data Centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cerberus: The Power of Choices in Datacenter Topology Design - A Throughput Perspective",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Large-System Insensitivity of Zero-Waiting Load Balancing Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mean Field and Refined Mean Field Approximations for Heterogeneous Systems: It Works!",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Streaming, Gaming, and the Decentralized Web",
+   "chairs": [
+    "Vinay Ribeiro {Vinay J. Ribeiro Dblpjbxee}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Xatu: Richer Neural Network Based Prediction for Video Streaming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "End-to-end Characterization of Game Streaming Applications on Mobile Platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dissecting Cloud Gaming Performance with DECAF",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toxicity in the Decentralized Web and the Potential for Model Sharing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Systems",
+   "chairs": [
+    "Giuliano Casale {Giuliano Casale Dblpbgxcdgf}",
+    "Niklas Carlsson {Niklas Carlsson Dblpebxffgb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "WISEFUSE: Workload Characterization and DAG Transformation for Serverless Workflows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Enterprise-Grade Open-Source Data Reduction Architecture for All-Flash Storage Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dremel: Adaptive Configuration Tuning of RocksDB KV-Store",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tuxedo: Maximizing Smart Contract Computation in PoW Blockchains",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning meets Systems",
+   "chairs": [
+    "Shaolei Ren {Shaolei Ren Dblpgaxefei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Metamorphic Testing of Deep Learning Compilers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SimNet: Accurate and High-Performance Computer Architecture Simulation using Deep Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prediction of the Resource Consumption of Distributed Deep Learning Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical Learning Algorithms for Multi-scale Expert Problems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Measurements and Security",
+   "chairs": [
+    "Giulia Fanti {Giulia Fanti Dblpbebxjjba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Understanding the Practices of Global Censorship through Accurate, End-to-End Measurements",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Monetizing Spare Bandwidth: The Case of Distributed VPNs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MalRadar: Demystifying Android Malware in the New Era",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Trade or Trick?: Detecting and Characterizing Scam Tokens on Uniswap Decentralized Exchange",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Online Optimization",
+   "chairs": [
+    "Siddhartha Banerjee {Siddhartha Banerjee Dblpiixjbie}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online Optimization with Feedback Delay and Nonlinear Switching Cost",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Competitive Online Optimization with Multiple Inventories: A Divide-and-Conquer Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Expert-Calibrated Learning for Online Optimization with Switching Costs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Competitive Algorithms for Online Multidimensional Knapsack Problems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Wireless and Mobile Networks",
+   "chairs": [
+    "Francesco Bronzino {Francesco Bronzino Dblpbcexhccg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Detailed Look at MIMO Performance in 60 GHz WLANs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The First 5G-LTE Comparative Study in Extreme Mobility",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Argus: Predictable Millimeter-Wave Picocells with Vision and Learning Augmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NG-Scope: Fine-Grained Telemetry for NextG Cellular Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resource Allocation",
+   "chairs": [
+    "Siva Theja Maguluri {Siva Theja Maguluri Dblpeaxbbaef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Offline and Online Algorithms for SSD Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Caching Networks with Adversarial Guarantees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-time Bidding for Time Constrained Impression Contracts in First and Second Price Auctions - Theory and Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequential Fair Allocation: Achieving the Optimal Envy-Efficiency Tradeoff Curve",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimization II",
+   "chairs": [
+    "Konstantin Avrachenkov {Konstantin Avrachenkov Dblpaxkonstantinavrachenkov}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Asymptotic Convergence Rate of Dropout on Shallow Linear Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robustness and Consistency in Linear Quadratic Control with Untrusted Predictions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stationary Behavior of Constant Stepsize SGD Type Algorithms: An Asymptotic Characterization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning To Maximize Welfare with a Reusable Resource",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory and GPUs",
+   "chairs": [
+    "Y. C. Tay {Y. C. Tay Dblptxyctay}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards Efficient Sparse Matrix Vector Multiplication on Real Processing-In-Memory Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memory Space Recycling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data Convection: A GPU-Driven Case Study for Thermal-Aware Data Placement in 3D DRAMs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NURA: A Framework for Supporting Non-Uniform Resource Accesses in GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Miscellaneous",
+   "chairs": [
+    "Sara Alouf {Sara Alouf Dblpaxsaraalouf}",
+    "Weina Wang {Weina Wang Dblpiixccaa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Free2Shard: Adversary-resistant Distributed Resource Allocation for Blockchains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Age-Dependent Differential Privacy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unleashing the Power of Paying Multiplexing Only Once in Stochastic Network Calculus",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Pricing and Speed",
+   "chairs": [
+    "Christina Yu {Christina Lee Yu Dblpcegxehge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "YourAdvalue: Measuring Advertising Price Dynamics without Bankrupting User Privacy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Power of Bonus in Pricing for Crowdsourcing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fusing Speed Index during Web Page Loading",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data-Driven Network Path Simulation with iBox",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "System Performance",
+   "chairs": [
+    "Mahmut Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CachePerf: A Unified Cache Miss Classifier via Hybrid Hardware Sampling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Comprehensive Empirical Study of Query Performance Across GPU DBMSes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Formalism of DNN Accelerator Flexibility",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "One Proxy Device Is Enough for Hardware-Aware Neural Architecture Search",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Machine learning for solving optimal power flow problems",
+     "authors": [
+      "Minghua Chen {Minghua Chen Dblpbcxedjfyb}",
+      "Steven Low {Steven H. Low Dblplxstevenhlow}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Mean field interacting particle systems: Limit laws and large deviations",
+     "authors": [
+      "Rajesh Sundaresan {Rajesh Sundaresan Dblpicxcbje}",
+      "Sarath Yasodharan {Sarath Yasodharan Dblpcabxidgh}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Optimization and learning with Markovian data",
+     "authors": [
+      "Dheeraj Nagaraj {Dheeraj Nagaraj Dblpcbfxfajh}",
+      "Praneeth Netrapalli {Praneeth Netrapalli Dblpfexihhf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Internet Data Streaming and Sketches",
+     "authors": [
+      "Shigang Chen {Shigang Chen Dblpcxshigangchen}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpghxcggh": "67/2667",
+  "Dblpdxnickgduffield": "d/NickGDuffield",
+  "Dblpeixbhfa": "48/1750",
+  "Dblpbebxjjba": "141/9910",
+  "Dblpejxhjbb": "49/7911",
+  "Dblpbejxcgca": "149/2620",
+  "Dblpfbxbgdg": "51/1636",
+  "Dblpjbxee": "91/44",
+  "Dblpbgxcdgf": "16/2365",
+  "Dblpebxffgb": "41/5561",
+  "Dblpgaxefei": "60/4548",
+  "Dblpiixjbie": "88/9184",
+  "Dblpbcexhccg": "124/7226",
+  "Dblpeaxbbaef": "40/11045",
+  "Dblpaxkonstantinavrachenkov": "a/KonstantinAvrachenkov",
+  "Dblptxyctay": "t/YCTay",
+  "Dblpaxsaraalouf": "a/SaraAlouf",
+  "Dblpiixccaa": "88/2200",
+  "Dblpcegxehge": "246/4764",
+  "Dblpkxmahmuttkandemir": "k/MahmutTKandemir",
+  "Dblpbcxedjfyb": "12/4395-1",
+  "Dblplxstevenhlow": "l/StevenHLow",
+  "Dblpicxcbje": "82/2194",
+  "Dblpcabxidgh": "201/8367",
+  "Dblpcbfxfajh": "215/5097",
+  "Dblpfexihhf": "54/8775",
+  "Dblpcxshigangchen": "c/ShigangChen"
+ }
+}

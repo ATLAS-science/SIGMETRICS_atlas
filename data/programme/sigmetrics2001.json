@@ -1,0 +1,432 @@
+{
+ "year": 2001,
+ "source": "https://www.cs.umd.edu/conference/sigmetrics2001/program.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Challenges of Delivering Content on the Internet",
+     "authors": [
+      "Tom Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Network Routing and Forwarding",
+   "chairs": [
+    "John Lui {John C. S. Lui Dblplxjohncslui}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance modeling for fast IP lookups",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling computations on a software-based router",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic multi-path routing: asymptotic approximation and simulations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "System Performance",
+   "chairs": [
+    "Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Predictability requirements of a soft modem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving dynamic voltage scaling algorithms with PACE",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis and implementation of software rejuvenation in cluster systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A time-stamping algorithm for efficient performance estimation of superscalar processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Performance and Modeling",
+   "chairs": [
+    "Edmundo de Souza e Silva {Edmundo de Souza e Silva Dblpjgxfbdh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Impact of fairness on Internet performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hidden Markov modeling for network communication channels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the nonstationarity of Internet traffic",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Mobile and Wireless Networks",
+   "chairs": [
+    "Sneha Kasera {Sneha Kumar Kasera Dblpjfxbgb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance comparison of cellular and multi-hop wireless networks: a quantitative study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Blocking in large mobile cellular networks with bursty traffic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Capacity evaluation of frequency hopping based ad-hoc systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Protocols and Performance Modeling",
+   "chairs": [
+    "Zhi-Li Zhang {Zhi-Li Zhang Dblpahxfjaf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A new predictive flow control scheme for efficient network utilization and QoS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model-based estimation of buffer overflow probabilities from measurements",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On optimal traffic grooming in WDM rings",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Modeling",
+   "chairs": [
+    "Vishal Misra {Vishal Misra Dblpcjxghce}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Some properties of variable length packet shapers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the performance of multiplexing independent regulated inputs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Systems",
+   "chairs": [
+    "Murray Woodside {C. Murray Woodside Dblpwxcmurraywoodside}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Characterizing the memory behavior of Java workloads: a structured view and opportunities for optimizations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A study of memory system performance of multimedia applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "TCP",
+   "chairs": [
+    "John Byers {John W. Byers Dblpbxjohnwbyers}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fixed point approximations for TCP behavior in an AQM network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding TCP vegas: a duality model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Web",
+   "chairs": [
+    "Michele Colajanni {Michele Colajanni Dblpcxmichelecolajanni}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Controlling the robots of Web search engines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What TCP/IP protocol headers can tell us about the web",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The effects of wide-area conditions on WWW server performance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Analysis Techniques & Automation",
+   "chairs": [
+    "Mark Squillante {Mark S. Squillante Dblpghxdigf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A M/M/q queue in a semi-Markovian environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis of SRPT scheduling: investigating unfairness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interval parameters for capturing uncertainties in an EJB performance model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automation support for software performance engineering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Posters",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Periodic broadcast and patching services: implementation, measurement, and analysis in an Internet streaming video testbed",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Towards scalable and reliable group key management",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Restoration path concatenation: fast recovery of MPLS paths",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "On modeling networks of wireless microsensors",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Evaluating the performance of non-blocking synchronization on shared-memory multiprocessors",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Obtaining high performance for storage outsourcing",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Determining the geographic location of Internet hosts",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Load chracterization and anomaly detection for voice over IP traffic",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "The structural cause of file size distributions",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Using approximate majorization to characterize protocol fairness",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "On providing useful information for analyzing and tuning applications",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Alternative techniques for the efficient acquisition of haptic data",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Online prediction of the running time of tasks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Analyzing robot behavior in e-business sites",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Characterization of user access to streaming media files",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Performance modeling of elastic traffic in overload",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Fast firewall implementations for software-based and hardware-based routers",
+     "authors": [],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: TCP Congestion Controls: Algorithms and Optimization Models",
+     "authors": [
+      "Steven Low {Steven H. Low Dblplxstevenhlow}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Internet Traffic -- Characteristics and Models",
+     "authors": [
+      "Joachim Charzinski {Joachim Charzinski Dblpafxbeff}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: An Introduction to Control Theory and Its Application to Computer Science",
+     "authors": [
+      "Joe Hellerstein {Joseph L. Hellerstein Dblpdcxcefj}",
+      "Sujay Parekh {Sujay S. Parekh Dblphixfeba}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Modeling and Analyzing CPU Power and Performance: Metrics, Methods, and Abstractions",
+     "authors": [
+      "Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}",
+      "David Brooks {David Brooks Dblpdaxbdf}",
+      "Pradip Bose {Pradip Bose Dblpcbxegbc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Performance Tradeoffs in Priority Scheduling",
+     "authors": [
+      "Jeffrey P. Buzen {Jeffrey P. Buzen Dblpfexbibb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Performance and Modeling Issues in Disk Array Systems",
+     "authors": [
+      "Eitan Bachmat {Eitan Bachmat Dblpbxeitanbachmat}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblplxfrankthomsonleighton": "l/FrankThomsonLeighton",
+  "Dblplxjohncslui": "l/JohnCSLui",
+  "Dblpmxmargaretmartonosi": "m/MargaretMartonosi",
+  "Dblpjgxfbdh": "96/5137",
+  "Dblpjfxbgb": "95/161",
+  "Dblpahxfjaf": "07/5905",
+  "Dblpcjxghce": "29/6724",
+  "Dblpwxcmurraywoodside": "w/CMurrayWoodside",
+  "Dblpbxjohnwbyers": "b/JohnWByers",
+  "Dblpcxmichelecolajanni": "c/MicheleColajanni",
+  "Dblpghxdigf": "67/3865",
+  "Dblplxstevenhlow": "l/StevenHLow",
+  "Dblpafxbeff": "05/1455",
+  "Dblpdcxcefj": "32/2459",
+  "Dblphixfeba": "78/5410",
+  "Dblpdaxbdf": "30/135",
+  "Dblpcbxegbc": "21/4612",
+  "Dblpfexbibb": "54/1811",
+  "Dblpbxeitanbachmat": "b/EitanBachmat"
+ }
+}

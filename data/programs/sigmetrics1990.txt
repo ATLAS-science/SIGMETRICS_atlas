@@ -1,0 +1,42 @@
+# SIGMETRICS 1990
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Unboundedly Parallel Simulations Via Recurrence Relations | Albert G. Greenberg {Albert G. Greenberg Dblpgxalbertggreenberg}; Boris D. Lubachevsky {Boris D. Lubachevsky Dblpfjxfbfg}; Isi Mitrani {Isi Mitrani Dblpjcxbcg}
+A Performance Evaluation of a General Parallel Processing Model | Randolph D. Nelson {Randolph D. Nelson Dblpeexdgih}
+Efficient Trace-Driven Simulation Methods for Cache Performance Analysis | Wen-Hann Wang {Wen-Hann Wang Dblpgdxfgdj}; Jean-Loup Baer {Jean-Loup Baer Dblpbxjlbaer}
+Techniques for Efficient Inline Tracing on a Shared-Memory Multiprocessor | Susan J. Eggers {Susan J. Eggers Dblpexsjeggers}; David Keppel {David Keppel Dblpcgxegab}; Eric J. Koldinger {Eric J. Koldinger Dblpfgxbffi}; Henry M. Levy {Henry M. Levy Dblplxhenrymlevy}
+Blocking: Exploiting Spatial Locality for Trace Compaction | Anant Agarwal {Anant Agarwal Dblpaxaagarwal}; Minor Huffman {Minor Huffman Dblpbexeeeh}
+A Bayesian Appraoch to Fault Classification | Tein-Hsiang Lin {Tein-Hsiang Lin Dblpahxecfa}; Kang G. Shin {Kang G. Shin Dblpsxkanggshin}
+Probabilistic Language Analysis of Weighted Voting Algorithms | Louise E. Moser {Louise E. Moser Dblpmxlemoser}; Vikas Kapur {Vikas Kapur Dblphixbjci}; P. M. Melliar-Smith {P. M. Melliar-Smith Dblpmxpmmelliarsmith}
+An Evaluation of Redundant Arrays of Disks Using an Amdahl 5890 | Peter M. Chen {Peter M. Chen Dblpcxpetermchen}; Garth A. Gibson {Garth A. Gibson Dblpgxgarthagibson}; Randy H. Katz {Randy H. Katz Dblpkxrandyhkatz}; David A. Patterson {David A. Patterson Dblppxdapatterson}
+Simultaneous Analysis of Flow and Error Control Strategies With Congestion-Dependent Errors | Amarnath Mukherjee {Amarnath Mukherjee Dblpffxfjeb}; Lawrence H. Landweber {Lawrence H. Landweber Dblpjixgef}; John C. Strikwerda {John C. Strikwerda Dblpdexbacf}
+Queueing Analysis of an ATM Switch with Multichannel Transmission Groups | Arthur Y. M. Lin {Arthur Y. M. Lin Dblpcbxcjji}; John A. Silvester {John A. Silvester Dblpchxeggc}
+Approximate Analysis of Reader and Writer Access to a Shared Resource | Theodore Johnson {Theodore Johnson Dblpjxtheodorejohnson}
+Quartz: A Tool for Tuning Parallel Program Performance | Thomas E. Anderson {Thomas E. Anderson Dblpaxthomaseanderson}; Edward D. Lazowska {Edward D. Lazowska Dblplxedlazowska}
+A Calculus of Variations Approach to File Allocation Problems in Computer Systems | Krishna R. Pattipati {Krishna R. Pattipati Dblpdhxdibf}; Joel L. Wolf {Joel L. Wolf Dblpdcxddid}; Somnath Deb {Somnath Deb Dblpadxbccf}
+Data Cache Management Using Frequency-Based Replacement | John T. Robinson {John T. Robinson Dblprxjohntrobinson}; Murthy V. Devarakonda {Murthy V. Devarakonda Dblpebxdacc}
+An Approximate Analysis of the LRU and FIFO Buffer Replacement Schemes | Asit Dan {Asit Dan Dblpfixbcba}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+An Advisor for Flexible Working Sets | Rafael Alonso {Rafael Alonso Dblpabxgadh}; Andrew W. Appel {Andrew W. Appel Dblpaxawappel}
+Analysis of Critical Architectural and Program Parameters in a Hierarchical Shared Memory Multiprocessor | Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}; John L. Hennessy {John L. Hennessy Dblphxjohnlhennessy}; Thierry Weil {Thierry Weil Dblpefxccgc}
+Performance Evaluation of a Commercial Cache-Coherent Shared Memory Multiprocessor | Rajeev Jog {Rajeev Jog Dblpfexeghh}; Philip L. Vitale {Philip L. Vitale Dblpcexeagf}; James R. Callister {James R. Callister Dblpaexgjbg}
+Performance Analysis of the Connection Machine | Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}
+An Analytical Model of Multistage Interconnection Networks | Darryl L. Willick {Darryl L. Willick Dblphbxggcf}; Derek L. Eager {Derek L. Eager Dblpfaxfdbe}
+Dynamic Partitioning in a Transputer Environment | K. Dussa {K. Dussa Dblpaixgihf}; Brian M. Carlson {Brian M. Carlson Dblpfixgchg}; Lawrence W. Dowdy {Lawrence W. Dowdy Dblpdxlwdowdy}; Kee-Hyun Park {Kee-Hyun Park Dblphgxbjid}
+Processor Scheduling in Shared Memory Multiprossors | John Zahorjan {John Zahorjan Dblpzxjzahorjan}; Cathy McCann {Cathy McCann Dblpagxgjjb}
+The Performance of Multiprogrammed Multiprocessor Scheduling Policies | Scott T. Leutenegger {Scott T. Leutenegger Dblplxstleutenegger}; Mary K. Vernon {Mary K. Vernon Dblpvxmarykvernon}
+@poster Efficient Simulation of Multiprogramming | W. P. Dawkins {W. P. Dawkins Dblpaaxgefh}; V. Debbad {V. Debbad Dblpdhxfhfj}; J. Robert Jump {J. Robert Jump Dblpahxfbic}; James B. Sinclair {James B. Sinclair Dblpiexjga}
+@poster Making Flow Control Work in Networks: A Control-Theoretic Analysis of Gateway Service Disciplines | Scott Shenker {Scott Shenker Dblpdexffjd}
+@poster Making Greed Work in Networks: A Game-Theoretic Analysis of Gateway Service Disciplines | Scott Shenker {Scott Shenker Dblpdexffjd}
+@poster Factors Affecting the Performance of Multiuser Database Management Systems | Shahram Ghandeharizadeh {Shahram Ghandeharizadeh Dblpgxsghandeharizadeh}; David J. DeWitt {David J. DeWitt Dblpdxdjdewitt}
+@poster A Benchmark of NonStop SQL Release 2 Demonstrating Near-Linear Speedup and Scaleup on Large Databases | Susanne Englert {Susanne Englert Dblpfixfajj}; Jim Gray {Jim Gray Dblpgxjimgray}; Terrye Kocher {Terrye Kocher Dblpejxbhjg}; Praful Shah {Praful Shah Dblpjcxdffi}
+@poster Phased Mission Reliability Analysis | Arun K. Somani {Arun K. Somani Dblpsxarunksomani}; James A. Ritcey {James A. Ritcey Dblpddxejjj}; Stephen H. L. Au {Stephen H. L. Au Dblpiexdccb}
+@poster Performance Analysis of a Fault Tolerant Computer System | Lionel C. Mitchell {Lionel C. Mitchell Dblpddxdfcc}
+@poster Ray Tracing on Distributed Memory Parallel Systems | David W. Jensen {David W. Jensen Dblphixgchg}; Daniel A. Reed {Daniel A. Reed Dblpihxcbab}
+@poster Characterizing and Modeling Ethernet Performance of Distributed DECwindows Applications | Dinesh Mirchandani {Dinesh Mirchandani Dblpeexgcjf}; Prabuddha Biswas {Prabuddha Biswas Dblphixdiic}
+@poster Challenges in Obtaining Peak Parallel Performance with a Convex C240, a Parallel Vector Processor | Patrick F. McGehearty {Patrick F. McGehearty Dblphcxfaff}
+@poster Traffic Characterization of the NSFNET National Backbone | Steven A. Heimlich {Steven A. Heimlich Dblpfbxeecb}
+@poster Ease: An Environment for Architecture Study and Experimentation | Jack W. Davidson {Jack W. Davidson Dblpdxjwdavidson}; David B. Whalley {David B. Whalley Dblpidxgjcc}
+@poster Dynamic Queue Behavior in Networks with Window Protocols | John G. Waclawsky {John G. Waclawsky Dblpfdxjhe}; Ashok K. Agrawala {Ashok K. Agrawala Dblpaxashokkagrawala}
+@poster The Performance of Multistage Interconnection Networks with Finite Buffers | John D. Garofalakis {John D. Garofalakis Dblpbjxdbdf}; Paul G. Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}
+@poster Adaptive Window Flow Control and Learning Algorithms for Adaptive Routing in Data Networks | Athanasios V. Vasilakos {Athanasios V. Vasilakos Dblpeaxeheh}; Christos A. Moschonas {Christos A. Moschonas Dblpdaxeefc}; Constantinos T. Paximadis {Constantinos T. Paximadis Dblpgexdjbd}
+@poster Modeling a Circuit Switched Multiprocessor Interconnect | Daniel Nussbaum {Daniel Nussbaum Dblpgexgeff}; Ingmar Vuong-Adlerberg {Ingmar Vuong-Adlerberg Dblpcdxdjbc}; Anant Agarwal {Anant Agarwal Dblpaxaagarwal}

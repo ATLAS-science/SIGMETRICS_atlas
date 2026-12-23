@@ -1,0 +1,35 @@
+# SIGMETRICS 1980
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Computational algorithms for product form queueing networks | K. Mani Chandy {K. Mani Chandy Dblpcxkmanichandy}; Charles H. Sauer {Charles H. Sauer Dblpibxfgga}
+The impact of certain parameter estimation errors in queueing network models | Karen D. Gordon {Karen D. Gordon Dblpgdxggah}; Lawrence W. Dowdy {Lawrence W. Dowdy Dblpdxlwdowdy}
+XRAY: Instrumentation for multiple computers | Russ Blake {Russ Blake Dblpfbxbehi}
+DIAMOND a digital analyzer and monitoring device | James H. Hughes {James H. Hughes Dblpgbxddga}
+Benchmarking interactive systems: Calibrating the model | Douglas L. Bashioum {Douglas L. Bashioum Dblpbjjxhhdh}
+Performance evaluation and prediction of storage hierarchies | Axel Lehmann {Axel Lehmann Dblpcdxeajg}
+Methodology and empirical results of program behaviour measurements | Timo O. Alanko {Timo O. Alanko Dblpaxtoalanko}; Ilkka J. Haikala {Ilkka J. Haikala Dblpfhxcadj}; Petri H. Kutvonen {Petri H. Kutvonen Dblpaexbijc}
+Program restructuring for block structured languages | Gopa Kumar {Gopa Kumar Dblpbjjxhicj}; C. Thomas Nute {C. Thomas Nute Dblphhxfhbi}
+Near-complete decomposability of queueing networks with clusters of strongly interacting servers | Hendrik Vantilborgh {Hendrik Vantilborgh Dblphhxbegb}; Richard L. Garner {Richard L. Garner Dblpafxbbecb}; Edward D. Lazowska {Edward D. Lazowska Dblplxedlazowska}
+Further results on equivalence and decomposition in queueing network models | Alexandre Brandwajn {Alexandre Brandwajn Dblpbcxcfjb}
+On the existence of composite flow equivalent markovian servers | William J. Stewart {William J. Stewart Dblpiixeijd}; Gerald A. Zeiszler {Gerald A. Zeiszler Dblpbjjxhhbi}
+Calculating equilibrium probabilities for λ(n)/Ck/1/N queues | Raymond Marie {Raymond Marie Dblpgdxeiif}
+Hardware configuration selection through discretizing a continuous variable solution | Robert A. Wagner {Robert A. Wagner Dblpwxrobertawagner}; Kishor S. Trivedi {Kishor S. Trivedi Dblptxkishorstrivedi}
+A model of shared dasd and multipathing | Yonathan Bard {Yonathan Bard Dblpeixeddd}
+Computer capacity planning using queueing network models | Tachen Leo Lo {Tachen Leo Lo Dblphexcicg}
+Overallocation in a virtual circuit computer network | Alain Kurinckx {Alain Kurinckx Dblpbfxggeh}; Guy Pujolle {Guy Pujolle Dblpddxfjc}
+Analysis of design alternatives for a packet switched I/O system | Richard A. Upton {Richard A. Upton Dblpgexbgea}; Satish K. Tripathi {Satish K. Tripathi Dblptxsatishktripathi}
+On the performance of decentralized software | Edward E. Balkovich {Edward E. Balkovich Dblpffxcjec}; Colin Whitby-Strevens {Colin Whitby-Strevens Dblphhxegdd}
+Performance of a multiprocessor for Applicative programs | Dale H. Grit {Dale H. Grit Dblpgxdalehgrit}; Rex L. Page {Rex L. Page Dblppxrexlpage}
+Performance evaluation of a feedback data flow processor using simulation | C. Retna Dhas {C. Retna Dhas Dblphgxdibc}
+On homogeneity in M/G/1 queueing systems | Raymond M. Bryant {Raymond M. Bryant Dblpefxedej}
+Optimal replication of parallel-read, sequential-write systems | Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}; Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}; Roger C. Wood {Roger C. Wood Dblpgdxdajh}
+The lazy repairman and other models: Performance collapse due to overhead in simple, single-server queuing systems | John E. Shore {John E. Shore Dblpiaxfhad}
+Response time distributions for a multi-class queue with feedback | Simon S. Lam {Simon S. Lam Dblplxsimonslam}; A. Udaya Shankar {A. Udaya Shankar Dblpsxaudayashankar}
+Analysis of an intrinsic overload control for a class of queueing systems | Y. T. Wang {Y. T. Wang Dblpijxdijf}
+Aspects of software design analysis: Concurrency and blocking | Connie U. Smith {Connie U. Smith Dblpicxgeef}; James C. Browne {James C. Browne Dblpbdxbacc}
+Analysis of locking policies in database management systems | Dominique Potier {Dominique Potier Dblpdaxbbja}; Ph. Leblanc {Ph. Leblanc Dblphbxedgf}
+Optimization of the number of copies in a distribution data base | Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}; Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}; Brigitte Plateau {Brigitte Plateau Dblpcbxefff}
+The response of job classes with distinct policy functions(Extended Abstract) | Manfred Ruschitzka {Manfred Ruschitzka Dblphhxejgd}
+Prevention of task overruns in real-time non-preemptive multiprogramming systems | K. H. Kim {K. H. Kim Dblpkxkhkim}; Mahmoud Naghibzadeh {Mahmoud Naghibzadeh Dblpnxmahmoudnaghibzadeh}
+Numerical methods for infinite Markov processes | Peter J. B. King {Peter J. B. King Dblpefxficc}; Isi Mitrani {Isi Mitrani Dblpjcxbcg}
+The solution of certain two-dimensional markov models | Guy Fayolle {Guy Fayolle Dblpfdxfaf}; Peter J. B. King {Peter J. B. King Dblpefxficc}; Isi Mitrani {Isi Mitrani Dblpjcxbcg}

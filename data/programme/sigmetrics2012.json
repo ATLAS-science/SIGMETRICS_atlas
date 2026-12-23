@@ -1,0 +1,485 @@
+{
+ "year": 2012,
+ "source": "https://www.sigmetrics.org/sigmetrics2012/program.php",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Performance implications of flash and storage class memories",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "High-performance computing in mobile services",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Achievement Award talk",
+     "authors": [
+      "Debasis Mitra {Debasis Mitra Dblpbibxbieeyb}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Rising Star Award talk",
+     "authors": [
+      "Marc Lelarge {Marc Lelarge Dblpcbxegc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Scheduling & Load Balancing I (Work smarter, not harder)",
+   "chairs": [
+    "Benny Van Houdt {Benny Van Houdt Dblphxbennyvanhoudt}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Delay tails in MapReduce scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal queue-size scaling in switched networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling & Load Balancing II (Hate to wait)",
+   "chairs": [
+    "Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Minimizing slowdown in heterogeneous size-aware dispatching systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bipartite graph structures for efficient balancing of heterogeneous loads",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Characterization (So that's how that works)",
+   "chairs": [
+    "Anirban Mahanti {Anirban Mahanti Dblpmxanirbanmahanti}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Workload analysis of a large-scale key-value store",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A first look at cellular machine-to-machine traffic: large scale measurement and characterization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bundling practice in BitTorrent: what, how, and why",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networking (Need for speed)",
+   "chairs": [
+    "Nidhi Hegde {Nidhi Hegde Dblpbfxgbfi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Energy-efficient congestion control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Uniform approximation of the distribution for the number of retransmissions of bounded documents",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fluid limit of an asynchronous optical packet switch with shared per link full range wavelength conversion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards optimal error-estimating codes through the lens of Fisher information analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Pricing (Tolls on the Information Superhighway)",
+   "chairs": [
+    "Adam Wierman {Adam Wierman Dblpfgxeeeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "How well can congestion pricing neutralize denial of service attacks?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pricing cloud bandwidth reservations under demand uncertainty",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Green Data Centers (\"Hot\" topics in data centers)",
+   "chairs": [
+    "Florin Ciucu {Florin Ciucu Dblpgdxebfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Temperature management in data centers: why some (might) like it hot",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Renewable and cooling aware workload management for sustainable data centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy storage in datacenters: what, where, and how much?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Epidemics (Is there a doctor in the house?)",
+   "chairs": [
+    "Niklas Carlsson {Niklas Carlsson Dblpebxffgb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Rumor centrality: a universal source detector",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning the graph of epidemic cascades",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network forensics: random infection vs spreading epidemic",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory and Storage (Memory enhancers)",
+   "chairs": [
+    "Y. C. Tay {Y. C. Tay Dblptxyctay}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "What is a good buffer cache replacement scheme for mobile flash storage?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Versatile refresh: low complexity refresh scheduling for high-throughput multi-banked eDRAM",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "System Performance I (Lean green computing machines)",
+   "chairs": [
+    "William Knottenbelt {William J. Knottenbelt Dblpdhxbjab}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Does lean imply green?: a study of the power performance implications of Java runtime bloat",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "D-factor: a quantitative model of application slow-down in multi-resource shared systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "System Performance II (Leaner greener computing machines)",
+   "chairs": [
+    "Y. Charlie Hu {Y. Charlie Hu Dblpjdxij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ADP: automated diagnosis of performance pathologies using hardware events",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Providing fairness on shared-memory multiprocessors via process scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graphs (Learning to walk before you crawl)",
+   "chairs": [
+    "Milan Vojnovic {Milan Vojnovic Dblpaaxbibf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Characterizing continuous time random walks on time varying graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beyond random walk and metropolis-hastings samplers: why you should not backtrack for unbiased graph sampling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clustered embedding of massive social networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sampling and Ranking (How to drink from a firehose)",
+   "chairs": [
+    "Jun Xu {Jun (Jim) Xu Dblpibxgfef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Don't let the negatives bring you down: sampling from streams of signed updates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient rank aggregation using partial data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fair sampling across network flow measurements",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Posters",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "TCAM-based NFA implementation",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Stable and efficient pricing for inter-domain traffic forwarding",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Measuring and characterizing home networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Comparing metro-area cellular and WiFi performance: extended abstract",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Towards a statistical characterization of the competitiveness of oblivious routing",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Range tomography",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "A scalable architecture for maintaining packet latency measurements",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Modeling randomness in network traffic",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Performance evaluation of the random replacement policy for networks of caches",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Saving on cooling: the thermal scheduling problem",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Congestion control meets medium access: throughput, delay, and complexity",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Optimized cloud placement of virtual clusters using biased importance sampling",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Power and energy containers for multicore servers",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Characterizing the impact of the workload on the value of dynamic resizing in data centers",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Provisioning for large scale cloud computing services",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Distributed wide-area traffic management for cloud services",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "On the efficacy of fine-grained traffic splitting protocols in data center networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Content-aware traffic engineering",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Understanding performance anomalies of SSDs and their impact in enterprise application environment",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Classifying internet one-way traffic",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Fast cost efficient designs by building upon the plackett and burman method",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Multi-hop network tomography: path reconstruction and per-hop arrival time estimation from partial information",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Smartphones vs. laptops: comparing web browsing behavior and the implications for caching",
+     "authors": [],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Micro and macro views of discrete-state markov models and their application to efficient simulation with phase-type distributions",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "POTRA: a framework for building power models for next generation multicore architectures",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Basic theory and some applications of martingales",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Applications of machine learning to performance evaluation",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Introduction to network experiments using the GENI cyberinfrastructure",
+     "authors": [],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbibxbieeyb": "181/1844-1",
+  "Dblpcbxegc": "21/462",
+  "Dblphxbennyvanhoudt": "h/BennyVanHoudt",
+  "Dblpabxdjgh": "01/3967",
+  "Dblpmxanirbanmahanti": "m/AnirbanMahanti",
+  "Dblpbfxgbfi": "15/6158",
+  "Dblpfgxeeeh": "56/4447",
+  "Dblpgdxebfd": "63/4153",
+  "Dblpebxffgb": "41/5561",
+  "Dblptxyctay": "t/YCTay",
+  "Dblpdhxbjab": "37/1901",
+  "Dblpjdxij": "93/89",
+  "Dblpaaxbibf": "00/1815",
+  "Dblpibxgfef": "81/6545"
+ }
+}

@@ -1,0 +1,475 @@
+{
+ "year": 2013,
+ "source": "https://www.sigmetrics.org/sigmetrics2013/schedule.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Designing large-scale nudge engines",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Challenges in cloud scale data centers",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Big Data Analytics",
+     "authors": [
+      "Rayid Ghani {Rayid Ghani Dblpbjxggih}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Leveraging Renewable Energy in Datacenters: Present and Future",
+     "authors": [
+      "Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Engineering IT-Enabled Sustainable Electricity Services: The Tale of Two Low-Cost Green Azores Islands",
+     "authors": [
+      "Marija Ilić {Marija D. Ilic Dblpcixbjja}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Demand Side Energy Management in Smart Buildings",
+     "authors": [
+      "Prashant Shenoy {Prashant J. Shenoy Dblpsxprashantjshenoy}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Towards the Design and Operation of Net-Zero Energy Data Centers",
+     "authors": [
+      "Yuan Chen {Yuan Chen Dblpffxgjfiyb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "WiFi and Cellular Networks",
+   "chairs": [
+    "Carey Williamson {Carey L. Williamson Dblpgfxcjgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Practical conflict graphs for dynamic spectrum distribution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A first look at cellular network performance during crowded events",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing and modeling the impact of wireless signal strength on smartphone battery drain",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resource Allocation and Generation",
+   "chairs": [
+    "Ton Dieker {A. B. Dieker Dblpeaxbiaf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A large-scale service system with packing constraints: minimizing the number of occupied servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online energy generation scheduling for microgrids with intermittent energy sources and co-generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Defragmenting the cloud using demand-based resource allocation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications of Machine Learning",
+   "chairs": [
+    "Anwar Walid {Anwar Walid Dblphfxgeeg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient crowdsourcing for multi-class labeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Root cause detection in a service-oriented architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The design space of probing algorithms for network-performance measurement",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "MAC and Wireless Access Networks",
+   "chairs": [
+    "Gil Zussman {Gil Zussman Dblpbixgjba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Delays and mixing times in random-access networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling of users with markovian time-varying transmission rates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lingering issues in distributed scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Queueing Theory",
+   "chairs": [
+    "Urtzi Ayesta {Urtzi Ayesta Dblpabxcijd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exact analysis of the M/M/k/setup class of Markov chains via recursive renewal reward",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Queueing system topologies with limited flexibility",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Nonvolatile Memories",
+   "chairs": [
+    "Christopher Stewart {Christopher Stewart Dblpjjxbhji}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Stochastic modeling of large-scale solid-state storage systems: analysis, design tradeoffs and optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A mean field model for a class of garbage collection algorithms in flash-based solid state drives",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Revisiting widely held SSD expectations and rethinking system-level implications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing the impact of process variation on write endurance enhancing techniques for non-volatile memory systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "On Co-Optimizing Content Placement and Traffic Routing",
+   "chairs": [
+    "Y. C. Tay {Y. C. Tay Dblptxyctay}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributing content simplifies ISP traffic engineering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantifying the benefits of joint content and network routing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computer Architectures and Systems",
+   "chairs": [
+    "Bhuvan Urgaonkar {Bhuvan Urgaonkar Dblpgbxgeda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High-throughput low-latency fine-grained disk logging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On understanding the energy consumption of ARM-based multicore servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reuse-based online models for caches",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimizing Paths down a Tree or a Network",
+   "chairs": [
+    "Florin Ciucu {Florin Ciucu Dblpgdxebfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Probabilistic optimal tree hopping for RFID identification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multipath TCP algorithms: theory and design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Trap array: a unified model for scalability evaluation of geometric routing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Posters",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "A tale of two metrics: simultaneous bounds on competitiveness and regret",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Detecting user dissatisfaction and understanding the underlying reasons",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Understanding internet video viewing behavior in the wild",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Sharp bounds in stochastic network calculus",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Understanding architectural characteristics of multimedia retrieval workloads",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "How does energy accounting matter for energy management?",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Exact convex relaxation for optimal power flow in distribution networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Firming solar power",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Understanding SMS spam in a large cellular network",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Parallel scaling properties from a basic block view",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Discriminant malware distance learning on structuralinformation for automated malware classification",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Exploiting the past to reduce delay in CSMA scheduling: a high-order markov chain approach",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Tolerating path heterogeneity in multipath TCP with bounded receive buffers",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Data center demand response: avoiding the coincident peak via workload shifting and local generation",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Computational analysis of cascading failures in power networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Online load balancing under graph constraints",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Data center asset tracking using a mobile robot",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "FaRNet: fast recognition of high multi-dimensional network traffic patterns",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Sustainability of service provisioning systems under attack",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Elastic paging",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "An empirical analysis of intra- and inter-datacenter network failures for geo-distributed services",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Delivering fairness and priority enforcement on asymmetric multicore systems via OS scheduling",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Web performance bottlenecks in broadband access networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "ACE: abstracting, characterizing and exploiting peaks and valleys in datacenter power consumption",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Greedy name lookup for named data networking",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Temperature aware workload management in geo-distributed datacenters",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Accelerating GPGPU architecture simulation",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Stable and scalable universal swarms",
+     "authors": [],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial on geo-replication in data center applications",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "The fundamentals of heavy-tails: properties, emergence, and identification",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Profiling and analyzing the I/O performance of NoSQL DBs",
+     "authors": [],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbjxggih": "19/6687",
+  "Dblpifxchcc": "85/2722",
+  "Dblpcixbjja": "28/1990",
+  "Dblpsxprashantjshenoy": "s/PrashantJShenoy",
+  "Dblpffxgjfiyb": "55/6958-1",
+  "Dblpgfxcjgg": "65/2966",
+  "Dblpeaxbiaf": "40/1805",
+  "Dblphfxgeeg": "75/6446",
+  "Dblpbixgjba": "18/6910",
+  "Dblpabxcijd": "01/2893",
+  "Dblpjjxbhji": "99/1798",
+  "Dblptxyctay": "t/YCTay",
+  "Dblpgbxgeda": "61/6430",
+  "Dblpgdxebfd": "63/4153"
+ }
+}

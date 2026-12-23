@@ -1,0 +1,29 @@
+# SIGMETRICS 1997
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+@invited Architecture and Performance of Large Internets, Based on Terrestrial and Satellite Infrastructure | Hans-Werner Braun {Hans-Werner Braun Dblpbixgfac}
+Analyzing Stability in Wide-Area Network Performance | Hari Balakrishnan {Hari Balakrishnan Dblpbxharibalakrishnan}; Mark Stemm {Mark Stemm Dblpsxmarkstemm}; Srinivasan Seshan {Srinivasan Seshan Dblpsxsrinivasanseshan}; Randy H. Katz {Randy H. Katz Dblpkxrandyhkatz}
+Performance Issues of Enterprise Level Web Proxies | Carlos Maltzahn {Carlos Maltzahn Dblpidxcbde}; Kathy J. Richardson {Kathy J. Richardson Dblpifxdjih}; Dirk Grunwald {Dirk Grunwald Dblpgxdirkgrunwald}
+A New Method for Analysing Feedback-Based Protocols with Applications to Engineering Web Traffic over the Internet | Daniel P. Heyman {Daniel P. Heyman Dblpibxddec}; T. V. Lakshman {T. V. Lakshman Dblpedxcceh}; Arnold L. Neidhardt {Arnold L. Neidhardt Dblpeaxbgih}
+Queue Management for Explicit Rate Based Congestion Control | Qingming Ma {Qingming Ma Dblpeexggdb}; K. K. Ramakrishnan {K. K. Ramakrishnan Dblprxkkramakrishnan}
+TCP over ATM: ABR or UBR? | Teunis J. Ott {Teunis J. Ott Dblpdaxfdfj}; Neil Aggarwal {Neil Aggarwal Dblpfjxfidg}
+Scalable Reliable Multicast Using Multiple Multicast Groups | Sneha Kumar Kasera {Sneha Kumar Kasera Dblpjfxbgb}; James F. Kurose {James F. Kurose Dblpkxjamesfkurose}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+Performance Debugging Shared Memory Parallel Programs Using Run-Time Dependence Analysis | Ramakrishnan Rajamony {Ramakrishnan Rajamony Dblpicxedi}; Alan L. Cox {Alan L. Cox Dblpcxalanlcox}
+Preprototyping SIMD Coprocessors Using Virtual Machine Emulation and Trace Compilation | Martin C. Herbordt {Martin C. Herbordt Dblpihxdce}; Owais Kidwai {Owais Kidwai Dblpgixfigh}; Charles C. Weems {Charles C. Weems Dblpwxcharlescweems}
+Informed Multi-Process Prefetching and Caching | Andrew Tomkins {Andrew Tomkins Dblptxatomkins}; R. Hugo Patterson {R. Hugo Patterson Dblpdbxbhga}; Garth A. Gibson {Garth A. Gibson Dblpgxgarthagibson}
+Adaptive Page Replacement Based on Memory Reference Behavior | Gideon Glass {Gideon Glass Dblpeexebec}; Pei Cao {Pei Cao Dblpihxdghe}
+Managing Server Load in Global Memory Systems | Geoffrey M. Voelker {Geoffrey M. Voelker Dblpvxgeoffreymvoelker}; Hervé A. Jamrozik {Hervé A. Jamrozik Dblpjixcaeg}; Mary K. Vernon {Mary K. Vernon Dblpvxmarykvernon}; Henry M. Levy {Henry M. Levy Dblplxhenrymlevy}; Edward D. Lazowska {Edward D. Lazowska Dblplxedlazowska}
+Size-Limited Batch Movement in Product-Form Closed Discrete-Time Queueing Networks | Michael E. Woodward {Michael E. Woodward Dblpaixgfej}
+Bounding of Performance Measures for a Threshold-based Queueing System with Hysteresis | Leana Golubchik {Leana Golubchik Dblpgxleanagolubchik}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}
+Using Real-Time Queueing Theory to Control Lateness in Real-Time Systems | John P. Lehoczky {John P. Lehoczky Dblpdexbbid}
+Cache Behavior of Network Protocols | Erich M. Nahum {Erich M. Nahum Dblpagxcaff}; David J. Yates {David J. Yates Dblpyxdavidjyates}; James F. Kurose {James F. Kurose Dblpkxjamesfkurose}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+Second Moment Resource Allocation in Multi-Service Networks | Edward W. Knightly {Edward W. Knightly Dblpkxewknightly}
+On the Characterization of VBR MPEG Streams | Marwan Krunz {Marwan Krunz Dblpehxchff}; Satish K. Tripathi {Satish K. Tripathi Dblptxsatishktripathi}
+File System Aging - Increasing the Relevance of File System Benchmarks | Keith A. Smith {Keith A. Smith Dblpsxkeithasmith}; Margo I. Seltzer {Margo I. Seltzer Dblpsxmargoiseltzer}
+Operating System Benchmarking in the Wake of Lmbench: A Case Study of the Performance of NetBSD on Intel x86 Architecture | Aaron B. Brown {Aaron B. Brown Dblphixgjaf}; Margo I. Seltzer {Margo I. Seltzer Dblpsxmargoiseltzer}
+The Utility of Exploiting Idle Workstations for Parallel Computation | Anurag Acharya {Anurag Acharya Dblpaexfcih}; Guy Edjlali {Guy Edjlali Dblpjhxbcca}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}
+A Performance Evaluation of Cluster-Based Architectures | Xiaohan Qin {Xiaohan Qin Dblpjexbgi}; Jean-Loup Baer {Jean-Loup Baer Dblpbxjlbaer}
+Design and Evaluation of a DRAM-based Shared Memory ATM Switch | Tzi-cker Chiueh {Tzi-cker Chiueh Dblpcxtcchiueh}; Srinidhi Varadarajan {Srinidhi Varadarajan Dblpdjxceji}
+Efficient Retrieval of Composite Multimedia Objects in the JINSIL Distributed System | Junehwa Song {Junehwa Song Dblpajxceaj}; Asit Dan {Asit Dan Dblpfixbcba}; Dinkar Sitaram {Dinkar Sitaram Dblpabxdfdb}
+File Server Scaling with Network-Attached Secure Disks | Garth A. Gibson {Garth A. Gibson Dblpgxgarthagibson}; David Nagle {David Nagle Dblpffxbdbe}; Khalil Amiri {Khalil Amiri Dblpabxccdi}; Fay W. Chang {Fay W. Chang Dblpecxbjhi}; Eugene M. Feinberg {Eugene M. Feinberg Dblpjdxdag}; Howard Gobioff {Howard Gobioff Dblpgxhgobioff}; Chen Lee {Chen Lee Dblpehxfjgh}; Berend Ozceri {Berend Ozceri Dblpdixbced}; Erik Riedel {Erik Riedel Dblprxerikriedel}; David Rochberg {David Rochberg Dblpefxfei}; Jim Zelenka {Jim Zelenka Dblpbcxeidg}
+Group-Guaranteed Channel Capacity in Multimedia Storage Servers | Athanassios Tsiolis {Athanassios Tsiolis Dblphgxgbji}; Mary K. Vernon {Mary K. Vernon Dblpvxmarykvernon}

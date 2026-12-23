@@ -1,0 +1,76 @@
+# SIGMETRICS 2010
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://www.sigmetrics.org/sigmetrics2010/program.shtml (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 49 papers of the proceedings placed in their sessions, 11 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes and award talks | 
+@keynote The Landscape of Modeling | Jeff Buzen {Jeffrey P. Buzen Dblpfexbibb}
+@invited Rising Star Award talk | Milan Vojnovic {Milan Vojnovic Dblpaaxbibf}
+@invited Large-Scale Measurement of Human Behavior | Sharad Goel {Sharad Goel Dblpdhxgeag}
+@panel The Past, Present and Future of Performance Analysis | Devavrat Shah {Devavrat Shah Dblphdxdiib} [moderator]; Jeff Buzen {Jeffrey P. Buzen Dblpfexbibb}; Mark Crovella {Mark Crovella Dblpcxmarkcrovella}; Ed Lazowska {Edward D. Lazowska Dblplxedlazowska}; Don Towsley {Donald F. Towsley Dblptxdonaldftowsley}; Milan Vojnovic {Milan Vojnovic Dblpaaxbibf}
+@session Performance Modeling and Analysis | Y. C. Tay {Y. C. Tay Dblptxyctay}
+Practical performance models for complex, popular applications | Eno Thereska {Eno Thereska Dblpeexfjdb}; Björn Döbel {Björn Döbel Dblpcaxhjdh}; Alice X. Zheng {Alice X. Zheng Dblphjxdcah}; Peter Nobel {Peter Nobel Dblpicxibji}
+A mean field model of work stealing in large-scale systems | Nicolas Gast {Nicolas Gast Dblpgexedgh}; Bruno Gaujal {Bruno Gaujal Dblpghxbbjh}
+A unifying approach to product-forms in networks with finite capacity constraints | Simonetta Balsamo {Simonetta Balsamo Dblpicxgddc}; Peter G. Harrison {Peter G. Harrison Dblphxpetergharrison}; Andrea Marin {Andrea Marin Dblphdxgfbc}
+Optimality, fairness, and robustness in speed scaling designs | Lachlan L. H. Andrew {Lachlan L. H. Andrew Dblpccxfi}; Minghong Lin {Minghong Lin Dblpcaxjag}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+@session Sensor and Multihop Networks | Devavrat Shah {Devavrat Shah Dblphdxdiib}
+Elon: enabling efficient and long-term reprogramming for wireless sensor networks | Wei Dong {Wei Dong Dblpjcxheiyb}; Yunhao Liu {Yunhao Liu Dblpchxcead}; Xiaofan Wu {Xiaofan Wu Dblpcaxfcc}; Lin Gu {Lin Gu Dblphaxdebdyb}; Chun Chen {Chun Chen Dblpahxebicyaaab}
+Distributed sensor network localization from local connectivity: performance analysis for the HOP-TERRAIN algorithm | Amin Karbasi {Amin Karbasi Dblpejxhebb}; Sewoong Oh {Sewoong Oh Dblpiaxedgg}
+Self-synchronizing properties of CSMA wireless multi-hop networks | Kuang Xu {Kuang Xu Dblpghxbbih}; Olivier Dousse {Olivier Dousse Dblpaixbeej}; Patrick Thiran {Patrick Thiran Dblptxpthiran}
+@session Network Traffic Dynamics | Mayank Sharma {Mayank Sharma Dblpiixcbf}
+On the flow-level dynamics of a packet-switched network | Ciamac Cyrus Moallemi {Ciamac Cyrus Moallemi Dblpmxciamaccyrusmoallemi}; Devavrat Shah {Devavrat Shah Dblphdxdiib}
+Incentive compatibility and dynamics of congestion control | Brighten Godfrey {Brighten Godfrey Dblpgxbrightengodfrey}; Michael Schapira {Michael Schapira Dblpbfxfgde}; Aviv Zohar {Aviv Zohar Dblpjcxecgj}; Scott Shenker {Scott Shenker Dblpdexffjd}
+Dynamics in congestion games | Devavrat Shah {Devavrat Shah Dblphdxdiib}; Jinwoo Shin {Jinwoo Shin Dblpdbxhagc}
+@session Systems | Erich Nahum {Erich M. Nahum Dblpagxcaff}
+Optimal recovery of single disk failure in RDP code storage systems | Liping Xiang {Liping Xiang Dblpabxibjj}; Yinlong Xu {Yinlong Xu Dblpeaxgijyb}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}; Qian Chang {Qian Chang Dblpgexhehh}
+A query language and runtime tool for evaluating behavior of multi-tier servers | Saeed Ghanbari {Saeed Ghanbari Dblpdfxeaij}; Gokul Soundararajan {Gokul Soundararajan Dblpffxfaa}; Cristiana Amza {Cristiana Amza Dblpaxcristianaamza}
+Small subset queries and bloom filters using ternary associative memories, with applications | Ashish Goel {Ashish Goel Dblpgxashishgoel}; Pankaj Gupta {Pankaj Gupta Dblpjcxeaibyc}
+Transparent, lightweight application execution replay on commodity multiprocessor operating systems | Oren Laadan {Oren Laadan Dblpgaxhcj}; Nicolas Viennot {Nicolas Viennot Dblpafxjji}; Jason Nieh {Jason Nieh Dblpnxjasonnieh}
+@session Wireless Networking | Alberto Lopez Toledo {Alberto López Toledo Dblpdfxceef}
+Coloring spatial point processes with applications to peer discovery in large wireless networks | Jian Ni {Jian Ni Dblphfxceha}; R. Srikant {R. Srikant Dblpsxrsrikant}; Xinzhou Wu {Xinzhou Wu Dblpbdxeidg}
+Optimal tradeoff between exposed and hidden nodes in large wireless networks | Peter M. van de Ven {Peter M. van de Ven Dblpcaxibjj}; Augustus J. E. M. Janssen {Augustus J. E. M. Janssen Dblpjxaugustusjemjanssen}; Johan van Leeuwaarden {Johan S. H. van Leeuwaarden Dblpjxjohanvanleeuwaarden}
+Scheduling in multichannel wireless networks with flow-level dynamics | Shihuan Liu {Shihuan Liu Dblpfaxhcbh}; Lei Ying {Lei Ying Dblpchxeibi}; R. Srikant {R. Srikant Dblpsxrsrikant}
+@session Network Traffic Characteristics and Services | Martin Arlitt {Martin F. Arlitt Dblphgxgddj}
+Detecting sources of computer viruses in networks: theory and experiment | Devavrat Shah {Devavrat Shah Dblphdxdiib}; Tauhid Zaman {Tauhid Zaman Dblpbaxibjj}
+Incentivizing peer-assisted services: a fluid shapley value approach | Vishal Misra {Vishal Misra Dblpcjxghce}; Stratis Ioannidis {Stratis Ioannidis Dblpecxgjea}; Augustin Chaintreau {Augustin Chaintreau Dblpejxffdc}; Laurent Massoulié {Laurent Massoulié Dblpfixebda}
+Leveraging parallelism for multi-dimensional packetclassification on software routers | Yadi Ma {Yadi Ma Dblpdhxbjeb}; Suman Banerjee {Suman Banerjee Dblpdefxfeffyb}; Shan Lu {Shan Lu Dblpdbxfjbgyb}; Cristian Estan {Cristian Estan Dblpexcristianestan}
+@session Scheduling | Ana Radovanovic {Ana Radovanovic Dblpgdxfcda}
+Qualitative properties of alpha-weighted scheduling policies | Devavrat Shah {Devavrat Shah Dblphdxdiib}; John N. Tsitsiklis {John N. Tsitsiklis Dblpaaxefgd}; Yuan Zhong {Yuan Zhong Dblpcaxiaaayb}
+CWS: a model-driven scheduling policy for correlated workloads | Giuliano Casale {Giuliano Casale Dblpbgxcdgf}; Ningfang Mi {Ningfang Mi Dblpadxehbi}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}
+RSIO: automatic user interaction detection and scheduling | Haoqiang Zheng {Haoqiang Zheng Dblpicxgjfe}; Jason Nieh {Jason Nieh Dblpnxjasonnieh}
+@session Load Balancing and Resource Allocation | Peter Key {Peter B. Key Dblpccxdefi}
+Randomized load balancing with general service time distributions | Maury Bramson {Maury Bramson Dblpfcxbgb}; Yi Lu {Yi Lu Dblpyxyilub}; Balaji Prabhakar {Balaji Prabhakar Dblpeixbhfa}
+Load balancing via random local search in closed and open systems | Ayalvadi Ganesh {Ayalvadi Ganesh Dblpgxayalvadijganesh}; Sarah Lilienthal {Sarah Lilienthal Dblpahxibjj}; D. Manjunath {D. Manjunath Dblphbxfahd}; Alexandre Proutière {Alexandre Proutière Dblppxalexandreproutiere}; Florian Simatos {Florian Simatos Dblpgdxbiag}
+A unified modeling framework for distributed resource allocation of general fork and join processing networks | Haiquan (Chuck) Zhao {Haiquan (Chuck) Zhao Dblphcxcbfe}; Cathy H. Xia {Cathy H. Xia Dblpxxcathyhxia}; Zhen Liu {Zhen Liu Dblphhxdfyb}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+@session Mobile Networking | Dan Rubenstein {Dan Rubenstein Dblprxdanrubenstein}
+Distributed caching over heterogeneous mobile networks | Stratis Ioannidis {Stratis Ioannidis Dblpecxgjea}; Laurent Massoulié {Laurent Massoulié Dblpfixebda}; Augustin Chaintreau {Augustin Chaintreau Dblpejxffdc}
+An analytical framework to infer multihop path reliability in MANETs | Nelson Antunes {Nelson Antunes Dblpeixbfha}; Gonçalo Jacinto {Gonçalo Jacinto Dblpddxfice}; António Pacheco {António Pacheco Dblpidxfegd}
+Channel fragmentation in dynamic spectrum access systems: a theoretical study | Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}; Philippe Robert {Philippe Robert Dblpjhxhdg}; Florian Simatos {Florian Simatos Dblpgdxbiag}; Shuzo Tarumi {Shuzo Tarumi Dblpccxhigh}; Gil Zussman {Gil Zussman Dblpbixgjba}
+@session Posters | 
+@poster FlashStore: High Throughput Persistent Key-Value Store | Biplob Debnath {Biplob Debnath Dblpbdbxehdh}; Sudipta Sengupta {Sudipta Sengupta Dblpiixeiij}; Jin Li {Jin Li Dblpeixbajhyb}
+@poster A case for unsupervised-learning-based spam filtering | Feng Qian {Feng Qian Dblpfexehgyb}; Abhinav Pathak {Abhinav Pathak Dblpicxcdid}; Yu Charlie Hu {Y. Charlie Hu Dblpjdxij}; Zhuoqing Morley Mao {Zhuoqing Morley Mao Dblpjbxfie}; Yinglian Xie {Yinglian Xie Dblpgcxfhgh}
+@poster Semidefinite optimization for transient analysis of queues | Takayuki Osogami {Takayuki Osogami Dblpjfxfgdb}; Rudy Raymond {Rudy Raymond Dblppxrrhputra}
+@poster Optimal propagation of security patches in mobile wireless networks: extended abstract | M. H. R. Khouzani {M. H. R. Khouzani Dblpgixcdg}; Saswati Sarkar {Saswati Sarkar Dblpdexeafj}; Eitan Altman {Eitan Altman Dblpaxeitanaltman}
+@poster CFTL: a convertible flash translation layer adaptive to data access patterns | Dongchul Park {Dongchul Park Dblpijxibji}; Biplob K. Debnath {Biplob K. Debnath Dblphbxfigj}; David H. C. Du {David H. C. Du Dblpdxdhcdu}
+@poster Delay optimal queue-based CSMA | Devavrat Shah {Devavrat Shah Dblphdxdiib}; Jinwoo Shin {Jinwoo Shin Dblpdbxhagc}
+@poster Deep diving into BitTorrent locality | Rubén Cuevas {Rubén Cuevas Dblphjxfgde}; Nikolaos Laoutaris {Nikolaos Laoutaris Dblpaexfdcg}; Xiaoyuan Yang {Xiaoyuan Yang Dblpjfxbbehi}; Georgos Siganos {Georgos Siganos Dblpebxfbbj}; Pablo Rodriguez {Pablo Rodriguez Dblprxpablorodriguez}
+@poster Characterizing the soft error vulnerability of multicores running multithreaded applications | Niranjan Soundararajan {Niranjan Soundararajan Dblpeaxcdb}; Anand Sivasubramaniam {Anand Sivasubramaniam Dblphcxddfg}; Vijay Narayanan {Vijay Narayanan Dblpgexdgja}
+@poster Distributed averaging in dynamic networks | Shreevatsa Rajagopalan {Shreevatsa Rajagopalan Dblpebxcfie}; Devavrat Shah {Devavrat Shah Dblphdxdiib}
+@poster Can multipath mitigate power law delays?: effects of parallelism on tail performance | Jian Tan {Jian Tan Dblpfbxcgchyb}; Wei Wei {Wei Wei Dblpcexebafyb}; Bo Jiang {Bo Jiang Dblpdexcaafyd}; Ness B. Shroff {Ness B. Shroff Dblpghxbjjb}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+@poster Managing the cost, energy consumption, and carbon footprint of internet services | Kien Le {Kien Le Dblpchxegdb}; Ozlem Bilgir {Ozlem Bilgir Dblpbgxibjj}; Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}; Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}; Thu D. Nguyen {Thu D. Nguyen Dblpnxthudnguyen}
+@poster Rigorous statistical analysis of internet loss measurements | Hung X. Nguyen {Hung X. Nguyen Dblpaaxfbehye}; Matthew Roughan {Matthew Roughan Dblphcxgjga}
+@poster Characterizing and modeling user activity on smartphones: summary | Alex Shye {Alex Shye Dblpjgxfa}; Benjamin Scholbrock {Benjamin Scholbrock Dblpbbxefge}; Gokhan Memik {Gokhan Memik Dblpbaxcdig}; Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}
+@poster Optimal Integration of Probabilistic Sampling and Bit Sharing for Scan Detection in High-Speed Networks | Tao Li {Tao Li Dblphfxegabybd}; Shigang Chen {Shigang Chen Dblpcxshigangchen}; Ming Zhang {Ming Zhang Dblphdxbieeyci}; Alin Dobra {Alin Dobra Dblpgixdchc}
+@poster The price of anarchy in parallel queues revisited | Jonatha Anselmi {Jonatha Anselmi Dblpjixgajf}; Bruno Gaujal {Bruno Gaujal Dblpghxbbjh}
+@poster Coordinated power management of voltage islands in CMPs | Asit K. Mishra {Asit K. Mishra Dblpfjxicd}; Shekhar Srikantaiah {Shekhar Srikantaiah Dblpbixbebi}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Chita R. Das {Chita R. Das Dblpdxchitardas}
+@poster A distributed scheduling algorithm for wireless networks with constant overhead and arbitrary binary interference | Jean-Claude Bermond {Jean-Claude Bermond Dblpfdxdfeg}; Dorian Mazauric {Dorian Mazauric Dblphcxhaaf}; Vishal Misra {Vishal Misra Dblpcjxghce}; Philippe Nain {Philippe Nain Dblpjcxgaec}
+@poster Distributed user profiling via spectral methods | Dan-Cristian Tomozei {Dan-Cristian Tomozei Dblpeixdfba}; Laurent Massoulié {Laurent Massoulié Dblpfixebda}
+@poster Inferring applications at the network layer using collective traffic statistics | Yu Jin {Yu Jin Dblpagxgbheyb}; Nick G. Duffield {Nick G. Duffield Dblpdxnickgduffield}; Patrick Haffner {Patrick Haffner Dblphxpatrickhaffner}; Subhabrata Sen {Subhabrata Sen Dblphbxdhgb}; Zhi-Li Zhang {Zhi-Li Zhang Dblpahxfjaf}
+@poster Program behavior prediction using a statistical metric model | Ruhi Sarikaya {Ruhi Sarikaya Dblpgixfjfd}; Canturk Isci {Canturk Isci Dblpfgxbdbe}; Alper Buyuktosunoglu {Alper Buyuktosunoglu Dblpbixcigd}
+@poster Successive c-optimal designs: a scalable technique to optimize the measurements on large networks | Guillaume Sagnol {Guillaume Sagnol Dblpbexibjj}; Mustapha Bouhtou {Mustapha Bouhtou Dblpjexgdgi}; Stéphane Gaubert {Stéphane Gaubert Dblpjcxgdda}
+@poster Detecting traffic anomalies using an equilibrium property | Fernando Silveira {Fernando Silveira Dblpcixfeie}; Christophe Diot {Christophe Diot Dblpjixhdj}; Nina Taft {Nina Taft Dblptxninataft}; Ramesh Govindan {Ramesh Govindan Dblpgxrameshgovindan}
+@session Tutorials | 
+@talk Tutorial: A Modern Tool for Approximative Queueing Analysis: Theory and Practice | Florin Ciucu {Florin Ciucu Dblpgdxebfd}; Jens Schmitt {Jens B. Schmitt Dblpsxjensbschmitt}
+@talk Tutorial: Foundations of Applied Modeling | Jeffrey P. Buzen {Jeffrey P. Buzen Dblpfexbibb}
+@talk Tutorial: Beyond File Sharing: Recent Technologies and Trends in Peer-To-Peer Systems | Minghua Chen {Minghua Chen Dblpbcxedjfyb}; Sudipta Sengupta {Sudipta Sengupta Dblpiixeiij}
+@talk Tutorial: Distributed Network Architecture: Variational Principle, Glauber Dynamics and Network Adiabatics | Devavrat Shah {Devavrat Shah Dblphdxdiib}
+@talk Tutorial: A Tutorial on Large Deviation Theory for (Non-Theoretical) Computer Scientists | Jun Xu {Jun (Jim) Xu Dblpibxgfef}; Li Zhang {Li Zhang Dblpijxfjjcyc}

@@ -1,0 +1,402 @@
+{
+ "year": 2021,
+ "source": "https://www.sigmetrics.org/sigmetrics2021/schedule.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Opening the Black Box of Deep Learning: Some Lessons and Take-aways",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "AI for System - Infusing AI into Cloud Computing Systems",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Enabling Intelligent Services at the Network Edge",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "The Unreasonable Effectiveness of the Lyapunov Drift Method: From Data Centers to Deep Reinforcement Learning (Achievement Award talk)",
+     "authors": [
+      "R. Srikant {R. Srikant Dblpsxrsrikant}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Sustainable IT and IT for Sustainability (Rising Star Award talk)",
+     "authors": [
+      "Zhenhua Liu {Zhenhua Liu Dblpacxbicfyc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bandits and friends (Learning)",
+   "chairs": [
+    "Jia Liu {Jia Liu Dblpejxbcefyc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Federated Bandit: A Gossiping Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Statistically Efficient, Polynomial-Time Algorithms for Combinatorial Semi-Bandits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Information Aggregation for Constrained Online Control",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Where are you going? (Measurement)",
+   "chairs": [
+    "Carey Williamson {Carey L. Williamson Dblpgfxcjgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Where did my 256 GB go? A Measurement Analysis of Storage Consumption on Smart Mobile Devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Measurement Study of Wechat Mini-Apps",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PredictRoute: A Network Path Prediction Toolkit",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Look Behind the Curtain: Traffic Classification in an Increasingly Encrypted Web",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "To schedule or not to schedule (Theory)",
+   "chairs": [
+    "Bhuvan Urgaonkar {Bhuvan Urgaonkar Dblpgbxgeda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online Virtual Machine Allocation with Lifetime and Load Predictions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nudge: Stochastically Improving upon FCFS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zero Queueing for Multi-Server Jobs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Gittins Policy is Nearly Optimal in the M/G/k under Extremely General Conditions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sharing is caring (Theory)",
+   "chairs": [
+    "Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Achieving Zero Asymptotic Queueing Delay for Parallel Jobs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Achievable Stability in Redundancy Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Asymptotic Insensitivity of the Supermarket Model in Processor Sharing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Refining Mean-field Approximations by Dynamic State Truncation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Follow the money (Measurement)",
+   "chairs": [
+    "Vishal Misra {Vishal Misra Dblpcjxghce}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tracking Counterfeit Cryptocurrency End-to-end",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SADPonzi: Detecting and Characterizing Ponzi Schemes in Ethereum Smart Contracts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "adPerf: Characterizing the Performance of Third-party Ads",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "The load balancing act (Theory)",
+   "chairs": [
+    "Sem Borst {Sem C. Borst Dblpbxsemcborst}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal Load Balancing with Locality Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Load Balancing Under Strict Compatibility Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mean Waiting Time in Large-Scale and Critically Loaded Power of d Load Balancing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving the Performance of Heterogeneous Data Centers through Redundancy",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "All systems go (Systems)",
+   "chairs": [
+    "Shaolei Ren {Shaolei Ren Dblpgaxefei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Systematic Framework to Identify Violations of Scenario-dependent Driving Rules in Autonomous Vehicle Software",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SUGAR: Speeding Up GPGPU Application Resilience Estimation with Input Sizing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mix and Match: Reorganizing Tasks for Enhancing Data Locality",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "The price is right (Theory)",
+   "chairs": [
+    "Theja Maguluri {Siva Theja Maguluri Dblpeaxbbaef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On Private Peering Agreements between Content and Access Providers: A Contractual Equilibrium Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "I Know What You Bought At Chipotle for $9.81 by Solving A Linear Inverse Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Pricing and Matching for Two-Sided Markets with Strategic Servers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Mixed knapsack (Theory)",
+   "chairs": [
+    "Weina Wang {Weina Wang Dblpiixccaa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Revisiting Modified Greedy Algorithm for Monotone Submodular Maximization with a Knapsack Constraint",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation Algorithms for Submodular Data Summarization with a Knapsack Constraint",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Competitive Algorithms for the Online Multiple Knapsack Problem with Application to Electric Vehicle Charging",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Various theorists (Theory)",
+   "chairs": [
+    "Sherwin Doroudi {Sherwin Doroudi Dblpihxbbcag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Input-Dynamic Distributed Algorithms for Communication Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-time Approximate Routing for Smart Transit Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bregman-style Online Convex Optimization with Energy Harvesting Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Power of D-hops in Matching Power-Law Graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "The truth is out there (Measurement)",
+   "chairs": [
+    "Chen Qian {Chen Qian Dblphaxdgaeyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Chasm in Hegemony: Explaining and Reproducing Disparities in Homophilous Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Magma: A Ground-Truth Fuzzing Benchmark",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stay Connected, Leave no Trace: Enhancing Security and Privacy in WiFi via Obfuscating Radiometric Fingerprints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Highlights beyond SIGMETRICS",
+   "chairs": [
+    "Adam Wierman {Adam Wierman Dblpfgxeeeh}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Similarity Caching",
+     "authors": [
+      "Emilio Leonardi {Emilio Leonardi Dblpbjxehei}",
+      "Giovanni Neglia {Giovanni Neglia Dblpgfxdigi}",
+      "Thrasyvoulos Spyropoulos {Thrasyvoulos Spyropoulos Dblpjfxghjf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Predicting Time-to-Event Outcomes - A Tour of Survival Analysis from Classical to Modern",
+     "authors": [
+      "George H. Chen {George H. Chen Dblpbcbxbidd}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Security and Privacy for Distributed Optimization & Distributed Machine Learning",
+     "authors": [
+      "Nitin Vaidya {Nitin H. Vaidya Dblpvxnitinhvaidya}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Coupling Techniques for Complex Control Problems",
+     "authors": [
+      "Ziv Scully {Ziv Scully Dblpbccxdaha}",
+      "Siddhartha Banerjee {Siddhartha Banerjee Dblpiixjbie}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Lyapunov Drift Methods for Stochastic Recursions: Optimization, Reinforcement Learning and Resource Allocation",
+     "authors": [
+      "Siva Theja Maguluri {Siva Theja Maguluri Dblpeaxbbaef}",
+      "Zaiwei Chen {Zaiwei Chen Dblpcebxjiea}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpsxrsrikant": "s/RSrikant",
+  "Dblpacxbicfyc": "02/1825-2",
+  "Dblpejxbcefyc": "49/1245-2",
+  "Dblpgfxcjgg": "65/2966",
+  "Dblpgbxgeda": "61/6430",
+  "Dblpabxdjgh": "01/3967",
+  "Dblpcjxghce": "29/6724",
+  "Dblpbxsemcborst": "b/SemCBorst",
+  "Dblpgaxefei": "60/4548",
+  "Dblpeaxbbaef": "40/11045",
+  "Dblpiixccaa": "88/2200",
+  "Dblpihxbbcag": "87/11206",
+  "Dblphaxdgaeyb": "70/3604-1",
+  "Dblpfgxeeeh": "56/4447",
+  "Dblpbjxehei": "19/4748",
+  "Dblpgfxdigi": "65/3868",
+  "Dblpjfxghjf": "95/6795",
+  "Dblpbcbxbidd": "121/1833",
+  "Dblpvxnitinhvaidya": "v/NitinHVaidya",
+  "Dblpbccxdaha": "122/3070",
+  "Dblpiixjbie": "88/9184",
+  "Dblpcebxjiea": "241/9840"
+ }
+}

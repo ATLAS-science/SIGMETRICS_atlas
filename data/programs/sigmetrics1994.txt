@@ -1,0 +1,38 @@
+# SIGMETRICS 1994
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+The Fifteenth Level | Peter J. Denning {Peter J. Denning Dblpdxpjdenning}
+Analysis of the Impact of Memory in Distributed Parallel Processing Systems | Vinod G. J. Peris {Vinod G. J. Peris Dblphexcgfb}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Vijay K. Naik {Vijay K. Naik Dblphbxdabi}
+Processor Allocation Policies for Message-Passing Parallel Computers | Cathy McCann {Cathy McCann Dblpagxgjjb}; John Zahorjan {John Zahorjan Dblpzxjzahorjan}
+Use of Application Characteristics and Limited Preemption for Run-to-Completion Parallel Processor Scheduling Policies | Su-Hui Chiang {Su-Hui Chiang Dblphixedid}; Rajesh K. Mansharamani {Rajesh K. Mansharamani Dblpgdxgfjh}; Mary K. Vernon {Mary K. Vernon Dblpvxmarykvernon}
+Scheduling Multiple Queries on a Parallel Machine | Joel L. Wolf {Joel L. Wolf Dblpdcxddid}; John Turek {John Turek Dblphixbihf}; Ming-Syan Chen {Ming-Syan Chen Dblpcxmingsyanchen}; Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}
+Accurate Modeling of the Hybrid Hash Join Algorithm | Jignesh M. Patel {Jignesh M. Patel Dblppxjmpatel}; Michael J. Carey {Michael J. Carey Dblpdbxdeff}; Mary K. Vernon {Mary K. Vernon Dblpvxmarykvernon}
+Asymtotic Performance of a Buffer Model in a Data Sharing Environment | Avi Bittan {Avi Bittan Dblpdexbhaj}; Yaakov Kogan {Yaakov Kogan Dblpbcxcfc}; Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}
+Approximate Mean Value Analysis of Client-Server Systems with Multi-class Requests | Dorina C. Petriu {Dorina C. Petriu Dblpegxecah}
+Arrival Theorems for Product-Form Stochastic Petri Nets | Gianfranco Balbo {Gianfranco Balbo Dblphaxegbh}; Steven C. Bruell {Steven C. Bruell Dblpjgxfhea}; Matteo Sereno {Matteo Sereno Dblpsxmatteosereno}
+Phased-Mission System Analysis Using Boolean Algebraic Methods | Arun K. Somani {Arun K. Somani Dblpsxarunksomani}; Kishor S. Trivedi {Kishor S. Trivedi Dblptxkishorstrivedi}
+SynRGen: An Extensible File Reference Generator | Maria Ebling {Maria Ebling Dblpexmariaebling}; Mahadev Satyanarayanan {Mahadev Satyanarayanan Dblpsxmahadevsatyanarayanan}
+Generative Networkload Models for a Single Server Environment | S. V. Raghavan {S. V. Raghavan Dblpfgxbicc}; D. Vasuki Ammaiyar {D. Vasuki Ammaiyar Dblpgexbedg}; Günter Haring {Günter Haring Dblphxgunterharing}
+Shade: A Fast Instruction-Set Simulator for Execution Profiling | Robert F. Cmelik {Robert F. Cmelik Dblpfhxdcgd}; David Keppel {David Keppel Dblpcgxegab}
+An Empirical Study of a Highly Available File System | Brian Noble {Brian D. Noble Dblpnxbriandnoble}; Mahadev Satyanarayanan {Mahadev Satyanarayanan Dblpsxmahadevsatyanarayanan}
+A Quantitative Analysis of Cache Policies for Scalable Network File Systems | Michael Dahlin {Michael Dahlin Dblpdxmdahlin}; Clifford Mather {Clifford Mather Dblphgxgegj}; Randolph Y. Wang {Randolph Y. Wang Dblpgjxbbdc}; Thomas E. Anderson {Thomas E. Anderson Dblpaxthomaseanderson}; David A. Patterson {David A. Patterson Dblppxdapatterson}
+The Expected Lifetime of "Single-Address-Space" Operating Systems | David Kotz {David Kotz Dblpkxdavidkotz}; Preston Crow {Preston Crow Dblpjhxehdb}
+An Approach to Scalability Study of Shared Memory Parallel Systems | Anand Sivasubramaniam {Anand Sivasubramaniam Dblphcxddfg}; Aman Singla {Aman Singla Dblpabxdhhf}; Umakishore Ramachandran {Umakishore Ramachandran Dblprxuramachandran}; H. Venkateswaran {H. Venkateswaran Dblpfcxfeah}
+A Comparison of Two Model-Based Performance-Prediction Techniques for Message-Passing Parallel Programs | Pankaj Mehra {Pankaj Mehra Dblpjbxbfgg}; Catherine H. Schulbach {Catherine H. Schulbach Dblpfdxfhdd}; Jerry C. Yan {Jerry C. Yan Dblpjbxccfd}
+A Multi-Level Solution Algorithm for Steady-State Markov Chains | Graham Horton {Graham Horton Dblphxghorton}; Scott T. Leutenegger {Scott T. Leutenegger Dblplxstleutenegger}
+An Adaptive Memory Management Protocol for Time Warp Simulation | Samir Ranjan Das {Samir Ranjan Das Dblpjaxebhe}; Richard Fujimoto {Richard Fujimoto Dblpfxrichardmfujimoto}
+Providing End-to-End Statistical Performance Guarantees with Bounding Interval Dependent Stochastic Models | Hui Zhang {Hui Zhang Dblpzxhuizhangb}; Edward W. Knightly {Edward W. Knightly Dblpkxewknightly}
+A Comparison of Sender-Initiated and Receiver-Initiated Reliable Multicast Protocols | Sridhar Pingali {Sridhar Pingali Dblpdjxfafj}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}; James F. Kurose {James F. Kurose Dblpkxjamesfkurose}
+Time-Parallel Simulation of Cascaded Statistical Multiplexers | Ioanis Nikolaidis {Ioanis Nikolaidis Dblpjaxbhif}; Richard Fujimoto {Richard Fujimoto Dblpfxrichardmfujimoto}; C. Anthony Cooper {C. Anthony Cooper Dblpgjxghia}
+Scheduling Algorithms for Modern Disk Drives | Bruce L. Worthington {Bruce L. Worthington Dblpabxedhd}; Gregory R. Ganger {Gregory R. Ganger Dblpgxgregoryrganger}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Optimal Multiphase Complete Exchange on Circuit-Switched Hypercube Architectures | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Shahid H. Bokhari {Shahid H. Bokhari Dblpbxshahidhbokhari}
+Cache Interference Phenomena | Olivier Temam {Olivier Temam Dblpdfxbbdj}; Christine Fricker {Christine Fricker Dblpccxbdff}; William Jalby {William Jalby Dblpadxgcee}
+@poster Profiling the X Protocol | John M. Danskin {John M. Danskin Dblpbcxededyc}; Pat Hanrahan {Pat Hanrahan Dblphxpathanrahan}
+@poster Toward Workload Characterization of Video Server and Digital Library Applications | Ann L. Drapeau {Ann L. Drapeau Dblpefxebcb}; David A. Patterson {David A. Patterson Dblppxdapatterson}; Randy H. Katz {Randy H. Katz Dblpkxrandyhkatz}
+@poster A Case Study of File System Workload in a Large-Scale Distributed Environment | Deepinder S. Gill {Deepinder S. Gill Dblpbcxdaej}; Songnian Zhou {Songnian Zhou Dblpzxsnzhou}; Harjinder S. Sandhu {Harjinder S. Sandhu Dblpjixddih}
+@poster A Comparison of Techniques for Diagnosing Performance Problems In Information Systems | Joseph L. Hellerstein {Joseph L. Hellerstein Dblpdcxcefj}
+@poster Efficient User-Level Communication on Multicomputers with an Optimistic Flow-Control Protocol | J. William Lee {J. William Lee Dblpfcxgdjh}
+@poster Modeling RPC Performance | Jerome A. Rolia {Jerome A. Rolia Dblprxjerryrolia}; M. Starkey {M. Starkey Dblpadxchih}; Gerald Boersma {Gerald Boersma Dblpbgcxaibe}
+@poster Stochastic Performance Models of Parallel Task Systems | Athar B. Tayyab {Athar B. Tayyab Dblpgixcaad}; Jon G. Kuhl {Jon G. Kuhl Dblpcgxdaci}
+@poster Kernel-Based Memory Simulation | Richard Uhlig {Richard Uhlig Dblpadxdedb}; David Nagle {David Nagle Dblpffxbdbe}; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}; Stuart Sechrest {Stuart Sechrest Dblphexfcfh}
+@poster Performance Prediction of Parallel Systems with Scalable Specifications - Methodology and Case Study | Harald Wabnig {Harald Wabnig Dblpcjxbbf}; Günter Haring {Günter Haring Dblphxgunterharing}

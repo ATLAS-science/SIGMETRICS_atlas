@@ -1,0 +1,35 @@
+# SIGMETRICS 1986
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+@talk Modeling I/O subsystems (tutorial) | Jeffrey P. Buzen {Jeffrey P. Buzen Dblpfexbibb}
+@talk Workload characterization (tutorial): issues and approaches | Domenico Ferrari {Domenico Ferrari Dblpjixcfia}
+@talk Software reliability modeling (tutorial) | Amrit L. Goel {Amrit L. Goel Dblpbdxbhj}
+@talk Performance modeling in integrated curcuit design (tutorial) | Kye S. Hedlund {Kye S. Hedlund Dblpfixdbac}
+@talk Expert systems for performance analysis (tutorial) | H. Pat Artis {H. Pat Artis Dblpegxebgc}
+@talk Performance issues in local area networks (tutorial) | Satish K. Tripathi {Satish K. Tripathi Dblptxsatishktripathi}
+Footprints in the Cache | Harold S. Stone {Harold S. Stone Dblpaaxefjh}; Dominique Thiébaut {Dominique Thiébaut Dblpgixceac}
+Performance Analysis of Multiprocessor Cache Consistency Protocols Using Generalized Timed Petri Nets | Mary K. Vernon {Mary K. Vernon Dblpvxmarykvernon}; Mark A. Holliday {Mark A. Holliday Dblphxmarkaholliday}
+Performance Modelling of Parallel Computer Architectures | Peter G. Harrison {Peter G. Harrison Dblphxpetergharrison}; A. J. Field {A. J. Field Dblpfxajfield}
+Modeling Multiprocessor Computer Systems with Unbalanced Flows | Stuart E. Madnick {Stuart E. Madnick Dblpmxstuartemadnick}; Y. Richard Wang {Y. Richard Wang Dblpwxrichardywang}
+The Analysis and Performance of Batching Arbiters | Lindsay Kleeman {Lindsay Kleeman Dblpggxecee}; Antonio Cantoni {Antonio Cantoni Dblpdgxdahg}
+Performance of Real-Time Bus Scheduling Algorithms | John P. Lehoczky {John P. Lehoczky Dblpdexbbid}; Lui Sha {Lui Sha Dblpghxfcic}
+Load-Balancing Heuristics and Process Behavior | Will E. Leland {Will E. Leland Dblpfcxegcb}; Teunis J. Ott {Teunis J. Ott Dblpdaxfdfj}
+A Comparison of Priority-Based Decentralized Load Balancing Policies | Kyoo Jeong Lee {Kyoo Jeong Lee Dblpcixdadj}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+A BCMP Extension to Multiserver Stations with Concurrent Classes of Customers | Jean-Yves Le Boudec {Jean-Yves Le Boudec Dblplxjyleboudec}
+An Efficient Algorithm for Semi-Homogeneous Queueing Network Models | Adrian E. Conway {Adrian E. Conway Dblphfxcijg}; Nicolas D. Georganas {Nicolas D. Georganas Dblpgxndgeorganas}
+Optimal Multiplexing of Heterogeneous Traffic with Hard Constraint | Philippe Nain {Philippe Nain Dblpjcxgaec}; Keith W. Ross {Keith W. Ross Dblprxkwross}
+Cycle Time Properties of the FDDI Token Ring Protocol | Kenneth C. Sevcik {Kenneth C. Sevcik Dblpsxkennethcsevcik}; Marjory J. Johnson {Marjory J. Johnson Dblpbexdiff}
+Approximate Disaggregation and Performance Bound for Queueing Networks with Multiple-Server Stations | Yves Dallery {Yves Dallery Dblpgcxehci}; Rajan Suri {Rajan Suri Dblpaaxgaaf}
+A Generalization of Mean Value Analysis to Higher Moments: Moment Analysis | Johann Christoph Strelen {Johann Christoph Strelen Dblpfaxbidd}
+A Probabilistic Analysis of a Database System | William A. Massey {William A. Massey Dblpadxibf}
+Performance Evaluation of Multiversion with the Oracle Synchronization | Andrew Witkowski {Andrew Witkowski Dblpgdxdghb}
+Performance Analysis of an Algorithm for Concurrency Control in Replicated Database Systems | Mukesh Singhal {Mukesh Singhal Dblpsxmukeshsinghal}; Ashok K. Agrawala {Ashok K. Agrawala Dblpaxashokkagrawala}
+ARMA Models of Program Behaviour | Ilkka J. Haikala {Ilkka J. Haikala Dblpfhxcadj}
+Measurement and Analysis of Locality Phases in File Referencing Behaviour | Shikharesh Majumdar {Shikharesh Majumdar Dblphjxefhh}; Richard B. Bunt {Richard B. Bunt Dblpcfxdaid}
+Measuring Operating System Performance on Modern Micro-Processors | Rami R. Razouk {Rami R. Razouk Dblpiixbdgb}; Terri Stewart {Terri Stewart Dblpicxefah}; Michael Wilson {Michael Wilson Dblpbibxchfg}
+Queueing Analysis of Fault-Tolerant Computer Systems | Victor F. Nicola {Victor F. Nicola Dblpfixfjdd}; Vidyadhar G. Kulkarni {Vidyadhar G. Kulkarni Dblpkxvgkulkarni}; Kishor S. Trivedi {Kishor S. Trivedi Dblptxkishorstrivedi}
+Analysis of a Conveyor Queue in a Flexible Manufacturing System | Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}; Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}; Edgar N. Gilbert {Edgar N. Gilbert Dblpjixffac}
+A Maximum Entropy Queue Length Distribution for a G/G/1 Finite Capacity Queue | Demetres D. Kouvatsos {Demetres D. Kouvatsos Dblpifxdhig}
+Queueing Systems with a Procrastinating Server | Micha Hofri {Micha Hofri Dblpeixcigf}
+Waiting-Time Approximations for Cyclic-Service Systems with Switch-Over Times | Onno J. Boxma {Onno J. Boxma Dblpjjxfhff}; Bernd Werner Meister {Bernd Werner Meister Dblpchcxiadh}
+Queueing Analysis of Nonpreemptive Reservation Priority Discipline | Hideaki Takagi {Hideaki Takagi Dblpbgxgaj}; Masayuki Murata {Masayuki Murata Dblpjjxeajcyb}

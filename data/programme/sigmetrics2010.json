@@ -1,0 +1,489 @@
+{
+ "year": 2010,
+ "source": "https://www.sigmetrics.org/sigmetrics2010/program.shtml",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Landscape of Modeling",
+     "authors": [
+      "Jeff Buzen {Jeffrey P. Buzen Dblpfexbibb}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Rising Star Award talk",
+     "authors": [
+      "Milan Vojnovic {Milan Vojnovic Dblpaaxbibf}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Large-Scale Measurement of Human Behavior",
+     "authors": [
+      "Sharad Goel {Sharad Goel Dblpdhxgeag}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "The Past, Present and Future of Performance Analysis",
+     "authors": [
+      "Devavrat Shah {Devavrat Shah Dblphdxdiib} [moderator]",
+      "Jeff Buzen {Jeffrey P. Buzen Dblpfexbibb}",
+      "Mark Crovella {Mark Crovella Dblpcxmarkcrovella}",
+      "Ed Lazowska {Edward D. Lazowska Dblplxedlazowska}",
+      "Don Towsley {Donald F. Towsley Dblptxdonaldftowsley}",
+      "Milan Vojnovic {Milan Vojnovic Dblpaaxbibf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Performance Modeling and Analysis",
+   "chairs": [
+    "Y. C. Tay {Y. C. Tay Dblptxyctay}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Practical performance models for complex, popular applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A mean field model of work stealing in large-scale systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A unifying approach to product-forms in networks with finite capacity constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimality, fairness, and robustness in speed scaling designs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sensor and Multihop Networks",
+   "chairs": [
+    "Devavrat Shah {Devavrat Shah Dblphdxdiib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Elon: enabling efficient and long-term reprogramming for wireless sensor networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed sensor network localization from local connectivity: performance analysis for the HOP-TERRAIN algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-synchronizing properties of CSMA wireless multi-hop networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Traffic Dynamics",
+   "chairs": [
+    "Mayank Sharma {Mayank Sharma Dblpiixcbf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the flow-level dynamics of a packet-switched network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incentive compatibility and dynamics of congestion control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamics in congestion games",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Systems",
+   "chairs": [
+    "Erich Nahum {Erich M. Nahum Dblpagxcaff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal recovery of single disk failure in RDP code storage systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A query language and runtime tool for evaluating behavior of multi-tier servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Small subset queries and bloom filters using ternary associative memories, with applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transparent, lightweight application execution replay on commodity multiprocessor operating systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Wireless Networking",
+   "chairs": [
+    "Alberto Lopez Toledo {Alberto López Toledo Dblpdfxceef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Coloring spatial point processes with applications to peer discovery in large wireless networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal tradeoff between exposed and hidden nodes in large wireless networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling in multichannel wireless networks with flow-level dynamics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Traffic Characteristics and Services",
+   "chairs": [
+    "Martin Arlitt {Martin F. Arlitt Dblphgxgddj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Detecting sources of computer viruses in networks: theory and experiment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incentivizing peer-assisted services: a fluid shapley value approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Leveraging parallelism for multi-dimensional packetclassification on software routers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling",
+   "chairs": [
+    "Ana Radovanovic {Ana Radovanovic Dblpgdxfcda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Qualitative properties of alpha-weighted scheduling policies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CWS: a model-driven scheduling policy for correlated workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RSIO: automatic user interaction detection and scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Load Balancing and Resource Allocation",
+   "chairs": [
+    "Peter Key {Peter B. Key Dblpccxdefi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Randomized load balancing with general service time distributions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Load balancing via random local search in closed and open systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A unified modeling framework for distributed resource allocation of general fork and join processing networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Mobile Networking",
+   "chairs": [
+    "Dan Rubenstein {Dan Rubenstein Dblprxdanrubenstein}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed caching over heterogeneous mobile networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An analytical framework to infer multihop path reliability in MANETs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Channel fragmentation in dynamic spectrum access systems: a theoretical study",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Posters",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "FlashStore: High Throughput Persistent Key-Value Store",
+     "authors": [
+      "Biplob Debnath {Biplob Debnath Dblpbdbxehdh}",
+      "Sudipta Sengupta {Sudipta Sengupta Dblpiixeiij}",
+      "Jin Li {Jin Li Dblpeixbajhyb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "A case for unsupervised-learning-based spam filtering",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Semidefinite optimization for transient analysis of queues",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Optimal propagation of security patches in mobile wireless networks: extended abstract",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "CFTL: a convertible flash translation layer adaptive to data access patterns",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Delay optimal queue-based CSMA",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Deep diving into BitTorrent locality",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Characterizing the soft error vulnerability of multicores running multithreaded applications",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Distributed averaging in dynamic networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Can multipath mitigate power law delays?: effects of parallelism on tail performance",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Managing the cost, energy consumption, and carbon footprint of internet services",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Rigorous statistical analysis of internet loss measurements",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Characterizing and modeling user activity on smartphones: summary",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Optimal Integration of Probabilistic Sampling and Bit Sharing for Scan Detection in High-Speed Networks",
+     "authors": [
+      "Tao Li {Tao Li Dblphfxegabybd}",
+      "Shigang Chen {Shigang Chen Dblpcxshigangchen}",
+      "Ming Zhang {Ming Zhang Dblphdxbieeyci}",
+      "Alin Dobra {Alin Dobra Dblpgixdchc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "The price of anarchy in parallel queues revisited",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Coordinated power management of voltage islands in CMPs",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "A distributed scheduling algorithm for wireless networks with constant overhead and arbitrary binary interference",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Distributed user profiling via spectral methods",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Inferring applications at the network layer using collective traffic statistics",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Program behavior prediction using a statistical metric model",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Successive c-optimal designs: a scalable technique to optimize the measurements on large networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Detecting traffic anomalies using an equilibrium property",
+     "authors": [],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: A Modern Tool for Approximative Queueing Analysis: Theory and Practice",
+     "authors": [
+      "Florin Ciucu {Florin Ciucu Dblpgdxebfd}",
+      "Jens Schmitt {Jens B. Schmitt Dblpsxjensbschmitt}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Foundations of Applied Modeling",
+     "authors": [
+      "Jeffrey P. Buzen {Jeffrey P. Buzen Dblpfexbibb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Beyond File Sharing: Recent Technologies and Trends in Peer-To-Peer Systems",
+     "authors": [
+      "Minghua Chen {Minghua Chen Dblpbcxedjfyb}",
+      "Sudipta Sengupta {Sudipta Sengupta Dblpiixeiij}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Distributed Network Architecture: Variational Principle, Glauber Dynamics and Network Adiabatics",
+     "authors": [
+      "Devavrat Shah {Devavrat Shah Dblphdxdiib}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: A Tutorial on Large Deviation Theory for (Non-Theoretical) Computer Scientists",
+     "authors": [
+      "Jun Xu {Jun (Jim) Xu Dblpibxgfef}",
+      "Li Zhang {Li Zhang Dblpijxfjjcyc}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpfexbibb": "54/1811",
+  "Dblpaaxbibf": "00/1815",
+  "Dblpdhxgeag": "37/6406",
+  "Dblphdxdiib": "73/3881",
+  "Dblpcxmarkcrovella": "c/MarkCrovella",
+  "Dblplxedlazowska": "l/EDLazowska",
+  "Dblptxdonaldftowsley": "t/DonaldFTowsley",
+  "Dblptxyctay": "t/YCTay",
+  "Dblpiixcbf": "88/215",
+  "Dblpagxcaff": "06/2055",
+  "Dblpdfxceef": "35/2445",
+  "Dblphgxgddj": "76/6339",
+  "Dblpgdxfcda": "63/5230",
+  "Dblpccxdefi": "22/3458",
+  "Dblprxdanrubenstein": "r/DanRubenstein",
+  "Dblpbdbxehdh": "131/4737",
+  "Dblpiixeiij": "88/4889",
+  "Dblpeixbajhyb": "48/1097-1",
+  "Dblphfxegabybd": "75/4601-13",
+  "Dblpcxshigangchen": "c/ShigangChen",
+  "Dblphdxbieeyci": "73/1844-28",
+  "Dblpgixdchc": "68/3272",
+  "Dblpgdxebfd": "63/4153",
+  "Dblpsxjensbschmitt": "s/JensBSchmitt",
+  "Dblpbcxedjfyb": "12/4395-1",
+  "Dblpibxgfef": "81/6545",
+  "Dblpijxfjjcyc": "89/5992-2"
+ }
+}

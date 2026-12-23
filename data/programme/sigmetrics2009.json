@@ -1,0 +1,472 @@
+{
+ "year": 2009,
+ "source": "https://www.sigmetrics.org/conferences/sigmetrics/2009/program.shtml",
+ "read": "2026-12-23",
+ "note": "The posters were printed in Performance Evaluation Review 37(2).",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Windows Performance",
+     "authors": [
+      "Michael Fortin"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Where Does the Power Go in High-Scale Data Centers?",
+     "authors": [
+      "James Hamilton {James R. Hamilton Dblphxjamesrhamilton}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Resource Pooling, Proportional Fairness and Product Form (Achievement Award talk)",
+     "authors": [
+      "Frank Kelly {Frank P. Kelly Dblpeexcbcj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Security",
+   "chairs": [
+    "Jia Wang {Jia Wang Dblpfixgcjjyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient control of epidemics over random networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Botnet spam campaigns can be long lasting: evidence, implications, and analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inferring undesirable behavior from P2P traffic analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Traffic Analysis",
+   "chairs": [
+    "Carey Williamson {Carey L. Williamson Dblpgfxcjgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Redundancy in network traffic: findings and implications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unveiling core network-wide communication patterns through application traffic activity graph decomposition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the treeness of internet latency and bandwidth",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computing and Switching",
+   "chairs": [
+    "Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Topological transformation approaches to optimizing TCAM-based packet classification systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reference-driven performance anomaly identification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Node weighted scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Wireless Networks",
+   "chairs": [
+    "Adam Wierman {Adam Wierman Dblpfgxeeeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The age of gossip: spatial mean field regime",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling in multi-channel wireless networks: rate function optimality in the small-buffer regime",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network adiabatic theorem: an efficient randomized protocol for contention resolution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Power Management",
+   "chairs": [
+    "Rudesindo Nunez Queija {R. Núñez Queija Dblpqxrnunezqueija}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic data compression in multi-hop wireless networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal power allocation in server farms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating the impact of job scheduling and power management on processor lifetime for chip multiprocessors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory and Storage",
+   "chairs": [
+    "Arif Merchant {Arif Merchant Dblpeaxdcje}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Understanding intrinsic characteristics and system implications of flash memory based solid state drives",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DRAM errors in the wild: a large-scale field study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Restrained utilization of idleness for transparent scheduling of background tasks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Traffic Engineering",
+   "chairs": [
+    "Jun Xu {Jun (Jim) Xu Dblpibxgfef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Neighbor-specific BGP: more flexible routing policies while improving global stability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Delay tolerant bulk data transfers on the internet",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cooperative content distribution and traffic engineering in an ISP network",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Measurement",
+   "chairs": [
+    "Y. C. Tay {Y. C. Tay Dblptxyctay}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Leveraging discarded samples for tighter estimation of multiple-set aggregates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maximum likelihood estimation of the flow size distribution tail index from sampled packet data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling channel popularity dynamics in a large IPTV system",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Server Performance",
+   "chairs": [
+    "Leana Golubchik {Leana Golubchik Dblpgxleanagolubchik}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Surprising results on task assignment in server farms with high-variability workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MapReduce optimization using regulated dynamic prioritization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-adaptive admission control policies for resource-sharing systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Posters",
+   "chairs": [
+    "Marc Lelarge {Marc Lelarge Dblpcbxegc}"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Time accurate integration of software prototypes with event-based network simulations",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Experience transfer for the configuration tuning in large scale computing systems",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "A randomized interleaved DRAM architecture for the maintenance of exact statistics counters",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "On modeling product advertisement in social networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "An empirical study of flooding in mesh networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Content delivery networks: how big is big enough?",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Simple and fast micro-architecture simulation: a trisection cantor fractal approach",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Routing games with elastic traffic",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "EmNet: satisfying the individual user through empathic home networks: summary",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Evaluation of disk-level workloads at different time scales",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "MultiTrack: a delay and cost aware P2P overlay architecture",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Self-organizing algorithms for cache cooperation in content distribution networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Stealthy poisoning attacks on PCA-based anomaly detectors",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "State-dependent response times via fluid limits in shortest remaining processing time queues",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "SlackSim: a platform for parallel simulations of CMPs on CMPs",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Efficient and adaptive proportional share I/O scheduling",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "A distributed data streaming algorithm for network-wide traffic anomaly detection",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Towards multihop available bandwidth estimation",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "What a mesh: understanding the design tradeoffs for streaming multicast",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Modeling content availability in peer-to-peer swarming systems",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Virtual platform architectures for resource metering in datacenters",
+     "authors": [],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Online Social Networks",
+     "authors": [
+      "Krishna Gummadi {Krishna P. Gummadi Dblpgxpkrishnagummadi}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Internet Measurements: Fault Detection, Identification, and Topology Discovery",
+     "authors": [
+      "Renata Cruz Teixeira {Renata Teixeira Dblpgexeiif}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: OpenFlow Introduction: What It Is, What You Can Do With It, and How To Get It (Part 1); OpenFlow Interactive Tutorial (Part 2)",
+     "authors": [
+      "Guido Appenzeller {Guido Appenzeller Dblpbcxie}",
+      "Brandon Heller {Brandon Heller Dblpejxbibb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: What Goes Into a Data Center?",
+     "authors": [
+      "Dave Maltz {David A. Maltz Dblpgfxbefj}",
+      "Albert Greenberg {Albert G. Greenberg Dblpgxalbertggreenberg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: PNUTS: Yahoo's Cloud Platform for Structured Data",
+     "authors": [
+      "Brian Cooper {Brian F. Cooper Dblpbcxihf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Map Reduce Programming Model",
+     "authors": [
+      "Jelena Pjesivac-Grbovic {Jelena Pjesivac-Grbovic Dblpfexhfa}",
+      "Jerry Zhao {Jerry Zhao Dblpaixfbic}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Amazon's Cloud Computing Efforts",
+     "authors": [
+      "Jeffrey Barr"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Developing and Scaling Web Applications on Google App Engine",
+     "authors": [
+      "Chris Beckmann"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphxjamesrhamilton": "h/JamesRHamilton",
+  "Dblpeexcbcj": "44/2129",
+  "Dblpfixgcjjyb": "58/6299-1",
+  "Dblpgfxcjgg": "65/2966",
+  "Dblpabxdjgh": "01/3967",
+  "Dblpfgxeeeh": "56/4447",
+  "Dblpqxrnunezqueija": "q/RNunezQueija",
+  "Dblpeaxdcje": "40/3294",
+  "Dblpibxgfef": "81/6545",
+  "Dblptxyctay": "t/YCTay",
+  "Dblpgxleanagolubchik": "g/LeanaGolubchik",
+  "Dblpcbxegc": "21/462",
+  "Dblpgxpkrishnagummadi": "g/PKrishnaGummadi",
+  "Dblpgexeiif": "64/4885",
+  "Dblpbcxie": "12/84",
+  "Dblpejxbibb": "49/1811",
+  "Dblpgfxbefj": "65/1459",
+  "Dblpgxalbertggreenberg": "g/AlbertGGreenberg",
+  "Dblpbcxihf": "12/875",
+  "Dblpfexhfa": "54/750",
+  "Dblpaixfbic": "08/5182"
+ }
+}

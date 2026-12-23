@@ -1,0 +1,477 @@
+{
+ "year": 2016,
+ "source": "https://www.sigmetrics.org/sigmetrics2016/schedule.html",
+ "read": "2026-12-23",
+ "note": "The tutorials page gives abstracts without titles: the topics of the tutorials are in our words.",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "A Better Model for Task Assignment in Server Farms: How Replication can Help",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Breathing Mankind Thoughts",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Some facets of control of networks or over networks (Achievement Award talk)",
+     "authors": [
+      "John N. Tsitsiklis {John N. Tsitsiklis Dblpaaxefgd}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Cloud Computing and Big Data Analytics - What I learned over the last five years (Rising Star Award talk)",
+     "authors": [
+      "Yi Lu {Yi Lu Dblpyxyilub}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Queueing theory",
+   "chairs": [
+    "Christine Fricker {Christine Fricker Dblpccxbdff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Delay, Memory, and Messaging Tradeoffs in Distributed Service Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Heavy-Traffic Queue Length Scaling in an Incompletely Saturated Switch",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Necessary and Sufficient Condition for Throughput Scalability of Fork and Join Networks with Blocking",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Theory",
+   "chairs": [
+    "Konstantin Avrachenkov {Konstantin Avrachenkov Dblpaxkonstantinavrachenkov}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generalized Threshold-Based Epidemics in Random Graphs: The Power of Extreme Values",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reverse Ranking by Graph Structure: Model and Scalable Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved Achievability and Converse Bounds for Erdos-Renyi Graph Matching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data Centers and CDNs",
+   "chairs": [
+    "Cathy Xia {Cathy H. Xia Dblpxxcathyhxia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Costly Circuits, Submodular Schedules and Approximate Carathéodory Theorems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing Latency Through Page-aware Management of Web Objects by Content Delivery Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Caching",
+   "chairs": [
+    "Adam Wierman {Adam Wierman Dblpfgxeeeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimizing TTL Caches under Heavy-Tailed Demands",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Caching Networks with Optimality Guarantees",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Classification and Data Structure",
+   "chairs": [
+    "Niklas Carlsson {Niklas Carlsson Dblpebxffgb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Unsupervised Clustering Under Temporal Feature Volatility in Network Stack Fingerprinting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Noisy Bloom Filters for Multi-Set Membership Testing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graphs and Social Networks",
+   "chairs": [
+    "Matthieu Jonckheere {Matthieu Jonckheere Dblpbhxcech}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Rumor Source Obfuscation on Irregular Trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inference in OSNs via Lightweight Partial Crawls",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Social Clicks: What and Who Gets Read on Twitter?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning and Optimization",
+   "chairs": [
+    "Richard Combes {Richard Combes Dblpehxidfg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Predictions in Online Optimization: Looking Forward with an Eye on the Past",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Collaborative Filtering with Low Regret",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Achieving Low-Delay and Fast-Convergence in Stochastic Network Optimization: A Nesterovian Approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Economics",
+   "chairs": [
+    "Longbo Huang {Longbo Huang Dblphjxhahh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the Viability of a Cloud Virtual Service Provider",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Value of Privacy: Strategic Data Subjects, Incentive Mechanisms and Fundamental Limits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networking",
+   "chairs": [
+    "Lixin Gao {Lixin Gao Dblpgjxdeiayb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Instability in Distributed Mobility Management: Revisiting Configuration Management in 3G/4G Mobile Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transiently Secure Network Updates",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Theoretical Tools for Performance Analysis",
+   "chairs": [
+    "Sewoong Oh {Sewoong Oh Dblpiaxedgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the Approximation Error of Mean-Field Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Duration and Intensity of Competitions in Nonlinear Pólya Urn Processes with Fitness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asymptotics of Insensitive Load Balancing and Blocking Phases",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Systems",
+   "chairs": [
+    "Anshul Gandhi {Anshul Gandhi Dblpgcxcead}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Understanding Latency Variation in Modern DRAM Chips: Experimental Characterization, Analysis, and Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hash, Don't Cache (the Page Table)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Core Criticality for Enhanced GPU Performance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Posters",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "A Service System with Randomly Behaving On-demand Agents",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "An Analysis of Load Imbalance in Scale-out Data Serving",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Analyzing the Power Consumption of the Mobile Page Load",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Automated Test Location Selection For Cellular Network Upgrades",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "CAR: A Compression-Aware Refresh Approach to Improve Memory Performance and Energy Efficiency",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Contrasting Effects of Replication in Parallel Systems: From Overload to Underload and Back",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Explicit Back-off Rates for Achieving Target Throughputs in CSMA/CA Networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Freestyle Dancing: Randomized Algorithms for Dynamic Storage Load-Balancing",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Joint Data Purchasing and Data Placement in a Geo-Distributed Data Market",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Majority Rule Based Opinion Dynamics with Biased and Stubborn Agents",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Mean Field Equilibria of Pricing Games in Internet Marketplaces",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Modeling SMR Drive Performance",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Multipath Streaming: Fundamental Limits and Efficient Algorithms",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Network Calculus Analysis of a Feedback System with Random Service",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "QoE Analysis of a Large-Scale Live Video Streaming Event",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Safe Randomized Load-Balanced Switching by Diffusing Extra Loads",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Searching For A Single Community in a Graph",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Shoot for the Moon and You Will Never Miss: Characterizing and Detecting Aimbots in Online Games",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Spatial Multi-LRU Caching for Wireless Networks with Coverage Overlaps",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "SSD Failures in Datacenters: What, When and Why?",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "The Power of d Choices for Redundancy",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Time-Based Bandwidth Allocation for Heterogeneous Storage",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Towards Multi-Resource Fair Allocation with Placement Constraints",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Trading Discount for Reputation?: On the Design and Analysis of E-Commerce Discount Mechanisms",
+     "authors": [],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Selfish joining and socially optimal admission in M/M/1 queues",
+     "authors": [
+      "Moshe Haviv {Moshe Haviv Dblpjfxgggc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Web transparency: tracking how personal data shapes personalization",
+     "authors": [
+      "Augustin Chaintreau {Augustin Chaintreau Dblpejxffdc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Software-defined 5G mobile networks",
+     "authors": [
+      "Navid Nikaein {Navid Nikaein Dblphjxi}",
+      "Raymond Knopp {Raymond Knopp Dblpijxgbjj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Caching in wireless networks",
+     "authors": [
+      "Georgios Paschos {Georgios S. Paschos Dblpbhxdefg}",
+      "Petros Elia {Petros Elia Dblpdexhjc}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxefgd": "00/4563",
+  "Dblpyxyilub": "y/YiLu1",
+  "Dblpccxbdff": "22/1355",
+  "Dblpaxkonstantinavrachenkov": "a/KonstantinAvrachenkov",
+  "Dblpxxcathyhxia": "x/CathyHXia",
+  "Dblpfgxeeeh": "56/4447",
+  "Dblpebxffgb": "41/5561",
+  "Dblpbhxcech": "17/2427",
+  "Dblpehxidfg": "47/8356",
+  "Dblphjxhahh": "79/7077",
+  "Dblpgjxdeiayb": "69/3480-1",
+  "Dblpiaxedgg": "80/4366",
+  "Dblpgcxcead": "62/2403",
+  "Dblpjfxgggc": "95/6662",
+  "Dblpejxffdc": "49/5532",
+  "Dblphjxi": "79/8",
+  "Dblpijxgbjj": "89/6199",
+  "Dblpbhxdefg": "17/3456",
+  "Dblpdexhjc": "34/792"
+ }
+}

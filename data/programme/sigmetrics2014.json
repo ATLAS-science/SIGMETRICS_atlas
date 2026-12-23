@@ -1,0 +1,547 @@
+{
+ "year": 2014,
+ "source": "https://www.sigmetrics.org/sigmetrics2014/schedule.html",
+ "read": "2026-12-23",
+ "note": "The sessions of this year have no names on the programme page.",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Conquering big data with spark and BDAS",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Euclidean Content Delivery Networks (Achievement Award talk)",
+     "authors": [
+      "Francois Baccelli {François Baccelli Dblpbxfrancoisbaccelli}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Performance analysis of wireless networks with mobile users (Rising Star Award talk)",
+     "authors": [
+      "Florian Simatos {Florian Simatos Dblpgdxbiag}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1",
+   "chairs": [
+    "Sewoong Oh {Sewoong Oh Dblpiaxedgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Rumor source detection with multiple observations: fundamental limits and algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Collecting, organizing, and sharing pins in pinterest: interest-driven or social-driven?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Jointly clustering rows and columns of binary matrices: algorithms and trade-offs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Filter & follow: how social media foster content curation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Privacy tradeoffs in predictive analytics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2",
+   "chairs": [
+    "Stratis Ioannidis {Stratis Ioannidis Dblpecxgjea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An online auction framework for dynamic resource provisioning in cloud computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy procurement strategies in the presence of intermittent sources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Randomized auction design for electricity markets between grids and microgrids",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pricing data center demand response",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3",
+   "chairs": [
+    "John C. S. Lui {John C. S. Lui Dblplxjohncslui}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Index policies for a multi-class queue with convex holding cost and abandonments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Concave switching in single and multihop networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The power of online learning in stochastic network optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Is sharing with retransmissions causing instabilities?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-work-conserving effects in MapReduce: diffusion limit and criticality",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4",
+   "chairs": [
+    "Thu D. Nguyen {Thu D. Nguyen Dblpnxthudnguyen}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hershel: single-packet os fingerprinting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Noise can help: accurate and efficient per-flow latency measurement without packet probing and time stamping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A measurement study of google play",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "IntroPerf: transparent context-sensitive multi-layer performance inference using system stack traces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-intrusive, out-of-band and out-of-the-box systems monitoring in the cloud",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5",
+   "chairs": [
+    "Marc Lelarge {Marc Lelarge Dblpcbxegc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The behavior of epidemics under bounded susceptibility",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Studying social networks at scale: macroscopic anatomy of the twitter social graph",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic bandits with side observations on networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On maximizing diffusion speed in social networks: impact of random seeding and clustering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6",
+   "chairs": [
+    "Florian Simatos {Florian Simatos Dblpgdxbiag}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tunable survivable spanning trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Balanced resource allocations across multiple dynamic MapReduce clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the relevance of adversarial queueing theory in practice",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7",
+   "chairs": [
+    "Neil Walton {Neil S. Walton Dblpffxhgac}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GemDroid: a framework to evaluate mobile platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding the impact of network dynamics on mobile video user engagement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Error estimating codes for insertion and deletion channels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data dissemination performance in large-scale sensor networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Movers and shakers: kinetic energy harvesting for the internet of things",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8",
+   "chairs": [
+    "Gaurav Raina {Gaurav Raina Dblpidxgifh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pricing link by time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Serving content with unknown demand: the high-dimensional regime",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network-design sensitivity analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The multi-shop ski rental problem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9",
+   "chairs": [
+    "Anand Sivasubramaniam {Anand Sivasubramaniam Dblphcxddfg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CApRI: CAche-conscious data reordering for irregular codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Neighbor-cell assisted error correction for MLC NAND flash memories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ANATOMY: an analytical model of memory system performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The efficacy of error mitigation techniques for DRAM retention failures: a comparative experimental study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GDM: device memory management for gpgpu computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Posters",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "On the energy and performance of commodity hardware transactional memory",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Impact of correlated mobility and cluster scalability on connectivity of wireless networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Traffic congestion: models, costs and optimal transport",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Randomized routing schemes for large processor sharing systems with multiple service rates",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Automated analysis of multithreaded programs for performance modeling",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "A comparison of core power gating strategies implemented in modern hardware",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Topic modeling from network spread",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "BATS: budget-constrained autoscaling for cloud performance optimization",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "What's your choice?: learning the mixed multi-nomial",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Revisiting caching in content delivery networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "FLOWR: a self-learning system for classifying mobileapplication traffic",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Accurate and robust time reconstruction for deployed sensor networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Effect of proactive serving on user delay reduction in service systems",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Optimal energy source selection and capacity planning for green datacenters",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Online algorithms for joint application-VM-physical-machine auto-scaling in a cloud",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Unleashing the potentials of dynamism for page allocation strategies in SSDs",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Scheduling using interactive oracles: connection between iterative optimization and low-complexity scheduling",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Unified localization framework using trajectory signatures",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "TS-CLOCK: temporal and spatial locality aware buffer replacement algorithm for NAND flash storages",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Multi-source multipath HTTP (mHTTP): a proposal",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Fixed and Market Pricing for Cloud Services",
+     "authors": [
+      "Vineet Abhishek {Vineet Abhishek Dblpegxfejf}",
+      "Ian A. Kash {Ian A. Kash Dblpjjxgid}",
+      "Peter Key {Peter B. Key Dblpccxdefi}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "A Balancing Act: Content Distribution, Networks and Their Users",
+     "authors": [
+      "John S. Otto {John S. Otto Dblpbbxheeh}",
+      "Fabián E. Bustamante {Fabián E. Bustamante Dblpbxfabianebustamante}",
+      "Oliver Spatscheck {Oliver Spatscheck Dblpeexcedd}",
+      "Walter Willinger {Walter Willinger Dblpwxwalterwillinger}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Performance analysis of MAC for power-line communications",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Impact of DHCP churn on network characterization",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Distributed optimal load shedding for disaster recovery in smart electric power grids: a second-order approach",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "TARDIS: stably shifting traffic in space and time",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Exact analysis of TTL cache networks: the case of caching policies driven by stopping times",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Measuring throughput of data center network topologies",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Efficient task replication for fast response times in parallel computation",
+     "authors": [],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Algorithm Design for MapReduce and Beyond",
+     "authors": [
+      "Sergei Vassilvitskii {Sergei Vassilvitskii Dblpdbxgife}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Bandit Games",
+     "authors": [
+      "Sebastien Bubeck {Sébastien Bubeck Dblpdfxecjc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Big Data Privacy: Threats, Countermeasures, and Incentives",
+     "authors": [
+      "Stratis Ioannidis {Stratis Ioannidis Dblpecxgjea}",
+      "Udi Weinsberg {Udi Weinsberg Dblpagxbdcc}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbxfrancoisbaccelli": "b/FrancoisBaccelli",
+  "Dblpgdxbiag": "63/1806",
+  "Dblpiaxedgg": "80/4366",
+  "Dblpecxgjea": "42/6940",
+  "Dblplxjohncslui": "l/JohnCSLui",
+  "Dblpnxthudnguyen": "n/ThuDNguyen",
+  "Dblpcbxegc": "21/462",
+  "Dblpffxhgac": "55/7602",
+  "Dblpidxgifh": "83/6857",
+  "Dblphcxddfg": "72/3356",
+  "Dblpegxfejf": "46/5495",
+  "Dblpjjxgid": "99/683",
+  "Dblpccxdefi": "22/3458",
+  "Dblpbbxheeh": "11/7447",
+  "Dblpbxfabianebustamante": "b/FabianEBustamante",
+  "Dblpeexcedd": "44/2433",
+  "Dblpwxwalterwillinger": "w/WalterWillinger",
+  "Dblpdbxgife": "31/6854",
+  "Dblpdfxecjc": "35/4292",
+  "Dblpagxbdcc": "06/1322"
+ }
+}

@@ -1,0 +1,23 @@
+# SIGMETRICS 1974
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Multiprogramming and program behavior | G. Scott Graham {G. Scott Graham Dblpchxbijg}; Peter J. Denning {Peter J. Denning Dblpdxpjdenning}
+A model of performance for virtual memory systems | A. Brandwain {A. Brandwain Dblpcjixcfhg}; Jeffrey P. Buzen {Jeffrey P. Buzen Dblpfexbibb}; Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}; Dominique Potier {Dominique Potier Dblpdaxbbja}
+The optimal choice of window sizes for working set dispatching | Greg Henderson {Greg Henderson Dblpcjixbhhi}; Juan Rodriguez-Rosell {Juan Rodriguez-Rosell Dblpdfxgidd}
+Comments on a linear paging model | Peter J. Denning {Peter J. Denning Dblpdxpjdenning}
+Feedback coupled resource allocation policies in the multiprogramming-multiprocessor computer system | Richard S. Brice {Richard S. Brice Dblpdfxgggb}; James C. Browne {James C. Browne Dblpbdxbacc}
+A closed, cyclic, two-stage multiprogrammed system model and its diffusion approximation solution | Baruch Halachmi {Baruch Halachmi Dblpdixgibc}; William R. Franta {William R. Franta Dblpidxedej}
+Analysis of a time-sharing subsystem (A Preliminary Report) | Herbert D. Schwetman {Herbert D. Schwetman Dblpbfxfej}
+The analysis of storage constraints by a queueing network model with blocking | Martin Reiser {Martin Reiser Dblpcgxcfgh}; Alan G. Konheim {Alan G. Konheim Dblpkxalangkonheim}
+Statistical validation of a trace-driven simulator | Martin Schatzoff {Martin Schatzoff Dblpcixcigh}; Coyt C. Tillman Jr. {Coyt C. Tillman Jr. Dblpedxgibh}
+A general-purpose software measurement tool | Domenico Ferrari {Domenico Ferrari Dblpjixcfia}; Mark Liu {Mark Liu Dblpdhxeaeg}
+An event-driven data collection and analysis facility for a two-computer network | James D. Foley {James D. Foley Dblpfxjamesdfoley}; John W. McInroy {John W. McInroy Dblpcjixbhai}
+Measurements of the virtual memory demands of Algol-60 programs (Extended Abstract) | Alan P. Batson {Alan P. Batson Dblpiixbigf}; Robert E. Brundage {Robert E. Brundage Dblpbjxbcbh}
+HEMI (Hybrid Events Monitoring Instrument) | Peter R. Sebastian {Peter R. Sebastian Dblpcjixbhid}
+Interpretive analysis of computer system performance | Springer W. Cox {Springer W. Cox Dblphdxfacd}
+Develop your computer performance pattern | J. D. Noe {J. D. Noe Dblpcjaxbajb}; N. W. Runstein {N. W. Runstein Dblpcjixccbf}
+The computer capacity curve - a prerequisite for computer performance evaluation and improvement | D. E. Brotherton {D. E. Brotherton Dblpcjixbiag}
+The value of CPU utilization as a criterion for computer system usage | Warren J. Erikson {Warren J. Erikson Dblpcjixbiaj}
+Adaptive optimization of the performance of a virtual memory computer | Marc Badel {Marc Badel Dblpedxcjia}; Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}; Jacques Leroudier {Jacques Leroudier Dblpdixbgfg}; Dominique Potier {Dominique Potier Dblpdaxbbja}; Jacques Lenfant {Jacques Lenfant Dblpejxbbii}
+Batch computer scheduling: A heuristically motivated approach | Stephen R. Kimbleton {Stephen R. Kimbleton Dblpcexciih}
+An adaptive policy driven scheduler | Joseph C. Sharp {Joseph C. Sharp Dblpcjixccdc}; James N. Roberts {James N. Roberts Dblpcjixcbce}

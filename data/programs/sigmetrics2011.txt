@@ -1,0 +1,82 @@
+# SIGMETRICS 2011
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://www.sigmetrics.org/sigmetrics2011/program.shtml (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 50 papers of the proceedings placed in their sessions, 4 talks only in the programme, 11 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@poster BrickX: building hybrid systems for recursive computations | Yuanrui Zhang {Yuanrui Zhang Dblpbbxdfeg}; Jun Liu {Jun Liu Dblpjfxdhdgyi}; Sai Prashanth Muralidhara {Sai Prashanth Muralidhara Dblpcaxgheg}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}
+@poster Cheaters in a gaming social network | Jeremy Blackburn {Jeremy Blackburn Dblpbcxihia}; Ramanuja Simha {Ramanuja Simha Dblpgexbaghb}; Clayton Long {Clayton Long Dblpgbxbagha}; Xiang Zuo {Xiang Zuo Dblpcgxiejj}; Nicolas Kourtellis {Nicolas Kourtellis Dblpjgxihhj}; John Skvoretz {John Skvoretz Dblpfexdehh}; Adriana Iamnitchi {Adriana Iamnitchi Dblpddxfjbg}
+@poster Fluid computation of the performance: energy tradeoff in large scale Markov models | Anton Stefanek {Anton Stefanek Dblpjgxicgd}; Richard A. Hayden {Richard A. Hayden Dblpdcxbdbi}; Jeremy T. Bradley {Jeremy T. Bradley Dblpdgxbece}
+@poster Improving Hadoop performance in intercloud environments | Shin Gyu Kim {Shin Gyu Kim Dblpdhxbdhg}; Junghee Won {Junghee Won Dblpdaxbbcaf}; Hyuck Han {Hyuck Han Dblpbhxfefa}; Hyeonsang Eom {Hyeonsang Eom Dblpfexbehg}; Heon Young Yeom {Heon Young Yeom Dblpfixecbb}
+@poster Improving performance and energy savings through alternative forwarding | Yong Oh Lee {Yong Oh Lee Dblpdaxiie}
+@poster Improving performance of MapReduce framework on InterCloud by avoiding transmission of unnecessary data | Seungmi Choi {Seungmi Choi Dblpdcxbbcaf}; Shin Gyu Kim {Shin Gyu Kim Dblpdhxbdhg}; Hyuck Han {Hyuck Han Dblpbhxfefa}; Heon Young Yeom {Heon Young Yeom Dblpfixecbb}
+@poster Investigating MapReduce framework extensions for efficient processing of geographically scattered datasets | Hrishikesh Gadre {Hrishikesh Gadre Dblpbdxbbcag}; Ivan Rodero {Ivan Rodero Dblpifxbdci}; Manish Parashar {Manish Parashar Dblppxmanishparashar}
+@poster Mean-field approximations for performance models with generally-timed transitions | Richard A. Hayden {Richard A. Hayden Dblpdcxbdbi}
+@poster Multicasting MDC videos to receivers with different screen resolution | Rohan Gandhi {Rohan Gandhi Dblpcixjhag}; Dimitrios Koutsonikolas {Dimitrios Koutsonikolas Dblpjcxeec}; Y. Charlie Hu {Y. Charlie Hu Dblpjdxij}
+@poster Thread scheduling for heterogeneous multicore processors using phase identification | Lina Sawalha {Lina Sawalha Dblpagxbaejc}; Monte P. Tull {Monte P. Tull Dblphexfdic}; Ronald D. Barnes {Ronald D. Barnes Dblphhxbfie}
+@poster Exploring distributed hash tables in HighEnd computing | Tonglin Li {Tonglin Li Dblpfixbbcaf}; Raman Verma {Raman Verma Dblpcjxbbcag}; Xi Duan {Xi Duan Dblpahxbbcag}; Hui Jin {Hui Jin Dblpjdxejcjyb}; Ioan Raicu {Ioan Raicu Dblpjexdcfe}
+@session Keynotes and award talks | 
+@invited Algorithmic challenges for greening IT (Rising Star Award talk) | Adam Wierman {Adam Wierman Dblpfgxeeeh}
+@invited Polling (Achievement Award talk) | Onno Boxma {Onno J. Boxma Dblpjjxfhff}
+@session Multicore I | Phil Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}
+Modeling program resource demand using inherent program characteristics | Jian Chen {Jian Chen Dblpejxgaacyda}; Lizy Kurian John {Lizy Kurian John Dblpjxlizykurianjohn}; Dimitris Kaseridis {Dimitris Kaseridis Dblpbixhhig}
+METE: meeting end-to-end QoS in multicores through system-wide resource management | Akbar Sharifi {Akbar Sharifi Dblphexcii}; Shekhar Srikantaiah {Shekhar Srikantaiah Dblpbixbebi}; Asit K. Mishra {Asit K. Mishra Dblpfjxicd}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Chita R. Das {Chita R. Das Dblpdxchitardas}
+@session Multicore II | Phil Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}
+Studying inter-core data reuse in multicores | Yuanrui Zhang {Yuanrui Zhang Dblpbbxdfeg}; Mahmut T. Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Taylan Yemliha {Taylan Yemliha Dblpbgxdcia}
+Studying the impact of hardware prefetching and bandwidth partitioning in chip-multiprocessors | Fang Liu {Fang Liu Dblpghxfiah}; Yan Solihin {Yan Solihin Dblpbbxcgce}
+@session Network Protocols | Brighten Godfrey {Brighten Godfrey Dblpgxbrightengodfrey}
+Stability analysis of QCN: the averaging principle | Mohammad Alizadeh {Mohammad Alizadeh Dblpdhxidjh}; Abdul Kabbani {Abdul Kabbani Dblpjbxegai}; Berk Atikoglu {Berk Atikoglu Dblpbcxjhai}; Balaji Prabhakar {Balaji Prabhakar Dblpeixbhfa}
+Stochastic networks with multipath flow control: impact of resource pools on flow-level performance and network congestion | Vinay Joseph {Vinay Joseph Dblpijxfddg}; Gustavo de Veciana {Gustavo de Veciana Dblpvxgustavodeveciana}
+Analysis of DCTCP: stability, convergence, and fairness | Mohammad Alizadeh {Mohammad Alizadeh Dblpdhxidjh}; Adel Javanmard {Adel Javanmard Dblpjgxiahc}; Balaji Prabhakar {Balaji Prabhakar Dblpeixbhfa}
+@session Failure Analysis and Reliability | Giuliano Casale {Giuliano Casale Dblpbgxcdgf}
+Soft error benchmarking of L2 caches with PARMA | Jinho Suh {Jinho Suh Dblphgxhbbi}; Mehrtash Manoochehri {Mehrtash Manoochehri Dblpgbxdhfa}; Murali Annavaram {Murali Annavaram Dblpacxfibc}; Michel Dubois {Michel Dubois Dblpiaxbidgyb}
+Network architecture for joint failure recovery and traffic engineering | Martin Suchara {Martin Suchara Dblphcxfjdf}; Dahai Xu {Dahai Xu Dblpgdxefjg}; Robert D. Doverspike {Robert D. Doverspike Dblpffxgfeh}; David Johnson {David Johnson Dblpfixfebjye}; Jennifer Rexford {Jennifer Rexford Dblprxjenniferrexford}
+Record and transplay: partial checkpointing for replay debugging across heterogeneous systems | Dinesh Subhraveti {Dinesh Subhraveti Dblpgixdggj}; Jason Nieh {Jason Nieh Dblpnxjasonnieh}
+@session Resource Allocation and Scheduling | Adam Wierman {Adam Wierman Dblpfgxeeeh}
+On the power of (even a little) centralization in distributed processing | John N. Tsitsiklis {John N. Tsitsiklis Dblpaaxefgd}; Kuang Xu {Kuang Xu Dblpghxbbih}
+Weighted proportional allocation | Thành Nguyen {Thành Nguyen Dblpahxggheyb}; Milan Vojnovic {Milan Vojnovic Dblpaaxbibf}
+On the optimal trade-off between SRPT and opportunistic scheduling | Samuli Aalto {Samuli Aalto Dblphaxebha}; Aleksi Penttinen {Aleksi Penttinen Dblpefxbiaf}; Pasi E. Lassila {Pasi E. Lassila Dblpefxbfj}; Prajwal Osti {Prajwal Osti Dblpcbxjhai}
+@session Potpourri | Jun Xu {Jun (Jim) Xu Dblpibxgfef}
+Structure-aware sampling on data streams | Edith Cohen {Edith Cohen Dblpeaxbadj}; Graham Cormode {Graham Cormode Dblpcxgrahamcormode}; Nick G. Duffield {Nick G. Duffield Dblpdxnickgduffield}
+Gossip PCA | Satish Babu Korada {Satish Babu Korada Dblphixjba}; Andrea Montanari {Andrea Montanari Dblpidxfaje}; Sewoong Oh {Sewoong Oh Dblpiaxedgg}
+@session Power Management | Martin Arlitt {Martin F. Arlitt Dblphgxgddj}
+Optimal power cost management using stored energy in data centers | Rahul Urgaonkar {Rahul Urgaonkar Dblpgfxbbff}; Bhuvan Urgaonkar {Bhuvan Urgaonkar Dblpgbxgeda}; Michael J. Neely {Michael J. Neely Dblpnxmichaeljneely}; Anand Sivasubramaniam {Anand Sivasubramaniam Dblphcxddfg}
+Greening geographical load balancing | Zhenhua Liu {Zhenhua Liu Dblpacxbicfyc}; Minghong Lin {Minghong Lin Dblpcaxjag}; Adam Wierman {Adam Wierman Dblpfgxeeeh}; Steven H. Low {Steven H. Low Dblplxstevenhlow}; Lachlan L. H. Andrew {Lachlan L. H. Andrew Dblpccxfi}
+@session Routing | Y. Charlie Hu {Y. Charlie Hu Dblpjdxij}
+Slick packets | Giang T. K. Nguyen {Giang T. K. Nguyen Dblpcgxjhai}; Rachit Agarwal {Rachit Agarwal Dblpebxfeehyb}; Junda Liu {Junda Liu Dblpedxdbgb}; Matthew Caesar {Matthew Caesar Dblpajxdie}; Brighten Godfrey {Brighten Godfrey Dblpgxbrightengodfrey}; Scott Shenker {Scott Shenker Dblpdexffjd}
+Geographic routing in d-dimensional spaces with guaranteed delivery and low stretch | Simon S. Lam {Simon S. Lam Dblplxsimonslam}; Chen Qian {Chen Qian Dblphaxdgaeyb}
+Model-driven optimization of opportunistic routing | Eric Rozner {Eric Rozner Dblpbaxgade}; Mi Kyung Han {Mi Kyung Han Dblpbfxehff}; Lili Qiu {Lili Qiu Dblpfexeadb}; Yin Zhang {Yin Zhang Dblpjbxdaefyb}
+@session Graphs | Augustin Chaintreau {Augustin Chaintreau Dblpejxffdc}
+Walking on a graph with a magnifying glass: stratified sampling via weighted random walks | Maciej Kurant {Maciej Kurant Dblpcexbceg}; Minas Gjoka {Minas Gjoka Dblpahxgjij}; Carter T. Butts {Carter T. Butts Dblpaaxhbbj}; Athina Markopoulou {Athina Markopoulou Dblpicxfigg}
+Topology discovery of sparse random graphs with few participants | Animashree Anandkumar {Animashree Anandkumar Dblpcfxbfcj}; Avinatan Hassidim {Avinatan Hassidim Dblpbgxcfcc}; Jonathan A. Kelner {Jonathan A. Kelner Dblpgexehhc}
+@session Network Characterization and Modeling | Y. C. Tay {Y. C. Tay Dblptxyctay}
+Characterizing and modeling internet traffic dynamics of cellular devices | Muhammad Zubair Shafiq {Muhammad Zubair Shafiq Dblpidxjfci}; Lusheng Ji {Lusheng Ji Dblpgdxffab}; Alex X. Liu {Alex X. Liu Dblplxalexxliu}; Jia Wang {Jia Wang Dblpfixgcjjyb}
+Cellular data network infrastructure characterization and implication on mobile content placement | Qiang Xu {Qiang Xu Dblpedxbcda}; Junxian Huang {Junxian Huang Dblpjexcbeyb}; Zhaoguang Wang {Zhaoguang Wang Dblpjhxiiid}; Feng Qian {Feng Qian Dblpfexehgyb}; Alexandre Gerber {Alexandre Gerber Dblpbdxcbfh}; Zhuoqing Morley Mao {Zhuoqing Morley Mao Dblpjbxfie}
+Fine-grained latency and loss measurements in the presence of reordering | Myungjin Lee {Myungjin Lee Dblpfdxcgej}; Sharon Goldberg {Sharon Goldberg Dblpihxcdca}; Ramana Rao Kompella {Ramana Rao Kompella Dblpjixcdch}; George Varghese {George Varghese Dblpvxgeorgevarghese}
+On the stability and optimality of universal swarms | Xia Zhou {Xia Zhou Dblpcexbjhf}; Stratis Ioannidis {Stratis Ioannidis Dblpecxgjea}; Laurent Massoulié {Laurent Massoulié Dblpfixebda}
+@session Posters | 
+@poster An FPGA-based experimental evaluation of microprocessor core error detection with Argus-2 | Patrick J. Eibl {Patrick J. Eibl Dblpcjxhgie}; Albert Meixner {Albert Meixner Dblpefxfcdg}; Daniel J. Sorin {Daniel J. Sorin Dblpchxcage}
+@poster The role of KL divergence in anomaly detection | Lele Zhang {Lele Zhang Dblpaixbahd}; Darryl Veitch {Darryl Veitch Dblpafxccg}; Kotagiri Ramamohanarao {Kotagiri Ramamohanarao Dblprxkramamohanarao}
+@poster Applying idealized lower-bound runtime models to understand inefficiencies in data-intensive computing | Elie Krevat {Elie Krevat Dblpfaxeajj}; Tomer Shiran {Tomer Shiran Dblpcexjhai}; Eric Anderson {Eric Anderson Dblpdixeeidyd}; Joseph A. Tucek {Joseph A. Tucek Dblphixhcac}; Jay J. Wylie {Jay J. Wylie Dblpjjxehcc}; Gregory R. Ganger {Gregory R. Ganger Dblpgxgregoryrganger}
+@poster How prevalent is content bundling in BitTorrent | Jinyoung Han {Jinyoung Han Dblpjexhjjgyb}; Taejoong Chung {Taejoong Chung Dblpjaxidjg}; Seungbae Kim {Seungbae Kim Dblpbexidji}; Ted Taekyoung Kwon {Ted Taekyoung Kwon Dblpbexccjdyb}; Hyunchul Kim {Hyunchul Kim Dblpgixfhjg}; Yanghee Choi {Yanghee Choi Dblpicxcaii}
+@poster Self-adaptive provisioning of virtualized resources in cloud computing | Jia Rao {Jia Rao Dblpdixgbi}; Xiangping Bu {Xiangping Bu Dblpehxheeg}; Kun Wang {Kun Wang Dblpafxbjfi}; Cheng-Zhong Xu {Cheng-Zhong Xu Dblpbibxchgfyb}
+@poster Characterizing and analyzing renewable energy driven data centers | Chao Li {Chao Li Dblpggxbjayj}; Amer Qouneh {Amer Qouneh Dblpggxhhaf}; Tao Li {Tao Li Dblphfxegabyg}
+@poster Tight moments-based bounds for queueing systems | Varun Gupta {Varun Gupta Dblpbjxebiaye}; Takayuki Osogami {Takayuki Osogami Dblpjfxfgdb}
+@poster Scalable monitoring via threshold compression in a large operational 3G network | Suk-Bok Lee {Suk-Bok Lee Dblpajxcga}; Dan Pei {Dan Pei Dblppxdanpei}; MohammadTaghi Hajiaghayi {MohammadTaghi Hajiaghayi Dblpddexeeii}; Ioannis Pefkianakis {Ioannis Pefkianakis Dblpabxhffd}; Songwu Lu {Songwu Lu Dblpffxhfi}; He Yan {He Yan Dblpgaxghaf}; Zihui Ge {Zihui Ge Dblphgxfhhi}; Jennifer Yates {Jennifer Yates Dblpyxjenniferyates}; Mario Kosseifi {Mario Kosseifi Dblpccxjhai}
+@poster How do you 'Tube' | Vijay Kumar Adhikari {Vijay Kumar Adhikari Dblpifxiegd}; Sourabh Jain {Sourabh Jain Dblpigxgifi}; Yingying Chen {Yingying Chen Dblpbixcdedyc}; Zhi-Li Zhang {Zhi-Li Zhang Dblpahxfjaf}
+@poster A control scheme for batching DRAM requests to improve power efficiency | Krishna Kant {Krishna Kant Dblpcfxcfheyb}
+@poster Optimal neighbor selection in BitTorrent-like peer-to-peer networks | Hao Zhang {Hao Zhang Dblpffxcchayg}; Ziyu Shao {Ziyu Shao Dblpjixfej}; Minghua Chen {Minghua Chen Dblpbcxedjfyb}; Kannan Ramchandran {Kannan Ramchandran Dblpfdxfhgf}
+@poster Towards understanding modern web traffic | Sunghwan Ihm {Sunghwan Ihm Dblpddxfcgf}; Vivek S. Pai {Vivek S. Pai Dblpaaxbabg}
+@poster De-ossifying internet routing through intrinsic support for end-network and ISP selfishness | Aditya Akella {Aditya Akella Dblpaxadityaakella}; Shuchi Chawla {Shuchi Chawla Dblpcxshuchichawla}; Holly Esquivel {Holly Esquivel Dblpfaxieai}; Chitra Muthukrishnan {Chitra Muthukrishnan Dblpfixhagc}
+@poster Dynamic server provisioning to minimize cost in an IaaS cloud | Yu-Ju Hong {Yu-Ju Hong Dblpcdxgfdi}; Jiachen Xue {Jiachen Xue Dblpggxhibj}; Mithuna Thottethodi {Mithuna Thottethodi Dblpgixbbdi}
+@poster HeteroScouts: hardware assist for OS scheduling in heterogeneous CMPs | Sadagopan Srinivasan {Sadagopan Srinivasan Dblpghxcgha}; Ravishankar R. Iyer {Ravi R. Iyer Dblpixraviriyer}; Li Zhao {Li Zhao Dblpjhxehaiyc}; Ramesh Illikkal {Ramesh Illikkal Dblpjdxdjj}
+@poster Characterizing continuous-time random walks on dynamic networks | Bruno F. Ribeiro {Bruno F. Ribeiro Dblpbfxgag}; Daniel R. Figueiredo {Daniel R. Figueiredo Dblpegxeehd}; Edmundo de Souza e Silva {Edmundo de Souza e Silva Dblpjgxfbdh}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+@poster Autocorrelation analysis: a new and improved method for measuring branch predictability | Jian Chen {Jian Chen Dblpejxgaacyda}; Lizy Kurian John {Lizy Kurian John Dblpjxlizykurianjohn}
+@poster IP geolocation in metropolitan areas | Satinder Pal Singh {Satinder Pal Singh Dblpajxdafi}; Randolph Baden {Randolph Baden Dblpcgxdgdf}; Choon Lee {Choon Lee Dblpbfxeaci}; Bobby Bhattacharjee {Bobby Bhattacharjee Dblpbxbobbybhattacharjee}; Richard J. La {Richard J. La Dblplxrichardjla}; Mark A. Shayman {Mark A. Shayman Dblpecxbhd}
+@poster TCP behavior in sub packet regimes | Jay Chen {Jay Chen Dblpeixedcd}; Janardhan R. Iyengar {Janardhan R. Iyengar Dblphcxcibc}; Lakshminarayanan Subramanian {Lakshminarayanan Subramanian Dblpifxfeab}; Bryan Ford {Bryan Ford Dblpfxbryanford}
+@poster Network link tomography and compressive sensing | Rhys Alistair Bowden {Rhys Alistair Bowden Dblphexhicf}; Matthew Roughan {Matthew Roughan Dblphcxgjga}; Nigel G. Bean {Nigel G. Bean Dblpffxbhee}
+@session Tutorials | 
+@talk Building accurate workload models using Markovian arrival processes | Giuliano Casale {Giuliano Casale Dblpbgxcdgf}
+@talk Non-asymptotic capacity and delay analysis of mobile wireless networks | Florin Ciucu {Florin Ciucu Dblpgdxebfd}
+@talk Tutorial: Online Ad Serving: Theory and Practice | Aranyak Mehta {Aranyak Mehta Dblpcdxgddh}; Vahab S. Mirrokni {Vahab S. Mirrokni Dblpmxvahabsmirrokni}
+@talk Cloud data center networks: technologies, trends, and challenges | Sudipta Sengupta {Sudipta Sengupta Dblpiixeiij}
+@talk Tutorial: Cloud Computing: Recent trends, challenges and open problems | Andres Lagar-Cavilla {Andrés Lagar-Cavilla Dblpedbxdbgj}; Kaustubh Joshi {Kaustubh R. Joshi Dblpddxccdc}
+@talk Storage technologies, management and troubleshooting in virtualized datacenters | Ajay Gulati {Ajay Gulati Dblpihxbgab}; Irfan Ahmad {Irfan Ahmad Dblpafxgebiyf}

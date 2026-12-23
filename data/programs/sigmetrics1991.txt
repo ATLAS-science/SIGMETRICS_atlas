@@ -1,0 +1,31 @@
+# SIGMETRICS 1991
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Performance Analysis of a Broadcast Communications Protocol | P. M. Melliar-Smith {P. M. Melliar-Smith Dblpmxpmmelliarsmith}; Louise E. Moser {Louise E. Moser Dblpmxlemoser}
+An Analytical Model of Operating System Protocol Processing Including Effects of Multiprogramming | Peter B. Danzig {Peter B. Danzig Dblpdxpeterbdanzig}
+Load Sharing In Limited Access Distributed Systems | Venkatesh Harinarayan {Venkatesh Harinarayan Dblphexfebe}; Leonard Kleinrock {Leonard Kleinrock Dblpkxlkleinrock}
+Scheduling Periodic and Aperiodic Tasks in Hard Real-Time Computing Systems | Tein-Hsiang Lin {Tein-Hsiang Lin Dblpahxecfa}; Wernhuar Tarng {Wernhuar Tarng Dblpcjxceeb}
+An Approach to Detecting Changes in the Factors Affecting the Performance of Computer Systems | Robert F. Berry {Robert F. Berry Dblphexbiih}; Joseph L. Hellerstein {Joseph L. Hellerstein Dblpdcxcefj}
+A Synthetic Workload Model for a Distributed System File Server | Roberta Bodnarchuk {Roberta Bodnarchuk Dblpdaxeheg}; Richard B. Bunt {Richard B. Bunt Dblpcfxdaid}
+A Markov Chain Approximation for the Analysis of Banyan Networks | Arif Merchant {Arif Merchant Dblpeaxdcje}
+Performance Analysis of Finite-Buffered Multistage Interconnection Networks with a General Traffic Pattern | T. Lin {T. Lin Dblpiaxdjee}; Leonard Kleinrock {Leonard Kleinrock Dblpkxlkleinrock}
+A Model for Estimating Trace-Sample Miss Ratios | David A. Wood {David A. Wood Dblpwxdavidawood}; Mark D. Hill {Mark D. Hill Dblphxmarkdhill}; Richard E. Kessler {Richard E. Kessler Dblpfexfeci}
+Experience with Mean Value Analysis Models for Evaluating Shared Bus, Throughput-Oriented Multiprocessors | MenChow Chiang {MenChow Chiang Dblpbexehhh}; Gurindar S. Sohi {Gurindar S. Sohi Dblpsxgurindarssohi}
+Performance Analysis of Time Warp with Homogeneous Processors and Exponential Task Times | Anurag Gupta {Anurag Gupta Dblpijxjbc}; Ian F. Akyildiz {Ian F. Akyildiz Dblpaxiaakyildiz}; Richard Fujimoto {Richard Fujimoto Dblpfxrichardmfujimoto}
+On Subcube Dependability in a Hypercube | Jong Kim {Jong Kim Dblpegxccbh}; Chita R. Das {Chita R. Das Dblpdxchitardas}
+The Impact of Operating System Scheduling Policies and Synchronization Methods of the Performance of Parallel Application | Anoop Gupta {Anoop Gupta Dblpgxanoopgupta}; Andrew Tucker {Andrew Tucker Dblphdxbjca}; Shigeru Urushibara {Shigeru Urushibara Dblpgdxcecd}
+Processor-Pool-Based Scheduling for Large-Scale NUMA Multiprocessors | Songnian Zhou {Songnian Zhou Dblpzxsnzhou}; Tim Brecht {Tim Brecht Dblpbxtimbrecht}
+Analysis of Task Migration in Shared-Memory Multiprocessor Scheduling | Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Randolph D. Nelson {Randolph D. Nelson Dblpeexdgih}
+Analytical Modeling of a Hierarchical Buffer for a Data Sharing Environment | Asit Dan {Asit Dan Dblpfixbcba}; Daniel M. Dias {Daniel M. Dias Dblpedxgedc}; Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}
+Performance Analysis of Concurrent-Read Exclusive-Write | Martin I. Reiman {Martin I. Reiman Dblpgbxgadh}; Paul E. Wright {Paul E. Wright Dblpfixeif}
+Performance Measurement of a Parallel Input/Output System for the Intel iPSC/2 Hypercube | James C. French {James C. French Dblpfxjamescfrench}; Terrence W. Pratt {Terrence W. Pratt Dblpcaxdcjd}; Mriganka Das {Mriganka Das Dblpdjxdcde}
+Performance of a RAID Prototype | Ann L. Chervenak {Ann L. Chervenak Dblpbhxbgej}; Randy H. Katz {Randy H. Katz Dblpkxrandyhkatz}
+Performance od a Mirrored Disk in a Real-Time Transaction System | Shenze Chen {Shenze Chen Dblpdaxbbfh}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+@poster Instrumentation for a Massively Parallel MIMD Application | Raymond R. Glenn {Raymond R. Glenn Dblpfbxdbei}; Daniel V. Pryor {Daniel V. Pryor Dblpdbxeccg}
+@poster MTOOL: A Method for Detecting Memory Bottlenecks | Aaron J. Goldberg {Aaron J. Goldberg Dblpigxeidf}; John L. Hennessy {John L. Hennessy Dblphxjohnlhennessy}
+@poster Implementing Stack Simulation for Highly-Associative Memories | Yul H. Kim {Yul H. Kim Dblphjxdabf}; Mark D. Hill {Mark D. Hill Dblphxmarkdhill}; David A. Wood {David A. Wood Dblpwxdavidawood}
+@poster Performance Analysis Case Study: Application of Experimental Design & Statistical Data Analysis Techniques | Robb Newman {Robb Newman Dblpbgxgagb}
+@poster Measurements of the Paging Behavior of UNIX | Arvin Park {Arvin Park Dblpfjxgdhi}; Jeffrey C. Becker {Jeffrey C. Becker Dblpiixfdhe}
+@poster A Static and Dynamic Workload Characterization Study of the San Diego Supercomputer Center Cray X-MP | Joseph Pasquale {Joseph Pasquale Dblppxjpasquale}; Barbara Bittel {Barbara Bittel Dblphcxgdaa}; Daniel Kraiman {Daniel Kraiman Dblpchxehfe}
+@poster An Experiment on Measuring Application Performance over the Internet | Calton Pu {Calton Pu Dblppxcaltonpu}; Frederick Korz {Frederick Korz Dblpfbxgb}; Robert C. Lehman {Robert C. Lehman Dblpibxcge}
+@poster A Parallel Branch-and Bound Algorithm for MIN-Based Multiprocessors | Myung K. Yang {Myung K. Yang Dblpjjxebf}; Chita R. Das {Chita R. Das Dblpdxchitardas}

@@ -1,0 +1,66 @@
+# SIGMETRICS 2021
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://www.sigmetrics.org/sigmetrics2021/schedule.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 41 papers of the proceedings placed in their sessions, 7 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes and award talks | 
+@keynote Opening the Black Box of Deep Learning: Some Lessons and Take-aways | Sanjeev Arora {Sanjeev Arora Dblpaxsarora}
+@keynote AI for System - Infusing AI into Cloud Computing Systems | Hsiao-Wuen Hon {Hsiao-Wuen Hon Dblpfaxefci}
+@keynote Enabling Intelligent Services at the Network Edge | Leandros Tassiulas {Leandros Tassiulas Dblpadxdied}
+@invited The Unreasonable Effectiveness of the Lyapunov Drift Method: From Data Centers to Deep Reinforcement Learning (Achievement Award talk) | R. Srikant {R. Srikant Dblpsxrsrikant}
+@invited Sustainable IT and IT for Sustainability (Rising Star Award talk) | Zhenhua Liu {Zhenhua Liu Dblpacxbicfyc}
+@session Bandits and friends (Learning) | Jia Liu {Jia Liu Dblpejxbcefyc}
+Federated Bandit: A Gossiping Approach | Zhaowei Zhu {Zhaowei Zhu Dblpcacxbhbc}; Jingxuan Zhu {Jingxuan Zhu Dblpchhxfcga}; Ji Liu {Ji Liu Dblpfbxeeddyb}; Yang Liu {Yang Liu Dblpfbxdhbaybi}
+Statistically Efficient, Polynomial-Time Algorithms for Combinatorial Semi-Bandits | Thibaut Cuvelier {Thibaut Cuvelier Dblpcaexibcb}; Richard Combes {Richard Combes Dblpehxidfg}; Eric Gourdin {Eric Gourdin Dblpcaaxihag}
+Information Aggregation for Constrained Online Control | Tongxin Li {Tongxin Li Dblpbeaxhdfdyb}; Yue Chen {Yue Chen Dblphjxfibfybc}; Bo Sun {Bo Sun Dblpdfxijcye}; Adam Wierman {Adam Wierman Dblpfgxeeeh}; Steven H. Low {Steven H. Low Dblplxstevenhlow}
+@session Where are you going? (Measurement) | Carey Williamson {Carey L. Williamson Dblpgfxcjgg}
+Where did my 256 GB go? A Measurement Analysis of Storage Consumption on Smart Mobile Devices | Ashish Bijlani {Ashish Bijlani Dblpcbxhede}; Umakishore Ramachandran {Umakishore Ramachandran Dblprxuramachandran}; Roy H. Campbell {Roy H. Campbell Dblpcxroyhcampbell}
+A Measurement Study of Wechat Mini-Apps | Yue Zhang {Yue Zhang Dblpehxhccycf}; Bayan Turkistani {Bayan Turkistani Dblpcejxebea}; Allen Yuqing Yang {Allen Yuqing Yang Dblpcjexbhed}; Chaoshun Zuo {Chaoshun Zuo Dblpbejxidac}; Zhiqiang Lin {Zhiqiang Lin Dblpejxebacyb}
+PredictRoute: A Network Path Prediction Toolkit | Rachee Singh {Rachee Singh Dblpbiaxfefd}; David Tench {David Tench Dblpbgcxiidj}; Phillipa Gill {Phillipa Gill Dblpfcxcijd}; Andrew McGregor {Andrew McGregor Dblpfbxbbgj}
+A Look Behind the Curtain: Traffic Classification in an Increasingly Encrypted Web | Iman Akbari {Iman Akbari Dblpbhfxccga}; Mohammad A. Salahuddin {Mohammad A. Salahuddin Dblpfcxdfgd}; Leni Aniva {Leni Aniva Dblpdfaxhbjg}; Noura Limam {Noura Limam Dblpicxcib}; Raouf Boutaba {Raouf Boutaba Dblpbxraoufboutaba}; Bertrand Mathieu {Bertrand Mathieu Dblpbjxdacb}; Stephanie Moteau {Stephanie Moteau Dblpbdhxabhb}; Stéphane Tuffin {Stéphane Tuffin Dblpbecxeiaj}
+@session To schedule or not to schedule (Theory) | Bhuvan Urgaonkar {Bhuvan Urgaonkar Dblpgbxgeda}
+Online Virtual Machine Allocation with Lifetime and Load Predictions | Niv Buchbinder {Niv Buchbinder Dblpeixebcd}; Yaron Fairstein {Yaron Fairstein Dblpcdaxifih}; Konstantina Mellou {Konstantina Mellou Dblpchixhijj}; Ishai Menache {Ishai Menache Dblpgfxfcia}; Joseph (Seffi) Naor {Joseph (Seffi) Naor Dblpnxjosephnaor}
+Nudge: Stochastically Improving upon FCFS | Isaac Grosof {Isaac Grosof Dblpbghxfbaa}; Kunhe Yang {Kunhe Yang Dblpcghxfegh}; Ziv Scully {Ziv Scully Dblpbccxdaha}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}
+Zero Queueing for Multi-Server Jobs | Weina Wang {Weina Wang Dblpiixccaa}; Qiaomin Xie {Qiaomin Xie Dblpdhxbacgj}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}
+The Gittins Policy is Nearly Optimal in the M/G/k under Extremely General Conditions | Ziv Scully {Ziv Scully Dblpbccxdaha}; Isaac Grosof {Isaac Grosof Dblpbghxfbaa}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}
+@session Sharing is caring (Theory) | Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}
+Achieving Zero Asymptotic Queueing Delay for Parallel Jobs | Wentao Weng {Wentao Weng Dblpcgcxdiig}; Weina Wang {Weina Wang Dblpiixccaa}
+Achievable Stability in Redundancy Systems | Youri Raaijmakers {Youri Raaijmakers Dblpcddxejdc}; Sem C. Borst {Sem C. Borst Dblpbxsemcborst}
+On the Asymptotic Insensitivity of the Supermarket Model in Processor Sharing Systems | Grzegorz Kielanski {Grzegorz Kielanski Dblpcjexbbea}; Benny Van Houdt {Benny Van Houdt Dblphxbennyvanhoudt}
+Refining Mean-field Approximations by Dynamic State Truncation | Francesca Randone {Francesca Randone Dblpcgdxgjbj}; Luca Bortolussi {Luca Bortolussi Dblpdcxbbhb}; Mirco Tribastone {Mirco Tribastone Dblphbxfedg}
+@session Follow the money (Measurement) | Vishal Misra {Vishal Misra Dblpcjxghce}
+Tracking Counterfeit Cryptocurrency End-to-end | Bingyu Gao {Bingyu Gao Dblpcgaxghda}; Haoyu Wang {Haoyu Wang Dblpfaxiejjyb}; Pengcheng Xia {Pengcheng Xia Dblpbjhxibibyb}; Siwei Wu {Siwei Wu Dblpceaxidgi}; Yajin Zhou {Yajin Zhou Dblpbfxhdib}; Xiapu Luo {Xiapu Luo Dblpfdxbfgf}; Gareth Tyson {Gareth Tyson Dblpifxif}
+SADPonzi: Detecting and Characterizing Ponzi Schemes in Ethereum Smart Contracts | Weimin Chen {Weimin Chen Dblpdfxjgg}; Xinran Li {Xinran Li Dblpfhxbadgi}; Yuting Sui {Yuting Sui Dblpcjexbgcf}; Ningyu He {Ningyu He Dblpccixbegayb}; Haoyu Wang {Haoyu Wang Dblpfaxiejjyb}; Lei Wu {Lei Wu Dblpgixffjhybc}; Xiapu Luo {Xiapu Luo Dblpfdxbfgf}
+adPerf: Characterizing the Performance of Third-party Ads | Behnam Pourghassemi {Behnam Pourghassemi Dblpcagxdigh}; Jordan Bonecutter {Jordan Bonecutter Dblpcfixegif}; Zhou Li {Zhou Li Dblpgcxebbjyb}; Aparna Chandramowlishwaran {Aparna Chandramowlishwaran Dblpecxfjja}
+@session The load balancing act (Theory) | Sem Borst {Sem C. Borst Dblpbxsemcborst}
+Optimal Load Balancing with Locality Constraints | Wentao Weng {Wentao Weng Dblpcgcxdiig}; Xingyu Zhou {Xingyu Zhou Dblpahxbadfcyb}; R. Srikant {R. Srikant Dblpsxrsrikant}
+Load Balancing Under Strict Compatibility Constraints | Daan Rutten {Daan Rutten Dblpchcxijhh}; Debankur Mukherjee {Debankur Mukherjee Dblpbidxbbfj}
+Mean Waiting Time in Large-Scale and Critically Loaded Power of d Load Balancing Systems | Tim Hellemans {Tim Hellemans Dblpcabxjgab}; Benny Van Houdt {Benny Van Houdt Dblphxbennyvanhoudt}
+Improving the Performance of Heterogeneous Data Centers through Redundancy | Elene Anton {Elene Anton Dblpcffxaefe}; Urtzi Ayesta {Urtzi Ayesta Dblpabxcijd}; Matthieu Jonckheere {Matthieu Jonckheere Dblpbhxcech}; Ina Maria Verloop {Ina Maria Verloop Dblpahxfidd}
+@session All systems go (Systems) | Shaolei Ren {Shaolei Ren Dblpgaxefei}
+A Systematic Framework to Identify Violations of Scenario-dependent Driving Rules in Autonomous Vehicle Software | Qingzhao Zhang {Qingzhao Zhang Dblpbdcxfgddyb}; David Ke Hong {David Ke Hong Dblpbgcxffjd}; Ze Zhang {Ze Zhang Dblpeixbiae}; Qi Alfred Chen {Qi Alfred Chen Dblpbfaxdchc}; Scott A. Mahlke {Scott A. Mahlke Dblpmxsamahlke}; Z. Morley Mao {Zhuoqing Morley Mao Dblpjbxfie}
+SUGAR: Speeding Up GPGPU Application Resilience Estimation with Input Sizing | Lishan Yang {Lishan Yang Dblpbicxgigiyb}; Bin Nie {Bin Nie Dblpgixgaaf}; Adwait Jog {Adwait Jog Dblpgexbbegh}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}
+Mix and Match: Reorganizing Tasks for Enhancing Data Locality | Xulong Tang {Xulong Tang Dblpggxbajfg}; Mahmut Taylan Kandemir {Mahmut T. Kandemir Dblpkxmahmuttkandemir}; Mustafa Karaköy {Mustafa Karaköy Dblpdbxbcfb}
+@session The price is right (Theory) | Theja Maguluri {Siva Theja Maguluri Dblpeaxbbaef}
+On Private Peering Agreements between Content and Access Providers: A Contractual Equilibrium Analysis | Xin Wang {Xin Wang Dblpbaxfgdayea}; Richard T. B. Ma {Richard T. B. Ma Dblphaxddbc}
+I Know What You Bought At Chipotle for $9.81 by Solving A Linear Inverse Problem | Michael Fleder {Michael Fleder Dblpjgxdeff}; Devavrat Shah {Devavrat Shah Dblphdxdiib}
+Dynamic Pricing and Matching for Two-Sided Markets with Strategic Servers | Sushil Mahavir Varma {Sushil Mahavir Varma Dblpcfgxfcid}; Francisco Castro {Francisco Castro Dblpghxheecyd}; Siva Theja Maguluri {Siva Theja Maguluri Dblpeaxbbaef}
+@session Mixed knapsack (Theory) | Weina Wang {Weina Wang Dblpiixccaa}
+Revisiting Modified Greedy Algorithm for Monotone Submodular Maximization with a Knapsack Constraint | Jing Tang {Jing Tang Dblpidxggdye}; Xueyan Tang {Xueyan Tang Dblpcdxcega}; Andrew Lim {Andrew Lim Dblpjcxjhc}; Kai Han {Kai Han Dblpfbxehfhyd}; Chongshou Li {Chongshou Li Dblpbedxagdj}; Junsong Yuan {Junsong Yuan Dblpecxdddc}
+Approximation Algorithms for Submodular Data Summarization with a Knapsack Constraint | Kai Han {Kai Han Dblpfbxehfhyd}; Shuang Cui {Shuang Cui Dblpigxjcgg}; Tianshuai Zhu {Tianshuai Zhu Dblpciixjcfc}; Enpei Zhang {Enpei Zhang Dblpciixjdib}; Benwei Wu {Benwei Wu Dblpcghxbbib}; Zhizhuo Yin {Zhizhuo Yin Dblpchfxhadh}; Tong Xu {Tong Xu Dblphaxghhayb}; Shaojie Tang {Shaojie Tang Dblpgixdeciyb}; He Huang {He Huang Dblphfxejehyb}
+Competitive Algorithms for the Online Multiple Knapsack Problem with Application to Electric Vehicle Charging | Bo Sun {Bo Sun Dblpdfxijcye}; Ali Zeynali {Ali Zeynali Dblpchgxacij}; Tongxin Li {Tongxin Li Dblpbeaxhdfdyb}; Mohammad Hassan Hajiesmaili {Mohammad Hajiesmaili Dblpejxhjbb}; Adam Wierman {Adam Wierman Dblpfgxeeeh}; Danny H. K. Tsang {Danny H. K. Tsang Dblphcxfcdb}
+@session Various theorists (Theory) | Sherwin Doroudi {Sherwin Doroudi Dblpihxbbcag}
+Input-Dynamic Distributed Algorithms for Communication Networks | Klaus-Tycho Foerster {Klaus-Tycho Foerster Dblpbcfxcjcc}; Janne H. Korhonen {Janne H. Korhonen Dblpbbfxedhj}; Ami Paz {Ami Paz Dblpbbjxgdff}; Joel Rybicki {Joel Rybicki Dblpcdxheaa}; Stefan Schmid {Stefan Schmid Dblpfixdcijyb}
+Real-time Approximate Routing for Smart Transit Systems | Noémie Périvier {Noémie Périvier Dblpcjexbfcj}; Chamsi Hssaine {Chamsi Hssaine Dblpcchxdahf}; Samitha Samaranayake {Samitha Samaranayake Dblpfexfibc}; Siddhartha Banerjee {Siddhartha Banerjee Dblpiixjbie}
+Bregman-style Online Convex Optimization with Energy Harvesting Constraints | Kamiar Asgari {Kamiar Asgari Dblpcibxcgjd}; Michael J. Neely {Michael J. Neely Dblpnxmichaeljneely}
+The Power of D-hops in Matching Power-Law Graphs | Liren Yu {Liren Yu Dblpcdaxhibe}; Jiaming Xu {Jiaming Xu Dblpdhxifecyc}; Xiaojun Lin {Xiaojun Lin Dblpdixfjfhyb}
+@session The truth is out there (Measurement) | Chen Qian {Chen Qian Dblphaxdgaeyb}
+Chasm in Hegemony: Explaining and Reproducing Disparities in Homophilous Networks | Yiguang Zhang {Yiguang Zhang Dblpbehxegce}; Jessy Xinyi Han {Jessy Xinyi Han Dblpcgexchba}; Ilica Mahajan {Ilica Mahajan Dblpcigxfaeg}; Priyanjana Bengani {Priyanjana Bengani Dblpcigxfdja}; Augustin Chaintreau {Augustin Chaintreau Dblpejxffdc}
+Magma: A Ground-Truth Fuzzing Benchmark | Ahmad Hazimeh {Ahmad Hazimeh Dblpchexbfdj}; Adrian Herrera {Adrian Herrera Dblpbcfxifje}; Mathias Payer {Mathias Payer Dblpdbxbchd}
+Stay Connected, Leave no Trace: Enhancing Security and Privacy in WiFi via Obfuscating Radiometric Fingerprints | Luis Fernando Abanto-Leon {Luis Fernando Abanto-Leon Dblpcibxchcd}; Andreas Bäuml {Andreas Bäuml Dblpchjxcajd}; Gek Hong (Allyson) Sim {Gek Hong (Allyson) Sim Dblpbixbbahh}; Matthias Hollick {Matthias Hollick Dblpjfxbibg}; Arash Asadi {Arash Asadi Dblpfhxiaee}
+@session Highlights beyond SIGMETRICS | Adam Wierman {Adam Wierman Dblpfgxeeeh}
+@session Tutorials | 
+@talk Tutorial: Similarity Caching | Emilio Leonardi {Emilio Leonardi Dblpbjxehei}; Giovanni Neglia {Giovanni Neglia Dblpgfxdigi}; Thrasyvoulos Spyropoulos {Thrasyvoulos Spyropoulos Dblpjfxghjf}
+@talk Tutorial: Predicting Time-to-Event Outcomes - A Tour of Survival Analysis from Classical to Modern | George H. Chen {George H. Chen Dblpbcbxbidd}
+@talk Tutorial: Security and Privacy for Distributed Optimization & Distributed Machine Learning | Nitin Vaidya {Nitin H. Vaidya Dblpvxnitinhvaidya}
+@talk Tutorial: Coupling Techniques for Complex Control Problems | Ziv Scully {Ziv Scully Dblpbccxdaha}; Siddhartha Banerjee {Siddhartha Banerjee Dblpiixjbie}
+@talk Tutorial: Lyapunov Drift Methods for Stochastic Recursions: Optimization, Reinforcement Learning and Resource Allocation | Siva Theja Maguluri {Siva Theja Maguluri Dblpeaxbbaef}; Zaiwei Chen {Zaiwei Chen Dblpcebxjiea}

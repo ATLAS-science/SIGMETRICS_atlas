@@ -1,0 +1,29 @@
+# SIGMETRICS 1983
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A study of dynamic reconnection | Alexandre Brandwajn {Alexandre Brandwajn Dblpbcxcfjb}
+The MVA Pre-empt resume priority approximation | Raymond M. Bryant {Raymond M. Bryant Dblpefxedej}; Anthony E. Krzesinski {Anthony E. Krzesinski Dblpjcxcgie}; Peter Teunissen {Peter Teunissen Dblpgdxdjaa}
+On the BLI-model of program behaviour | Ilkka J. Haikala {Ilkka J. Haikala Dblpfhxcadj}; Harri Pohjanlahti {Harri Pohjanlahti Dblpffxicjc}
+HOPT: A myopic version of the STOCHOPT automatic file migration policy | Frank Olken {Frank Olken Dblpoxfrankolken}
+Paging on an object-oriented personal computer | Ricki Blau {Ricki Blau Dblpfaxdeeg}
+State space transformations in queueing network modeling | Jeffrey P. Buzen {Jeffrey P. Buzen Dblpfexbibb}; Subhash C. Agrawal {Subhash C. Agrawal Dblpedxbggi}
+Workload representations in queueing models of computer systems | John Zahorjan {John Zahorjan Dblpzxjzahorjan}
+A decomposition solution to the queueing network model of the centralized DBMS with static locking | Alexander Thomasian {Alexander Thomasian Dblptxalexanderthomasian}; In Kyung Ryu {In Kyung Ryu Dblpcexbhai}
+Diffusion approximations for storage processes in computer systems | Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}; Martin I. Reiman {Martin I. Reiman Dblpgbxgadh}
+Transient diffusion approximation for some queuening systems | Andrzej Duda {Andrzej Duda Dblpdxandrzejduda}
+Performance analysis of checkpointing strategies | Asser N. Tantawi {Asser N. Tantawi Dblpfhxcbbg}; Manfred Ruschitzka {Manfred Ruschitzka Dblphhxejgd}
+An operational view on renewal theory | Wolfgang Kowalk {Wolfgang Kowalk Dblpjhxghhc}
+Construction of a validated simulator for performance prediction of DECnet-based computer networks | Bernd E. Wolfinger {Bernd E. Wolfinger Dblpwxberndewolfinger}; Max Mühlhäuser {Max Mühlhäuser Dblpmxmaxmuhlhauser}
+The computational speed of supercomputers | Ingrid Y. Bucher {Ingrid Y. Bucher Dblpjixfgid}
+On the measured behaviour of a X.25 packet switching subnetwork | Alberto Faro {Alberto Faro Dblpjexjgh}; Gaetano Messina {Gaetano Messina Dblpehxfiie}; Franco Martinucci {Franco Martinucci Dblpfgxicjc}
+Queueing analysis of a canonical model of real-time multiprocessors | C. Mani Krishna {C. M. Krishna Dblpkxcmanikrishna}; Kang G. Shin {Kang G. Shin Dblpsxkanggshin}
+Queueing network models of multimicrocomputer networks | Daniel A. Reed {Daniel A. Reed Dblpihxcbab}
+A class of generalised stochastic petri nets for the performance evaluation of multiprocessor systems | Marco Ajmone Marsan {Marco Ajmone Marsan Dblpmxmarcoajmonemarsan}; Gianfranco Balbo {Gianfranco Balbo Dblphaxegbh}; Gianni Conte {Gianni Conte Dblpeaxifi}
+A performance evaluation of the multiple bus network for multiprocessor systems | Mateo Valero {Mateo Valero Dblpvxmateovalero}; José María Llabería {José María Llabería Dblplxjmllaberia}; Jesús Labarta {Jesús Labarta Dblpihxejde}; Emilio Sanvicente {Emilio Sanvicente Dblpfbxicjc}; Tomás Lang {Tomás Lang Dblpffxghge}
+An approximate analysis of multiprocessor systems | Don Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+A new aggregation approximation procedure for solving closed queueing networks with simultaneous resource possession | Darral J. Freund {Darral J. Freund Dblpfixicjc}; James N. Bexfield {James N. Bexfield Dblpfdxicjc}
+An exact analysis of the distribution of cycle times in a class of queueing networks | Peter G. Harrison {Peter G. Harrison Dblphxpetergharrison}
+The phantom customer and marked customer methods for optimization of closed queueing networks with blocking and general service times | Rajan Suri {Rajan Suri Dblpaaxgaaf}; Xi-Ren Cao {Xi-Ren Cao Dblpgfxecii}
+Characterization of an optimal delayed resolution policy | Ashok K. Thareja {Ashok K. Thareja Dblpigxcfgc}; Ashok K. Agrawala {Ashok K. Agrawala Dblpaxashokkagrawala}
+Performance models of token ring local area networks | Robert Berry {Robert Berry Dblpaaxhjc}; K. Mani Chandy {K. Mani Chandy Dblpcxkmanichandy}
+Queueing delays on virtual circuits using a sliding window flow control scheme | G. Varghese {G. Varghese Dblpfhxicjc}; Wushow Chou {Wushow Chou Dblpagxggha}; Arne A. Nilsson {Arne A. Nilsson Dblphaxfifg}

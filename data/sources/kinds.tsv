@@ -1,0 +1,620 @@
+# Records that are not research papers of SIGMETRICS. Read by tools/import_dblp.py. Everything not listed here is a paper.
+# keynote, invited, talk (a tutorial), panel: talks printed in the proceedings; poster: short works (one or two pages); demo: demonstrations; skip: a note, not shown.
+# key, kind, year, pages, title
+conf/sigmetrics/LazowskaZ81	talk	1981	33-35	Analytic Modelling of Disk I/O Subsystems: A Tutorial.
+conf/sigmetrics/Schwetman81	talk	1981	105	Computer System Models: An Introduction.
+conf/sigmetrics/Buzen86	talk	1986	1	Modeling I/O subsystems (tutorial).
+conf/sigmetrics/Ferrari86	talk	1986	1	Workload characterization (tutorial): issues and approaches.
+conf/sigmetrics/Goel86	talk	1986	2	Software reliability modeling (tutorial).
+conf/sigmetrics/Hedlund86	talk	1986	2	Performance modeling in integrated curcuit design (tutorial).
+conf/sigmetrics/Artis86	talk	1986	3	Expert systems for performance analysis (tutorial).
+conf/sigmetrics/Tripathi86	talk	1986	3	Performance issues in local area networks (tutorial).
+conf/sigmetrics/Domanski88	poster	1988	270	A PROLOG-Based Expert System for Tuning MVX/XA.
+conf/sigmetrics/Mowbray88	poster	1988	270	Performance Analysis of Heterogeneous Multiprocessors.
+conf/sigmetrics/Biswas88	poster	1988	271	Load Balancing in VAX Clusters.
+conf/sigmetrics/HacJS88	poster	1988	271	Algorithms for File Replication in a Distributed System.
+conf/sigmetrics/BeckerDPV88	poster	1988	272	An Aggregated Stochastic Petri Net for the FPS/264 Model.
+conf/sigmetrics/Katzberg88	poster	1988	272	A Lisp System for Evaluating Garbage Collector Performance.
+conf/sigmetrics/Tsuchiya88	poster	1988	273	On the Generation of Connected General-Topology Networks with Control Over Diameter.
+conf/sigmetrics/WangW88	poster	1988	273	Some Considerations in Using VSCAN Disk Scheduling With Optimal Page Arrangements.
+conf/sigmetrics/Abrams88	poster	1988	274	Design of a Measurement Instrument for Distributed Systems.
+conf/sigmetrics/GhosalBC88	poster	1988	274	Approximate Analysis of Task Graphs for Parallel Processing Systems.
+conf/sigmetrics/KellyBGS88	poster	1988	275	I-Xpert A Performance Analysis Expert System.
+conf/sigmetrics/Gunther88	poster	1988	276	A New Interpretation of Instabilities in Computer Performance Models.
+conf/sigmetrics/Koskela88	poster	1988	276	Hardware Usage Measurements for a Scientific Workload.
+conf/sigmetrics/GarofalakisS88	poster	1988	277	Approximate Queueing Models for the Load Balancing Problem.
+conf/sigmetrics/GuntherW88	poster	1988	277	PARCBench: A Benchmark Methodology for Multiprocessors.
+conf/sigmetrics/Giglmayr88	poster	1988	278	On the Distribution of Flow Times of Marking States in Stochastic Petri Nets.
+conf/sigmetrics/Perez-Davila88	poster	1988	278	A Generalized Queueing Network Model of a Local Area Network for Performance Evaluation of File Management Techniques with File Locking.
+conf/sigmetrics/Persone88	poster	1988	279	Immediate vs Deferred Blocking Policies in Symmetrical Networks.
+conf/sigmetrics/Tjiok88	poster	1988	279	Interpreting RMF/XA Data for I/O Performance Issues.
+conf/sigmetrics/Ferrari89	talk	1989	210	Workload Characterization for Tightly-Coupled and Loosely-Coupled Systems.
+conf/sigmetrics/Thareja89	talk	1989	211	UNIX Performance Evaluation.
+conf/sigmetrics/Chillarege89	talk	1989	212	Experimental Methods in Reliability Measurement.
+conf/sigmetrics/Reibman89	talk	1989	213	Modeling the Effect of Reliability on Performance.
+conf/sigmetrics/Dowdy89	talk	1989	214	Performance Prediction Modeling: A Tutorial.
+conf/sigmetrics/Bard89	talk	1989	215	Introduction to Queueing Network Models.
+conf/sigmetrics/Jain89	talk	1989	216	Congestiion Control in Computer Networks.
+conf/sigmetrics/Johnson89	talk	1989	217	Network Protocol Performance.
+conf/sigmetrics/Wybraniets89	talk	1989	218	Measurement Techniques for Distributed Systems During Operation.
+conf/sigmetrics/Smith89	talk	1989	219	CPU Cache Memories.
+conf/sigmetrics/Kaeli89	talk	1989	220	PC Workload Characterization.
+conf/sigmetrics/Klar89	talk	1989	221	Integrating Monitoring and Modeling for Evaluation of Multiprocessor Systems.
+conf/sigmetrics/BalboCBC89	poster	1989	222	An Example of Validation and Evaluation ofa Concurrent Program: Lamport's Fast Mutual Exclusion Algorithm.
+conf/sigmetrics/BoxmaGW89	poster	1989	223	A Pseudoconservation Law for Service Systems with a Polling Table.
+conf/sigmetrics/GhafoorABW89	poster	1989	224	The Effect of High Performance Processors in Butterfly Multiprocessor System (Extended Abstract).
+conf/sigmetrics/HaverkortN89	poster	1989	225	Performability Modelling Using Dynamic Queueing Networks.
+conf/sigmetrics/HeidelbergerF89	poster	1989	226	Traffic Studies of Unbuffered Delta Networks.
+conf/sigmetrics/HwuC89	poster	1989	227	A Simulation Study of Simultaneous Vector Prefetch Performance in Multiprocessor Memory Subsystems (Extended Abstract).
+conf/sigmetrics/Kamal89	poster	1989	228	Modeling Multibus Interconnection Networks Using State Aggregation.
+conf/sigmetrics/Kure89	poster	1989	229	File Migration in Distributed File Systems without Replication.
+conf/sigmetrics/LeeB89	poster	1989	230	Design and Evaluation of A Watermark-Based Lazy Buddy System.
+conf/sigmetrics/Pinsky89	poster	1989	231	Some Applications of Gibbs Ensemble Theory to Systems Performance Analysis.
+conf/sigmetrics/PizzarelloB89	poster	1989	232	Memory Management for a Large Operating System.
+conf/sigmetrics/WangR89	poster	1989	233	Service Stage Petri Net Protocols with Product Form Solution.
+conf/sigmetrics/ShinC89	poster	1989	234	Load Sharing in Distributed Real-Time Systems with Broadcast of State Changes.
+conf/sigmetrics/Swami89	poster	1989	235	A Validated Cost Model for Main Memory Databases.
+conf/sigmetrics/TakineTTH89	poster	1989	236	Analysis of Asymmetric Single-Buffer Polling and Priority Systems without Switchover Times.
+conf/sigmetrics/Thomasian89	poster	1989	237	Analysis of a Threshold Policy for Scheduling Readers and Writers.
+conf/sigmetrics/YuD89	poster	1989	238	Performance Analysis of Optimistic Concurrency Control Schemes for Systems with Large Memory.
+conf/sigmetrics/RobertsAM89	poster	1989	239	Hybrid Performance Measurement Instrumentation for Loosely-Cpupled MIMD Architectures.
+conf/sigmetrics/Dijk89	poster	1989	240	Product Forms for Random Access Schemes.
+conf/sigmetrics/DawkinsDJS90	poster	1990	237-238	Efficient Simulation of Multiprogramming.
+conf/sigmetrics/Shenker90	poster	1990	239-240	Making Flow Control Work in Networks: A Control-Theoretic Analysis of Gateway Service Disciplines.
+conf/sigmetrics/Shenker90a	poster	1990	241-242	Making Greed Work in Networks: A Game-Theoretic Analysis of Gateway Service Disciplines.
+conf/sigmetrics/GhandeharizadehD90	poster	1990	243-244	Factors Affecting the Performance of Multiuser Database Management Systems.
+conf/sigmetrics/EnglertGKS90	poster	1990	245-246	A Benchmark of NonStop SQL Release 2 Demonstrating Near-Linear Speedup and Scaleup on Large Databases.
+conf/sigmetrics/SomaniRA90	poster	1990	247-248	Phased Mission Reliability Analysis.
+conf/sigmetrics/Mitchell90	poster	1990	249-250	Performance Analysis of a Fault Tolerant Computer System.
+conf/sigmetrics/JensenR90	poster	1990	251-252	Ray Tracing on Distributed Memory Parallel Systems.
+conf/sigmetrics/MirchandaniB90	poster	1990	253-254	Characterizing and Modeling Ethernet Performance of Distributed DECwindows Applications.
+conf/sigmetrics/McGehearty90	poster	1990	255-256	Challenges in Obtaining Peak Parallel Performance with a Convex C240, a Parallel Vector Processor.
+conf/sigmetrics/Heimlich90	poster	1990	257-258	Traffic Characterization of the NSFNET National Backbone.
+conf/sigmetrics/DavidsonW90	poster	1990	259-260	Ease: An Environment for Architecture Study and Experimentation.
+conf/sigmetrics/WaclawskyA90	poster	1990	261-262	Dynamic Queue Behavior in Networks with Window Protocols.
+conf/sigmetrics/GarofalakisS90	poster	1990	263-264	The Performance of Multistage Interconnection Networks with Finite Buffers.
+conf/sigmetrics/VasilakosMP90	poster	1990	265-266	Adaptive Window Flow Control and Learning Algorithms for Adaptive Routing in Data Networks.
+conf/sigmetrics/NussbaumVA90	poster	1990	267-269	Modeling a Circuit Switched Multiprocessor Interconnect.
+conf/sigmetrics/GlennP91	poster	1991	208-209	Instrumentation for a Massively Parallel MIMD Application.
+conf/sigmetrics/GoldbergH91	poster	1991	210-211	MTOOL: A Method for Detecting Memory Bottlenecks.
+conf/sigmetrics/KimHW91	poster	1991	212-213	Implementing Stack Simulation for Highly-Associative Memories.
+conf/sigmetrics/Newman91	poster	1991	214-215	Performance Analysis Case Study: Application of Experimental Design & Statistical Data Analysis Techniques.
+conf/sigmetrics/ParkB91	poster	1991	216-217	Measurements of the Paging Behavior of UNIX.
+conf/sigmetrics/PasqualeBK91	poster	1991	218-219	A Static and Dynamic Workload Characterization Study of the San Diego Supercomputer Center Cray X-MP.
+conf/sigmetrics/PuKL91	poster	1991	220-221	An Experiment on Measuring Application Performance over the Internet.
+conf/sigmetrics/YangD91	poster	1991	222-223	A Parallel Branch-and Bound Algorithm for MIN-Based Multiprocessors.
+conf/sigmetrics/BremaudG92	poster	1992	237-238	Derivatives of Likelihood Ratios and Smoothed Perturbation Analysis for the Routing Problem.
+conf/sigmetrics/CandlinFPS92	poster	1992	239-240	Studying the Performance Properties of Concurrent Programs by Simulation Experiments on Synthetic Programs.
+conf/sigmetrics/BerryH92	poster	1992	241-242	Characterizing and Interpreting Periodic Behavior in Computer Systems.
+conf/sigmetrics/RahmF92	poster	1992	243-244	High Performance Cache Management for Sequential Data Access.
+conf/sigmetrics/ChakkaM92	poster	1992	245-246	Multiprocessor Systems with General Breakdowns and Repairs.
+conf/sigmetrics/BrewerDCW92	poster	1992	247-248	PROTEUS: A High-Performance Parallel-Architecture Simulator.
+conf/sigmetrics/MeliksetianC92	poster	1992	249-250	Performance Analysis of Communications in Static Interconnection Networks.
+conf/sigmetrics/DanYC92	poster	1992	251-252	Characterization of Database Access Skew in a Transaction Processing Environment.
+conf/sigmetrics/GuptaH92	poster	1992	253-254	Xprof: Profiling the Execution of X Window Programs.
+conf/sigmetrics/ShohamY92	poster	1992	255-256	Elevator-Type Polling Systems.
+conf/sigmetrics/BaccelliC92	poster	1992	257-258	Parallel Simulation of Stochastic Petri Nets Using Recurrence Equations.
+conf/sigmetrics/JobmannS92	poster	1992	259-260	Modelling and Performances Analysis of a Parallel Theorem Prover.
+conf/sigmetrics/Ayani93	talk	1993	1-20	Parallel Simulation.
+conf/sigmetrics/Balsamo93	talk	1993	21-52	Properties and Analysis of Queueing Network Models with Finite Capacities.
+conf/sigmetrics/Blanc93	talk	1993	53-80	Performance Analysis and Optimization with the Power-Series Algorithm.
+conf/sigmetrics/ContiGL93	talk	1993	81-120	Metropolitan Area Networks (MANs): Protocols, Modeling and Performance Evaluation.
+conf/sigmetrics/GotzHR93	talk	1993	121-146	Multiprocessor and Distributed System Design: The Integration of Functional Specification and Performance Analysis Using Stochastic Process Algebras.
+conf/sigmetrics/Harrison93	talk	1993	147-164	Response Time Distributions in Queueing Network Models.
+conf/sigmetrics/Heidelberger93	talk	1993	165-202	Fast Simulation of Rare Events in Queueing and Reliability Models.
+conf/sigmetrics/Hellerstein93	talk	1993	203-223	An Introduction to Modeling Dynamic Behavior with Time Series Analysis.
+conf/sigmetrics/Kaeli93	talk	1993	224-244	Issues in Trace-Driven Simulation.
+conf/sigmetrics/Kouvatsos93	talk	1993	245-290	Maximum Entropy Analysis of Queueing Network Models.
+conf/sigmetrics/AhnDET93	poster	1993	260-261	Hybrid Technique for Simulating High Bandwidth Delay Computer Networks.
+conf/sigmetrics/BeckerP93	poster	1993	262-263	An Analysis of the Information Content of Address and Data Reference Streams.
+conf/sigmetrics/GhandeharizadehR93	poster	1993	264-265	An Evaluation of Alternative Virtual Replication Strategies for Continuous Retrieval of Multimedia Data.
+conf/sigmetrics/KayP93	poster	1993	266-267	A Summary of TCP/IP Networking Software Performance for the DECstation 5000.
+conf/sigmetrics/LewandowskiCB93	poster	1993	268-269	Asynchronous Analysis of Parallel Dynamic Programming.
+conf/sigmetrics/ShinH93	poster	1993	270-271	Evaluation of Load Sharing in HARTS while Considering Message Routing and Broadcasting.
+conf/sigmetrics/TorrellasTG93	poster	1993	272-274	Benefits of Cache-Affinity Scheduling in Shared-Memory Multiprocessors: A Summary.
+conf/sigmetrics/VetlandHS93	poster	1993	275-276	A Composite Modelling Approach to Software Performance Measurement.
+conf/sigmetrics/Wagner93	poster	1993	277-278	Approximate Mean Value Analysis of Interconnection Networks with Deflection Routing.
+conf/sigmetrics/Williamson93	poster	1993	279-280	Optimizing File Transfer Response Time Using the Loss-Load Curve Congestion Control Mechanism.
+conf/sigmetrics/Lindemann93	talk	1993	291-306	Performance Modeling Using DSPNexpress.
+conf/sigmetrics/Lubachevsky93	talk	1993	307-329	Relaxation for Massively Parallel Discrete Event Simulation.
+conf/sigmetrics/Lucantoni93	talk	1993	330-358	The BMAP/G/1 QUEUE: A Tutorial.
+conf/sigmetrics/Melamed93	talk	1993	359-393	An Overview of Tes Processes and Modeling Methodology.
+conf/sigmetrics/Woodside93	talk	1993	394-410	Performance Engineering of Client-Server Systems.
+conf/sigmetrics/Onvural93	talk	1993	411-434	Queueing Networks with Finite Capacities.
+conf/sigmetrics/PanzieriD93	talk	1993	435-462	Real Time Systems: A Tutorial.
+conf/sigmetrics/Reed93	talk	1993	463-490	Performance Instrumentation Techniques for Parallel Systems.
+conf/sigmetrics/SchweitzerSB93	talk	1993	491-508	A Survey of Bottleneck Analysis in Closed Networks of Queues.
+conf/sigmetrics/Smith93	talk	1993	509-536	Software Performance Engineering.
+conf/sigmetrics/Thurner93	talk	1993	537-559	Performance Measurement Using System Monitors.
+conf/sigmetrics/Towsley93	talk	1993	560-586	Providing Quality of Service Packet Switched Networks.
+conf/sigmetrics/TrivediCMS93	talk	1993	587-612	Dependability and Performability Analysis.
+conf/sigmetrics/Rangan93	talk	1993	613-629	Architectures and Algorithms for Digital Multimedia On-Demand Servers.
+conf/sigmetrics/Yechiali93	talk	1993	630-650	Analysis and Control of Poling Systems.
+conf/sigmetrics/Yu93	talk	1993	651-675	Modeling and Analysis of Transaction Processing Systems.
+conf/sigmetrics/DanskinH94	poster	1994	272-273	Profiling the X Protocol.
+conf/sigmetrics/DrapeauPK94	poster	1994	274-275	Toward Workload Characterization of Video Server and Digital Library Applications.
+conf/sigmetrics/GillZS94	poster	1994	276-277	A Case Study of File System Workload in a Large-Scale Distributed Environment.
+conf/sigmetrics/Hellerstein94	poster	1994	278-279	A Comparison of Techniques for Diagnosing Performance Problems In Information Systems.
+conf/sigmetrics/Lee94	poster	1994	280-281	Efficient User-Level Communication on Multicomputers with an Optimistic Flow-Control Protocol.
+conf/sigmetrics/RoliaSB94	poster	1994	282-283	Modeling RPC Performance.
+conf/sigmetrics/TayyabK94	poster	1994	284-285	Stochastic Performance Models of Parallel Task Systems.
+conf/sigmetrics/UhligNMS94	poster	1994	286-287	Kernel-Based Memory Simulation.
+conf/sigmetrics/WabnigH94	poster	1994	288-289	Performance Prediction of Parallel Systems with Scalable Specifications - Methodology and Case Study.
+conf/sigmetrics/WilliamsonWPM95	poster	1995	56-57	Network Traffic Measurement and Modelling (Panel).
+conf/sigmetrics/GelenbeHPBF95	poster	1995	58-59	G-Networks - New Queueing Models with Additional Control Capabilities (Panel).
+conf/sigmetrics/TridandapaniDSMM95	poster	1995	60-61	Free Performance and Fault Tolerance: Using System Idle Capacity Efficiently (Panel).
+conf/sigmetrics/MalonyHHMS95	poster	1995	62-63	Data Interpretation and Experiment Planning in Performance Tools (Panel).
+conf/sigmetrics/OttBLMBBN95	poster	1995	261-262	The Internet in Evolution, and TCP Over ATM (Panel).
+conf/sigmetrics/TrivediBTGCP95	poster	1995	263-264	Non-Markovian Petri Nets (Panel).
+conf/sigmetrics/ErramilliWLHMLN95	poster	1995	265-266	Performance Impacts of Self-Similarity in Traffic (Panel).
+conf/sigmetrics/Braams95	poster	1995	301-302	Batch Class Process Scheduler for Unix SVR4.
+conf/sigmetrics/DonatelliF95	poster	1995	303-304	State Space Reductions Using Stochastic Well-Formed Net Simplifications: An Application to Random Polling Systems.
+conf/sigmetrics/BalsamoM95	poster	1995	305-306	Approximate Response Time Distribution in Fork and Join Systems.
+conf/sigmetrics/ZhangX95	poster	1995	307-308	A Semi-Empirical Approach to Scalability Study.
+conf/sigmetrics/HughesW95	poster	1995	309-310	PEDCAD: A Framework for Performance Evaluation of Object Database Applications.
+conf/sigmetrics/SalehiKT95	poster	1995	311-312	Scheduling for Cache Affinity in Parallelized Communication Protocols.
+conf/sigmetrics/ChatterjeeK95	poster	1995	313-314	Modeling and Analysis of Multi Channel Asymmetric Packet Switch Modules in a Bursty and Non-Uniform Traffic Environment.
+conf/sigmetrics/ShahRF95	poster	1995	315-316	Timepatch: A Novel Technique for the Parallel Simulation of Multiprocessor Caches.
+conf/sigmetrics/SundaramE95	poster	1995	317-318	Future Applicability of Bus-Based Shared Memory Multiprocessors.
+conf/sigmetrics/CiardoCKR95	poster	1995	319-320	Modeling A Fibre Channel Switch with Stochastic Petri Nets.
+conf/sigmetrics/ArunachalamCR95	poster	1995	321-323	A Prefetching Prototype for the Parallel File System on the Paragon.
+conf/sigmetrics/KimbrelCFKL96	poster	1996	262-263	Integrating Parallel Prefetching and Caching.
+conf/sigmetrics/LeuteneggerL96	poster	1996	264-265	A Buffer Model for Evaluating the Performance of R-Tree Packing Algorithms.
+conf/sigmetrics/Hellerstein96	poster	1996	266-267	An Approach to Selecting Metrics for detecting Performance Problems in Information Systems.
+conf/sigmetrics/CourtrightGHZ96	poster	1996	268-269	RAIDframe: Rapid Prototyping for Disk Arrays.
+conf/sigmetrics/RamanyE96	poster	1996	270-271	Quantifying Achievable Routing Performance in Multiprocessor Interconnection Networks.
+conf/sigmetrics/HotovySO96	poster	1996	272-273	Analysis of the Early Workload on the Cornell Theory Center IBM SP2.
+conf/sigmetrics/Braun97	invited	1997	1	Architecture and Performance of Large Internets, Based on Terrestrial and Satellite Infrastructure (Abstract).
+conf/sigmetrics/BarveSGHMV98	poster	1998	264-265	Modeling and Optimizing I/O Throughput of Multiple Disks on a Bus (Summary).
+conf/sigmetrics/BlumofeP98	poster	1998	266-267	The Performance of Work Stealing in Multiprogrammed Environments (Extended Abstract).
+conf/sigmetrics/CrovellaHM98	poster	1998	268-269	Task Assignment in a Distributed System: Improving Performance by Unbalancing Load (Extended Abstract).
+conf/sigmetrics/ManleySC98	poster	1998	270-271	A Self-Scaling and Self-Configuring Benchmark for Web Servers (Extended Abstract).
+conf/sigmetrics/RousskovS98	poster	1998	272-273	On Performance of Caching Proxies (Extended Abstract).
+conf/sigmetrics/WaldbyML98	poster	1998	274-275	Total Acknowledgements: A Robust Feedback Mechanism for End-to-End Congestion Control (Extended Abstract).
+conf/sigmetrics/WillisA98	poster	1998	276-277	Portable, Continuous Recording of Complete Computer Behavior with Low Overhead (Extended Abstract).
+conf/sigmetrics/AcharyaS98	poster	1998	278-279	Using Idle Memory for Data-Intensive Computations (Extended Abstract).
+conf/sigmetrics/AboutablAD98	poster	1998	280-281	Temporally Determinate Disk Access: An Experimental Approach (Extended Abstract).
+conf/sigmetrics/ZhuSY99	poster	1999	198-199	Hierarchical Resource Management for Web Server Clusters with Dynamic Content.
+conf/sigmetrics/LiaoMC99	poster	1999	200-201	An Adaptive Globally-Synchronizing Clock Algorithm and its Implementation on a Myrinet-based PC Cluster.
+conf/sigmetrics/ChouGL99	poster	1999	202-203	A Performance Study of Dynamic Replication Techniques in Continuous Media Servers.
+conf/sigmetrics/DovrolisS99	poster	1999	204-205	Relative Differentiated Services in the Internet: Issues and Mechanisms.
+conf/sigmetrics/BartelsKACLV99	poster	1999	206-207	Potentials and Limitations of Fault-Based Markov Prefetching for Virtual Memory Pages.
+conf/sigmetrics/CrowleyB99	poster	1999	208-209	On the Use of Trace Sampling for Architectural Studies of Desktop Applications.
+conf/sigmetrics/BholaA99	poster	1999	210-211	Workload Modeling for Highly Interactive Applications.
+conf/sigmetrics/VenkitaramanKL99	poster	1999	212-213	Design and Evaluation of Congestion Control Algorithms in the Future Internet.
+conf/sigmetrics/Elnozahy99	poster	1999	214-215	Address Trace Compression Through Loop Detection and Reduction.
+conf/sigmetrics/NahumBK99	poster	1999	216-217	Performance Issues in WWW Servers.
+conf/sigmetrics/NgSSZ99	poster	1999	218-219	Supporting Best-Effort Traffic With Fair Service Curve.
+conf/sigmetrics/PadhyeKTK99	poster	1999	220-221	A TCP-Friendly Rate Adjustment Protocol for Continuous Media Flows over Best Effort Networks.
+conf/sigmetrics/Downey99	poster	1999	222-223	Using Pathchar to Estimate Internet Link Characteristics.
+conf/sigmetrics/HershkoSS99	poster	1999	224-225	Self-Tuning Synchronization Mechanisms in Network Operating Systems.
+conf/sigmetrics/Bose99	poster	1999	226-227	Performance Evaluation and Validation of Microprocessors.
+conf/sigmetrics/MajumdarSBCVL99	poster	1999	228-229	Controlling Memory Contention on a Scalable Multiprocessor-Based Telephone Switch.
+conf/sigmetrics/Cervetto99	poster	1999	230-231	Model-Based Performance Analysis of an EDP/ERP-Oriented Wide Area Network.
+conf/sigmetrics/RamanathanP99	poster	1999	232-233	The Value of a Systematic Approach to Measurement and Analysis: An ISP Case Study.
+conf/sigmetrics/Siebert99	poster	1999	234-235	Improving Performance of Data Analysis in Data Warehouses: A Methodology and Case Study.
+conf/sigmetrics/BarakatA00	poster	2000	102-103	Analysis of the phenomenon of several slow start phases in TCP (poster).
+conf/sigmetrics/WongM00	poster	2000	104-105	Providing guaranteed quality of service for interactive visualization applications (poster).
+conf/sigmetrics/WangYSSW00	poster	2000	106-107	IP multicast fault recovery in PIM over OSPF (poster).
+conf/sigmetrics/LetyTB00	poster	2000	108-109	Cell-based multicast grouping in large-scale virtual environments (poster).
+conf/sigmetrics/JinB00	poster	2000	110-111	Temporal locality in Web request streams: sources, characteristics, and caching implications (poster).
+conf/sigmetrics/SchindlerG00	poster	2000	112-113	Automated disk drive characterization (poster).
+conf/sigmetrics/FangZCMH00	poster	2000	114-115	Online superpage promotion revisited (poster).
+conf/sigmetrics/NikolaidisLH00	poster	2000	116-117	An inherently loss-less and bandwidth-efficient periodic broadcast scheme for VBR video (poster).
+conf/sigmetrics/KoksalKB00	poster	2000	118-119	An analysis of short-term fairness in wireless media access protocols (poster).
+conf/sigmetrics/JoshiR00	poster	2000	120-121	RESCU: dynamic hybrid packet-loss recovery for video transmission over the Internet (poster).
+conf/sigmetrics/PadmanabhanQ00	poster	2000	122-123	The content and access dynamics of a busy Web server (poster).
+conf/sigmetrics/BradshawWSGKST01	poster	2001	312-313	Periodic broadcast and patching services: implementation, measurement, and analysis in an Internet streaming video testbed.
+conf/sigmetrics/YangLLZ01	poster	2001	314-315	Towards scalable and reliable group key management.
+conf/sigmetrics/Bremler-BarrAKCM01	poster	2001	316-317	Restoration path concatenation: fast recovery of MPLS paths.
+conf/sigmetrics/SavvidesPS01	poster	2001	318-319	On modeling networks of wireless microsensors.
+conf/sigmetrics/TsigasZ01	poster	2001	320-321	Evaluating the performance of non-blocking synchronization on shared-memory multiprocessors.
+conf/sigmetrics/NgH01	poster	2001	322-323	Obtaining high performance for storage outsourcing.
+conf/sigmetrics/PadamanabbanS01	poster	2001	324-325	Determining the geographic location of Internet hosts.
+conf/sigmetrics/MandjesSS01	poster	2001	326-327	Load chracterization and anomaly detection for voice over IP traffic.
+conf/sigmetrics/Downey01	poster	2001	328-329	The structural cause of file size distributions.
+conf/sigmetrics/BhargavaGM01	poster	2001	330-331	Using approximate majorization to characterize protocol fairness.
+conf/sigmetrics/Mellor-CrummeyFW01	poster	2001	332-333	On providing useful information for analyzing and tuning applications.
+conf/sigmetrics/ShahabiKBZYFZ01	poster	2001	334-335	Alternative techniques for the efficient acquisition of haptic data.
+conf/sigmetrics/Dinda01	poster	2001	336-337	Online prediction of the running time of tasks.
+conf/sigmetrics/AlmeidaMRPFM01	poster	2001	338-339	Analyzing robot behavior in e-business sites.
+conf/sigmetrics/AlmeidaKV01	poster	2001	340-341	Characterization of user access to streaming media files.
+conf/sigmetrics/BonaldR01	poster	2001	342-343	Performance modeling of elastic traffic in overload.
+conf/sigmetrics/QiuVS01	poster	2001	344-345	Fast firewall implementations for software-based and hardware-based routers.
+conf/sigmetrics/CookOJ02	poster	2002	252-253	Toward reducing processor simulation time via dynamic reduction of microarchitecture complexity.
+conf/sigmetrics/ShihK02	poster	2002	254-255	Evaluating tradeoffs of congestion pricing for voice calls.
+conf/sigmetrics/Sivan-ZimetM02	poster	2002	256-257	Workload based optimization of probe-based storage.
+conf/sigmetrics/LvCCLS02	poster	2002	258-259	Search and replication in unstructured peer-to-peer networks.
+conf/sigmetrics/ChandramouliN02	poster	2002	260-261	Application level traffic measurements for capacity engineering.
+conf/sigmetrics/WilliamsonW02	poster	2002	262-263	Context-aware TCP/IP.
+conf/sigmetrics/BarakatTID02	poster	2002	264-265	On Internet backbone traffic modeling.
+conf/sigmetrics/ThomasianL02	poster	2002	266-267	Some new disk scheduling policies and their performance.
+conf/sigmetrics/LeeASV02	poster	2002	268-269	On the sensitivity of cooperative caching performance to workload and network characteristics.
+conf/sigmetrics/AnantharamanS02	poster	2002	270-271	A microscopic analysis of TCP performance over wireless ad-hoc networks.
+conf/sigmetrics/ChoiPZ02	poster	2002	272-273	Adaptive random sampling for load change detection.
+conf/sigmetrics/ZhaoADR02	poster	2002	274-275	A method for estimating non-responsive traffic at a router.
+conf/sigmetrics/GuoM02	poster	2002	276-277	Scheduling flows with unknown sizes: approximate analysis.
+conf/sigmetrics/AloufHN02	poster	2002	278-279	Forwarders vs. centralized server: an evaluation of two approaches for locating mobile agents.
+conf/sigmetrics/ChangGJSW02	poster	2002	280-281	Towards capturing representative AS-level Internet topologies.
+conf/sigmetrics/BrownleeC02	poster	2002	282-283	Internet stream size distributions.
+conf/sigmetrics/ZhuH02	poster	2002	284-285	Can large disk built-in caches really improve system performance?.
+conf/sigmetrics/SimmondsWBAU02	poster	2002	286-287	Web server benchmarking using parallel WAN emulation.
+conf/sigmetrics/WangS03	poster	2003	296-297	Analysis of TCP's computational energy cost for mobile computing.
+conf/sigmetrics/DuttaHR03	poster	2003	298-299	Traffic grooming in path, star, and tree networks: complexity, bounds, and algorithms.
+conf/sigmetrics/ChandraGS03	poster	2003	300-301	Dynamic resource allocation for shared data centers using online measurements.
+conf/sigmetrics/ZhangTHM03	poster	2003	302-303	A self-tuning structure for adaptation in TCP/AQM networks.
+conf/sigmetrics/TeixeiraMSV03	poster	2003	304-305	Characterizing and measuring path diversity of internet topologies.
+conf/sigmetrics/GoyalMT03	poster	2003	306-307	CacheCOW: providing QoS for storage system caches.
+conf/sigmetrics/LumettaP03	poster	2003	308-309	Characterization of essential dynamic instructions.
+conf/sigmetrics/ChakrabortyYL03	poster	2003	310-311	On the effectiveness of movement prediction to reduce energy consumption in wireless communication.
+conf/sigmetrics/GorinskyJVZ03	poster	2003	312-313	Robustness of multicast congestion control to inflated subscription.
+conf/sigmetrics/KonradJ03	poster	2003	314-315	Choosing an accurate network path model.
+conf/sigmetrics/AkellaSS03	poster	2003	316-317	An empirical evaluation of wide-area internet bottlenecks.
+conf/sigmetrics/PerelmanHBSC03	poster	2003	318-319	Using SimPoint for accurate and efficient simulation.
+conf/sigmetrics/BroidoNC03	poster	2003	320-321	Spectroscopy of DNS update traffic.
+conf/sigmetrics/MarsanFGLNT03	poster	2003	322-323	Gated asymptotic modEls (GAMEs): a new tool for the stability analysis of queueing systems.
+conf/sigmetrics/AvrachenkovVS03	poster	2003	324-325	Priority queueing with finite buffer size and randomized push-out mechanism.
+conf/sigmetrics/RoughanTZ03	poster	2003	326-327	Performance of estimated traffic matrices in traffic engineering.
+conf/sigmetrics/Mitra04	keynote	2004	1	Stochastic traffic engineering for demand uncertainty and risk-aware network revenue management.
+conf/sigmetrics/Paxson04	keynote	2004	142	Measuring adversaries.
+conf/sigmetrics/Sevcik04	keynote	2004	282	Some systems, applications and models I have known.
+conf/sigmetrics/BonaldBHP04	poster	2004	378-380	Wireless data performance in multi-cell scenarios.
+conf/sigmetrics/KapoorCNGS04	poster	2004	390-391	CapProbe: a simple and accurate capacity estimation technique for wired and wireless environments.
+conf/sigmetrics/SommersKB04	poster	2004	392	Harpoon: a flow-level traffic generator for router and network tests.
+conf/sigmetrics/RibeiroRB04	poster	2004	394-395	Spatio-temporal available bandwidth estimation with STAB.
+conf/sigmetrics/RajendranR04	poster	2004	396-397	Optimizing the quality of scalable video streams on P2P networks.
+conf/sigmetrics/WangPCZW04	poster	2004	398-399	PeerPressure for automatic troubleshooting.
+conf/sigmetrics/HahnerDMR04	poster	2004	400-401	A quantitative analysis of partitioning in mobile ad hoc networks.
+conf/sigmetrics/ZhangHL04	poster	2004	402-403	Locating the tightest link of a network path.
+conf/sigmetrics/SullivanSP04	poster	2004	404-405	Using probabilistic reasoning to automate software tuning.
+conf/sigmetrics/WangKST04	poster	2004	406-407	Multimedia streaming via TCP: an analytic performance study.
+conf/sigmetrics/WynterXZ04	poster	2004	408-409	Parameter inference of queueing models for IT systems using end-to-end measurements.
+conf/sigmetrics/Pfaff04	poster	2004	410-411	Performance analysis of BSTs in system software.
+conf/sigmetrics/WangAABFG04	poster	2004	412-413	Storage device performance prediction with CART models.
+conf/sigmetrics/KamraMN04	poster	2004	414-415	Controlling the performance of 3-tiered web sites: modeling, design and implementation.
+conf/sigmetrics/RoughanGMGF04	poster	2004	416-417	Combining routing and traffic data for detection of IP forwarding anomalies.
+conf/sigmetrics/TaoXXFGG04	poster	2004	418-419	Exploring the performance benefits of end-to-end path switching.
+conf/sigmetrics/Kaplan04	poster	2004	420-421	Complete or fast reference trace collection for simulating multiprogrammed workloads: choose one.
+conf/sigmetrics/RaghunathKR04	poster	2004	422-423	Quantifying trade-offs in resource allocation for VPNs.
+conf/sigmetrics/RuanP04	poster	2004	424-425	The origins of network server latency & the myth of connection scheduling.
+conf/sigmetrics/AnagnostakisG04	poster	2004	426-427	A hybrid direct-indirect estimator of network internal delays.
+conf/sigmetrics/CarlssonEV04	poster	2004	428-429	Multicast protocols for scalable on-demand download.
+conf/sigmetrics/PaiRK04	poster	2004	430-431	Isolating the performance impacts of network interface cards through microbenchmarks.
+conf/sigmetrics/ChuLL04	poster	2004	432-433	An evaluation of chord using traces of peer-to-peer file sharing.
+conf/sigmetrics/Holzle05	keynote	2005	1	Google: or how I learned to love terabytes.
+conf/sigmetrics/ChiangL05	talk	2005	277	Optimization and Control of Communication Networks.
+conf/sigmetrics/ChiangLCPF05	talk	2005	277	Network utility maximization with nonconcave, coupled, and reliability-based uilities.
+conf/sigmetrics/LowDLTW05	talk	2005	277	Optimization model of internet protocols.
+conf/sigmetrics/Mitra05	talk	2005	278	Joint pricing-network design and stochastic traffic engineering to manage demand uncertainty.
+conf/sigmetrics/MusacchioW05	talk	2005	278	Achieving fair rates with ingress policing.
+conf/sigmetrics/ShroffL05	talk	2005	278	An optimization based approach for cross-layer design in wireless communication networks.
+conf/sigmetrics/GaneriwalGHSE05	poster	2005	374-375	Rate-adaptive time synchronization for long-lived sensor networks.
+conf/sigmetrics/WangRK05	poster	2005	376-377	Introducing permuted states for analyzing conflict rates in optimistic replication.
+conf/sigmetrics/MickensN05	poster	2005	378-379	Predicting node availability in peer-to-peer networks.
+conf/sigmetrics/QiuBRZ05	poster	2005	380-381	Troubleshooting multihop wireless networks.
+conf/sigmetrics/RazAL05	poster	2005	382-383	Fair operation of multi-server and multi-queue systems.
+conf/sigmetrics/AndersonBCKSSSTWZ05	poster	2005	384-385	Deadline scheduling for animation rendering.
+conf/sigmetrics/HeSZZG05	poster	2005	386-387	Smooth switching problem in buffered crossbar switches.
+conf/sigmetrics/HeDA05	poster	2005	388-389	Prediction of TCP throughput: formula-based and history-based methods.
+conf/sigmetrics/ChuaKC05	poster	2005	390-391	A statistical framework for efficient monitoring of end-to-end network properties.
+conf/sigmetrics/ZhuCCE05	poster	2005	392-393	TBBT: scalable and accurate trace replay for file server evaluation.
+conf/sigmetrics/SaratPT05	poster	2005	394-395	On the use of anycast in DNS.
+conf/sigmetrics/MudigondaVY05	poster	2005	396-397	Managing memory access latency in packet processing.
+conf/sigmetrics/BharambeHP05	poster	2005	398-399	Some observations on bitTorrent performance.
+conf/sigmetrics/MachirajuVBNB05	poster	2005	400-401	Theory and practice of cross-traffic estimation.
+conf/sigmetrics/StutzbachR05	poster	2005	402-403	Characterizing the two-tier gnutella topology.
+conf/sigmetrics/TewariK05	poster	2005	404-405	Analysis of search and replication in unstructured peer-to-peer networks.
+conf/sigmetrics/ZhangSRWR05	poster	2005	406-407	An interposed 2-Level I/O scheduling framework for performance virtualization.
+conf/sigmetrics/WenischWFH05	poster	2005	408-409	TurboSMARTS: accurate microarchitecture simulation sampling in minutes.
+conf/sigmetrics/HuH05	poster	2005	410-411	A reactive channel model for expediting wireless network simulation.
+conf/sigmetrics/GroeneveltNK05	poster	2005	412-413	Message delay in MANET.
+conf/sigmetrics/Reed06	keynote	2006	1-2	Performance and reliability: the ubiquitous challenge.
+conf/sigmetrics/KolaV06	poster	2006	359-360	QuickProbe: available bandwidth estimation in two roundtrips.
+conf/sigmetrics/KaushikFC06	poster	2006	361-362	Flexible time-windows for advance reservation in LambdaGrids.
+conf/sigmetrics/VerbowskiKDWRLL06	poster	2006	363-364	Analyzing persistent state interactions to improve state management.
+conf/sigmetrics/VerloopNB06	poster	2006	365-366	Delay-optimal scheduling in bandwidth-sharing networks.
+conf/sigmetrics/MenthHZG06	poster	2006	367-368	Throughput performance of popular JMS servers.
+conf/sigmetrics/GargS06	poster	2006	369-370	Optimizing the HPCC randomaccess benchmark on blue Gene/L Supercomputer.
+conf/sigmetrics/PiotrowskiBBGI06	poster	2006	371-372	Peer-to-peer streaming of stored media: the indirect approach.
+conf/sigmetrics/DholakiaEHIMR06	poster	2006	373-374	Analysis of a new intra-disk redundancy scheme for high-reliability RAID storage systems in the presence of unrecoverable errors.
+conf/sigmetrics/BowerHYSO06	poster	2006	375-376	Applying architectural vulnerability Analysis to hard faults in the microprocessor.
+conf/sigmetrics/BrobergLXZ06	poster	2006	377-378	A multicommodity flow model for distributed stream processing.
+conf/sigmetrics/SteinerS06	poster	2006	379-380	A characterization of a java-based commercial workload on a high-end enterprise server.
+conf/sigmetrics/GuhaMS06	poster	2006	381-382	Optimizing transmission rate in wireless channels using adaptive probes.
+conf/sigmetrics/ChenDSWHB06	poster	2006	383-384	Consolidating clients on back-end servers with co-location and frequency control.
+conf/sigmetrics/PrasadD06	poster	2006	385-386	Congestion responsiveness of internet traffic: (a fresh look at an old problem).
+conf/sigmetrics/ZhaoCB06	poster	2006	387-388	Towards deterministic network diagnosis.
+conf/sigmetrics/ChanDPZ06	poster	2006	389-390	Modeling adoptability of secure BGP protocols.
+conf/sigmetrics/SmirniDGHT07	panel	2007	251-252	Future directions in performance evaluation research.
+conf/sigmetrics/NahumTW07	poster	2007	349-350	Evaluating SIP server performance.
+conf/sigmetrics/PuzakHSEN07	poster	2007	351-352	Pipeline spectroscopy.
+conf/sigmetrics/CohenK07	poster	2007	353-354	Bottom-k sketches: better and more efficient estimation of aggregates.
+conf/sigmetrics/GuBDS07	poster	2007	355-356	GRE encapsulated multicast probing: a scalable technique for measuring one-way loss.
+conf/sigmetrics/MirkovicHWFYRST07	poster	2007	357-358	When is service really denied?: a user-centric dos metric.
+conf/sigmetrics/GuoTCXZ07	poster	2007	359-360	Does internet media traffic really follow Zipf-like distribution?
+conf/sigmetrics/HoflehnerDLNV07	poster	2007	361-362	Comparative characterization of SPEC CPU2000 and CPU2006 on Itanium architecture.
+conf/sigmetrics/LinMDMD07	poster	2007	363-364	Power reduction through measurement and modeling of users and CPUs: summary.
+conf/sigmetrics/WangB07	poster	2007	365-366	Generating representative ISP topologies from first-principles.
+conf/sigmetrics/BissiasLR07	poster	2007	367-368	Bounding damage from link destruction, with application to the internet.
+conf/sigmetrics/ErmanMACW07	poster	2007	369-370	Semi-supervised network traffic classification.
+conf/sigmetrics/MiRZSR07	poster	2007	371-372	Efficient management of idleness in systems.
+conf/sigmetrics/JagerB07	poster	2007	373-374	Asynchronous iterative solution for state-based performance metrics.
+conf/sigmetrics/HosteEB07	poster	2007	375-376	Analyzing commercial processor performance numbers for predicting performance of applications of interest.
+conf/sigmetrics/HeC07	poster	2007	377-378	BRADO: scalable streaming through reconfigurable trees.
+conf/sigmetrics/NurmiBW07	poster	2007	379-380	QBETS: queue bounds estimation from time series.
+conf/sigmetrics/DengK07	poster	2007	381-382	Pong: diagnosing spatio-temporal internet congestion properties.
+conf/sigmetrics/AaltoA07	poster	2007	383-384	Mean delay optimization for the M/G/1 queue with pareto type service times.
+journals/sigmetrics/CurryKMSTAW08	demo	2008	71-74	Running applications efficiently in online social networks.
+journals/sigmetrics/ZhangCS08	demo	2008	75-78	KPC-Toolbox: best recipes toward automatization of workload fitting.
+journals/sigmetrics/VeraRR08	demo	2008	79-82	Automatic quality of experience measuring on video delivering networks.
+journals/sigmetrics/RossiVVBMM08	demo	2008	83-86	Pictures from the Skype.
+journals/sigmetrics/OrmontWB08	demo	2008	87-89	Continuous monitoring of wide-area wireless networks: data collection and visualization.
+journals/sigmetrics/AnouarBCFK08	demo	2008	90-94	An overview of OpenAirInterface wireless network emulation methodology.
+conf/sigmetrics/ReinekeG08	poster	2008	431-432	Relative competitiveness of cache replacement policies.
+conf/sigmetrics/WenR08	poster	2008	433-434	Network distance estimation with dynamic landmark triangles.
+conf/sigmetrics/YukselRKHS08	poster	2008	435-436	Class-of-service in ip backbones: informing the network neutrality debate.
+conf/sigmetrics/DregerFPS08	poster	2008	437-438	Predicting the resource consumption of network intrusion detection systems.
+conf/sigmetrics/LiPR08	poster	2008	439-440	Efficient mart-aided modeling for microarchitecture design space exploration and performance prediction.
+conf/sigmetrics/BalonL08	poster	2008	441-442	Combined intra- and inter-domain traffic engineering using hot-potato aware link weights optimization.
+conf/sigmetrics/AndersonPBGS08	poster	2008	443-444	Modeling directionality in wireless networks: extended abstract.
+conf/sigmetrics/Bremler-BarrHHF08	poster	2008	445-446	Layered interval codes for tcam-based classification.
+conf/sigmetrics/RamabhadranP08	poster	2008	447-448	Durability of replicated distributed storage systems.
+conf/sigmetrics/LiKI08	poster	2008	449-450	Implementation and evaluation of a migration-based NUCA design for chip multiprocessors.
+conf/sigmetrics/AloufAA08	poster	2008	451-452	M/G/1 queue with repeated inhomogeneous vacations applied to ieee 802.16e power saving.
+conf/sigmetrics/SeetharamanA08	poster	2008	453-454	Managing inter-domain traffic in the presence of bittorrent file-sharing.
+conf/sigmetrics/Mota-GarciaH08	poster	2008	455-456	Clock offset estimation using collaborative one-way transit time.
+conf/sigmetrics/GuptaS08	poster	2008	457-458	Scheduling with queue length guarantees for shared resource systems.
+conf/sigmetrics/ChenLC08	poster	2008	459-460	Estimating cardinality distributions in network traffic: extended abstract.
+conf/sigmetrics/GritC08	poster	2008	461-462	Weighted fair sharing for dynamic virtual clusters.
+conf/sigmetrics/SundaramCW08	poster	2008	463-464	Exploring the throughput-fairness tradeoff of deadline scheduling in heterogeneous computing environments.
+conf/sigmetrics/PappG08	poster	2008	465-466	Characterizing multiparty voice communication for multiplayer games.
+conf/sigmetrics/MeinersLT08	poster	2008	467-468	Algorithmic approaches to redesigning tcam-based systems.
+conf/sigmetrics/Douceur08	invited	2008	469-470	Performance analysis in the real world.
+journals/sigmetrics/WeingartnerSHW09	poster	2009	49-50	Time accurate integration of software prototypes with event-based network simulations.
+journals/sigmetrics/ChenZJ09	poster	2009	51-52	Experience transfer for the configuration tuning in large scale computing systems.
+journals/sigmetrics/LinXHWZ09	poster	2009	53-54	A randomized interleaved DRAM architecture for the maintenance of exact statistics counters.
+journals/sigmetrics/ZhaoLLC09	poster	2009	55-56	On modeling product advertisement in social networks.
+journals/sigmetrics/ZahnOR09	poster	2009	57-58	An empirical study of flooding in mesh networks.
+journals/sigmetrics/TriukoseWR09	poster	2009	59-60	Content delivery networks: how big is big enough?
+journals/sigmetrics/YuJ09	poster	2009	61-62	Simple and fast micro-architecture simulation: a trisection cantor fractal approach.
+journals/sigmetrics/KeyP09	poster	2009	63-64	Routing games with elastic traffic.
+journals/sigmetrics/LangeMD09	poster	2009	65-66	EmNet: satisfying the individual user through empathic home networks: summary.
+journals/sigmetrics/RiskaR09	poster	2009	67-68	Evaluation of disk-level workloads at different time scales.
+journals/sigmetrics/ReddyKSR09	poster	2009	69-70	MultiTrack: a delay and cost aware P2P overlay architecture.
+journals/sigmetrics/BorstGW09	poster	2009	71-72	Self-organizing algorithms for cache cooperation in content distribution networks.
+journals/sigmetrics/RubinsteinNHJLRTT09	poster	2009	73-74	Stealthy poisoning attacks on PCA-based anomaly detectors.
+journals/sigmetrics/DownGP09	poster	2009	75-76	State-dependent response times via fluid limits in shortest remaining processing time queues.
+journals/sigmetrics/ChenAD09	poster	2009	77-78	SlackSim: a platform for parallel simulations of CMPs on CMPs.
+journals/sigmetrics/GulatiMUPV09	poster	2009	79-80	Efficient and adaptive proportional share I/O scheduling.
+journals/sigmetrics/LiuZG09	poster	2009	81-82	A distributed data streaming algorithm for network-wide traffic anomaly detection.
+journals/sigmetrics/BaccelliKV09	poster	2009	83-84	Towards multihop available bandwidth estimation.
+journals/sigmetrics/NandiBD09	poster	2009	85-86	What a mesh: understanding the design tradeoffs for streaming multicast.
+journals/sigmetrics/MenascheRLTV09	poster	2009	87-88	Modeling content availability in peer-to-peer swarming systems.
+journals/sigmetrics/IyerIZNM09	poster	2009	89-90	Virtual platform architectures for resource metering in datacenters.
+conf/sigmetrics/BermondMMN10	poster	2010	345-346	A distributed scheduling algorithm for wireless networks with constant overhead and arbitrary binary interference.
+conf/sigmetrics/SagnolBG10	poster	2010	347-348	Successive c-optimal designs: a scalable technique to optimize the measurements on large networks.
+conf/sigmetrics/CuevasLYSR10	poster	2010	349-350	Deep diving into BitTorrent locality.
+conf/sigmetrics/JinDHSZ10	poster	2010	351-352	Inferring applications at the network layer using collective traffic statistics.
+conf/sigmetrics/AnselmiG10	poster	2010	353-354	The price of anarchy in parallel queues revisited.
+conf/sigmetrics/KhouzaniSA10	poster	2010	355-356	Optimal propagation of security patches in mobile wireless networks: extended abstract.
+conf/sigmetrics/LeBBMN10	poster	2010	357-358	Managing the cost, energy consumption, and carbon footprint of internet services.
+conf/sigmetrics/MishraSKD10	poster	2010	359-360	Coordinated power management of voltage islands in CMPs.
+conf/sigmetrics/NguyenR10	poster	2010	361-362	Rigorous statistical analysis of internet loss measurements.
+conf/sigmetrics/OsogamiR10	poster	2010	363-364	Semidefinite optimization for transient analysis of queues.
+conf/sigmetrics/ParkDD10	poster	2010	365-366	CFTL: a convertible flash translation layer adaptive to data access patterns.
+conf/sigmetrics/QianPHMX10	poster	2010	367-368	A case for unsupervised-learning-based spam filtering.
+conf/sigmetrics/RajagopalanS10	poster	2010	369-370	Distributed averaging in dynamic networks.
+conf/sigmetrics/SarikayaIB10	poster	2010	371-372	Program behavior prediction using a statistical metric model.
+conf/sigmetrics/ShahS10a	poster	2010	373-374	Delay optimal queue-based CSMA.
+conf/sigmetrics/ShyeSMD10	poster	2010	375-376	Characterizing and modeling user activity on smartphones: summary.
+conf/sigmetrics/SilveiraDTG10	poster	2010	377-378	Detecting traffic anomalies using an equilibrium property.
+conf/sigmetrics/SoundararajanSN10	poster	2010	379-380	Characterizing the soft error vulnerability of multicores running multithreaded applications.
+conf/sigmetrics/TanWJST10	poster	2010	381-382	Can multipath mitigate power law delays?: effects of parallelism on tail performance.
+conf/sigmetrics/TomozeiM10	poster	2010	383-384	Distributed user profiling via spectral methods.
+journals/sigmetrics/ZhangLMK11	poster	2011	98-100	BrickX: building hybrid systems for recursive computations.
+journals/sigmetrics/BlackburnSLZKSI11	poster	2011	101-103	Cheaters in a gaming social network.
+journals/sigmetrics/StefanekHB11a	poster	2011	104-106	Fluid computation of the performance: energy tradeoff in large scale Markov models.
+journals/sigmetrics/KimWHEY11	poster	2011	107-109	Improving Hadoop performance in intercloud environments.
+journals/sigmetrics/Lee11	poster	2011	110-112	Improving performance and energy savings through alternative forwarding.
+journals/sigmetrics/ChoiKHY11	poster	2011	113-115	Improving performance of MapReduce framework on InterCloud by avoiding transmission of unnecessary data.
+journals/sigmetrics/GadreRP11	poster	2011	116-118	Investigating MapReduce framework extensions for efficient processing of geographically scattered datasets.
+journals/sigmetrics/Hayden11	poster	2011	119-121	Mean-field approximations for performance models with generally-timed transitions.
+conf/sigmetrics/EiblMS11	poster	2011	121-122	An FPGA-based experimental evaluation of microprocessor core error detection with Argus-2.
+journals/sigmetrics/GandhiKH11	poster	2011	122-124	Multicasting MDC videos to receivers with different screen resolution.
+conf/sigmetrics/ZhangVR11	poster	2011	123-124	The role of KL divergence in anomaly detection.
+conf/sigmetrics/KrevatSATWG11	poster	2011	125-126	Applying idealized lower-bound runtime models to understand inefficiencies in data-intensive computing.
+journals/sigmetrics/SawalhaTB11	poster	2011	125-127	Thread scheduling for heterogeneous multicore processors using phase identification.
+conf/sigmetrics/HanCKKKC11	poster	2011	127-128	How prevalent is content bundling in BitTorrent.
+journals/sigmetrics/LiVDJR11	poster	2011	128-130	Exploring distributed hash tables in HighEnd computing.
+conf/sigmetrics/RaoBWX11	poster	2011	129-130	Self-adaptive provisioning of virtualized resources in cloud computing.
+conf/sigmetrics/LiQL11	poster	2011	131-132	Characterizing and analyzing renewable energy driven data centers.
+conf/sigmetrics/GuptaO11	poster	2011	133-134	Tight moments-based bounds for queueing systems.
+conf/sigmetrics/LeePHPLYGYK11	poster	2011	135-136	Scalable monitoring via threshold compression in a large operational 3G network.
+conf/sigmetrics/AdhikariJCZ11	poster	2011	137-138	How do you 'Tube'.
+conf/sigmetrics/Kant11	poster	2011	139-140	A control scheme for batching DRAM requests to improve power efficiency.
+conf/sigmetrics/ZhangSCR11	poster	2011	141-142	Optimal neighbor selection in BitTorrent-like peer-to-peer networks.
+conf/sigmetrics/IhmP11	poster	2011	143-144	Towards understanding modern web traffic.
+conf/sigmetrics/AkellaCEM11	poster	2011	145-146	De-ossifying internet routing through intrinsic support for end-network and ISP selfishness.
+conf/sigmetrics/HongXT11	poster	2011	147-148	Dynamic server provisioning to minimize cost in an IaaS cloud.
+conf/sigmetrics/SrinivasanIZI11	poster	2011	149-150	HeteroScouts: hardware assist for OS scheduling in heterogeneous CMPs.
+conf/sigmetrics/RibeiroFST11	poster	2011	151-152	Characterizing continuous-time random walks on dynamic networks.
+conf/sigmetrics/ChenJ11	poster	2011	153-154	Autocorrelation analysis: a new and improved method for measuring branch predictability.
+conf/sigmetrics/SinghBLBLS11	poster	2011	155-156	IP geolocation in metropolitan areas.
+conf/sigmetrics/ChenISF11	poster	2011	157-158	TCP behavior in sub packet regimes.
+conf/sigmetrics/BowdenRB11	poster	2011	159-160	Network link tomography and compressive sensing.
+conf/sigmetrics/GulatiA11	talk	2011	353-354	Storage technologies, management and troubleshooting in virtualized datacenters.
+conf/sigmetrics/Sengupta11	talk	2011	355-356	Cloud data center networks: technologies, trends, and challenges.
+conf/sigmetrics/Casale11	talk	2011	357-358	Building accurate workload models using Markovian arrival processes.
+conf/sigmetrics/Ciucu11	talk	2011	359-360	Non-asymptotic capacity and delay analysis of mobile wireless networks.
+conf/sigmetrics/Patel12	keynote	2012	1-2	Performance implications of flash and storage class memories.
+conf/sigmetrics/Liu12	keynote	2012	3-4	High-performance computing in mobile services.
+conf/sigmetrics/PengD12	poster	2012	379-380	TCAM-based NFA implementation.
+conf/sigmetrics/AnshelevichHKU12	poster	2012	381-382	Stable and efficient pricing for inter-domain traffic forwarding.
+conf/sigmetrics/DiCioccioTR12	poster	2012	383-384	Measuring and characterizing home networks.
+conf/sigmetrics/SommersB12	poster	2012	385-386	Comparing metro-area cellular and WiFi performance: extended abstract.
+conf/sigmetrics/NemethR12	poster	2012	387-388	Towards a statistical characterization of the competitiveness of oblivious routing.
+conf/sigmetrics/ZarifzadehKD12	poster	2012	389-390	Range tomography.
+conf/sigmetrics/LeeDK12	poster	2012	391-392	A scalable architecture for maintaining packet latency measurements.
+conf/sigmetrics/LanerSR12	poster	2012	393-394	Modeling randomness in network traffic.
+conf/sigmetrics/GalloKMST12	poster	2012	395-396	Performance evaluation of the random replacement policy for networks of caches.
+conf/sigmetrics/MukherjeeKD12	poster	2012	397-398	Saving on cooling: the thermal scheduling problem.
+conf/sigmetrics/BodasSW12	poster	2012	399-400	Congestion control meets medium access: throughput, delay, and complexity.
+conf/sigmetrics/Tantawi12	poster	2012	401-402	Optimized cloud placement of virtual clusters using biased importance sampling.
+conf/sigmetrics/ShenSDZ12	poster	2012	403-404	Power and energy containers for multicore servers.
+conf/sigmetrics/WangLCWL12	poster	2012	405-406	Characterizing the impact of the workload on the value of dynamic resizing in data centers.
+conf/sigmetrics/TanLX12	poster	2012	407-408	Provisioning for large scale cloud computing services.
+conf/sigmetrics/NarayanaJRC12	poster	2012	409-410	Distributed wide-area traffic management for cloud services.
+conf/sigmetrics/DixitPKH12	poster	2012	411-412	On the efficacy of fine-grained traffic splitting protocols in data center networks.
+conf/sigmetrics/FrankPSUF12	poster	2012	413-414	Content-aware traffic engineering.
+conf/sigmetrics/HuJM12	poster	2012	415-416	Understanding performance anomalies of SSDs and their impact in enterprise application environment.
+conf/sigmetrics/GlatzD12	poster	2012	417-418	Classifying internet one-way traffic.
+conf/sigmetrics/AroraWRT12	poster	2012	419-420	Fast cost efficient designs by building upon the plackett and burman method.
+conf/sigmetrics/KellerBT12	poster	2012	421-422	Multi-hop network tomography: path reconstruction and per-hop arrival time estimation from partial information.
+conf/sigmetrics/PapapanagiotouNP12	poster	2012	423-424	Smartphones vs. laptops: comparing web browsing behavior and the implications for caching.
+conf/sigmetrics/ReineckeTW12	talk	2012	425-426	Micro and macro views of discrete-state markov models and their application to efficient simulation with phase-type distributions.
+conf/sigmetrics/BertranGMNA12	talk	2012	427-428	POTRA: a framework for building power models for next generation multicore architectures.
+conf/sigmetrics/Hayden12	talk	2012	429-430	Basic theory and some applications of martingales.
+conf/sigmetrics/SilvaM12	talk	2012	431-432	Applications of machine learning to performance evaluation.
+conf/sigmetrics/AikatJ12	talk	2012	433-434	Introduction to network experiments using the GENI cyberinfrastructure.
+conf/sigmetrics/Prabhakar13	keynote	2013	1-2	Designing large-scale nudge engines.
+conf/sigmetrics/Maltz13	keynote	2013	3-4	Challenges in cloud scale data centers.
+conf/sigmetrics/AndrewBLLMRW13	poster	2013	329-330	A tale of two metrics: simultaneous bounds on competitiveness and regret.
+conf/sigmetrics/YuEGLJJX13	poster	2013	331-332	Accelerating GPGPU architecture simulation.
+conf/sigmetrics/WangRGSUKV13	poster	2013	333-334	ACE: abstracting, characterizing and exploiting peaks and valleys in datacenter power consumption.
+conf/sigmetrics/PotharajuJ13	poster	2013	335-336	An empirical analysis of intra- and inter-datacenter network failures for geo-distributed services.
+conf/sigmetrics/MazauricSZ13	poster	2013	337-338	Computational analysis of cascading failures in power networks.
+conf/sigmetrics/NelsonCIL13	poster	2013	339-340	Data center asset tracking using a mobile robot.
+conf/sigmetrics/LiuWCRC13	poster	2013	341-342	Data center demand response: avoiding the coincident peak via workload shifting and local generation.
+conf/sigmetrics/SaezCCP13	poster	2013	343-344	Delivering fairness and priority enforcement on asymmetric multicore systems via OS scheduling.
+conf/sigmetrics/ArvidssonZ13	poster	2013	345-346	Detecting user dissatisfaction and understanding the underlying reasons.
+conf/sigmetrics/KongY13	poster	2013	347-348	Discriminant malware distance learning on structuralinformation for automated malware classification.
+conf/sigmetrics/Peserico13	poster	2013	349-350	Elastic paging.
+conf/sigmetrics/GanLLT13	poster	2013	351-352	Exact convex relaxation for optimal power flow in distribution networks.
+conf/sigmetrics/KwakLE13	poster	2013	353-354	Exploiting the past to reduce delay in CSMA scheduling: a high-order markov chain approach.
+conf/sigmetrics/Paredes-OlivaBD13	poster	2013	355-356	FaRNet: fast recognition of high multi-dimensional network traffic patterns.
+conf/sigmetrics/Ghiassi-FarrokhfalKRC13	poster	2013	357-358	Firming solar power.
+conf/sigmetrics/WangTZLXDL13	poster	2013	359-360	Greedy name lookup for named data networking.
+conf/sigmetrics/DongLZ13	poster	2013	361-362	How does energy accounting matter for energy management?
+conf/sigmetrics/MoharirSS13	poster	2013	363-364	Online load balancing under graph constraints.
+conf/sigmetrics/KambadurTLK13	poster	2013	365-366	Parallel scaling properties from a basic block view.
+conf/sigmetrics/CiucuPS13	poster	2013	367-368	Sharp bounds in stochastic network calculus.
+conf/sigmetrics/ZhuIHM13	poster	2013	369-370	Stable and scalable universal swarms.
+conf/sigmetrics/PaschosT13	poster	2013	371-372	Sustainability of service provisioning systems under attack.
+conf/sigmetrics/XuFL13	poster	2013	373-374	Temperature aware workload management in geo-distributed datacenters.
+conf/sigmetrics/LiLTCY13	poster	2013	375-376	Tolerating path heterogeneity in multipath TCP with bounded receive buffers.
+conf/sigmetrics/DaiLLZZ13	poster	2013	377-378	Understanding architectural characteristics of multimedia retrieval workloads.
+conf/sigmetrics/BalachandranSAS13	poster	2013	379-380	Understanding internet video viewing behavior in the wild.
+conf/sigmetrics/Jiang0SZ13	poster	2013	381-382	Understanding SMS spam in a large cellular network.
+conf/sigmetrics/SundaresanMFTC13	poster	2013	383-384	Web performance bottlenecks in broadband access networks.
+conf/sigmetrics/Aguilera13	talk	2013	385-386	Tutorial on geo-replication in data center applications.
+conf/sigmetrics/NairWZ13	talk	2013	387-388	The fundamentals of heavy-tails: properties, emergence, and identification.
+conf/sigmetrics/Schindler13	talk	2013	389-390	Profiling and analyzing the I/O performance of NoSQL DBs.
+conf/sigmetrics/Stoica14	keynote	2014	193	Conquering big data with spark and BDAS.
+conf/sigmetrics/DieguesRR14	poster	2014	547-548	On the energy and performance of commodity hardware transactional memory.
+conf/sigmetrics/WangLZWWL14	poster	2014	549-550	Impact of correlated mobility and cluster scalability on connectivity of wireless networks.
+conf/sigmetrics/TavakkolAS14	poster	2014	551-552	Unleashing the potentials of dynamism for page allocation strategies in SSDs.
+conf/sigmetrics/MandayamP14	poster	2014	553-554	Traffic congestion: models, costs and optimal transport.
+conf/sigmetrics/MukhopadhyayM14	poster	2014	555-556	Randomized routing schemes for large processor sharing systems with multiple service rates.
+conf/sigmetrics/TarvoR14	poster	2014	557-558	Automated analysis of multithreaded programs for performance modeling.
+conf/sigmetrics/AroraMEPJT14	poster	2014	559-560	A comparison of core power gating strategies implemented in modern hardware.
+conf/sigmetrics/RaySS14	poster	2014	561-562	Topic modeling from network spread.
+conf/sigmetrics/MahmudHR14	poster	2014	563-564	BATS: budget-constrained autoscaling for cloud performance optimization.
+conf/sigmetrics/AmmarOSV14	poster	2014	565-566	What's your choice?: learning the mixed multi-nomial.
+conf/sigmetrics/ShafiqLK14	poster	2014	567-568	Revisiting caching in content delivery networks.
+conf/sigmetrics/XuALMMBN14	poster	2014	569-570	FLOWR: a self-learning system for classifying mobileapplication traffic.
+conf/sigmetrics/DongZWGCB14	poster	2014	571-572	Accurate and robust time reconstruction for deployed sensor networks.
+conf/sigmetrics/ZhangHCL14	poster	2014	573-574	Effect of proactive serving on user delay reduction in service systems.
+conf/sigmetrics/KongLR14	poster	2014	575-576	Optimal energy source selection and capacity planning for green datacenters.
+conf/sigmetrics/ShinS14	poster	2014	577-578	Scheduling using interactive oracles: connection between iterative optimization and low-complexity scheduling.
+conf/sigmetrics/RallapalliDQZ14	poster	2014	579-580	Unified localization framework using trajectory signatures.
+conf/sigmetrics/KangME14	poster	2014	581-582	TS-CLOCK: temporal and spatial locality aware buffer replacement algorithm for NAND flash storages.
+conf/sigmetrics/KimCKTF14	poster	2014	583-584	Multi-source multipath HTTP (mHTTP): a proposal.
+conf/sigmetrics/VlachouBHT14	poster	2014	585-586	Performance analysis of MAC for power-line communications.
+conf/sigmetrics/VuTP14	poster	2014	587-588	Impact of DHCP churn on network characterization.
+conf/sigmetrics/GuoSW14	poster	2014	589-590	Online algorithms for joint application-VM-physical-machine auto-scaling in a cloud.
+conf/sigmetrics/LiuXSS14	poster	2014	591-592	Distributed optimal load shedding for disaster recovery in smart electric power grids: a second-order approach.
+conf/sigmetrics/CleggLAMGR14	poster	2014	593-594	TARDIS: stably shifting traffic in space and time.
+conf/sigmetrics/BergerGSC14	poster	2014	595-596	Exact analysis of TTL cache networks: the case of caching policies driven by stopping times.
+conf/sigmetrics/JyothiSGK14	poster	2014	597-598	Measuring throughput of data center network topologies.
+conf/sigmetrics/WangJW14	poster	2014	599-600	Efficient task replication for fast response times in parallel computation.
+conf/sigmetrics/Hajek15	invited	2015	1	Bounds Implied by Drift with Applications.
+conf/sigmetrics/KotronisKRGASD15	poster	2015	429-430	Investigating the Potential of the Inter-IXP Multigraph for the Provisioning of Guaranteed End-to-End Services.
+conf/sigmetrics/SinghS15	poster	2015	431-432	MaxWeight Scheduling: Asymptotic Behavior of Unscaled Queue-Differentials in Heavy Traffic.
+conf/sigmetrics/FuerstSSC15	poster	2015	433-434	Kraken: Towards Elastic Performance Guarantees in Multi-tenant Data Centers.
+conf/sigmetrics/HeKDGPALT15	poster	2015	435-436	Latency in Software Defined Networks: Measurements and Mitigation Techniques.
+conf/sigmetrics/FuB15	poster	2015	437-438	Tree-structured Bloom Filters for Joint Optimization of False Positive Probability and Transmission Bandwidth.
+conf/sigmetrics/GhaderiSS15	poster	2015	439-440	Scheduling Storms and Streams in the Cloud.
+conf/sigmetrics/MeiromMCMSO15	poster	2015	441-442	Localized Epidemic Detection in Networks with Overwhelming Noise.
+conf/sigmetrics/ZhouLL15	poster	2015	443-444	Pricing Bilateral Electricity Trade between Smart Grids and Hybrid Green Datacenters.
+conf/sigmetrics/KrishnasamySOS15	poster	2015	445-446	Detecting Sponsored Recommendations.
+conf/sigmetrics/ZhaoRZY15	poster	2015	447-448	Understanding Parallel Performance Under Interferences in Multi-tenant Clouds.
+conf/sigmetrics/WuXSMLH15	poster	2015	449-450	Clustering and Inference From Pairwise Comparisons.
+conf/sigmetrics/Venkatakrishnan15	poster	2015	451-452	Deterministic Near-Optimal P2P Streaming.
+conf/sigmetrics/MirhoseiniSRK15	poster	2015	453-454	Flexible Transformations For Learning Big Data.
+conf/sigmetrics/LiXGMSSX15	poster	2015	455-456	Energy Coupon: A Mean Field Game Perspective on Demand Response in Smart Grids.
+conf/sigmetrics/UmarAH15	poster	2015	457-458	DeltaTree: A Locality-aware Concurrent Search Tree.
+conf/sigmetrics/AhmedEGLWY15	poster	2015	459-460	Detecting and Localizing End-to-End Performance Degradation for Cellular Data Services.
+conf/sigmetrics/VarlootBB15	poster	2015	461-462	Speeding up Glauber Dynamics for Random Generation of Independent Sets.
+conf/sigmetrics/ZhangLWR15	poster	2015	463-464	Online Electricity Cost Saving Algorithms for Co-Location Data Centers.
+conf/sigmetrics/DucoffeLCG15	poster	2015	465-466	Web Transparency for Complex Targeting: Algorithms, Limits, and Tradeoffs.
+conf/sigmetrics/GuptaR15	poster	2015	467-468	Lagrangian-based Online Stochastic Bin Packing.
+conf/sigmetrics/GuptaLSSU15	poster	2015	469-470	Towards Cooling Internet-Scale Distributed Networks on the Cheap.
+conf/sigmetrics/ClappDKVW15	poster	2015	471-472	A Simple Model to Quantify the Impact of Memory Latency and Bandwidth on Performance.
+conf/sigmetrics/XuSGASGSB15	poster	2015	473-474	Performance Characterization of Hyperscale Applicationson on NVMe SSDs.
+conf/sigmetrics/Harchol-Balter16	keynote	2016	73	A Better Model for Task Assignment in Server Farms: How Replication can Help.
+conf/sigmetrics/Jacquet16	keynote	2016	125	Breathing Mankind Thoughts.
+conf/sigmetrics/NguyenS16	poster	2016	365-366	A Service System with Randomly Behaving On-demand Agents.
+conf/sigmetrics/NovakovicDBFG16	poster	2016	367-368	An Analysis of Load Imbalance in Scale-out Data Serving.
+conf/sigmetrics/CaoNMBG16	poster	2016	369-370	Analyzing the Power Consumption of the Mobile Page Load.
+conf/sigmetrics/QureshiMQGPMA16	poster	2016	371-372	Automated Test Location Selection For Cellular Network Upgrades.
+conf/sigmetrics/LiuHTZH16	poster	2016	373-374	CAR: A Compression-Aware Refresh Approach to Improve Memory Performance and Energy Efficiency.
+conf/sigmetrics/PoloczekC16	poster	2016	375-376	Contrasting Effects of Replication in Parallel Systems: From Overload to Underload and Back.
+conf/sigmetrics/Houdt16	poster	2016	377-379	Explicit Back-off Rates for Achieving Target Throughputs in CSMA/CA Networks.
+conf/sigmetrics/LiuWFLX16	poster	2016	381-382	Freestyle Dancing: Randomized Algorithms for Dynamic Storage Load-Balancing.
+conf/sigmetrics/RenLZW16	poster	2016	383-384	Joint Data Purchasing and Data Placement in a Geo-Distributed Data Market.
+conf/sigmetrics/MukhopadhyayMR16	poster	2016	385-386	Majority Rule Based Opinion Dynamics with Biased and Stubborn Agents.
+conf/sigmetrics/RajaRSS16	poster	2016	387-388	Mean Field Equilibria of Pricing Games in Internet Marketplaces.
+conf/sigmetrics/ShafaeiHDA16	poster	2016	389-390	Modeling SMR Drive Performance.
+conf/sigmetrics/CombesSE16	poster	2016	391-392	Multipath Streaming: Fundamental Limits and Efficient Algorithms.
+conf/sigmetrics/ShekaramizLB16	poster	2016	393-394	Network Calculus Analysis of a Feedback System with Random Service.
+conf/sigmetrics/AhmedSK16	poster	2016	395-396	QoE Analysis of a Large-Scale Live Video Streaming Event.
+conf/sigmetrics/YangLX16	poster	2016	397-398	Safe Randomized Load-Balanced Switching by Diffusing Extra Loads.
+conf/sigmetrics/RaySS16	poster	2016	399-400	Searching For A Single Community in a Graph.
+conf/sigmetrics/LiuGZW16	poster	2016	401-402	Shoot for the Moon and You Will Never Miss: Characterizing and Detecting Aimbots in Online Games.
+conf/sigmetrics/GiovanidisA16	poster	2016	403-405	Spatial Multi-LRU Caching for Wireless Networks with Coverage Overlaps.
+conf/sigmetrics/NarayananWJSCSC16	poster	2016	407-408	SSD Failures in Datacenters: What, When and Why?
+conf/sigmetrics/GardnerZHS16	poster	2016	409-410	The Power of d Choices for Redundancy.
+conf/sigmetrics/WangV16	poster	2016	411-413	Time-Based Bandwidth Allocation for Heterogeneous Storage.
+conf/sigmetrics/WangLLL16	poster	2016	415-416	Towards Multi-Resource Fair Allocation with Placement Constraints.
+conf/sigmetrics/XieML16	poster	2016	417-418	Trading Discount for Reputation?: On the Design and Analysis of E-Commerce Discount Mechanisms.
+conf/sigmetrics/Borst17	invited	2017	1	Delay Scalings and Mean-Field Limits in Networked Systems.
+conf/sigmetrics/BravermanDLY17	poster	2017	11-12	Fluid-Model-Based Car Routing for Modern Ridesharing Systems.
+conf/sigmetrics/KuhnlePCAT17	poster	2017	13-14	Pseudo-Separation for Assessment of Structural Vulnerability of a Network.
+conf/sigmetrics/DengH17	poster	2017	15-16	On the Capacity Requirement for Arbitrary End-to-End Deadline and Reliability Guarantees in Multi-hop Networks.
+conf/sigmetrics/XuALS17	poster	2017	17-18	Optimizing Speculative Execution of Deadline-Sensitive Jobs in Cloud.
+conf/sigmetrics/IslamRRW17	poster	2017	19-20	A Spot Capacity Market to Increase Power Infrastructure Utilization in Multi-Tenant Data Centers.
+conf/sigmetrics/YangHYC17	poster	2017	21-22	Hour-Ahead Offering Strategies in Electricity Market for Power Producers with Storage and Intermittent Supply.
+conf/sigmetrics/GaoXWLW17	poster	2017	23-24	Why "Some" Like It Hot Too: Thermal Attack on Data Centers.
+conf/sigmetrics/ComdenLZ17	poster	2017	25-26	Incentivizing Reliable Demand Response with Customers' Uncertainties and Capacity Planning.
+conf/sigmetrics/JadidiAKD17	poster	2017	27-28	A Study on Performance and Power Efficiency of Dense Non-Volatile Caches in Multi-Core Systems.
+conf/sigmetrics/ShafieeG17	poster	2017	29-30	Scheduling Coflows in Datacenter Networks: Improved Bound for Total Weighted Completion Time.
+conf/sigmetrics/XiongWLZZCXH17	poster	2017	31-32	Characterizing 3D Floating Gate NAND Flash.
+conf/sigmetrics/LimNTG17	poster	2017	33-34	ECF: An MPTCP Path Scheduler to Manage Heterogeneous Paths.
+conf/sigmetrics/AktasNS17	poster	2017	35-36	Simplex Queues for Hot-Data Download.
+conf/sigmetrics/SinghNSASPFKKQC17	poster	2017	37-38	An Empirical Analysis of Facebook's Free Basics.
+conf/sigmetrics/MenaBG17	poster	2017	39-40	Multipath TCP on a VANET: A Performance Study.
+conf/sigmetrics/YuBQZ17	poster	2017	41-42	A Fast, Small, and Dynamic Forwarding Information Base.
+conf/sigmetrics/WuBMTDM17	poster	2017	43-44	HFTraC: High-Frequency Traffic Control.
+conf/sigmetrics/BasuSGSS17	poster	2017	45-46	Adaptive TTL-Based Caching for Content Delivery.
+conf/sigmetrics/Mirrokni17	keynote	2017	47-48	Online Optimization for Markets and the Cloud: Theory and Practice.
+conf/sigmetrics/Jordan17	keynote	2017	58	On Gradient-Based Optimization: Accelerated, Distributed, Asynchronous and Stochastic.
+conf/sigmetrics/Oh17	invited	2017	62	Matrix Factorization at the Frontier of Non-convex Optimizations: Abstract for SIGMETRICS 2017 Rising Star Award Talk.
+conf/sigmetrics/MaM17	talk	2017	69-70	Routing Money, Not Packets: A Tutorial on Internet Economics.
+conf/sigmetrics/Dai18	invited	2018	1	Steady-state Approximations: Achievement Lecture.
+conf/sigmetrics/Martonosi18	keynote	2018	20	New Metrics and Models for a Post-ISA Era: Managing Complexity and Scaling Performance in Heterogeneous Parallelism and Internet-of-Things.
+conf/sigmetrics/Kleinberg18	keynote	2018	40	Inherent Trade-Offs in Algorithmic Fairness.
+conf/sigmetrics/Hegde18	skip	2018	139	ACM Sigmetrics Performance Evaluation Review: A New Series on Diversity.
+conf/sigmetrics/GolubchikR18	skip	2018	140-142	Diversity in Faculty Recruiting: A WiSE Approach.
+conf/sigmetrics/Arora21	keynote	2021	1	Opening the Black Box of Deep Learning: Some Lessons and Take-aways.
+conf/sigmetrics/Hon21	keynote	2021	39-40	AI for System - Infusing AI into Cloud Computing Systems.
+conf/sigmetrics/Tassiulas21	keynote	2021	69-70	Enabling Intelligent Services at the Network Edge.
