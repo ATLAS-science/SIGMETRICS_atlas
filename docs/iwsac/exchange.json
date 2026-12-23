@@ -2,12 +2,12 @@
  "format": "conference-atlas-exchange",
  "version": 1,
  "conference": {
-  "id": "sac",
+  "id": "iwsac",
   "short": "Systems Analytics (SAC)",
   "name": "International Workshop in Systems Analytics and Characterization",
   "edition_word": "workshop",
   "repo": "https://github.com/ATLAS-science/SIGMETRICS_atlas",
-  "site": "https://atlas-science.github.io/SIGMETRICS_atlas/sac/"
+  "site": "https://atlas-science.github.io/SIGMETRICS_atlas/iwsac/"
  },
  "editions": [
   {
@@ -48,7 +48,7 @@
  ],
  "items": [
   {
-   "id": "sac2016:000",
+   "id": "iwsac2016:000",
    "edition": 1,
    "year": 2016,
    "kind": "session",
@@ -57,7 +57,7 @@
    "people": []
   },
   {
-   "id": "sac2016:001",
+   "id": "iwsac2016:001",
    "edition": 1,
    "year": 2016,
    "kind": "talk",
