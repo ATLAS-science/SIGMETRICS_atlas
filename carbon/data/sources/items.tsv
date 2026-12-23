@@ -1,0 +1,22 @@
+# One row per programme item of CarbonMetrics. Read by tools/import_items.py.
+year	kind	title	people	source
+2025	session	Organizers		https://noman-bashir.github.io/CarbonMetrics/
+2025	talk	Organizing committee	Noman Bashir [organizer]#146/7819;Adam Lechowicz [organizer]#307/5199;Walid Hanafy [organizer]#238/6458;Mohammad Shahrad [organizer]#166/3165;David Irwin [organizer]#28/760-1;Prashant Shenoy [organizer]#s/PrashantJShenoy	https://noman-bashir.github.io/CarbonMetrics/
+2025	session	Programme		https://noman-bashir.github.io/CarbonMetrics/
+2025	talk	Toward Optimal Carbon-Aware Scheduling of Server Replacement	Ankur Sharma#132/8249-1	https://noman-bashir.github.io/CarbonMetrics/
+2025	talk	Green GPU: Integrating Carbon Metrics into GPU Manufacturing with Minimal Disruption	Wenkai Guan#216/8213	https://noman-bashir.github.io/CarbonMetrics/
+2025	talk	Metrics for Data Center Embodied Carbon	Leo Han#408/0170	https://noman-bashir.github.io/CarbonMetrics/
+2025	talk	The Case for Accurate Lifetime Accounting in Carbon Metrics	Yujin Huang#250/5220	https://noman-bashir.github.io/CarbonMetrics/
+2025	talk	Fair Carbon Disaggregation and Scoped Attribution for Cloud Applications	Prateek Sharma#88/8903-1	https://noman-bashir.github.io/CarbonMetrics/
+2025	talk	Fair, Practical, and Efficient Carbon Attribution for LLM Serving	Yueying Li#254/0513	https://noman-bashir.github.io/CarbonMetrics/
+2025	talk	How Carbon Metrics Impact Device Selection	Debajyoti Halder#292/7926	https://noman-bashir.github.io/CarbonMetrics/
+2025	talk	Moving Beyond Marginal Carbon Intensity: A Poor Metric for Both Carbon Accounting and Grid Flexibility	Philipp Wiesner#237/1045	https://noman-bashir.github.io/CarbonMetrics/
+2025	panel	Measurements and Metrics for Sustainable Computing	David Irwin#28/760-1;Prateek Sharma#88/8903-1;Noman Bashir#146/7819	https://noman-bashir.github.io/CarbonMetrics/
+2026	session	Organizers		https://noman-bashir.github.io/CarbonMetrics/index.html
+2026	talk	Organizing committee	Noman Bashir [organizer]#146/7819;Prateek Sharma [organizer]#88/8903-1;Adam Lechowicz [organizer]#307/5199;Diptyaroop Maji [organizer]#319/5054;Walid Hanafy [organizer]#238/6458;David Irwin [organizer]#28/760-1;Prashant Shenoy [organizer]#s/PrashantJShenoy	https://noman-bashir.github.io/CarbonMetrics/index.html
+2026	session	Programme		https://noman-bashir.github.io/CarbonMetrics/index.html
+2026	paper	Carbon Footprint Context Cards: A Metadata Framework for Software Carbon Accounting	Prateek Sharma#88/8903-1;Changyuan Lin#244/9407;Abel Souza#215/2394;Mohammad Shahrad#166/3165	https://noman-bashir.github.io/CarbonMetrics/index.html
+2026	paper	CARINA: Carbon-Aware Execution of Recurrent Industrial Analytics	Muhammad Umar Farooq#70/3287	https://noman-bashir.github.io/CarbonMetrics/index.html
+2026	paper	Evolving Electricity Markets to Consider Carbon-Aware Computing Loads	Line Roald#161/9834;Wenqian Jiang#154/2117	https://noman-bashir.github.io/CarbonMetrics/index.html
+2026	paper	Health-Aware Optimal Power Flow	Elizabeth Rogers#;Umar Mohammad#294/3774;Ian Atroshchenko#;Christopher Yeh#210/2480;Nicolas Christianson#322/8648;Shaolei Ren#60/4548;Adam Wierman#56/4447	https://noman-bashir.github.io/CarbonMetrics/index.html
+2026	panel	Measurements and Metrics for Sustainable Computing	Prateek Sharma#88/8903-1;David Irwin#28/760-1;Line Roald#161/9834;Vladimir Dvorkin#234/2084;Noman Bashir#146/7819	https://noman-bashir.github.io/CarbonMetrics/index.html

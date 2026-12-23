@@ -1,0 +1,22 @@
+# One row per programme item of CINS. Read by tools/import_items.py.
+year	kind	title	people	source
+2017	session	Organizers		https://www.sigmetrics.org/sigmetrics2017/workshops.html
+2017	talk	Organizing committee	My T. Thai [organizer]#63/4711;Arunabha Sen [organizer]#s/ArunabhaSen	https://www.sigmetrics.org/sigmetrics2017/workshops.html
+2017	session	Papers		https://www.sigmetrics.org/sigmetrics2017/workshops.html
+2017	paper	Interdependencies in Critical Infrastructure Modeling	Andjelka Kelic#27/3660	https://dblp.org/rec/journals/sigmetrics/Kelic17.html
+2017	paper	Monotonicity Properties and Spectral Characterization of Power Redistribution in Cascading Failures	Linqi Guo#191/7787;Chen Liang#35/3221;Steven H. Low#l/StevenHLow	https://dblp.org/rec/journals/sigmetrics/GuoLL17.html
+2017	paper	Computing the Impact of Disasters on Networks	Jorik Oostenbrink#194/2579;Fernando A. Kuipers#55/2512	https://dblp.org/rec/journals/sigmetrics/OostenbrinkK17.html
+2017	paper	Algorithms for Power Grid State Estimation after Cyber-Physical Attacks	Saleh Soltan#130/9813;Gil Zussman#18/6910	https://dblp.org/rec/journals/sigmetrics/SoltanZ17.html
+2017	paper	Computing undetectable attacks on power grids	Daniel Bienstock#91/4716;Mauro Escobar#207/8834	https://dblp.org/rec/journals/sigmetrics/BienstockE17.html
+2017	paper	Interdependency analysis of junctions for congestion mitigation in Transportation Infrastructures	George Stergiopoulos#52/10878;Evangelos Valvis#191/8047;Foivos Anagnou-Misyris#207/8809;Nick Bozovic#137/4532;Dimitris Gritzalis#48/4664	https://dblp.org/rec/journals/sigmetrics/StergiopoulosVA17.html
+2017	paper	A Dynamic Game Analysis and Design of Infrastructure Network Protection and Recovery: 125	Juntao Chen#11/8390-3;Corinne Touati#t/CorinneTouati;Quanyan Zhu#03/6207	https://dblp.org/rec/journals/sigmetrics/ChenTZ17.html
+2017	paper	CPS-based Threat Modeling for Critical Infrastructure Protection	Jianguo Ding#02/3296;Yacine Atif#15/6430;Sten F. Andler#a/StenFAndler;Birgitta Lindström#89/4385;Manfred A. Jeusfeld#j/ManfredAJeusfeld	https://dblp.org/rec/journals/sigmetrics/DingAALJ17.html
+2018	session	Organizers		https://doi.org/10.1145/3305218.3305237
+2018	talk	Organizing committee	My T. Thai [organizer]#63/4711;Arunabha Sen [organizer]#s/ArunabhaSen;Arun Das [organizer]#123/6401-2	https://doi.org/10.1145/3305218.3305237
+2018	session	Papers		https://doi.org/10.1145/3305218.3305237
+2018	paper	REACT to Cyber-Physical Attacks on Power grids (Extended Abstract)	Saleh Soltan#130/9813;Mihalis Yannakakis#y/MihalisYannakakis;Gil Zussman#18/6910	https://dblp.org/rec/journals/sigmetrics/SoltanYZ18.html
+2018	paper	Adaptive Strategic Cyber Defense for Advanced Persistent Threats in Critical Infrastructure Networks	Linan Huang#172/2771;Quanyan Zhu#03/6207	https://dblp.org/rec/journals/sigmetrics/HuangZ18.html
+2018	paper	Failure Localization in Power Systems via Tree Partitions	Linqi Guo#191/7787;Chen Liang#35/3221;Alessandro Zocca#119/5108;Steven H. Low#l/StevenHLow;Adam Wierman#56/4447	https://dblp.org/rec/journals/sigmetrics/GuoLZLW18.html
+2018	paper	Evaluating Local Disaster Recovery Strategies	Jorik Oostenbrink#194/2579;Fernando A. Kuipers#55/2512;Poul E. Heegaard#10/3307;Bjarne E. Helvik#00/1663	https://dblp.org/rec/journals/sigmetrics/OostenbrinkKHH18.html
+2018	paper	Vulnerability of Interdependent Infrastructures Under Random Attacks	Hana Khamfroush#137/6161;Samuel Lofumbwa Iloo#236/2464;Mahshid Rahnamay-Naeini#65/9521	https://dblp.org/rec/journals/sigmetrics/KhamfroushIR18.html
+2018	paper	Cyber Risk in Critical Infrastructure	Andjelka Kelic#27/3660	https://dblp.org/rec/journals/sigmetrics/Kelic18.html

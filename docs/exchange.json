@@ -677,20 +677,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:prashant-j-shenoy-dblpsxprashantjshenoy",
-   "name": "Prashant J. Shenoy",
-   "aliases": [
-    "Prashant Shenoy"
-   ],
-   "dblp": [
-    "s/PrashantJShenoy"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:james-f-kurose-dblpkxjamesfkurose",
    "name": "James F. Kurose",
    "aliases": [],
@@ -708,6 +694,32 @@
    "aliases": [],
    "dblp": [
     "92/6042"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:prashant-j-shenoy-dblpsxprashantjshenoy",
+   "name": "Prashant J. Shenoy",
+   "aliases": [],
+   "dblp": [
+    "s/PrashantJShenoy"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:steven-h-low-dblplxstevenhlow",
+   "name": "Steven H. Low",
+   "aliases": [
+    "Steven Low"
+   ],
+   "dblp": [
+    "l/StevenHLow"
    ],
    "orcid": "",
    "affiliations": [],
@@ -780,20 +792,6 @@
    "aliases": [],
    "dblp": [
     "34/5593"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:steven-h-low-dblplxstevenhlow",
-   "name": "Steven H. Low",
-   "aliases": [
-    "Steven Low"
-   ],
-   "dblp": [
-    "l/StevenHLow"
    ],
    "orcid": "",
    "affiliations": [],
@@ -880,6 +878,32 @@
    "aliases": [],
    "dblp": [
     "63/4153"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shaolei-ren-dblpgaxefei",
+   "name": "Shaolei Ren",
+   "aliases": [],
+   "dblp": [
+    "60/4548"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siva-theja-maguluri-dblpeaxbbaef",
+   "name": "Siva Theja Maguluri",
+   "aliases": [
+    "Theja Maguluri"
+   ],
+   "dblp": [
+    "40/11045"
    ],
    "orcid": "",
    "affiliations": [],
@@ -987,18 +1011,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:shaolei-ren-dblpgaxefei",
-   "name": "Shaolei Ren",
-   "aliases": [],
-   "dblp": [
-    "60/4548"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:carey-l-williamson-dblpgfxcjgg",
    "name": "Carey L. Williamson",
    "aliases": [
@@ -1032,6 +1044,18 @@
    "aliases": [],
    "dblp": [
     "s/EvgeniaSmirni"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhenhua-liu-dblpacxbicfyc",
+   "name": "Zhenhua Liu",
+   "aliases": [],
+   "dblp": [
+    "02/1825-2"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1128,6 +1152,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:weina-wang-dblpiixccaa",
+   "name": "Weina Wang",
+   "aliases": [],
+   "dblp": [
+    "88/2200"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:giulia-fanti-dblpbebxjjba",
    "name": "Giulia Fanti",
    "aliases": [],
@@ -1166,13 +1202,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:siva-theja-maguluri-dblpeaxbbaef",
-   "name": "Siva Theja Maguluri",
-   "aliases": [
-    "Theja Maguluri"
-   ],
+   "id": "name:vishal-misra-dblpcjxghce",
+   "name": "Vishal Misra",
+   "aliases": [],
    "dblp": [
-    "40/11045"
+    "29/6724"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1180,11 +1214,13 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:vishal-misra-dblpcjxghce",
-   "name": "Vishal Misra",
-   "aliases": [],
+   "id": "name:isaac-grosof-dblpbghxfbaa",
+   "name": "Isaac Grosof",
+   "aliases": [
+    "Izzy Grosof"
+   ],
    "dblp": [
-    "29/6724"
+    "167/5100"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1410,18 +1446,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:weina-wang-dblpiixccaa",
-   "name": "Weina Wang",
-   "aliases": [],
-   "dblp": [
-    "88/2200"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:nicolas-gast-dblpgexedgh",
    "name": "Nicolas Gast",
    "aliases": [],
@@ -1448,20 +1472,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:isaac-grosof-dblpbghxfbaa",
-   "name": "Isaac Grosof",
-   "aliases": [
-    "Izzy Grosof"
-   ],
-   "dblp": [
-    "167/5100"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:minghua-chen-dblpbcxedjfyb",
    "name": "Minghua Chen",
    "aliases": [],
@@ -1481,18 +1491,6 @@
    ],
    "dblp": [
     "64/4885"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:zhenhua-liu-dblpacxbicfyc",
-   "name": "Zhenhua Liu",
-   "aliases": [],
-   "dblp": [
-    "02/1825-2"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1754,6 +1752,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:giuliano-casale-dblpbgxcdgf",
+   "name": "Giuliano Casale",
+   "aliases": [],
+   "dblp": [
+    "16/2365"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:arif-merchant-dblpeaxdcje",
    "name": "Arif Merchant",
    "aliases": [],
@@ -2000,6 +2010,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:mohammad-a-islam-dblpeixdjae",
+   "name": "Mohammad A. Islam",
+   "aliases": [],
+   "dblp": [
+    "48/3904"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:nicolas-christianson-dblpdccxigei",
    "name": "Nicolas Christianson",
    "aliases": [],
@@ -2120,6 +2142,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:yudong-chen-dblpbfxbjhfyb",
+   "name": "Yudong Chen",
+   "aliases": [],
+   "dblp": [
+    "15/1975-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:zihui-ge-dblphgxfhhi",
    "name": "Zihui Ge",
    "aliases": [],
@@ -2156,11 +2190,13 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:giuliano-casale-dblpbgxcdgf",
-   "name": "Giuliano Casale",
-   "aliases": [],
+   "id": "name:christina-lee-yu-dblpcegxehge",
+   "name": "Christina Lee Yu",
+   "aliases": [
+    "Christina Yu"
+   ],
    "dblp": [
-    "16/2365"
+    "246/4764"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2778,6 +2814,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:tirthak-patel-dblpcaixbidj",
+   "name": "Tirthak Patel",
+   "aliases": [],
+   "dblp": [
+    "208/1839"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:umakishore-ramachandran-dblprxuramachandran",
    "name": "Umakishore Ramachandran",
    "aliases": [],
@@ -2831,32 +2879,6 @@
    "aliases": [],
    "dblp": [
     "15/7381"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:yudong-chen-dblpbfxbjhfyb",
-   "name": "Yudong Chen",
-   "aliases": [],
-   "dblp": [
-    "15/1975-1"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:christina-lee-yu-dblpcegxehge",
-   "name": "Christina Lee Yu",
-   "aliases": [
-    "Christina Yu"
-   ],
-   "dblp": [
-    "246/4764"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2986,6 +3008,18 @@
    ],
    "dblp": [
     "g/BrightenGodfrey"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:carlee-joe-wong-dblpeaxjjdh",
+   "name": "Carlee Joe-Wong",
+   "aliases": [],
+   "dblp": [
+    "40/9937"
    ],
    "orcid": "",
    "affiliations": [],
@@ -3391,6 +3425,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:daniel-s-berger-dblpbecxcgda",
+   "name": "Daniel S. Berger",
+   "aliases": [],
+   "dblp": [
+    "142/2630"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:david-e-culler-dblpcxdavideculler",
    "name": "David E. Culler",
    "aliases": [],
@@ -3480,6 +3526,18 @@
    "aliases": [],
    "dblp": [
     "g/GarthAGibson"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gauri-joshi-dblpbbjxdihc",
+   "name": "Gauri Joshi",
+   "aliases": [],
+   "dblp": [
+    "119/3872"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4023,18 +4081,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:tirthak-patel-dblpcaixbidj",
-   "name": "Tirthak Patel",
-   "aliases": [],
-   "dblp": [
-    "208/1839"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:tongxin-li-dblpbeaxhdfdyb",
    "name": "Tongxin Li",
    "aliases": [],
@@ -4265,6 +4311,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:benjamin-berg-dblpcadxigeh",
+   "name": "Benjamin Berg",
+   "aliases": [],
+   "dblp": [
+    "203/8647"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:bill-lin-dblplxbilllin",
    "name": "Bill Lin",
    "aliases": [],
@@ -4347,18 +4405,6 @@
    ],
    "dblp": [
     "22/3458"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:ricardo-bianchini-dblpifxchcc",
-   "name": "Ricardo Bianchini",
-   "aliases": [],
-   "dblp": [
-    "85/2722"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4603,6 +4649,18 @@
    ],
    "dblp": [
     "a/AndreaCArpaciDusseau"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrea-marin-dblphdxgfbc",
+   "name": "Andrea Marin",
+   "aliases": [],
+   "dblp": [
+    "73/6512"
    ],
    "orcid": "",
    "affiliations": [],
@@ -4886,11 +4944,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:daniel-s-berger-dblpbecxcgda",
-   "name": "Daniel S. Berger",
+   "id": "name:daniela-hurtado-lange-dblpcdgxchai",
+   "name": "Daniela Hurtado-Lange",
    "aliases": [],
    "dblp": [
-    "142/2630"
+    "236/2708"
    ],
    "orcid": "",
    "affiliations": [],
@@ -5406,6 +5464,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:jinhang-zuo-dblpbhjxibhj",
+   "name": "Jinhang Zuo",
+   "aliases": [],
+   "dblp": [
+    "179/8179"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jinyoung-han-dblpjexhjjgyb",
    "name": "Jinyoung Han",
    "aliases": [],
@@ -5696,18 +5766,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:mohammad-a-islam-dblpeixdjae",
-   "name": "Mohammad A. Islam",
-   "aliases": [],
-   "dblp": [
-    "48/3904"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:mohammad-arjomand-dblpiaxhagb",
    "name": "Mohammad Arjomand",
    "aliases": [],
@@ -5725,6 +5783,18 @@
    "aliases": [],
    "dblp": [
     "161/0904"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mosharaf-chowdhury-dblpecxbfbi",
+   "name": "Mosharaf Chowdhury",
+   "aliases": [],
+   "dblp": [
+    "42/1518"
    ],
    "orcid": "",
    "affiliations": [],
@@ -6024,6 +6094,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:ricardo-bianchini-dblpifxchcc",
+   "name": "Ricardo Bianchini",
+   "aliases": [],
+   "dblp": [
+    "85/2722"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:richard-p-martin-dblpffxdjec",
    "name": "Richard P. Martin",
    "aliases": [],
@@ -6120,6 +6202,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:sanjib-sur-dblpbegxabaf",
+   "name": "Sanjib Sur",
+   "aliases": [],
+   "dblp": [
+    "146/0105"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:scott-f-kaplan-dblphhxfcbe",
    "name": "Scott F. Kaplan",
    "aliases": [],
@@ -6149,6 +6243,18 @@
    "aliases": [],
    "dblp": [
     "g/SGhandeharizadeh"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sharayu-moharir-dblpbdaxjiij",
+   "name": "Sharayu Moharir",
+   "aliases": [],
+   "dblp": [
+    "130/9889"
    ],
    "orcid": "",
    "affiliations": [],
@@ -6668,6 +6774,20 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:alexandre-reiffers-masson-dblpbdjxahcc",
+   "name": "Alexandre Reiffers-Masson",
+   "aliases": [
+    "Alexandre Reiffers"
+   ],
+   "dblp": [
+    "139/0722"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:animashree-anandkumar-dblpcfxbfcj",
    "name": "Animashree Anandkumar",
    "aliases": [],
@@ -6721,18 +6841,6 @@
    "aliases": [],
    "dblp": [
     "86/2562"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:benjamin-berg-dblpcadxigeh",
-   "name": "Benjamin Berg",
-   "aliases": [],
-   "dblp": [
-    "203/8647"
    ],
    "orcid": "",
    "affiliations": [],
@@ -7002,18 +7110,6 @@
    "aliases": [],
    "dblp": [
     "47/6068"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:yuan-chen-dblpffxgjfiyb",
-   "name": "Yuan Chen",
-   "aliases": [],
-   "dblp": [
-    "55/6958-1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -7398,18 +7494,6 @@
    "aliases": [],
    "dblp": [
     "b/ABremlerBarr"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:andrea-marin-dblphdxgfbc",
-   "name": "Andrea Marin",
-   "aliases": [],
-   "dblp": [
-    "73/6512"
    ],
    "orcid": "",
    "affiliations": [],
@@ -8217,6 +8301,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:d-manjunath-dblphbxfahd",
+   "name": "D. Manjunath",
+   "aliases": [],
+   "dblp": [
+    "71/5073"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:dakshi-agrawal-dblpjixgab",
    "name": "Dakshi Agrawal",
    "aliases": [],
@@ -8246,18 +8342,6 @@
    "aliases": [],
    "dblp": [
     "195/1074"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:daniela-hurtado-lange-dblpcdgxchai",
-   "name": "Daniela Hurtado-Lange",
-   "aliases": [],
-   "dblp": [
-    "236/2708"
    ],
    "orcid": "",
    "affiliations": [],
@@ -8402,6 +8486,18 @@
    "aliases": [],
    "dblp": [
     "57/4762"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:diletta-olliaro-dblpdfexabfc",
+   "name": "Diletta Olliaro",
+   "aliases": [],
+   "dblp": [
+    "354/0152"
    ],
    "orcid": "",
    "affiliations": [],
@@ -8939,18 +9035,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:gauri-joshi-dblpbbjxdihc",
-   "name": "Gauri Joshi",
-   "aliases": [],
-   "dblp": [
-    "119/3872"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:geoff-kuenning-dblpeexfbfb",
    "name": "Geoffrey H. Kuenning",
    "aliases": [
@@ -9248,6 +9332,18 @@
    "aliases": [],
    "dblp": [
     "75/4947-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hem-regmi-dblpcigxbjga",
+   "name": "Hem Regmi",
+   "aliases": [],
+   "dblp": [
+    "286/1960"
    ],
    "orcid": "",
    "affiliations": [],
@@ -10483,6 +10579,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:md-rajib-hossen-dblpcjexgjfi",
+   "name": "Md Rajib Hossen",
+   "aliases": [],
+   "dblp": [
+    "294/6958"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:meenakshi-arunachalam-dblpdjxgfc",
    "name": "Meenakshi Arunachalam",
    "aliases": [],
@@ -11591,18 +11699,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:sanjib-sur-dblpbegxabaf",
-   "name": "Sanjib Sur",
-   "aliases": [],
-   "dblp": [
-    "146/0105"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:santiago-r-balseiro-dblpiexiicb",
    "name": "Santiago R. Balseiro",
    "aliases": [],
@@ -11711,6 +11807,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:shai-vardi-dblpcjxjfah",
+   "name": "Shai Vardi",
+   "aliases": [],
+   "dblp": [
+    "29/9507"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:shan-lu-dblpdbxfjbgyb",
    "name": "Shan Lu",
    "aliases": [],
@@ -11723,11 +11831,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:sharayu-moharir-dblpbdaxjiij",
-   "name": "Sharayu Moharir",
+   "id": "name:sharon-goldberg-dblpihxcdca",
+   "name": "Sharon Goldberg",
    "aliases": [],
    "dblp": [
-    "130/9889"
+    "87/2320"
    ],
    "orcid": "",
    "affiliations": [],
@@ -11735,11 +11843,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:sharon-goldberg-dblpihxcdca",
-   "name": "Sharon Goldberg",
+   "id": "name:shefali-ramakrishna-dblpdfgxjhjc",
+   "name": "Shefali Ramakrishna",
    "aliases": [],
    "dblp": [
-    "87/2320"
+    "356/9792"
    ],
    "orcid": "",
    "affiliations": [],
@@ -11824,6 +11932,18 @@
    "aliases": [],
    "dblp": [
     "41/2584"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shreshth-tuli-dblpcdaxhjhj",
+   "name": "Shreshth Tuli",
+   "aliases": [],
+   "dblp": [
+    "230/7979"
    ],
    "orcid": "",
    "affiliations": [],
@@ -12071,6 +12191,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:tan-n-le-dblphhxjjca",
+   "name": "Tan N. Le",
+   "aliases": [],
+   "dblp": [
+    "77/9920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:tareq-si-salem-dblpciexcgde",
    "name": "Tareq Si Salem",
    "aliases": [],
@@ -12215,11 +12347,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:tyler-sam-dblpcfgxbhcd",
+   "name": "Tyler Sam",
+   "aliases": [],
+   "dblp": [
+    "256/1723"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:upamanyu-madhow-dblpmxupamanyumadhow",
    "name": "Upamanyu Madhow",
    "aliases": [],
    "dblp": [
     "m/UpamanyuMadhow"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:vaneet-aggarwal-dblpjbxgfga",
+   "name": "Vaneet Aggarwal",
+   "aliases": [],
+   "dblp": [
+    "91/6560"
    ],
    "orcid": "",
    "affiliations": [],
@@ -12419,6 +12575,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:xiao-sun-dblpdaxcacye",
+   "name": "Xiao Sun",
+   "aliases": [],
+   "dblp": [
+    "30/202-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:xiao-zhang-dblpejxeehi",
    "name": "Xiao Zhang",
    "aliases": [],
@@ -12484,6 +12652,18 @@
    "aliases": [],
    "dblp": [
     "139/4363"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaoxi-zhang-dblpgcxfddhyb",
+   "name": "Xiaoxi Zhang",
+   "aliases": [],
+   "dblp": [
+    "62/5337-1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -12671,6 +12851,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:yige-hong-dblpdabxijcf",
+   "name": "Yige Hong",
+   "aliases": [],
+   "dblp": [
+    "301/8925"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:yiguang-zhang-dblpbehxegce",
    "name": "Yiguang Zhang",
    "aliases": [],
@@ -12827,6 +13019,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:yuan-chen-dblpffxgjfiyb",
+   "name": "Yuan Chen",
+   "aliases": [],
+   "dblp": [
+    "55/6958-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:yuan-zhong-dblpcaxiaaa",
    "name": "Yuan Zhong",
    "aliases": [],
@@ -12844,6 +13048,18 @@
    "aliases": [],
    "dblp": [
     "11/3546"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuanyuan-li-dblpebxfcdc",
+   "name": "Yuanyuan Li",
+   "aliases": [],
+   "dblp": [
+    "41/5232"
    ],
    "orcid": "",
    "affiliations": [],
@@ -12952,6 +13168,18 @@
    "aliases": [],
    "dblp": [
     "70/8170-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zhihui-shao-dblpcdgxcfgh",
+   "name": "Zhihui Shao",
+   "aliases": [],
+   "dblp": [
+    "236/2567"
    ],
    "orcid": "",
    "affiliations": [],
@@ -13131,20 +13359,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:alexandre-reiffers-masson-dblpbdjxahcc",
-   "name": "Alexandre Reiffers-Masson",
-   "aliases": [
-    "Alexandre Reiffers"
-   ],
-   "dblp": [
-    "139/0722"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:aman-shaikh-dblpsxamanshaikh",
    "name": "Aman Shaikh",
    "aliases": [],
@@ -13198,18 +13412,6 @@
    "aliases": [],
    "dblp": [
     "32/6762"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:carlee-joe-wong-dblpeaxjjdh",
-   "name": "Carlee Joe-Wong",
-   "aliases": [],
-   "dblp": [
-    "40/9937"
    ],
    "orcid": "",
    "affiliations": [],
@@ -13651,6 +13853,20 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:prakirt-raj-jhunjhunwala-dblpcedxabij",
+   "name": "Prakirt Raj Jhunjhunwala",
+   "aliases": [
+    "Prakirt Jhunjhunwala"
+   ],
+   "dblp": [
+    "243/0189"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:praneeth-netrapalli-dblpfexihhf",
    "name": "Praneeth Netrapalli",
    "aliases": [],
@@ -13728,6 +13944,18 @@
    "aliases": [],
    "dblp": [
     "79/5634"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siddhartha-sen-dblpfixjgi",
+   "name": "Siddhartha Sen",
+   "aliases": [],
+   "dblp": [
+    "58/968"
    ],
    "orcid": "",
    "affiliations": [],
@@ -14090,6 +14318,18 @@
    "aliases": [],
    "dblp": [
     "137/8732"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:abhishek-k-umrawal-dblpchaxjiff",
+   "name": "Abhishek K. Umrawal",
+   "aliases": [],
+   "dblp": [
+    "270/9855"
    ],
    "orcid": "",
    "affiliations": [],
@@ -14697,6 +14937,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:alessandro-zocca-dblpbbjxfbai",
+   "name": "Alessandro Zocca",
+   "aliases": [],
+   "dblp": [
+    "119/5108"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:alex-c-snoeren-dblpsxalexcsnoeren",
    "name": "Alex C. Snoeren",
    "aliases": [],
@@ -15038,6 +15290,30 @@
    "aliases": [],
    "dblp": [
     "48/6119"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amaan-rahman-dblpdefxbiec",
+   "name": "Amaan Rahman",
+   "aliases": [],
+   "dblp": [
+    "345/1842"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:amanda-camacho-novaes-de-oliveira-dblpdhaxjfcj",
+   "name": "Amanda Camacho Novaes de Oliveira",
+   "aliases": [],
+   "dblp": [
+    "370/9529"
    ],
    "orcid": "",
    "affiliations": [],
@@ -15698,6 +15974,18 @@
    "aliases": [],
    "dblp": [
     "55/654"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:angelo-rodio-dblpcjgxiggc",
+   "name": "Angelo Rodio",
+   "aliases": [],
+   "dblp": [
+    "296/8662"
    ],
    "orcid": "",
    "affiliations": [],
@@ -17102,6 +17390,18 @@
    "aliases": [],
    "dblp": [
     "249/4140"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:beatriz-pereira-de-souza-dblpdhaxjchh",
+   "name": "Beatriz Pereira de Souza",
+   "aliases": [],
+   "dblp": [
+    "370/9277"
    ],
    "orcid": "",
    "affiliations": [],
@@ -19005,6 +19305,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:chen-liang-dblpdfxdccb",
+   "name": "Chen Liang",
+   "aliases": [],
+   "dblp": [
+    "35/3221"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:chen-lin-dblpdhxdbac",
    "name": "Chen Lin",
    "aliases": [],
@@ -19701,6 +20013,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:chunhui-duan-dblpbiexdehf",
+   "name": "Chunhui Duan",
+   "aliases": [],
+   "dblp": [
+    "184/3475"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:chunqiang-tang-dblpibxedab",
    "name": "Chunqiang Tang",
    "aliases": [],
@@ -19754,6 +20078,18 @@
    "aliases": [],
    "dblp": [
     "07/656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ciro-guida-dblpdcjxdigd",
+   "name": "Ciro Guida",
+   "aliases": [],
+   "dblp": [
+    "329/3863"
    ],
    "orcid": "",
    "affiliations": [],
@@ -20061,18 +20397,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:d-manjunath-dblphbxfahd",
-   "name": "D. Manjunath",
-   "aliases": [],
-   "dblp": [
-    "71/5073"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:d-r-partridge-dblpgixfaah",
    "name": "D. R. Partridge",
    "aliases": [],
@@ -20145,11 +20469,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:daichi-kuroda-dblpdeixjcdg",
+   "name": "Daichi Kuroda",
+   "aliases": [],
+   "dblp": [
+    "348/9236"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:daiping-liu-dblpbfaxfegf",
    "name": "Daiping Liu",
    "aliases": [],
    "dblp": [
     "150/5465"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daksh-mittal-dblpddjxgcee",
+   "name": "Daksh Mittal",
+   "aliases": [],
+   "dblp": [
+    "339/6244"
    ],
    "orcid": "",
    "affiliations": [],
@@ -21561,18 +21909,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:diletta-olliaro-dblpdfexabfc",
-   "name": "Diletta Olliaro",
-   "aliases": [],
-   "dblp": [
-    "354/0152"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:dilip-nijagal-simha-dblpefxbabgb",
    "name": "Dilip Nijagal Simha",
    "aliases": [],
@@ -21866,6 +22202,18 @@
    "aliases": [],
    "dblp": [
     "34/3543"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dong-chen-dblpeexddhb",
+   "name": "Dong Chen",
+   "aliases": [],
+   "dblp": [
+    "44/3371"
    ],
    "orcid": "",
    "affiliations": [],
@@ -22442,6 +22790,18 @@
    "aliases": [],
    "dblp": [
     "282/7503"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:edwin-peng-dblpdchxichc",
+   "name": "Edwin Peng",
+   "aliases": [],
+   "dblp": [
+    "327/8272"
    ],
    "orcid": "",
    "affiliations": [],
@@ -24189,6 +24549,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:gaurav-gautam-dblpchexhgfa",
+   "name": "Gaurav Gautam",
+   "aliases": [],
+   "dblp": [
+    "274/7650"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:gaurav-s-kasbekar-dblpgbxhbib",
+   "name": "Gaurav S. Kasbekar",
+   "aliases": [],
+   "dblp": [
+    "61/7181"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:gautam-akiwate-dblpccexcdgd",
    "name": "Gautam Akiwate",
    "aliases": [],
@@ -25893,18 +26277,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:hem-regmi-dblpcigxbjga",
-   "name": "Hem Regmi",
-   "aliases": [],
-   "dblp": [
-    "286/1960"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:hendrik-blockeel-dblpgjxgbdg",
    "name": "Hendrik Blockeel",
    "aliases": [],
@@ -26042,6 +26414,18 @@
    "aliases": [],
    "dblp": [
     "93/5068"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:himanshu-dblpcfaxhfeh",
+   "name": "Himanshu",
+   "aliases": [],
+   "dblp": [
+    "250/7547"
    ],
    "orcid": "",
    "affiliations": [],
@@ -26757,6 +27141,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:ibtihal-el-mimouni-dblpebdxbcib",
+   "name": "Ibtihal El Mimouni",
+   "aliases": [],
+   "dblp": [
+    "413/1281"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:idan-yaniv-dblpbibxbedc",
    "name": "Idan Yaniv",
    "aliases": [],
@@ -27098,6 +27494,18 @@
    "aliases": [],
    "dblp": [
     "s/IsaacDScherson"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:isabel-amigo-dblpjfxhfec",
+   "name": "Isabel Amigo",
+   "aliases": [],
+   "dblp": [
+    "95/7542"
    ],
    "orcid": "",
    "affiliations": [],
@@ -28022,6 +28430,18 @@
    "aliases": [],
    "dblp": [
     "14/85"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jason-han-dblpeacxfdcd",
+   "name": "Jason Han",
+   "aliases": [],
+   "dblp": [
+    "402/5323"
    ],
    "orcid": "",
    "affiliations": [],
@@ -29361,18 +29781,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:jinhang-zuo-dblpbhjxibhj",
-   "name": "Jinhang Zuo",
-   "aliases": [],
-   "dblp": [
-    "179/8179"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:jinho-suh-dblphgxhbbi",
    "name": "Jinho Suh",
    "aliases": [],
@@ -30657,6 +31065,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:junjie-qin-dblpacxbefe",
+   "name": "Junjie Qin",
+   "aliases": [],
+   "dblp": [
+    "02/1454"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:junshan-zhang-dblpfjxbcdc",
    "name": "Junshan Zhang",
    "aliases": [],
@@ -30782,6 +31202,18 @@
    "aliases": [],
    "dblp": [
     "66/6098"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:justin-wang-dblpbfaxgjfe",
+   "name": "Justin Wang",
+   "aliases": [],
+   "dblp": [
+    "150/6954"
    ],
    "orcid": "",
    "affiliations": [],
@@ -31310,6 +31742,18 @@
    "aliases": [],
    "dblp": [
     "o/KatiaObraczka"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kaushik-saha-dblphcxhdah",
+   "name": "Kaushik Saha",
+   "aliases": [],
+   "dblp": [
+    "72/7307"
    ],
    "orcid": "",
    "affiliations": [],
@@ -31893,6 +32337,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:kumar-saurav-dblpebxhhbj",
+   "name": "Kumar Saurav",
+   "aliases": [],
+   "dblp": [
+    "41/7719"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:kun-fu-dblpigxcgefyc",
    "name": "Kun Fu",
    "aliases": [],
@@ -32078,6 +32534,18 @@
    "aliases": [],
    "dblp": [
     "10/5900"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kyunghan-lee-dblpejxgfdc",
+   "name": "Kyunghan Lee",
+   "aliases": [],
+   "dblp": [
+    "49/6532"
    ],
    "orcid": "",
    "affiliations": [],
@@ -32935,6 +33403,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:linqi-guo-dblpbjbxhhih",
+   "name": "Linqi Guo",
+   "aliases": [],
+   "dblp": [
+    "191/7787"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:lioba-heimbach-dblpcffxejbb",
    "name": "Lioba Heimbach",
    "aliases": [],
@@ -33115,6 +33595,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:louis-hauseux-dblpdejxecie",
+   "name": "Louis Hauseux",
+   "aliases": [],
+   "dblp": [
+    "349/4284"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:lu-peng-dblpbgxgbjjyb",
    "name": "Lu Peng",
    "aliases": [],
@@ -33144,6 +33636,18 @@
    "aliases": [],
    "dblp": [
     "266/2372"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:lucia-rhode-dblpdfaxjjcd",
+   "name": "Lucia Rhode",
+   "aliases": [],
+   "dblp": [
+    "350/9923"
    ],
    "orcid": "",
    "affiliations": [],
@@ -33216,6 +33720,18 @@
    "aliases": [],
    "dblp": [
     "64/2503"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:luiz-maltar-castello-branco-dblpcbixegef",
+   "name": "Luiz Maltar Castello Branco",
+   "aliases": [],
+   "dblp": [
+    "218/4645"
    ],
    "orcid": "",
    "affiliations": [],
@@ -33523,6 +34039,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:mahshid-ghasemi-dblpdafxhede",
+   "name": "Mahshid Ghasemi",
+   "aliases": [],
+   "dblp": [
+    "305/7434"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:maialen-larranaga-dblpbdgxcabh",
    "name": "Maialen Larrañaga",
    "aliases": [],
@@ -33804,6 +34332,18 @@
    "aliases": [],
    "dblp": [
     "73/5470"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:marcio-nunes-de-miranda-dblpdbgxehie",
+   "name": "Marcio Nunes De Miranda",
+   "aliases": [],
+   "dblp": [
+    "316/4784"
    ],
    "orcid": "",
    "affiliations": [],
@@ -35419,6 +35959,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:ming-xiang-dblpiexgccf",
+   "name": "Ming Xiang",
+   "aliases": [],
+   "dblp": [
+    "84/6225"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ming-zhang-dblphdxbieeyci",
    "name": "Ming Zhang",
    "aliases": [],
@@ -35700,6 +36252,18 @@
    "aliases": [],
    "dblp": [
     "08/7068"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:mo-niu-dblpdgaxccbb",
+   "name": "Mo Niu",
+   "aliases": [],
+   "dblp": [
+    "360/2211"
    ],
    "orcid": "",
    "affiliations": [],
@@ -36012,18 +36576,6 @@
    "aliases": [],
    "dblp": [
     "c/MosesCharikar"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:mosharaf-chowdhury-dblpecxbfbi",
-   "name": "Mosharaf Chowdhury",
-   "aliases": [],
-   "dblp": [
-    "42/1518"
    ],
    "orcid": "",
    "affiliations": [],
@@ -36667,6 +37219,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:nicholas-r-jennings-dblpjxnicholasrjennings",
+   "name": "Nicholas R. Jennings",
+   "aliases": [],
+   "dblp": [
+    "j/NicholasRJennings"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:nick-mckeown-dblpmxnickmckeown",
    "name": "Nick McKeown",
    "aliases": [],
@@ -36732,6 +37296,18 @@
    "aliases": [],
    "dblp": [
     "69/5601"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikhil-karamchandani-dblpchxeii",
+   "name": "Nikhil Karamchandani",
+   "aliases": [],
+   "dblp": [
+    "27/488"
    ],
    "orcid": "",
    "affiliations": [],
@@ -36900,6 +37476,30 @@
    "aliases": [],
    "dblp": [
     "36/2861"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nishat-ahmed-dblpdfaxjhdg",
+   "name": "Nishat Ahmed",
+   "aliases": [],
+   "dblp": [
+    "350/9736"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nitesh-kumar-dblpgaxicid",
+   "name": "Nitesh Kumar",
+   "aliases": [],
+   "dblp": [
+    "60/8283"
    ],
    "orcid": "",
    "affiliations": [],
@@ -37267,6 +37867,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:osayamen-jonathan-aimuyo-dblpeajxiajg",
+   "name": "Osayamen Jonathan Aimuyo",
+   "aliases": [],
+   "dblp": [
+    "409/8096"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:osman-emre-dai-dblpcacxhaga",
    "name": "Osman Emre Dai",
    "aliases": [],
@@ -37284,6 +37896,18 @@
    "aliases": [],
    "dblp": [
     "79/1809"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:osman-yagan-dblpadxidjf",
+   "name": "Osman Yagan",
+   "aliases": [],
+   "dblp": [
+    "03/8395"
    ],
    "orcid": "",
    "affiliations": [],
@@ -37560,6 +38184,18 @@
    "aliases": [],
    "dblp": [
     "85/5290"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:parimal-parag-dblpedxicgd",
+   "name": "Parimal Parag",
+   "aliases": [],
+   "dblp": [
+    "43/8263"
    ],
    "orcid": "",
    "affiliations": [],
@@ -37908,6 +38544,18 @@
    "aliases": [],
    "dblp": [
     "41/8356"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:payali-das-dblpcgaxhfgi",
+   "name": "Payali Das",
+   "aliases": [],
+   "dblp": [
+    "260/7568"
    ],
    "orcid": "",
    "affiliations": [],
@@ -38755,6 +39403,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:qi-li-dblpbibxcgii",
+   "name": "Qi Li",
+   "aliases": [],
+   "dblp": [
+    "181/2688"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:qi-pang-dblpeexiecb",
    "name": "Qi Pang",
    "aliases": [],
@@ -39451,6 +40111,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:rahul-vaze-dblpiaxfaei",
+   "name": "Rahul Vaze",
+   "aliases": [],
+   "dblp": [
+    "80/5048"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:raj-joshi-dblpbdhxaihe",
    "name": "Raj Joshi",
    "aliases": [],
@@ -39600,6 +40272,18 @@
    "aliases": [],
    "dblp": [
     "18/4261"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ram-rajagopal-dblpgjxdfff",
+   "name": "Ram Rajagopal",
+   "aliases": [],
+   "dblp": [
+    "69/3555"
    ],
    "orcid": "",
    "affiliations": [],
@@ -41143,6 +41827,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:rooji-jinan-dblpcgbxcijh",
+   "name": "Rooji Jinan",
+   "aliases": [],
+   "dblp": [
+    "261/2897"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:rosemary-candlin-dblpddxdah",
    "name": "Rosemary Candlin",
    "aliases": [],
@@ -41256,6 +41952,18 @@
    "aliases": [],
    "dblp": [
     "33/247"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rudrabhotla-sri-prakash-dblpcchxiahb",
+   "name": "Rudrabhotla Sri Prakash",
+   "aliases": [],
+   "dblp": [
+    "227/8071"
    ],
    "orcid": "",
    "affiliations": [],
@@ -41635,6 +42343,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:sabina-rossi-dblprxsrossi",
+   "name": "Sabina Rossi",
+   "aliases": [],
+   "dblp": [
+    "r/SRossi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:sachin-adlakha-dblpffxfdca",
    "name": "Sachin Adlakha",
    "aliases": [],
@@ -41911,6 +42631,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:samarth-gupta-dblpeixbaagj",
+   "name": "Samarth Gupta",
+   "aliases": [],
+   "dblp": [
+    "48/10069"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:sameer-pande-dblpcfhxcedd",
    "name": "Sameer Pande",
    "aliases": [],
@@ -42048,6 +42780,18 @@
    "aliases": [],
    "dblp": [
     "20/3437"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sandeep-juneja-dblpjixfdjj",
+   "name": "Sandeep Juneja",
+   "aliases": [],
+   "dblp": [
+    "98/5399"
    ],
    "orcid": "",
    "affiliations": [],
@@ -42775,11 +43519,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:shai-vardi-dblpcjxjfah",
-   "name": "Shai Vardi",
+   "id": "name:shan-hsiang-shen-dblpjgxbabfi",
+   "name": "Shan-Hsiang Shen",
    "aliases": [],
    "dblp": [
-    "29/9507"
+    "96/10158"
    ],
    "orcid": "",
    "affiliations": [],
@@ -42924,18 +43668,6 @@
    "aliases": [],
    "dblp": [
     "183/0710"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:shefali-ramakrishna-dblpdfgxjhjc",
-   "name": "Shefali Ramakrishna",
-   "aliases": [],
-   "dblp": [
-    "356/9792"
    ],
    "orcid": "",
    "affiliations": [],
@@ -43332,6 +44064,18 @@
    "aliases": [],
    "dblp": [
     "07/6713-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:shubhada-agrawal-dblpcehxjgfd",
+   "name": "Shubhada Agrawal",
+   "aliases": [],
+   "dblp": [
+    "247/9653"
    ],
    "orcid": "",
    "affiliations": [],
@@ -44731,6 +45475,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:sudeshna-biswas-dblpdfexbchc",
+   "name": "Sudeshna Biswas",
+   "aliases": [],
+   "dblp": [
+    "354/1272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:sudipto-guha-dblpgxsudiptoguha",
    "name": "Sudipto Guha",
    "aliases": [],
@@ -45084,6 +45840,30 @@
    "aliases": [],
    "dblp": [
     "58/5099"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sushmita-ghosh-dblpcgaxhdeh",
+   "name": "Sushmita Ghosh",
+   "aliases": [],
+   "dblp": [
+    "260/7347"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:swades-de-dblphfxdgea",
+   "name": "Swades De",
+   "aliases": [],
+   "dblp": [
+    "75/3640"
    ],
    "orcid": "",
    "affiliations": [],
@@ -46051,6 +46831,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:tianhao-huang-dblpbjexdjai",
+   "name": "Tianhao Huang",
+   "aliases": [],
+   "dblp": [
+    "194/3908"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:tianji-jiang-dblpagxfhdf",
    "name": "Tianji Jiang",
    "aliases": [],
@@ -46567,6 +47359,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:tuhinangshu-choudhury-dblpcecxgdji",
+   "name": "Tuhinangshu Choudhury",
+   "aliases": [],
+   "dblp": [
+    "242/6398"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:turgay-korkmaz-dblpcbxdfih",
    "name": "Turgay Korkmaz",
    "aliases": [],
@@ -46596,18 +47400,6 @@
    "aliases": [],
    "dblp": [
     "07/7482"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:tyler-sam-dblpcfgxbhcd",
-   "name": "Tyler Sam",
-   "aliases": [],
-   "dblp": [
-    "256/1723"
    ],
    "orcid": "",
    "affiliations": [],
@@ -48019,6 +48811,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:wenxin-li-dblpccxcaba",
+   "name": "Wenxin Li",
+   "aliases": [],
+   "dblp": [
+    "22/2010"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:wenxuan-zhang-dblpifxbbhh",
    "name": "Wenxuan Zhang",
    "aliases": [],
@@ -48355,6 +49159,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:wonjun-hwang-dblpcdxhji",
+   "name": "Wonjun Hwang",
+   "aliases": [],
+   "dblp": [
+    "23/798"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:wonmi-choi-dblpdiexieff",
    "name": "Wonmi Choi",
    "aliases": [],
@@ -48504,6 +49320,18 @@
    "aliases": [],
    "dblp": [
     "26/8499"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiangan-he-dblpdhbxaceb",
+   "name": "Xiangan He",
+   "aliases": [],
+   "dblp": [
+    "371/0241"
    ],
    "orcid": "",
    "affiliations": [],
@@ -48931,18 +49759,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:xiaoxi-zhang-dblpgcxfddhyb",
-   "name": "Xiaoxi Zhang",
-   "aliases": [],
-   "dblp": [
-    "62/5337-1"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:xiaoxiao-yu-dblpcdxbaagb",
    "name": "Xiaoxiao Yu",
    "aliases": [],
@@ -48972,6 +49788,18 @@
    "aliases": [],
    "dblp": [
     "95/11478"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xiaozhi-zhu-dblpchaxiebd",
+   "name": "Xiaozhi Zhu",
+   "aliases": [],
+   "dblp": [
+    "270/8413"
    ],
    "orcid": "",
    "affiliations": [],
@@ -49224,6 +50052,18 @@
    "aliases": [],
    "dblp": [
     "83/6331-4"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:xuan-ding-dblpeixjhbd",
+   "name": "Xuan Ding",
+   "aliases": [],
+   "dblp": [
+    "48/9713"
    ],
    "orcid": "",
    "affiliations": [],
@@ -50191,6 +51031,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:yichen-ruan-dblpcdgxceii",
+   "name": "Yichen Ruan",
+   "aliases": [],
+   "dblp": [
+    "236/2488"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:yicheng-huo-dblpeccxdhjc",
    "name": "Yicheng Huo",
    "aliases": [],
@@ -50232,18 +51084,6 @@
    "aliases": [],
    "dblp": [
     "200/8215-2"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:yige-hong-dblpdabxijcf",
-   "name": "Yige Hong",
-   "aliases": [],
-   "dblp": [
-    "301/8925"
    ],
    "orcid": "",
    "affiliations": [],
@@ -50304,6 +51144,18 @@
    "aliases": [],
    "dblp": [
     "76/5416-9"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yinan-zhu-dblpccjxjidg",
+   "name": "Yinan Zhu",
+   "aliases": [],
+   "dblp": [
+    "229/9836"
    ],
    "orcid": "",
    "affiliations": [],
@@ -50448,6 +51300,18 @@
    "aliases": [],
    "dblp": [
     "167/3960"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yiyang-wang-dblpdfxfigg",
+   "name": "Yiyang Wang",
+   "aliases": [],
+   "dblp": [
+    "35/5866"
    ],
    "orcid": "",
    "affiliations": [],
@@ -50700,6 +51564,18 @@
    "aliases": [],
    "dblp": [
     "70/4287"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yoora-kim-dblpajxhfdd",
+   "name": "Yoora Kim",
+   "aliases": [],
+   "dblp": [
+    "09/7533"
    ],
    "orcid": "",
    "affiliations": [],
@@ -51031,18 +51907,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:yuanyuan-li-dblpebxfcdc",
-   "name": "Yuanyuan Li",
-   "aliases": [],
-   "dblp": [
-    "41/5232"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:yuanyuan-yuan-dblpcjfxfchhyb",
    "name": "Yuanyuan Yuan",
    "aliases": [],
@@ -51319,6 +52183,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:yuncheng-yao-dblpebcxjici",
+   "name": "Yuncheng Yao",
+   "aliases": [],
+   "dblp": [
+    "412/9828"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:yung-chih-chen-dblpidxchbb",
    "name": "Yung-Chih Chen",
    "aliases": [],
@@ -51552,6 +52428,18 @@
    "aliases": [],
    "dblp": [
     "19/5261"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zahidur-talukder-dblpchaxahii",
+   "name": "Zahidur Talukder",
+   "aliases": [],
+   "dblp": [
+    "270/0788"
    ],
    "orcid": "",
    "affiliations": [],
@@ -52027,18 +52915,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:zhihui-shao-dblpcdgxcfgh",
-   "name": "Zhihui Shao",
-   "aliases": [],
-   "dblp": [
-    "236/2567"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:zhijun-wang-dblpdhxbfjdyb",
    "name": "Zhijun Wang",
    "aliases": [],
@@ -52248,6 +53124,18 @@
    "aliases": [],
    "dblp": [
     "379/7001"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:zifeng-niu-dblpdahxdhfi",
+   "name": "Zifeng Niu",
+   "aliases": [],
+   "dblp": [
+    "307/3758"
    ],
    "orcid": "",
    "affiliations": [],
@@ -53189,18 +54077,6 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:marija-d-ilic-dblpcixbjja",
-   "name": "Marija Ilić",
-   "aliases": [],
-   "dblp": [
-    "28/1990"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
    "id": "name:maryam-fazel-dblpbaxcdaj",
    "name": "Maryam Fazel",
    "aliases": [],
@@ -53403,18 +54279,6 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:prakirt-raj-jhunjhunwala-dblpcedxabij",
-   "name": "Prakirt Jhunjhunwala",
-   "aliases": [],
-   "dblp": [
-    "243/0189"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
    "id": "name:raif-o-onvural-dblpghxedc",
    "name": "Raif O. Onvural",
    "aliases": [],
@@ -53588,18 +54452,6 @@
    "aliases": [],
    "dblp": [
     "37/6406"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
-   "id": "name:siddhartha-sen-dblpfixjgi",
-   "name": "Siddhartha Sen",
-   "aliases": [],
-   "dblp": [
-    "58/968"
    ],
    "orcid": "",
    "affiliations": [],
@@ -85284,62 +86136,6 @@
    "id": "sigmetrics2013:004",
    "edition": 39,
    "year": 2013,
-   "kind": "keynote",
-   "title": "Leveraging Renewable Energy in Datacenters: Present and Future",
-   "session": "Keynotes and award talks",
-   "people": [
-    {
-     "id": "name:ricardo-bianchini-dblpifxchcc",
-     "as_printed": "Ricardo Bianchini"
-    }
-   ]
-  },
-  {
-   "id": "sigmetrics2013:005",
-   "edition": 39,
-   "year": 2013,
-   "kind": "keynote",
-   "title": "Engineering IT-Enabled Sustainable Electricity Services: The Tale of Two Low-Cost Green Azores Islands",
-   "session": "Keynotes and award talks",
-   "people": [
-    {
-     "id": "name:marija-d-ilic-dblpcixbjja",
-     "as_printed": "Marija Ilić"
-    }
-   ]
-  },
-  {
-   "id": "sigmetrics2013:006",
-   "edition": 39,
-   "year": 2013,
-   "kind": "keynote",
-   "title": "Demand Side Energy Management in Smart Buildings",
-   "session": "Keynotes and award talks",
-   "people": [
-    {
-     "id": "name:prashant-j-shenoy-dblpsxprashantjshenoy",
-     "as_printed": "Prashant Shenoy"
-    }
-   ]
-  },
-  {
-   "id": "sigmetrics2013:007",
-   "edition": 39,
-   "year": 2013,
-   "kind": "keynote",
-   "title": "Towards the Design and Operation of Net-Zero Energy Data Centers",
-   "session": "Keynotes and award talks",
-   "people": [
-    {
-     "id": "name:yuan-chen-dblpffxgjfiyb",
-     "as_printed": "Yuan Chen"
-    }
-   ]
-  },
-  {
-   "id": "sigmetrics2013:008",
-   "edition": 39,
-   "year": 2013,
    "kind": "session",
    "title": "WiFi and Cellular Networks",
    "session": "",
@@ -85352,7 +86148,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:009",
+   "id": "sigmetrics2013:005",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85386,7 +86182,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:010",
+   "id": "sigmetrics2013:006",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85420,7 +86216,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:011",
+   "id": "sigmetrics2013:007",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85454,7 +86250,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:012",
+   "id": "sigmetrics2013:008",
    "edition": 39,
    "year": 2013,
    "kind": "session",
@@ -85469,7 +86265,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:013",
+   "id": "sigmetrics2013:009",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85487,7 +86283,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:014",
+   "id": "sigmetrics2013:010",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85517,7 +86313,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:015",
+   "id": "sigmetrics2013:011",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85539,7 +86335,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:016",
+   "id": "sigmetrics2013:012",
    "edition": 39,
    "year": 2013,
    "kind": "session",
@@ -85554,7 +86350,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:017",
+   "id": "sigmetrics2013:013",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85576,7 +86372,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:018",
+   "id": "sigmetrics2013:014",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85598,7 +86394,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:019",
+   "id": "sigmetrics2013:015",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85624,7 +86420,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:020",
+   "id": "sigmetrics2013:016",
    "edition": 39,
    "year": 2013,
    "kind": "session",
@@ -85639,7 +86435,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:021",
+   "id": "sigmetrics2013:017",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85661,7 +86457,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:022",
+   "id": "sigmetrics2013:018",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85679,7 +86475,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:023",
+   "id": "sigmetrics2013:019",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85701,7 +86497,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:024",
+   "id": "sigmetrics2013:020",
    "edition": 39,
    "year": 2013,
    "kind": "session",
@@ -85716,7 +86512,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:025",
+   "id": "sigmetrics2013:021",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85742,7 +86538,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:026",
+   "id": "sigmetrics2013:022",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85760,7 +86556,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:027",
+   "id": "sigmetrics2013:023",
    "edition": 39,
    "year": 2013,
    "kind": "session",
@@ -85775,7 +86571,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:028",
+   "id": "sigmetrics2013:024",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85797,7 +86593,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:029",
+   "id": "sigmetrics2013:025",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85811,7 +86607,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:030",
+   "id": "sigmetrics2013:026",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85829,7 +86625,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:031",
+   "id": "sigmetrics2013:027",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85847,7 +86643,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:032",
+   "id": "sigmetrics2013:028",
    "edition": 39,
    "year": 2013,
    "kind": "session",
@@ -85862,7 +86658,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:033",
+   "id": "sigmetrics2013:029",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85884,7 +86680,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:034",
+   "id": "sigmetrics2013:030",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85910,7 +86706,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:035",
+   "id": "sigmetrics2013:031",
    "edition": 39,
    "year": 2013,
    "kind": "session",
@@ -85925,7 +86721,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:036",
+   "id": "sigmetrics2013:032",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85951,7 +86747,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:037",
+   "id": "sigmetrics2013:033",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85969,7 +86765,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:038",
+   "id": "sigmetrics2013:034",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -85987,7 +86783,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:039",
+   "id": "sigmetrics2013:035",
    "edition": 39,
    "year": 2013,
    "kind": "session",
@@ -86002,7 +86798,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:040",
+   "id": "sigmetrics2013:036",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -86020,7 +86816,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:041",
+   "id": "sigmetrics2013:037",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -86042,7 +86838,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:042",
+   "id": "sigmetrics2013:038",
    "edition": 39,
    "year": 2013,
    "kind": "paper",
@@ -86064,7 +86860,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:043",
+   "id": "sigmetrics2013:039",
    "edition": 39,
    "year": 2013,
    "kind": "session",
@@ -86073,7 +86869,7 @@
    "people": []
   },
   {
-   "id": "sigmetrics2013:044",
+   "id": "sigmetrics2013:040",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86111,7 +86907,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:045",
+   "id": "sigmetrics2013:041",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86129,7 +86925,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:046",
+   "id": "sigmetrics2013:042",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86155,7 +86951,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:047",
+   "id": "sigmetrics2013:043",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86177,7 +86973,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:048",
+   "id": "sigmetrics2013:044",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86207,7 +87003,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:049",
+   "id": "sigmetrics2013:045",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86229,7 +87025,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:050",
+   "id": "sigmetrics2013:046",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86255,7 +87051,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:051",
+   "id": "sigmetrics2013:047",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86281,7 +87077,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:052",
+   "id": "sigmetrics2013:048",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86307,7 +87103,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:053",
+   "id": "sigmetrics2013:049",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86333,7 +87129,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:054",
+   "id": "sigmetrics2013:050",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86351,7 +87147,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:055",
+   "id": "sigmetrics2013:051",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86373,7 +87169,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:056",
+   "id": "sigmetrics2013:052",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86403,7 +87199,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:057",
+   "id": "sigmetrics2013:053",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86433,7 +87229,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:058",
+   "id": "sigmetrics2013:054",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86455,7 +87251,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:059",
+   "id": "sigmetrics2013:055",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86477,7 +87273,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:060",
+   "id": "sigmetrics2013:056",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86503,7 +87299,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:061",
+   "id": "sigmetrics2013:057",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86525,7 +87321,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:062",
+   "id": "sigmetrics2013:058",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86543,7 +87339,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:063",
+   "id": "sigmetrics2013:059",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86557,7 +87353,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:064",
+   "id": "sigmetrics2013:060",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86575,7 +87371,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:065",
+   "id": "sigmetrics2013:061",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86601,7 +87397,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:066",
+   "id": "sigmetrics2013:062",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86631,7 +87427,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:067",
+   "id": "sigmetrics2013:063",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86669,7 +87465,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:068",
+   "id": "sigmetrics2013:064",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86707,7 +87503,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:069",
+   "id": "sigmetrics2013:065",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86729,7 +87525,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:070",
+   "id": "sigmetrics2013:066",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86767,7 +87563,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:071",
+   "id": "sigmetrics2013:067",
    "edition": 39,
    "year": 2013,
    "kind": "poster",
@@ -86793,7 +87589,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:072",
+   "id": "sigmetrics2013:068",
    "edition": 39,
    "year": 2013,
    "kind": "session",
@@ -86802,7 +87598,7 @@
    "people": []
   },
   {
-   "id": "sigmetrics2013:073",
+   "id": "sigmetrics2013:069",
    "edition": 39,
    "year": 2013,
    "kind": "talk",
@@ -86816,7 +87612,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:074",
+   "id": "sigmetrics2013:070",
    "edition": 39,
    "year": 2013,
    "kind": "talk",
@@ -86838,7 +87634,7 @@
    ]
   },
   {
-   "id": "sigmetrics2013:075",
+   "id": "sigmetrics2013:071",
    "edition": 39,
    "year": 2013,
    "kind": "talk",
@@ -93702,13 +94498,241 @@
    "id": "sigmetrics2018:000",
    "edition": 44,
    "year": 2018,
+   "kind": "poster",
+   "title": "BoPF: Mitigating the Burstiness-Fairness Tradeoff in Multi-Resource Clusters",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tan-n-le-dblphhxjjca",
+     "as_printed": "Tan N. Le"
+    },
+    {
+     "id": "name:xiao-sun-dblpdaxcacye",
+     "as_printed": "Xiao Sun"
+    },
+    {
+     "id": "name:mosharaf-chowdhury-dblpecxbfbi",
+     "as_printed": "Mosharaf Chowdhury"
+    },
+    {
+     "id": "name:zhenhua-liu-dblpacxbicfyc",
+     "as_printed": "Zhenhua Liu"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2018:001",
+   "edition": 44,
+   "year": 2018,
+   "kind": "poster",
+   "title": "Failure Localization in Power Systems via Tree Partitions",
+   "session": "",
+   "people": [
+    {
+     "id": "name:linqi-guo-dblpbjbxhhih",
+     "as_printed": "Linqi Guo"
+    },
+    {
+     "id": "name:chen-liang-dblpdfxdccb",
+     "as_printed": "Chen Liang"
+    },
+    {
+     "id": "name:alessandro-zocca-dblpbbjxfbai",
+     "as_printed": "Alessandro Zocca"
+    },
+    {
+     "id": "name:steven-h-low-dblplxstevenhlow",
+     "as_printed": "Steven H. Low"
+    },
+    {
+     "id": "name:adam-wierman-dblpfgxeeeh",
+     "as_printed": "Adam Wierman"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2018:002",
+   "edition": 44,
+   "year": 2018,
+   "kind": "poster",
+   "title": "A Novel View of the Drift: Method for Heavy Traffic Limits of Queueing Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daniela-hurtado-lange-dblpcdgxchai",
+     "as_printed": "Daniela Hurtado-Lange"
+    },
+    {
+     "id": "name:siva-theja-maguluri-dblpeaxbbaef",
+     "as_printed": "Siva Theja Maguluri"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2018:003",
+   "edition": 44,
+   "year": 2018,
+   "kind": "poster",
+   "title": "On the Economic Value of Vehicular Caching",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yichen-ruan-dblpcdgxceii",
+     "as_printed": "Yichen Ruan"
+    },
+    {
+     "id": "name:carlee-joe-wong-dblpeaxjjdh",
+     "as_printed": "Carlee Joe-Wong"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2018:004",
+   "edition": 44,
+   "year": 2018,
+   "kind": "poster",
+   "title": "Convex Prophet Inequalities",
+   "session": "",
+   "people": [
+    {
+     "id": "name:junjie-qin-dblpacxbefe",
+     "as_printed": "Junjie Qin"
+    },
+    {
+     "id": "name:ram-rajagopal-dblpgjxdfff",
+     "as_printed": "Ram Rajagopal"
+    },
+    {
+     "id": "name:shai-vardi-dblpcjxjfah",
+     "as_printed": "Shai Vardi"
+    },
+    {
+     "id": "name:adam-wierman-dblpfgxeeeh",
+     "as_printed": "Adam Wierman"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2018:005",
+   "edition": 44,
+   "year": 2018,
+   "kind": "poster",
+   "title": "AlloX: Allocation across Computing Resources for Hybrid CPU/GPU clusters",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tan-n-le-dblphhxjjca",
+     "as_printed": "Tan N. Le"
+    },
+    {
+     "id": "name:xiao-sun-dblpdaxcacye",
+     "as_printed": "Xiao Sun"
+    },
+    {
+     "id": "name:mosharaf-chowdhury-dblpecxbfbi",
+     "as_printed": "Mosharaf Chowdhury"
+    },
+    {
+     "id": "name:zhenhua-liu-dblpacxbicfyc",
+     "as_printed": "Zhenhua Liu"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2018:006",
+   "edition": 44,
+   "year": 2018,
+   "kind": "poster",
+   "title": "Observe Before Play: Multi-armed Bandit with Pre-Observations",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jinhang-zuo-dblpbhjxibhj",
+     "as_printed": "Jinhang Zuo"
+    },
+    {
+     "id": "name:xiaoxi-zhang-dblpgcxfddhyb",
+     "as_printed": "Xiaoxi Zhang"
+    },
+    {
+     "id": "name:carlee-joe-wong-dblpeaxjjdh",
+     "as_printed": "Carlee Joe-Wong"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2018:007",
+   "edition": 44,
+   "year": 2018,
+   "kind": "poster",
+   "title": "Maximizing Page-Level Cache Hit Ratios in LargeWeb Services",
+   "session": "",
+   "people": [
+    {
+     "id": "name:justin-wang-dblpbfaxgjfe",
+     "as_printed": "Justin Wang"
+    },
+    {
+     "id": "name:benjamin-berg-dblpcadxigeh",
+     "as_printed": "Benjamin Berg"
+    },
+    {
+     "id": "name:daniel-s-berger-dblpbecxcgda",
+     "as_printed": "Daniel S. Berger"
+    },
+    {
+     "id": "name:siddhartha-sen-dblpfixjgi",
+     "as_printed": "Siddhartha Sen"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2018:008",
+   "edition": 44,
+   "year": 2018,
+   "kind": "poster",
+   "title": "A First Look at Thermal Attacks in Multi-Tenant Data Centers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zhihui-shao-dblpcdgxcfgh",
+     "as_printed": "Zhihui Shao"
+    },
+    {
+     "id": "name:mohammad-a-islam-dblpeixdjae",
+     "as_printed": "Mohammad A. Islam"
+    },
+    {
+     "id": "name:shaolei-ren-dblpgaxefei",
+     "as_printed": "Shaolei Ren"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2018:009",
+   "edition": 44,
+   "year": 2018,
+   "kind": "poster",
+   "title": "An Efficient Network Monitor for SDN Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shan-hsiang-shen-dblpjgxbabfi",
+     "as_printed": "Shan-Hsiang Shen"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2018:010",
+   "edition": 44,
+   "year": 2018,
    "kind": "session",
    "title": "Keynotes and award talks",
    "session": "",
    "people": []
   },
   {
-   "id": "sigmetrics2018:001",
+   "id": "sigmetrics2018:011",
    "edition": 44,
    "year": 2018,
    "kind": "keynote",
@@ -93722,7 +94746,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:002",
+   "id": "sigmetrics2018:012",
    "edition": 44,
    "year": 2018,
    "kind": "keynote",
@@ -93736,7 +94760,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:003",
+   "id": "sigmetrics2018:013",
    "edition": 44,
    "year": 2018,
    "kind": "invited",
@@ -93750,7 +94774,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:004",
+   "id": "sigmetrics2018:014",
    "edition": 44,
    "year": 2018,
    "kind": "session",
@@ -93765,7 +94789,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:005",
+   "id": "sigmetrics2018:015",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -93787,7 +94811,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:006",
+   "id": "sigmetrics2018:016",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -93825,7 +94849,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:007",
+   "id": "sigmetrics2018:017",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -93843,7 +94867,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:008",
+   "id": "sigmetrics2018:018",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -93861,7 +94885,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:009",
+   "id": "sigmetrics2018:019",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -93883,7 +94907,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:010",
+   "id": "sigmetrics2018:020",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -93901,7 +94925,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:011",
+   "id": "sigmetrics2018:021",
    "edition": 44,
    "year": 2018,
    "kind": "session",
@@ -93916,7 +94940,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:012",
+   "id": "sigmetrics2018:022",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -93934,7 +94958,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:013",
+   "id": "sigmetrics2018:023",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -93956,7 +94980,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:014",
+   "id": "sigmetrics2018:024",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -93982,7 +95006,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:015",
+   "id": "sigmetrics2018:025",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94004,7 +95028,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:016",
+   "id": "sigmetrics2018:026",
    "edition": 44,
    "year": 2018,
    "kind": "session",
@@ -94019,7 +95043,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:017",
+   "id": "sigmetrics2018:027",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94037,7 +95061,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:018",
+   "id": "sigmetrics2018:028",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94063,7 +95087,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:019",
+   "id": "sigmetrics2018:029",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94085,7 +95109,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:020",
+   "id": "sigmetrics2018:030",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94103,7 +95127,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:021",
+   "id": "sigmetrics2018:031",
    "edition": 44,
    "year": 2018,
    "kind": "session",
@@ -94118,7 +95142,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:022",
+   "id": "sigmetrics2018:032",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94148,7 +95172,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:023",
+   "id": "sigmetrics2018:033",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94166,7 +95190,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:024",
+   "id": "sigmetrics2018:034",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94192,7 +95216,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:025",
+   "id": "sigmetrics2018:035",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94210,7 +95234,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:026",
+   "id": "sigmetrics2018:036",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94240,7 +95264,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:027",
+   "id": "sigmetrics2018:037",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94262,7 +95286,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:028",
+   "id": "sigmetrics2018:038",
    "edition": 44,
    "year": 2018,
    "kind": "session",
@@ -94277,7 +95301,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:029",
+   "id": "sigmetrics2018:039",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94295,7 +95319,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:030",
+   "id": "sigmetrics2018:040",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94329,7 +95353,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:031",
+   "id": "sigmetrics2018:041",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94395,7 +95419,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:032",
+   "id": "sigmetrics2018:042",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94413,7 +95437,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:033",
+   "id": "sigmetrics2018:043",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94439,7 +95463,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:034",
+   "id": "sigmetrics2018:044",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94461,7 +95485,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:035",
+   "id": "sigmetrics2018:045",
    "edition": 44,
    "year": 2018,
    "kind": "session",
@@ -94476,7 +95500,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:036",
+   "id": "sigmetrics2018:046",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94510,7 +95534,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:037",
+   "id": "sigmetrics2018:047",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94532,7 +95556,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:038",
+   "id": "sigmetrics2018:048",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94554,7 +95578,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:039",
+   "id": "sigmetrics2018:049",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94576,7 +95600,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:040",
+   "id": "sigmetrics2018:050",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94606,7 +95630,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:041",
+   "id": "sigmetrics2018:051",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94628,7 +95652,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:042",
+   "id": "sigmetrics2018:052",
    "edition": 44,
    "year": 2018,
    "kind": "session",
@@ -94643,7 +95667,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:043",
+   "id": "sigmetrics2018:053",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94661,7 +95685,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:044",
+   "id": "sigmetrics2018:054",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94683,7 +95707,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:045",
+   "id": "sigmetrics2018:055",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94705,7 +95729,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:046",
+   "id": "sigmetrics2018:056",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94743,7 +95767,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:047",
+   "id": "sigmetrics2018:057",
    "edition": 44,
    "year": 2018,
    "kind": "session",
@@ -94758,7 +95782,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:048",
+   "id": "sigmetrics2018:058",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94792,7 +95816,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:049",
+   "id": "sigmetrics2018:059",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94814,7 +95838,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:050",
+   "id": "sigmetrics2018:060",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94844,7 +95868,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:051",
+   "id": "sigmetrics2018:061",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94886,7 +95910,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:052",
+   "id": "sigmetrics2018:062",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94944,7 +95968,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:053",
+   "id": "sigmetrics2018:063",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -94974,7 +95998,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:054",
+   "id": "sigmetrics2018:064",
    "edition": 44,
    "year": 2018,
    "kind": "session",
@@ -94989,7 +96013,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:055",
+   "id": "sigmetrics2018:065",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -95007,7 +96031,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:056",
+   "id": "sigmetrics2018:066",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -95025,7 +96049,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:057",
+   "id": "sigmetrics2018:067",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -95055,7 +96079,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:058",
+   "id": "sigmetrics2018:068",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -95077,7 +96101,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:059",
+   "id": "sigmetrics2018:069",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -95103,7 +96127,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:060",
+   "id": "sigmetrics2018:070",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -95125,7 +96149,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:061",
+   "id": "sigmetrics2018:071",
    "edition": 44,
    "year": 2018,
    "kind": "session",
@@ -95140,7 +96164,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:062",
+   "id": "sigmetrics2018:072",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -95162,7 +96186,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:063",
+   "id": "sigmetrics2018:073",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -95192,7 +96216,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:064",
+   "id": "sigmetrics2018:074",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -95210,7 +96234,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:065",
+   "id": "sigmetrics2018:075",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -95232,7 +96256,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:066",
+   "id": "sigmetrics2018:076",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -95254,7 +96278,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:067",
+   "id": "sigmetrics2018:077",
    "edition": 44,
    "year": 2018,
    "kind": "paper",
@@ -95276,7 +96300,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:068",
+   "id": "sigmetrics2018:078",
    "edition": 44,
    "year": 2018,
    "kind": "session",
@@ -95285,7 +96309,7 @@
    "people": []
   },
   {
-   "id": "sigmetrics2018:069",
+   "id": "sigmetrics2018:079",
    "edition": 44,
    "year": 2018,
    "kind": "talk",
@@ -95303,7 +96327,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:070",
+   "id": "sigmetrics2018:080",
    "edition": 44,
    "year": 2018,
    "kind": "talk",
@@ -95321,7 +96345,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:071",
+   "id": "sigmetrics2018:081",
    "edition": 44,
    "year": 2018,
    "kind": "talk",
@@ -95339,7 +96363,7 @@
    ]
   },
   {
-   "id": "sigmetrics2018:072",
+   "id": "sigmetrics2018:082",
    "edition": 44,
    "year": 2018,
    "kind": "talk",
@@ -98469,13 +99493,69 @@
    "id": "sigmetrics2021:000",
    "edition": 47,
    "year": 2021,
+   "kind": "poster",
+   "title": "SplitPlace: Intelligent Placement of Split Neural Nets in Mobile Edge Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shreshth-tuli-dblpcdaxhjhj",
+     "as_printed": "Shreshth Tuli"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2021:001",
+   "edition": 47,
+   "year": 2021,
+   "kind": "poster",
+   "title": "Sharp Zero-Queueing Bounds for Multi-Server Jobs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yige-hong-dblpdabxijcf",
+     "as_printed": "Yige Hong"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2021:002",
+   "edition": 47,
+   "year": 2021,
+   "kind": "poster",
+   "title": "Auto-SDA: Automated Video-based Social Distancing Analyzer",
+   "session": "",
+   "people": [
+    {
+     "id": "name:mahshid-ghasemi-dblpdafxhede",
+     "as_printed": "Mahshid Ghasemi"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2021:003",
+   "edition": 47,
+   "year": 2021,
+   "kind": "poster",
+   "title": "Exact Response Time Analysis of Preemptive Priority Scheduling with Switching Overhead",
+   "session": "",
+   "people": [
+    {
+     "id": "name:edwin-peng-dblpdchxichc",
+     "as_printed": "Edwin Peng"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2021:004",
+   "edition": 47,
+   "year": 2021,
    "kind": "session",
    "title": "Keynotes and award talks",
    "session": "",
    "people": []
   },
   {
-   "id": "sigmetrics2021:001",
+   "id": "sigmetrics2021:005",
    "edition": 47,
    "year": 2021,
    "kind": "keynote",
@@ -98489,7 +99569,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:002",
+   "id": "sigmetrics2021:006",
    "edition": 47,
    "year": 2021,
    "kind": "keynote",
@@ -98503,7 +99583,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:003",
+   "id": "sigmetrics2021:007",
    "edition": 47,
    "year": 2021,
    "kind": "keynote",
@@ -98517,7 +99597,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:004",
+   "id": "sigmetrics2021:008",
    "edition": 47,
    "year": 2021,
    "kind": "invited",
@@ -98531,7 +99611,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:005",
+   "id": "sigmetrics2021:009",
    "edition": 47,
    "year": 2021,
    "kind": "invited",
@@ -98545,7 +99625,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:006",
+   "id": "sigmetrics2021:010",
    "edition": 47,
    "year": 2021,
    "kind": "session",
@@ -98560,7 +99640,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:007",
+   "id": "sigmetrics2021:011",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -98586,7 +99666,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:008",
+   "id": "sigmetrics2021:012",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -98608,7 +99688,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:009",
+   "id": "sigmetrics2021:013",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -98638,7 +99718,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:010",
+   "id": "sigmetrics2021:014",
    "edition": 47,
    "year": 2021,
    "kind": "session",
@@ -98653,7 +99733,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:011",
+   "id": "sigmetrics2021:015",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -98675,7 +99755,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:012",
+   "id": "sigmetrics2021:016",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -98705,7 +99785,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:013",
+   "id": "sigmetrics2021:017",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -98731,7 +99811,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:014",
+   "id": "sigmetrics2021:018",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -98773,7 +99853,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:015",
+   "id": "sigmetrics2021:019",
    "edition": 47,
    "year": 2021,
    "kind": "session",
@@ -98788,7 +99868,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:016",
+   "id": "sigmetrics2021:020",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -98818,7 +99898,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:017",
+   "id": "sigmetrics2021:021",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -98844,7 +99924,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:018",
+   "id": "sigmetrics2021:022",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -98866,7 +99946,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:019",
+   "id": "sigmetrics2021:023",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -98888,7 +99968,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:020",
+   "id": "sigmetrics2021:024",
    "edition": 47,
    "year": 2021,
    "kind": "session",
@@ -98903,7 +99983,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:021",
+   "id": "sigmetrics2021:025",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -98921,7 +100001,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:022",
+   "id": "sigmetrics2021:026",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -98939,7 +100019,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:023",
+   "id": "sigmetrics2021:027",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -98957,7 +100037,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:024",
+   "id": "sigmetrics2021:028",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -98979,7 +100059,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:025",
+   "id": "sigmetrics2021:029",
    "edition": 47,
    "year": 2021,
    "kind": "session",
@@ -98994,7 +100074,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:026",
+   "id": "sigmetrics2021:030",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99032,7 +100112,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:027",
+   "id": "sigmetrics2021:031",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99070,7 +100150,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:028",
+   "id": "sigmetrics2021:032",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99096,7 +100176,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:029",
+   "id": "sigmetrics2021:033",
    "edition": 47,
    "year": 2021,
    "kind": "session",
@@ -99111,7 +100191,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:030",
+   "id": "sigmetrics2021:034",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99133,7 +100213,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:031",
+   "id": "sigmetrics2021:035",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99151,7 +100231,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:032",
+   "id": "sigmetrics2021:036",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99169,7 +100249,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:033",
+   "id": "sigmetrics2021:037",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99195,7 +100275,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:034",
+   "id": "sigmetrics2021:038",
    "edition": 47,
    "year": 2021,
    "kind": "session",
@@ -99210,7 +100290,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:035",
+   "id": "sigmetrics2021:039",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99244,7 +100324,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:036",
+   "id": "sigmetrics2021:040",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99270,7 +100350,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:037",
+   "id": "sigmetrics2021:041",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99292,7 +100372,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:038",
+   "id": "sigmetrics2021:042",
    "edition": 47,
    "year": 2021,
    "kind": "session",
@@ -99307,7 +100387,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:039",
+   "id": "sigmetrics2021:043",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99325,7 +100405,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:040",
+   "id": "sigmetrics2021:044",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99343,7 +100423,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:041",
+   "id": "sigmetrics2021:045",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99365,7 +100445,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:042",
+   "id": "sigmetrics2021:046",
    "edition": 47,
    "year": 2021,
    "kind": "session",
@@ -99380,7 +100460,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:043",
+   "id": "sigmetrics2021:047",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99414,7 +100494,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:044",
+   "id": "sigmetrics2021:048",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99460,7 +100540,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:045",
+   "id": "sigmetrics2021:049",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99494,7 +100574,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:046",
+   "id": "sigmetrics2021:050",
    "edition": 47,
    "year": 2021,
    "kind": "session",
@@ -99509,7 +100589,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:047",
+   "id": "sigmetrics2021:051",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99539,7 +100619,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:048",
+   "id": "sigmetrics2021:052",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99565,7 +100645,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:049",
+   "id": "sigmetrics2021:053",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99583,7 +100663,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:050",
+   "id": "sigmetrics2021:054",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99605,7 +100685,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:051",
+   "id": "sigmetrics2021:055",
    "edition": 47,
    "year": 2021,
    "kind": "session",
@@ -99620,7 +100700,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:052",
+   "id": "sigmetrics2021:056",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99650,7 +100730,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:053",
+   "id": "sigmetrics2021:057",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99672,7 +100752,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:054",
+   "id": "sigmetrics2021:058",
    "edition": 47,
    "year": 2021,
    "kind": "paper",
@@ -99702,7 +100782,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:055",
+   "id": "sigmetrics2021:059",
    "edition": 47,
    "year": 2021,
    "kind": "session",
@@ -99717,7 +100797,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:056",
+   "id": "sigmetrics2021:060",
    "edition": 47,
    "year": 2021,
    "kind": "session",
@@ -99726,7 +100806,7 @@
    "people": []
   },
   {
-   "id": "sigmetrics2021:057",
+   "id": "sigmetrics2021:061",
    "edition": 47,
    "year": 2021,
    "kind": "talk",
@@ -99748,7 +100828,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:058",
+   "id": "sigmetrics2021:062",
    "edition": 47,
    "year": 2021,
    "kind": "talk",
@@ -99762,7 +100842,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:059",
+   "id": "sigmetrics2021:063",
    "edition": 47,
    "year": 2021,
    "kind": "talk",
@@ -99776,7 +100856,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:060",
+   "id": "sigmetrics2021:064",
    "edition": 47,
    "year": 2021,
    "kind": "talk",
@@ -99794,7 +100874,7 @@
    ]
   },
   {
-   "id": "sigmetrics2021:061",
+   "id": "sigmetrics2021:065",
    "edition": 47,
    "year": 2021,
    "kind": "talk",
@@ -99815,13 +100895,459 @@
    "id": "sigmetrics2022:000",
    "edition": 48,
    "year": 2022,
+   "kind": "poster",
+   "title": "A product-form network for systems with job stealing policies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:andrea-marin-dblphdxgfbc",
+     "as_printed": "Andrea Marin"
+    },
+    {
+     "id": "name:sabina-rossi-dblprxsrossi",
+     "as_printed": "Sabina Rossi"
+    },
+    {
+     "id": "name:diletta-olliaro-dblpdfexabfc",
+     "as_printed": "Diletta Olliaro"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:001",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Application of Data Collected by Endpoint Detection and Response Systems for Implementation of a Network Security System based on Zero Trust Principles and the EigenTrust Algorithm",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nitesh-kumar-dblpgaxicid",
+     "as_printed": "Nitesh Kumar"
+    },
+    {
+     "id": "name:gaurav-s-kasbekar-dblpgbxhbib",
+     "as_printed": "Gaurav S. Kasbekar"
+    },
+    {
+     "id": "name:d-manjunath-dblphbxfahd",
+     "as_printed": "D. Manjunath"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:002",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Asymptotic Analysis of Probabilistic Scheduling for Erasure-Coded Heterogeneous Systems",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rooji-jinan-dblpcgbxcijh",
+     "as_printed": "Rooji Jinan"
+    },
+    {
+     "id": "name:gaurav-gautam-dblpchexhgfa",
+     "as_printed": "Gaurav Gautam"
+    },
+    {
+     "id": "name:parimal-parag-dblpedxicgd",
+     "as_printed": "Parimal Parag"
+    },
+    {
+     "id": "name:vaneet-aggarwal-dblpjbxgfga",
+     "as_printed": "Vaneet Aggarwal"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:003",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Augmenting Epidemic Models with Graph Neural Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wonjun-hwang-dblpcdxhji",
+     "as_printed": "Wonjun Hwang"
+    },
+    {
+     "id": "name:yoora-kim-dblpajxhfdd",
+     "as_printed": "Yoora Kim"
+    },
+    {
+     "id": "name:kyunghan-lee-dblpejxgfdc",
+     "as_printed": "Kyunghan Lee"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:004",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Efficient Data Transfer Mechanism for DLMS/COSEM Enabled Smart Energy Metering Platform",
+   "session": "",
+   "people": [
+    {
+     "id": "name:sudeshna-biswas-dblpdfexbchc",
+     "as_printed": "Sudeshna Biswas"
+    },
+    {
+     "id": "name:himanshu-dblpcfaxhfeh",
+     "as_printed": "Himanshu"
+    },
+    {
+     "id": "name:sushmita-ghosh-dblpcgaxhdeh",
+     "as_printed": "Sushmita Ghosh"
+    },
+    {
+     "id": "name:payali-das-dblpcgaxhfgi",
+     "as_printed": "Payali Das"
+    },
+    {
+     "id": "name:kaushik-saha-dblphcxhdah",
+     "as_printed": "Kaushik Saha"
+    },
+    {
+     "id": "name:swades-de-dblphfxdgea",
+     "as_printed": "Swades De"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:005",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Leveraging the Community Structure of a Social Network for Maximizing the Spread of Influence",
+   "session": "",
+   "people": [
+    {
+     "id": "name:abhishek-k-umrawal-dblpchaxjiff",
+     "as_printed": "Abhishek K. Umrawal"
+    },
+    {
+     "id": "name:vaneet-aggarwal-dblpjbxgfga",
+     "as_printed": "Vaneet Aggarwal"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:006",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Correlated Combinatorial Bandits for Online Resource Allocation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:samarth-gupta-dblpeixbaagj",
+     "as_printed": "Samarth Gupta"
+    },
+    {
+     "id": "name:jinhang-zuo-dblpbhjxibhj",
+     "as_printed": "Jinhang Zuo"
+    },
+    {
+     "id": "name:carlee-joe-wong-dblpeaxjjdh",
+     "as_printed": "Carlee Joe-Wong"
+    },
+    {
+     "id": "name:gauri-joshi-dblpbbjxdihc",
+     "as_printed": "Gauri Joshi"
+    },
+    {
+     "id": "name:osman-yagan-dblpadxidjf",
+     "as_printed": "Osman Yagan"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:007",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Efficient Federated Learning with Self-Regulating Clients",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zahidur-talukder-dblpchaxahii",
+     "as_printed": "Zahidur Talukder"
+    },
+    {
+     "id": "name:mohammad-a-islam-dblpeixdjae",
+     "as_printed": "Mohammad A. Islam"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:008",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Heavy Traffic Queue Length Distribution without Resource Pooling in an Input-Queued Switch",
+   "session": "",
+   "people": [
+    {
+     "id": "name:prakirt-raj-jhunjhunwala-dblpcedxabij",
+     "as_printed": "Prakirt Raj Jhunjhunwala"
+    },
+    {
+     "id": "name:siva-theja-maguluri-dblpeaxbbaef",
+     "as_printed": "Siva Theja Maguluri"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:009",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Learning to Dynamically Select Cost Optimal Schedulers in Cloud Computing Environments",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shreshth-tuli-dblpcdaxhjhj",
+     "as_printed": "Shreshth Tuli"
+    },
+    {
+     "id": "name:giuliano-casale-dblpbgxcdgf",
+     "as_printed": "Giuliano Casale"
+    },
+    {
+     "id": "name:nicholas-r-jennings-dblpjxnicholasrjennings",
+     "as_printed": "Nicholas R. Jennings"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:010",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Minimizing Age of Information under Arbitrary Arrival Model with Arbitrary Packet Size",
+   "session": "",
+   "people": [
+    {
+     "id": "name:kumar-saurav-dblpebxhhbj",
+     "as_printed": "Kumar Saurav"
+    },
+    {
+     "id": "name:rahul-vaze-dblpiaxfaei",
+     "as_printed": "Rahul Vaze"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:011",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "On the Regret of Online Edge Service Hosting",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rudrabhotla-sri-prakash-dblpcchxiahb",
+     "as_printed": "Rudrabhotla Sri Prakash"
+    },
+    {
+     "id": "name:nikhil-karamchandani-dblpchxeii",
+     "as_printed": "Nikhil Karamchandani"
+    },
+    {
+     "id": "name:sharayu-moharir-dblpbdaxjiij",
+     "as_printed": "Sharayu Moharir"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:012",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Online Multi-Agent Decentralized Byzantine-robust Gradient Estimation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:alexandre-reiffers-masson-dblpbdjxahcc",
+     "as_printed": "Alexandre Reiffers-Masson"
+    },
+    {
+     "id": "name:isabel-amigo-dblpjfxhfec",
+     "as_printed": "Isabel Amigo"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:013",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Overcoming the Long Horizon Barrier for Sample-Efficient Reinforcement Learning with Latent Low-Rank Structure",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tyler-sam-dblpcfgxbhcd",
+     "as_printed": "Tyler Sam"
+    },
+    {
+     "id": "name:yudong-chen-dblpbfxbjhfyb",
+     "as_printed": "Yudong Chen"
+    },
+    {
+     "id": "name:christina-lee-yu-dblpcegxehge",
+     "as_printed": "Christina Lee Yu"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:014",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Peer to Peer Distributed Solar Energy Trading",
+   "session": "",
+   "people": [
+    {
+     "id": "name:qi-li-dblpbibxcgii",
+     "as_printed": "Qi Li"
+    },
+    {
+     "id": "name:dong-chen-dblpeexddhb",
+     "as_printed": "Dong Chen"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:015",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Performance Analysis of Modified SRPT in Multiple-Processor Multitask Scheduling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:wenxin-li-dblpccxcaba",
+     "as_printed": "Wenxin Li"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:016",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Practical Efficient Microservice Autoscaling",
+   "session": "",
+   "people": [
+    {
+     "id": "name:md-rajib-hossen-dblpcjexgjfi",
+     "as_printed": "Md Rajib Hossen"
+    },
+    {
+     "id": "name:mohammad-a-islam-dblpeixdjae",
+     "as_printed": "Mohammad A. Islam"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:017",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "RoSense",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yinan-zhu-dblpccjxjidg",
+     "as_printed": "Yinan Zhu"
+    },
+    {
+     "id": "name:chunhui-duan-dblpbiexdehf",
+     "as_printed": "Chunhui Duan"
+    },
+    {
+     "id": "name:xuan-ding-dblpeixjhbd",
+     "as_printed": "Xuan Ding"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:018",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Shift, scale and restart smaller models to estimate larger ones: Agent based simulators in epidemiology",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daksh-mittal-dblpddjxgcee",
+     "as_printed": "Daksh Mittal"
+    },
+    {
+     "id": "name:sandeep-juneja-dblpjixfdjj",
+     "as_printed": "Sandeep Juneja"
+    },
+    {
+     "id": "name:shubhada-agrawal-dblpcehxjgfd",
+     "as_printed": "Shubhada Agrawal"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:019",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Tackling Heterogeneous Traffic in Multi-access Systems via Erasure Coded Servers",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tuhinangshu-choudhury-dblpcecxgdji",
+     "as_printed": "Tuhinangshu Choudhury"
+    },
+    {
+     "id": "name:weina-wang-dblpiixccaa",
+     "as_printed": "Weina Wang"
+    },
+    {
+     "id": "name:gauri-joshi-dblpbbjxdihc",
+     "as_printed": "Gauri Joshi"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:020",
+   "edition": 48,
+   "year": 2022,
+   "kind": "poster",
+   "title": "Towards Deep Learning Augmented Robust D-Band Millimeter-Wave Picocell Deployment",
+   "session": "",
+   "people": [
+    {
+     "id": "name:hem-regmi-dblpcigxbjga",
+     "as_printed": "Hem Regmi"
+    },
+    {
+     "id": "name:sanjib-sur-dblpbegxabaf",
+     "as_printed": "Sanjib Sur"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2022:021",
+   "edition": 48,
+   "year": 2022,
    "kind": "session",
    "title": "Keynotes and award talks",
    "session": "",
    "people": []
   },
   {
-   "id": "sigmetrics2022:001",
+   "id": "sigmetrics2022:022",
    "edition": 48,
    "year": 2022,
    "kind": "keynote",
@@ -99835,7 +101361,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:002",
+   "id": "sigmetrics2022:023",
    "edition": 48,
    "year": 2022,
    "kind": "keynote",
@@ -99849,7 +101375,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:003",
+   "id": "sigmetrics2022:024",
    "edition": 48,
    "year": 2022,
    "kind": "invited",
@@ -99863,7 +101389,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:004",
+   "id": "sigmetrics2022:025",
    "edition": 48,
    "year": 2022,
    "kind": "invited",
@@ -99877,7 +101403,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:005",
+   "id": "sigmetrics2022:026",
    "edition": 48,
    "year": 2022,
    "kind": "session",
@@ -99892,7 +101418,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:006",
+   "id": "sigmetrics2022:027",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -99914,7 +101440,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:007",
+   "id": "sigmetrics2022:028",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -99936,7 +101462,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:008",
+   "id": "sigmetrics2022:029",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -99954,7 +101480,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:009",
+   "id": "sigmetrics2022:030",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -99968,7 +101494,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:010",
+   "id": "sigmetrics2022:031",
    "edition": 48,
    "year": 2022,
    "kind": "session",
@@ -99983,7 +101509,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:011",
+   "id": "sigmetrics2022:032",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100017,7 +101543,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:012",
+   "id": "sigmetrics2022:033",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100051,7 +101577,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:013",
+   "id": "sigmetrics2022:034",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100073,7 +101599,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:014",
+   "id": "sigmetrics2022:035",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100107,7 +101633,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:015",
+   "id": "sigmetrics2022:036",
    "edition": 48,
    "year": 2022,
    "kind": "session",
@@ -100122,7 +101648,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:016",
+   "id": "sigmetrics2022:037",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100144,7 +101670,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:017",
+   "id": "sigmetrics2022:038",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100178,7 +101704,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:018",
+   "id": "sigmetrics2022:039",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100200,7 +101726,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:019",
+   "id": "sigmetrics2022:040",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100218,7 +101744,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:020",
+   "id": "sigmetrics2022:041",
    "edition": 48,
    "year": 2022,
    "kind": "session",
@@ -100233,7 +101759,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:021",
+   "id": "sigmetrics2022:042",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100275,7 +101801,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:022",
+   "id": "sigmetrics2022:043",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100305,7 +101831,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:023",
+   "id": "sigmetrics2022:044",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100327,7 +101853,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:024",
+   "id": "sigmetrics2022:045",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100365,7 +101891,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:025",
+   "id": "sigmetrics2022:046",
    "edition": 48,
    "year": 2022,
    "kind": "session",
@@ -100385,7 +101911,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:026",
+   "id": "sigmetrics2022:047",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100423,7 +101949,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:027",
+   "id": "sigmetrics2022:048",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100457,7 +101983,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:028",
+   "id": "sigmetrics2022:049",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100487,7 +102013,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:029",
+   "id": "sigmetrics2022:050",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100517,7 +102043,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:030",
+   "id": "sigmetrics2022:051",
    "edition": 48,
    "year": 2022,
    "kind": "session",
@@ -100532,7 +102058,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:031",
+   "id": "sigmetrics2022:052",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100562,7 +102088,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:032",
+   "id": "sigmetrics2022:053",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100596,7 +102122,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:033",
+   "id": "sigmetrics2022:054",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100626,7 +102152,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:034",
+   "id": "sigmetrics2022:055",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100656,7 +102182,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:035",
+   "id": "sigmetrics2022:056",
    "edition": 48,
    "year": 2022,
    "kind": "session",
@@ -100671,7 +102197,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:036",
+   "id": "sigmetrics2022:057",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100697,7 +102223,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:037",
+   "id": "sigmetrics2022:058",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100719,7 +102245,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:038",
+   "id": "sigmetrics2022:059",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100757,7 +102283,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:039",
+   "id": "sigmetrics2022:060",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100803,7 +102329,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:040",
+   "id": "sigmetrics2022:061",
    "edition": 48,
    "year": 2022,
    "kind": "session",
@@ -100818,7 +102344,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:041",
+   "id": "sigmetrics2022:062",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100844,7 +102370,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:042",
+   "id": "sigmetrics2022:063",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100870,7 +102396,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:043",
+   "id": "sigmetrics2022:064",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100892,7 +102418,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:044",
+   "id": "sigmetrics2022:065",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100922,7 +102448,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:045",
+   "id": "sigmetrics2022:066",
    "edition": 48,
    "year": 2022,
    "kind": "session",
@@ -100937,7 +102463,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:046",
+   "id": "sigmetrics2022:067",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100963,7 +102489,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:047",
+   "id": "sigmetrics2022:068",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -100985,7 +102511,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:048",
+   "id": "sigmetrics2022:069",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101003,7 +102529,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:049",
+   "id": "sigmetrics2022:070",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101021,7 +102547,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:050",
+   "id": "sigmetrics2022:071",
    "edition": 48,
    "year": 2022,
    "kind": "session",
@@ -101036,7 +102562,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:051",
+   "id": "sigmetrics2022:072",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101058,7 +102584,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:052",
+   "id": "sigmetrics2022:073",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101084,7 +102610,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:053",
+   "id": "sigmetrics2022:074",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101106,7 +102632,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:054",
+   "id": "sigmetrics2022:075",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101128,7 +102654,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:055",
+   "id": "sigmetrics2022:076",
    "edition": 48,
    "year": 2022,
    "kind": "session",
@@ -101143,7 +102669,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:056",
+   "id": "sigmetrics2022:077",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101161,7 +102687,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:057",
+   "id": "sigmetrics2022:078",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101199,7 +102725,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:058",
+   "id": "sigmetrics2022:079",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101221,7 +102747,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:059",
+   "id": "sigmetrics2022:080",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101247,7 +102773,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:060",
+   "id": "sigmetrics2022:081",
    "edition": 48,
    "year": 2022,
    "kind": "session",
@@ -101262,7 +102788,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:061",
+   "id": "sigmetrics2022:082",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101296,7 +102822,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:062",
+   "id": "sigmetrics2022:083",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101318,7 +102844,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:063",
+   "id": "sigmetrics2022:084",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101344,7 +102870,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:064",
+   "id": "sigmetrics2022:085",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101378,7 +102904,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:065",
+   "id": "sigmetrics2022:086",
    "edition": 48,
    "year": 2022,
    "kind": "session",
@@ -101398,7 +102924,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:066",
+   "id": "sigmetrics2022:087",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101424,7 +102950,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:067",
+   "id": "sigmetrics2022:088",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101450,7 +102976,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:068",
+   "id": "sigmetrics2022:089",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101472,7 +102998,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:069",
+   "id": "sigmetrics2022:090",
    "edition": 48,
    "year": 2022,
    "kind": "session",
@@ -101487,7 +103013,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:070",
+   "id": "sigmetrics2022:091",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101517,7 +103043,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:071",
+   "id": "sigmetrics2022:092",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101543,7 +103069,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:072",
+   "id": "sigmetrics2022:093",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101573,7 +103099,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:073",
+   "id": "sigmetrics2022:094",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101603,7 +103129,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:074",
+   "id": "sigmetrics2022:095",
    "edition": 48,
    "year": 2022,
    "kind": "session",
@@ -101618,7 +103144,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:075",
+   "id": "sigmetrics2022:096",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101644,7 +103170,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:076",
+   "id": "sigmetrics2022:097",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101670,7 +103196,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:077",
+   "id": "sigmetrics2022:098",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101700,7 +103226,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:078",
+   "id": "sigmetrics2022:099",
    "edition": 48,
    "year": 2022,
    "kind": "paper",
@@ -101730,7 +103256,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:079",
+   "id": "sigmetrics2022:100",
    "edition": 48,
    "year": 2022,
    "kind": "session",
@@ -101739,7 +103265,7 @@
    "people": []
   },
   {
-   "id": "sigmetrics2022:080",
+   "id": "sigmetrics2022:101",
    "edition": 48,
    "year": 2022,
    "kind": "talk",
@@ -101757,7 +103283,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:081",
+   "id": "sigmetrics2022:102",
    "edition": 48,
    "year": 2022,
    "kind": "talk",
@@ -101775,7 +103301,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:082",
+   "id": "sigmetrics2022:103",
    "edition": 48,
    "year": 2022,
    "kind": "talk",
@@ -101793,7 +103319,7 @@
    ]
   },
   {
-   "id": "sigmetrics2022:083",
+   "id": "sigmetrics2022:104",
    "edition": 48,
    "year": 2022,
    "kind": "talk",
@@ -101810,13 +103336,163 @@
    "id": "sigmetrics2023:000",
    "edition": 49,
    "year": 2023,
+   "kind": "poster",
+   "title": "Learning the Optimal Representation Dimension for Restricted Boltzmann Machines",
+   "session": "",
+   "people": [
+    {
+     "id": "name:amanda-camacho-novaes-de-oliveira-dblpdhaxjfcj",
+     "as_printed": "Amanda Camacho Novaes de Oliveira"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2023:001",
+   "edition": 49,
+   "year": 2023,
+   "kind": "poster",
+   "title": "Graph Learning based Performance Analysis for Queueing Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:zifeng-niu-dblpdahxdhfi",
+     "as_printed": "Zifeng Niu"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2023:002",
+   "edition": 49,
+   "year": 2023,
+   "kind": "poster",
+   "title": "The RESET Technique for Multiserver-Job Analysis",
+   "session": "",
+   "people": [
+    {
+     "id": "name:isaac-grosof-dblpbghxfbaa",
+     "as_printed": "Isaac Grosof"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2023:003",
+   "edition": 49,
+   "year": 2023,
+   "kind": "poster",
+   "title": "PEMA+: A Comprehensive Resource Manager for Microservices",
+   "session": "",
+   "people": [
+    {
+     "id": "name:md-rajib-hossen-dblpcjexgjfi",
+     "as_printed": "Md Rajib Hossen"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2023:004",
+   "edition": 49,
+   "year": 2023,
+   "kind": "poster",
+   "title": "Distributed Experimental Design Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuanyuan-li-dblpebxfcdc",
+     "as_printed": "Yuanyuan Li"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2023:005",
+   "edition": 49,
+   "year": 2023,
+   "kind": "poster",
+   "title": "Zephyr: A Cost-Effective, Zero-Knowledge Light Client for Enhanced Blockchain Interoperability",
+   "session": "",
+   "people": [
+    {
+     "id": "name:xiangan-he-dblpdhbxaceb",
+     "as_printed": "Xiangan He"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2023:006",
+   "edition": 49,
+   "year": 2023,
+   "kind": "poster",
+   "title": "An Energy-efficient Wireless Sensor Network Applied to Greenhouse Cultivation",
+   "session": "",
+   "people": [
+    {
+     "id": "name:beatriz-pereira-de-souza-dblpdhaxjchh",
+     "as_printed": "Beatriz Pereira de Souza"
+    },
+    {
+     "id": "name:marcio-nunes-de-miranda-dblpdbgxehie",
+     "as_printed": "Marcio Nunes De Miranda"
+    },
+    {
+     "id": "name:luiz-maltar-castello-branco-dblpcbixegef",
+     "as_printed": "Luiz Maltar Castello Branco"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2023:007",
+   "edition": 49,
+   "year": 2023,
+   "kind": "poster",
+   "title": "Best Practices for Exoskeleton Evaluation Using DeepLabCut",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nishat-ahmed-dblpdfaxjhdg",
+     "as_printed": "Nishat Ahmed"
+    },
+    {
+     "id": "name:amaan-rahman-dblpdefxbiec",
+     "as_printed": "Amaan Rahman"
+    },
+    {
+     "id": "name:lucia-rhode-dblpdfaxjjcd",
+     "as_printed": "Lucia Rhode"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2023:008",
+   "edition": 49,
+   "year": 2023,
+   "kind": "poster",
+   "title": "An End-to-End Benchmarking Tool for Analyzing the Hardware-Software Implications of Multi-modal DNNs",
+   "session": "",
+   "people": [
+    {
+     "id": "name:tianhao-huang-dblpbjexdjai",
+     "as_printed": "Tianhao Huang"
+    },
+    {
+     "id": "name:xiaozhi-zhu-dblpchaxiebd",
+     "as_printed": "Xiaozhi Zhu"
+    },
+    {
+     "id": "name:mo-niu-dblpdgaxccbb",
+     "as_printed": "Mo Niu"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2023:009",
+   "edition": 49,
+   "year": 2023,
    "kind": "session",
    "title": "Keynotes and award talks",
    "session": "",
    "people": []
   },
   {
-   "id": "sigmetrics2023:001",
+   "id": "sigmetrics2023:010",
    "edition": 49,
    "year": 2023,
    "kind": "invited",
@@ -101830,7 +103506,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:002",
+   "id": "sigmetrics2023:011",
    "edition": 49,
    "year": 2023,
    "kind": "invited",
@@ -101844,7 +103520,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:003",
+   "id": "sigmetrics2023:012",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -101859,7 +103535,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:004",
+   "id": "sigmetrics2023:013",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -101893,7 +103569,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:005",
+   "id": "sigmetrics2023:014",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -101915,7 +103591,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:006",
+   "id": "sigmetrics2023:015",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -101953,7 +103629,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:007",
+   "id": "sigmetrics2023:016",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -101983,7 +103659,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:008",
+   "id": "sigmetrics2023:017",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -101998,7 +103674,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:009",
+   "id": "sigmetrics2023:018",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102020,7 +103696,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:010",
+   "id": "sigmetrics2023:019",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102038,7 +103714,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:011",
+   "id": "sigmetrics2023:020",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102076,7 +103752,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:012",
+   "id": "sigmetrics2023:021",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -102091,7 +103767,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:013",
+   "id": "sigmetrics2023:022",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102129,7 +103805,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:014",
+   "id": "sigmetrics2023:023",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102163,7 +103839,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:015",
+   "id": "sigmetrics2023:024",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102185,7 +103861,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:016",
+   "id": "sigmetrics2023:025",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -102200,7 +103876,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:017",
+   "id": "sigmetrics2023:026",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102222,7 +103898,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:018",
+   "id": "sigmetrics2023:027",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102236,7 +103912,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:019",
+   "id": "sigmetrics2023:028",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102262,7 +103938,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:020",
+   "id": "sigmetrics2023:029",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -102277,7 +103953,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:021",
+   "id": "sigmetrics2023:030",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102303,7 +103979,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:022",
+   "id": "sigmetrics2023:031",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102337,7 +104013,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:023",
+   "id": "sigmetrics2023:032",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102367,7 +104043,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:024",
+   "id": "sigmetrics2023:033",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -102382,7 +104058,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:025",
+   "id": "sigmetrics2023:034",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102404,7 +104080,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:026",
+   "id": "sigmetrics2023:035",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102426,7 +104102,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:027",
+   "id": "sigmetrics2023:036",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102460,7 +104136,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:028",
+   "id": "sigmetrics2023:037",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -102475,7 +104151,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:029",
+   "id": "sigmetrics2023:038",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102501,7 +104177,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:030",
+   "id": "sigmetrics2023:039",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102539,7 +104215,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:031",
+   "id": "sigmetrics2023:040",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102561,7 +104237,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:032",
+   "id": "sigmetrics2023:041",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102583,7 +104259,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:033",
+   "id": "sigmetrics2023:042",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -102598,7 +104274,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:034",
+   "id": "sigmetrics2023:043",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102620,7 +104296,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:035",
+   "id": "sigmetrics2023:044",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102646,7 +104322,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:036",
+   "id": "sigmetrics2023:045",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102672,7 +104348,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:037",
+   "id": "sigmetrics2023:046",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102694,7 +104370,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:038",
+   "id": "sigmetrics2023:047",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -102709,7 +104385,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:039",
+   "id": "sigmetrics2023:048",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102727,7 +104403,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:040",
+   "id": "sigmetrics2023:049",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102745,7 +104421,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:041",
+   "id": "sigmetrics2023:050",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102763,7 +104439,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:042",
+   "id": "sigmetrics2023:051",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102785,7 +104461,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:043",
+   "id": "sigmetrics2023:052",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -102800,7 +104476,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:044",
+   "id": "sigmetrics2023:053",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102830,7 +104506,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:045",
+   "id": "sigmetrics2023:054",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102856,7 +104532,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:046",
+   "id": "sigmetrics2023:055",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102886,7 +104562,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:047",
+   "id": "sigmetrics2023:056",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102908,7 +104584,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:048",
+   "id": "sigmetrics2023:057",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -102923,7 +104599,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:049",
+   "id": "sigmetrics2023:058",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102945,7 +104621,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:050",
+   "id": "sigmetrics2023:059",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -102979,7 +104655,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:051",
+   "id": "sigmetrics2023:060",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -103001,7 +104677,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:052",
+   "id": "sigmetrics2023:061",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -103016,7 +104692,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:053",
+   "id": "sigmetrics2023:062",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -103034,7 +104710,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:054",
+   "id": "sigmetrics2023:063",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -103060,7 +104736,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:055",
+   "id": "sigmetrics2023:064",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -103078,7 +104754,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:056",
+   "id": "sigmetrics2023:065",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -103093,7 +104769,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:057",
+   "id": "sigmetrics2023:066",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -103111,7 +104787,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:058",
+   "id": "sigmetrics2023:067",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -103133,7 +104809,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:059",
+   "id": "sigmetrics2023:068",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -103179,7 +104855,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:060",
+   "id": "sigmetrics2023:069",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -103194,7 +104870,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:061",
+   "id": "sigmetrics2023:070",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -103216,7 +104892,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:062",
+   "id": "sigmetrics2023:071",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -103234,7 +104910,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:063",
+   "id": "sigmetrics2023:072",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -103256,7 +104932,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:064",
+   "id": "sigmetrics2023:073",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -103271,7 +104947,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:065",
+   "id": "sigmetrics2023:074",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -103286,7 +104962,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:066",
+   "id": "sigmetrics2023:075",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -103301,7 +104977,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:067",
+   "id": "sigmetrics2023:076",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -103323,7 +104999,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:068",
+   "id": "sigmetrics2023:077",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -103365,7 +105041,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:069",
+   "id": "sigmetrics2023:078",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -103391,7 +105067,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:070",
+   "id": "sigmetrics2023:079",
    "edition": 49,
    "year": 2023,
    "kind": "session",
@@ -103406,7 +105082,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:071",
+   "id": "sigmetrics2023:080",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -103436,7 +105112,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:072",
+   "id": "sigmetrics2023:081",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -103454,7 +105130,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:073",
+   "id": "sigmetrics2023:082",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -103480,7 +105156,7 @@
    ]
   },
   {
-   "id": "sigmetrics2023:074",
+   "id": "sigmetrics2023:083",
    "edition": 49,
    "year": 2023,
    "kind": "paper",
@@ -103509,13 +105185,171 @@
    "id": "sigmetrics2024:000",
    "edition": 50,
    "year": 2024,
+   "kind": "poster",
+   "title": "Aristos: Pipelining One-sided Communication in Distributed Mixture of Experts",
+   "session": "",
+   "people": [
+    {
+     "id": "name:osayamen-jonathan-aimuyo-dblpeajxiajg",
+     "as_printed": "Osayamen Jonathan Aimuyo"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2024:001",
+   "edition": 50,
+   "year": 2024,
+   "kind": "poster",
+   "title": "Toward Privacy-Preserving Training of Generative AI Models for Network Traffic Classification",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ciro-guida-dblpdcjxdigd",
+     "as_printed": "Ciro Guida"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2024:002",
+   "edition": 50,
+   "year": 2024,
+   "kind": "poster",
+   "title": "Differentiating between Hierarchical and Flat Communities",
+   "session": "",
+   "people": [
+    {
+     "id": "name:daichi-kuroda-dblpdeixjcdg",
+     "as_printed": "Daichi Kuroda"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2024:003",
+   "edition": 50,
+   "year": 2024,
+   "kind": "poster",
+   "title": "The Many Facets of Variance Reduction in Federated Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:angelo-rodio-dblpcjgxiggc",
+     "as_printed": "Angelo Rodio"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2024:004",
+   "edition": 50,
+   "year": 2024,
+   "kind": "poster",
+   "title": "Transform Analysis of Preemption Overhead in the M/G/1",
+   "session": "",
+   "people": [
+    {
+     "id": "name:shefali-ramakrishna-dblpdfgxjhjc",
+     "as_printed": "Shefali Ramakrishna"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2024:005",
+   "edition": 50,
+   "year": 2024,
+   "kind": "poster",
+   "title": "Taming Client Availability in Federated Learning in the Presence of Arbitrary and Unknown Dynamics",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ming-xiang-dblpiexgccf",
+     "as_printed": "Ming Xiang"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2024:006",
+   "edition": 50,
+   "year": 2024,
+   "kind": "poster",
+   "title": "Time-Continuous Modeling of Zipfian Workload Locality",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yiyang-wang-dblpdfxfigg",
+     "as_printed": "Yiyang Wang"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2024:007",
+   "edition": 50,
+   "year": 2024,
+   "kind": "poster",
+   "title": "How can we theoretically measure the performance of density-based clustering algorithms?",
+   "session": "",
+   "people": [
+    {
+     "id": "name:louis-hauseux-dblpdejxecie",
+     "as_printed": "Louis Hauseux"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2024:008",
+   "edition": 50,
+   "year": 2024,
+   "kind": "poster",
+   "title": "Whittle Index-Based Q-Learning for Contextual Restless Bandits: A Case Study in Email Marketing",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ibtihal-el-mimouni-dblpebdxbcib",
+     "as_printed": "Ibtihal El Mimouni"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2024:009",
+   "edition": 50,
+   "year": 2024,
+   "kind": "poster",
+   "title": "Turning Quantum Noise on its Head: Using the Noise for Diffusion Models to Generate Images",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jason-han-dblpeacxfdcd",
+     "as_printed": "Jason Han"
+    },
+    {
+     "id": "name:tirthak-patel-dblpcaixbidj",
+     "as_printed": "Tirthak Patel"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2024:010",
+   "edition": 50,
+   "year": 2024,
+   "kind": "poster",
+   "title": "MLFD: The Implementation and Performance Evaluation of an LSTM-based, SmartNIC-Offloadable Failure Detector",
+   "session": "",
+   "people": [
+    {
+     "id": "name:yuncheng-yao-dblpebcxjici",
+     "as_printed": "Yuncheng Yao"
+    }
+   ]
+  },
+  {
+   "id": "sigmetrics2024:011",
+   "edition": 50,
+   "year": 2024,
    "kind": "session",
    "title": "Keynotes and award talks",
    "session": "",
    "people": []
   },
   {
-   "id": "sigmetrics2024:001",
+   "id": "sigmetrics2024:012",
    "edition": 50,
    "year": 2024,
    "kind": "keynote",
@@ -103529,7 +105363,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:002",
+   "id": "sigmetrics2024:013",
    "edition": 50,
    "year": 2024,
    "kind": "keynote",
@@ -103543,7 +105377,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:003",
+   "id": "sigmetrics2024:014",
    "edition": 50,
    "year": 2024,
    "kind": "keynote",
@@ -103557,7 +105391,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:004",
+   "id": "sigmetrics2024:015",
    "edition": 50,
    "year": 2024,
    "kind": "panel",
@@ -103588,7 +105422,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:005",
+   "id": "sigmetrics2024:016",
    "edition": 50,
    "year": 2024,
    "kind": "panel",
@@ -103619,7 +105453,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:006",
+   "id": "sigmetrics2024:017",
    "edition": 50,
    "year": 2024,
    "kind": "session",
@@ -103634,7 +105468,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:007",
+   "id": "sigmetrics2024:018",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -103652,7 +105486,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:008",
+   "id": "sigmetrics2024:019",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -103674,7 +105508,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:009",
+   "id": "sigmetrics2024:020",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -103692,7 +105526,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:010",
+   "id": "sigmetrics2024:021",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -103714,7 +105548,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:011",
+   "id": "sigmetrics2024:022",
    "edition": 50,
    "year": 2024,
    "kind": "session",
@@ -103729,7 +105563,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:012",
+   "id": "sigmetrics2024:023",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -103763,7 +105597,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:013",
+   "id": "sigmetrics2024:024",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -103785,7 +105619,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:014",
+   "id": "sigmetrics2024:025",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -103807,7 +105641,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:015",
+   "id": "sigmetrics2024:026",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -103837,7 +105671,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:016",
+   "id": "sigmetrics2024:027",
    "edition": 50,
    "year": 2024,
    "kind": "session",
@@ -103852,7 +105686,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:017",
+   "id": "sigmetrics2024:028",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -103874,7 +105708,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:018",
+   "id": "sigmetrics2024:029",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -103900,7 +105734,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:019",
+   "id": "sigmetrics2024:030",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -103934,7 +105768,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:020",
+   "id": "sigmetrics2024:031",
    "edition": 50,
    "year": 2024,
    "kind": "session",
@@ -103949,7 +105783,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:021",
+   "id": "sigmetrics2024:032",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -103971,7 +105805,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:022",
+   "id": "sigmetrics2024:033",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -103989,7 +105823,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:023",
+   "id": "sigmetrics2024:034",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104023,7 +105857,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:024",
+   "id": "sigmetrics2024:035",
    "edition": 50,
    "year": 2024,
    "kind": "session",
@@ -104038,7 +105872,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:025",
+   "id": "sigmetrics2024:036",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104056,7 +105890,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:026",
+   "id": "sigmetrics2024:037",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104078,7 +105912,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:027",
+   "id": "sigmetrics2024:038",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104096,7 +105930,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:028",
+   "id": "sigmetrics2024:039",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104122,7 +105956,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:029",
+   "id": "sigmetrics2024:040",
    "edition": 50,
    "year": 2024,
    "kind": "session",
@@ -104137,7 +105971,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:030",
+   "id": "sigmetrics2024:041",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104171,7 +106005,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:031",
+   "id": "sigmetrics2024:042",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104213,7 +106047,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:032",
+   "id": "sigmetrics2024:043",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104231,7 +106065,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:033",
+   "id": "sigmetrics2024:044",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104285,7 +106119,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:034",
+   "id": "sigmetrics2024:045",
    "edition": 50,
    "year": 2024,
    "kind": "session",
@@ -104300,7 +106134,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:035",
+   "id": "sigmetrics2024:046",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104338,7 +106172,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:036",
+   "id": "sigmetrics2024:047",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104376,7 +106210,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:037",
+   "id": "sigmetrics2024:048",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104406,7 +106240,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:038",
+   "id": "sigmetrics2024:049",
    "edition": 50,
    "year": 2024,
    "kind": "session",
@@ -104421,7 +106255,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:039",
+   "id": "sigmetrics2024:050",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104443,7 +106277,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:040",
+   "id": "sigmetrics2024:051",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104465,7 +106299,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:041",
+   "id": "sigmetrics2024:052",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104499,7 +106333,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:042",
+   "id": "sigmetrics2024:053",
    "edition": 50,
    "year": 2024,
    "kind": "session",
@@ -104514,7 +106348,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:043",
+   "id": "sigmetrics2024:054",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104540,7 +106374,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:044",
+   "id": "sigmetrics2024:055",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104570,7 +106404,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:045",
+   "id": "sigmetrics2024:056",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104600,7 +106434,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:046",
+   "id": "sigmetrics2024:057",
    "edition": 50,
    "year": 2024,
    "kind": "session",
@@ -104615,7 +106449,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:047",
+   "id": "sigmetrics2024:058",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104669,7 +106503,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:048",
+   "id": "sigmetrics2024:059",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104707,7 +106541,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:049",
+   "id": "sigmetrics2024:060",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104741,7 +106575,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:050",
+   "id": "sigmetrics2024:061",
    "edition": 50,
    "year": 2024,
    "kind": "session",
@@ -104756,7 +106590,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:051",
+   "id": "sigmetrics2024:062",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104782,7 +106616,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:052",
+   "id": "sigmetrics2024:063",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104800,7 +106634,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:053",
+   "id": "sigmetrics2024:064",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104826,7 +106660,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:054",
+   "id": "sigmetrics2024:065",
    "edition": 50,
    "year": 2024,
    "kind": "session",
@@ -104841,7 +106675,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:055",
+   "id": "sigmetrics2024:066",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104875,7 +106709,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:056",
+   "id": "sigmetrics2024:067",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104905,7 +106739,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:057",
+   "id": "sigmetrics2024:068",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104923,7 +106757,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:058",
+   "id": "sigmetrics2024:069",
    "edition": 50,
    "year": 2024,
    "kind": "session",
@@ -104938,7 +106772,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:059",
+   "id": "sigmetrics2024:070",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104960,7 +106794,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:060",
+   "id": "sigmetrics2024:071",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -104982,7 +106816,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:061",
+   "id": "sigmetrics2024:072",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -105020,7 +106854,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:062",
+   "id": "sigmetrics2024:073",
    "edition": 50,
    "year": 2024,
    "kind": "session",
@@ -105035,7 +106869,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:063",
+   "id": "sigmetrics2024:074",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -105065,7 +106899,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:064",
+   "id": "sigmetrics2024:075",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -105087,7 +106921,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:065",
+   "id": "sigmetrics2024:076",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -105105,7 +106939,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:066",
+   "id": "sigmetrics2024:077",
    "edition": 50,
    "year": 2024,
    "kind": "session",
@@ -105120,7 +106954,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:067",
+   "id": "sigmetrics2024:078",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -105142,7 +106976,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:068",
+   "id": "sigmetrics2024:079",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -105164,7 +106998,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:069",
+   "id": "sigmetrics2024:080",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -105186,7 +107020,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:070",
+   "id": "sigmetrics2024:081",
    "edition": 50,
    "year": 2024,
    "kind": "session",
@@ -105201,7 +107035,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:071",
+   "id": "sigmetrics2024:082",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -105219,7 +107053,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:072",
+   "id": "sigmetrics2024:083",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -105241,7 +107075,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:073",
+   "id": "sigmetrics2024:084",
    "edition": 50,
    "year": 2024,
    "kind": "paper",
@@ -105271,7 +107105,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:074",
+   "id": "sigmetrics2024:085",
    "edition": 50,
    "year": 2024,
    "kind": "session",
@@ -105280,7 +107114,7 @@
    "people": []
   },
   {
-   "id": "sigmetrics2024:075",
+   "id": "sigmetrics2024:086",
    "edition": 50,
    "year": 2024,
    "kind": "talk",
@@ -105298,7 +107132,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:076",
+   "id": "sigmetrics2024:087",
    "edition": 50,
    "year": 2024,
    "kind": "talk",
@@ -105312,7 +107146,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:077",
+   "id": "sigmetrics2024:088",
    "edition": 50,
    "year": 2024,
    "kind": "talk",
@@ -105330,7 +107164,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:078",
+   "id": "sigmetrics2024:089",
    "edition": 50,
    "year": 2024,
    "kind": "talk",
@@ -105348,7 +107182,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:079",
+   "id": "sigmetrics2024:090",
    "edition": 50,
    "year": 2024,
    "kind": "talk",
@@ -105362,7 +107196,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:080",
+   "id": "sigmetrics2024:091",
    "edition": 50,
    "year": 2024,
    "kind": "talk",
@@ -105376,7 +107210,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:081",
+   "id": "sigmetrics2024:092",
    "edition": 50,
    "year": 2024,
    "kind": "talk",
@@ -105394,7 +107228,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:082",
+   "id": "sigmetrics2024:093",
    "edition": 50,
    "year": 2024,
    "kind": "talk",
@@ -105420,7 +107254,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:083",
+   "id": "sigmetrics2024:094",
    "edition": 50,
    "year": 2024,
    "kind": "talk",
@@ -105434,7 +107268,7 @@
    ]
   },
   {
-   "id": "sigmetrics2024:084",
+   "id": "sigmetrics2024:095",
    "edition": 50,
    "year": 2024,
    "kind": "talk",

@@ -1,0 +1,11 @@
+# RLNQ 2021 (1st RLNQ), held with SIGMETRICS 2021
+# source: https://doi.org/10.1145/3512798.3512814; https://dblp.org/rec/journals/sigmetrics/TesslerSDMKFCM22.html; https://dblp.org/rec/journals/sigmetrics/RobledoBAA22.html; https://dblp.org/rec/journals/sigmetrics/NewtonGR22.html; https://dblp.org/rec/journals/sigmetrics/LiuLSY22.html; https://dblp.org/rec/journals/sigmetrics/ArcherBCRSSXY22.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Nicolas Gast {Nicolas Gast Dblpgexedgh} [organizer]; Neil Walton {Neil Walton Dblpffxhgac} [organizer]
+@session Papers | 
+Reinforcement Learning for Datacenter Congestion Control | Chen Tessler {Chen Tessler Dblpbhjxcdij}; Yuval Shpigelman {Yuval Shpigelman Dblpcigxbiah}; Gal Dalal {Gal Dalal Dblpbggxbgaf}; Amit Mandelbaum {Amit Mandelbaum Dblpbiixgbei}; Doron Haritan Kazakov {Doron Haritan Kazakov Dblpcigxbigd}; Benjamin Fuhrer {Benjamin Fuhrer Dblpcigxajcb}; Gal Chechik {Gal Chechik Dblpcxgalchechik}; Shie Mannor {Shie Mannor Dblpcaxbggj}
+QWI: Q-learning with Whittle Index | Francisco Robledo {Francisco Robledo Dblpdchxhihi}; Vivek S. Borkar {Vivek S. Borkar Dblpeexjc}; Urtzi Ayesta {Urtzi Ayesta Dblpabxcijd}; Konstantin Avrachenkov {Konstantin Avrachenkov Dblpaxkonstantinavrachenkov}
+Asymptotic Optimality for Decentralised Bandits | Conor Newton {Conor Newton Dblpdacxdica}; Ayalvadi Ganesh {Ayalvadi Ganesh Dblpgxayalvadijganesh}; Henry W. J. Reeve {Henry W. J. Reeve Dblpbhcxbecc}
+A Constrained Bandit Approach for Online Dispatching | Xin Liu {Xin Liu Dblphgxbicayej}; Bin Li {Bin Li Dblpijxghgeybe}; Pengyi Shi {Pengyi Shi Dblpbhfxagij}; Lei Ying {Lei Ying Dblpchxeibi}
+ORSuite: Benchmarking Suite for Sequential Operations Models | Christopher Archer {Christopher Archer Dblpbeixjggj}; Siddhartha Banerjee {Siddhartha Banerjee Dblpiixjbie}; Mayleen Cortez {Mayleen Cortez Dblpdcbxeehc}; Carrie Rucker {Carrie Rucker Dblpdchxigef}; Sean R. Sinclair {Sean R. Sinclair Dblpcfbxdchd}; Max Solberg {Max Solberg Dblpdchxhhdi}; Qiaomin Xie {Qiaomin Xie Dblpdhxbacgj}; Christina Lee Yu {Christina Lee Yu Dblpcegxehge}

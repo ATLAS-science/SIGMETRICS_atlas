@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,session,Organizers,,,,perfna2022.txt
+1,2022,talk,Organizing committee,Pravein Govindan Kannan (organizer); Priyanka Naik (organizer); Praveen Tammana (organizer); Mythili Vutukuru (organizer),Organizers,,perfna2022.txt
+1,2022,session,Papers,,,,perfna2022.txt
+1,2022,paper,GranularNF: Granular Decomposition of Stateful NFV at 100 Gbps Line Speed and Beyond,Ziyan Wu; Tianming Cui; Arvind Narayanan; Yang Zhang; Kangjie Lu; Antonia Zhai; Zhi-Li Zhang,Papers,,perfna2022.txt

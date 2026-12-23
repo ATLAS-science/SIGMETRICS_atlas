@@ -1,0 +1,10 @@
+# One row per programme item of QMETRICS. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://neilwalton.github.io/QMETRICS/
+2026	talk	Organizing committee	Harsha Honnappa [organizer]#19/6913;Thirupathaiah Vasantam [organizer]#205/2402;Guanyang Wang [organizer]#224/0093;Neil Walton [organizer]#55/7602	https://neilwalton.github.io/QMETRICS/
+2026	session	Programme		https://neilwalton.github.io/QMETRICS/
+2026	keynote	Quantum Computers based on Atomic Qubits	Christopher Monroe#304/4628	https://neilwalton.github.io/QMETRICS/
+2026	keynote	On the Entanglement of Performance Evaluation and Quantum Computing	Mark S. Squillante#67/3865	https://neilwalton.github.io/QMETRICS/
+2026	talk	Quantum Estimation of Tail Probabilities in Stochastic Networks	R. Srikant#s/RSrikant	https://neilwalton.github.io/QMETRICS/
+2026	talk	A Framework for Distributed Resource Allocation in Quantum Networks	Nitish K. Panigrahy#151/0080	https://neilwalton.github.io/QMETRICS/
+2026	talk	Sequential vs. Simultaneous Entanglement Swapping: The Connection-less Penalty in Memory-Constrained Quantum Networks	Kaushik P. Seshadreesan#143/7520	https://neilwalton.github.io/QMETRICS/

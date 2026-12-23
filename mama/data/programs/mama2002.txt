@@ -1,0 +1,20 @@
+# MAMA 2002 (4th MAMA), held with SIGMETRICS 2002
+# source: https://www.sigmetrics.org/mama/history.shtml; https://dblp.org/rec/journals/sigmetrics/YuWLM02.html; https://dblp.org/rec/journals/sigmetrics/RiskaDS02.html; https://dblp.org/rec/journals/sigmetrics/Harchol-BalterSW02.html; https://dblp.org/rec/journals/sigmetrics/GolubchikL02.html; https://dblp.org/rec/journals/sigmetrics/BaryshnikovCJMR02.html; https://dblp.org/rec/journals/sigmetrics/Marbukh02.html; https://dblp.org/rec/journals/sigmetrics/BenaboudBM02.html; https://dblp.org/rec/journals/sigmetrics/Kamal02.html; https://dblp.org/rec/journals/sigmetrics/SamiosV02.html; https://dblp.org/rec/journals/sigmetrics/ChandramouliN02.html; https://dblp.org/rec/journals/sigmetrics/XiaLSZM02.html; https://dblp.org/rec/journals/sigmetrics/HaasG02.html; https://dblp.org/rec/journals/sigmetrics/Gamarnik02.html; https://dblp.org/rec/journals/sigmetrics/Harrison02.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+Automatic and portable performance modeling for parallel I/O: a machine-learning approach | Shengke Yu {Shengke Yu Dblpfaxcjge}; Marianne Winslett {Marianne Winslett Dblpwxmariannewinslett}; Jonghyun Lee {Jonghyun Lee Dblpbaxhadayb}; Xiaosong Ma {Xiaosong Ma Dblpmxxiaosongma}
+Efficient fitting of long-tailed data sets into phase-type distributions | Alma Riska {Alma Riska Dblpiixeafj}; Vesselin Diev {Vesselin Diev Dblpfixfbig}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}
+Understanding the slowdown of large jobs in an M/GI/1 system | Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}; Karl Sigman {Karl Sigman Dblpdjxffed}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+Multi-path streaming: is it worth the trouble? | Leana Golubchik {Leana Golubchik Dblpgxleanagolubchik}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}
+Flood search under the California split strategy | Yuliy M. Baryshnikov {Yuliy M. Baryshnikov Dblpefxda}; Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}; Predrag R. Jelenkovic {Predrag R. Jelenkovic Dblpfcxbfeh}; Petar Momcilovic {Petar Momcilovic Dblpjbxcacd}; Dan Rubenstein {Dan Rubenstein Dblprxdanrubenstein}
+Robust traffic engineering: game theoretic perspective | Vladimir Marbukh {Vladimir Marbukh Dblpejxdfdj}
+An analytical study of CANIT algorithm in TCP protocol | Hafssa Benaboud {Hafssa Benaboud Dblpgjxhaaf}; Amine Berqia {Amine Berqia Dblpfdxeicj}; Noufissa Mikou {Noufissa Mikou Dblpdfxhcg}
+Modeling TCP Reno with RED-based routers | Ahmed E. Kamal {Ahmed E. Kamal Dblpjexfgji}
+Modeling throughput in TCP vegas | Charalampos (Babis) Samios {Charalampos (Babis) Samios Dblpifxbcba}; Mary K. Vernon {Mary K. Vernon Dblpvxmarykvernon}
+Mathematical analysis of the use of application-level traffic measurements for capacity engineering | Y. Chandramouli {Y. Chandramouli Dblpegxdifb}; Arnold L. Neidhardt {Arnold L. Neidhardt Dblpeaxbgih}
+Traffic modeling and performance analysis of commercial web sites | Cathy H. Xia {Cathy H. Xia Dblpxxcathyhxia}; Zhen Liu {Zhen Liu Dblphhxdfyb}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Li Zhang {Li Zhang Dblpijxfjjcyc}; Naceur Malouch {Naceur Malouch Dblpgbxchjg}
+On the validity of long-run estimation methods for discrete-event systems | Peter J. Haas {Peter J. Haas Dblphxpeterjhaas}; Peter W. Glynn {Peter W. Glynn Dblpgxpeterwglynn}
+Computing stationary probability distributions and large deviation rates for constrained random walks.: the undecidability results | David Gamarnik {David Gamarnik Dblphexeaha}
+Product-forms from a CAT and DOG | Peter G. Harrison {Peter G. Harrison Dblphxpetergharrison}

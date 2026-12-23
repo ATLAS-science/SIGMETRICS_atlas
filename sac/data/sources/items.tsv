@@ -1,0 +1,4 @@
+# One row per programme item of Systems Analytics (SAC). Read by tools/import_items.py.
+year	kind	title	people	source
+2016	session	Organizers		https://www.sigmetrics.org/sigmetrics2016/workshops.html
+2016	talk	Organizing committee	Avani Wildani [organizer]#69/8170;Ian F. Adams [organizer]#61/8385	https://www.sigmetrics.org/sigmetrics2016/workshops.html

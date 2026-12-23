@@ -1,0 +1,47 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:michael-rabinovich-dblprxmrabinovich,Michael Rabinovich,,2,0,0,0,0,0,0,1998,1998,1998,6,0,high,one spelling of the name
+name:mostafa-ammar-dblpaxmhammar,Mostafa H. Ammar,Mostafa Ammar,2,0,0,0,0,0,0,1998,1998,1998,5,1,high,one spelling of the name
+name:zongming-fei-dblpddxccab,Zongming Fei,,2,0,0,0,0,0,0,1998,1998,1998,5,1,high,one spelling of the name
+name:pei-cao-dblpihxdghe,Pei Cao,,1,0,0,0,0,1,0,1998,1998,1998,3,2,high,one spelling of the name
+name:abdelsalam-heddaya-dblphxabdelsalamheddaya,Abdelsalam Heddaya,,1,0,0,0,0,0,0,1998,1998,1998,1,9,high,one spelling of the name
+name:amy-ward-dblpfhxdcjj,Amy Ward,,1,0,0,0,0,0,0,1998,1998,1998,2,3,high,one spelling of the name
+name:anand-manikutty-dblpgfxcdjc,Anand Manikutty,,1,0,0,0,0,0,0,1998,1998,1998,3,2,high,one spelling of the name
+name:andrew-schmitt-dblpcfxbjeb,Andrew Schmitt,,1,0,0,0,0,0,0,1998,1998,1998,2,4,high,one spelling of the name
+name:anja-feldmann-dblpfxanjafeldmann,Anja Feldmann,,1,0,0,0,0,0,0,1998,1998,1998,4,0,high,one spelling of the name
+name:arthur-goldberg-dblpejxbjba,Arthur Goldberg,,1,0,0,0,0,0,0,1998,1998,1998,2,4,high,one spelling of the name
+name:daniel-andresen-dblpaaxfdbi,Daniel Andresen,,1,0,0,0,0,0,0,1998,1998,1998,1,10,high,one spelling of the name
+name:david-mosberger-dblpbcxcgcj,David Mosberger,,1,0,0,0,0,0,0,1998,1998,1998,1,11,high,one spelling of the name
+name:diwakar-krishnamurthy-dblpdgxdagc,Diwakar Krishnamurthy,,1,0,0,0,0,0,0,1998,1998,1998,1,12,high,one spelling of the name
+name:ellen-zegura-dblpzxellenwzegura,Ellen Zegura,,1,0,0,0,0,0,0,1998,1998,1998,3,1,high,one spelling of the name
+name:fred-douglis-dblpdxfreddouglis,Fred Douglis,,1,0,0,0,0,0,0,1998,1998,1998,4,0,high,one spelling of the name
+name:gaurav-banga-dblpffxcgeb,Gaurav Banga,,1,0,0,0,0,0,0,1998,1998,1998,2,5,high,one spelling of the name
+name:gideon-glass-dblpeexebec,Gideon Glass,,1,0,0,0,0,0,0,1998,1998,1998,4,0,high,one spelling of the name
+name:j-fritz-barnes-dblpjfxgffg,J. Fritz Barnes,,1,0,0,0,0,0,0,1998,1998,1998,2,6,high,one spelling of the name
+name:jeff-chase-dblpjixgcfh,Jeff Chase,,1,0,0,0,0,0,0,1998,1998,1998,2,0,high,one spelling of the name
+name:jeffrey-c-mogul-dblpmxjeffreycmogul,Jeffrey C. Mogul,,1,0,0,0,0,0,0,1998,1998,1998,2,5,high,one spelling of the name
+name:jerome-rolia-dblprxjerryrolia,Jerome Rolia,,1,0,0,0,0,0,0,1998,1998,1998,1,12,high,one spelling of the name
+name:jussara-almeida-dblpdexfeia,Jussara Almeida,,1,0,0,0,0,0,0,1998,1998,1998,3,2,high,one spelling of the name
+name:kathy-richardson-dblpifxdjih,Kathy Richardson,,1,0,0,0,0,0,0,1998,1998,1998,2,3,high,one spelling of the name
+name:kevin-c-almeroth-dblpafxfbic,Kevin C. Almeroth,,1,0,0,0,0,0,0,1998,1998,1998,3,1,high,one spelling of the name
+name:mehmet-sayal-dblpefxbhh,Mehmet Sayal,,1,0,0,0,0,0,0,1998,1998,1998,2,7,high,one spelling of the name
+name:mihaela-dabu,Mihaela Dabu,,1,0,0,0,0,0,0,1998,1998,1998,3,2,high,one spelling of the name
+name:nicolas-niclausse-dblphexgagc,Nicolas Niclausse,,1,0,0,0,0,0,0,1998,1998,1998,2,8,high,one spelling of the name
+name:peter-druschel-dblpdxpdruschel,Peter Druschel,,1,0,0,0,0,0,0,1998,1998,1998,2,5,high,one spelling of the name
+name:peter-glynn-dblpgxpeterwglynn,Peter Glynn,,1,0,0,0,0,0,0,1998,1998,1998,2,3,high,one spelling of the name
+name:peter-scheuermann-dblpsxpeterscheuermann,Peter Scheuermann,,1,0,0,0,0,0,0,1998,1998,1998,2,7,high,one spelling of the name
+name:philippe-nain-dblpjcxgaec,Philippe Nain,,1,0,0,0,0,0,0,1998,1998,1998,2,8,high,one spelling of the name
+name:praveen-seshadri-dblpsxpraveenseshadri,Praveen Seshadri,,1,0,0,0,0,0,0,1998,1998,1998,0,13,high,one spelling of the name
+name:radek-vingralek-dblpeaxgfjh,Radek Vingralek,,1,0,0,0,0,0,0,1998,1998,1998,2,7,high,one spelling of the name
+name:raju-pandey-dblpcgxbehj,Raju Pandey,,1,0,0,0,0,0,0,1998,1998,1998,2,6,high,one spelling of the name
+name:ramon-caceres-dblpgjxbhbe,Ramon Caceres,,1,0,0,0,0,0,0,1998,1998,1998,4,0,high,one spelling of the name
+name:robert-buff-dblpdcxbbgh,Robert Buff,,1,0,0,0,0,0,0,1998,1998,1998,2,4,high,one spelling of the name
+name:ronald-a-olsson-dblpjaxbjif,Ronald A. Olsson,,1,0,0,0,0,0,0,1998,1998,1998,2,6,high,one spelling of the name
+name:russ-clark-dblpjbxdahayb,Russ Clark,,1,0,0,0,0,0,0,1998,1998,1998,3,1,high,one spelling of the name
+name:samrat-bhattacharjee-dblpeaxcbfa,Samrat Bhattacharjee,,1,0,0,0,0,0,0,1998,1998,1998,3,1,high,one spelling of the name
+name:sulaiman-mirdad-dblpbbxhdj,Sulaiman Mirdad,,1,0,0,0,0,0,0,1998,1998,1998,1,9,high,one spelling of the name
+name:syam-gadde-dblpjdxbjej,Syam Gadde,,1,0,0,0,0,0,0,1998,1998,1998,2,0,high,one spelling of the name
+name:tai-jin-dblpcgxgjga,Tai Jin,,1,0,0,0,0,0,0,1998,1998,1998,1,11,high,one spelling of the name
+name:tao-yang-dblpghxbbcayj,Tao Yang,,1,0,0,0,0,0,0,1998,1998,1998,1,10,high,one spelling of the name
+name:zhen-liu-dblphhxdfyb,Zhen Liu,,1,0,0,0,0,0,0,1998,1998,1998,2,8,high,one spelling of the name
+name:geoffrey-fox-dblpdcixcgha,Geoffrey Fox,,0,0,0,0,0,1,0,1998,1998,1998,0,-1,medium,"speaker or session chair only, known by name"
+name:sekhar-r-sarukkai-dblpagxeeej,Sekhar R. Sarukkai,,0,0,0,0,0,1,0,1998,1998,1998,0,-1,medium,"speaker or session chair only, known by name"

@@ -1,0 +1,19 @@
+# MAMA 2014 (16th MAMA), held with SIGMETRICS 2014
+# source: https://www.sigmetrics.org/mama/2014/program.shtml; https://dblp.org/rec/journals/sigmetrics/Gelenbe14.html; https://dblp.org/rec/journals/sigmetrics/Meyfroyt14.html; https://dblp.org/rec/journals/sigmetrics/TuneR14.html; https://dblp.org/rec/journals/sigmetrics/BradonjicSW14.html; https://dblp.org/rec/journals/sigmetrics/RochmanLB14.html; https://dblp.org/rec/journals/sigmetrics/XieL14.html; https://dblp.org/rec/journals/sigmetrics/AsadiJM14.html; https://dblp.org/rec/journals/sigmetrics/ZhengT14.html; https://dblp.org/rec/journals/sigmetrics/GoldbergKLSS14.html; https://dblp.org/rec/journals/sigmetrics/GhaderiZS14.html; https://dblp.org/rec/journals/sigmetrics/TizghadamL14.html; https://dblp.org/rec/journals/sigmetrics/Miyazawa14.html; https://dblp.org/rec/journals/sigmetrics/SquillanteTB14.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+A sensor node with energy harvesting | Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}
+A cooperative sequential adsorption model for wireless gossiping | Thomas M. M. Meyfroyt {Thomas M. M. Meyfroyt Dblpbegxhicd}
+Maximum entropy traffic matrix synthesis | Paul Tune {Paul Tune Dblpjjxeehd}; Matthew Roughan {Matthew Roughan Dblphcxgjga}
+Scaling of capacity and reliability in data center networks | Milan Bradonjic {Milan Bradonjic Dblpcjxfeei}; Iraj Saniee {Iraj Saniee Dblpefxbha}; Indra Widjaja {Indra Widjaja Dblphixcgcj}
+Efficient resource placement in cloud computing and network applications | Yuval Rochman {Yuval Rochman Dblpbccxbcgf}; Hanoch Levy {Hanoch Levy Dblpcgxeddc}; Eli Brosh {Eli Brosh Dblphfxbffc}
+Modeling crowdsourcing systems: design and analysis of incentive mechanism and rating system | Hong Xie {Hong Xie Dblpdjxdgfhye}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}
+Modeling D2D communications with LTE and WiFi | Arash Asadi {Arash Asadi Dblpfhxiaee}; Peter Jacko {Peter Jacko Dblpdbxbigg}; Vincenzo Mancuso {Vincenzo Mancuso Dblpegxbgga}
+Egalitarian fairness framework for joint rate and power optimization in wireless networks | Liang Zheng {Liang Zheng Dblpgbxhdgayc}; Chee-Wei Tan {Chee-Wei Tan Dblpaexdada}
+Asymptotic optimality of constant capacity allocation policies for dynamic resource planning | David A. Goldberg {David A. Goldberg Dblpdjxgdfd}; Dimitriy A. Katz {Dimitriy A. Katz Dblpdgxgehg}; Yingdong Lu {Yingdong Lu Dblpcbxcbdd}; Mayank Sharma {Mayank Sharma Dblpiixcbf}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}
+Asymptotic optimality of BestFit for stochastic bin packing | Javad Ghaderi {Javad Ghaderi Dblphaxbdgh}; Yuan Zhong {Yuan Zhong Dblpcaxiaaayb}; R. Srikant {R. Srikant Dblpsxrsrikant}
+On the impact of subgraph insertion or removal on Moore-Penrose Laplacian and resistance distance | Ali Tizghadam {Ali Tizghadam Dblpgixdfbg}; Alberto Leon-Garcia {Alberto Leon-Garcia Dblpfixedfi}
+Tail asymptotics of the stationary distribution for a two-node generalized Jackson network | Masakiyo Miyazawa {Masakiyo Miyazawa Dblpfaxfhga}
+Improving the scalability of search in networks through multiple random walks | Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Don Towsley {Don Towsley Dblptxdonaldftowsley}; Sean Kenneth Barker {Sean Kenneth Barker Dblpbfxjcfg}

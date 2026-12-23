@@ -1,0 +1,28 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,session,Organizers,,,,scrl2025.txt
+1,2025,talk,Organizing committee,Gauri Joshi (organizer); Mehrdad Moharrami (organizer); Srinivas Shakkottai (organizer),Organizers,,scrl2025.txt
+1,2025,session,Programme,,,,scrl2025.txt
+1,2025,invited,A New Lyapunov Approach for Fully Heterogeneous Weakly-Coupled MDPs,Weina Wang,Programme,,scrl2025.txt
+1,2025,invited,Recurrent Natural Policy Gradient for POMDPs,Atilla Eryilmaz,Programme,,scrl2025.txt
+1,2025,invited,Cooperative Multi-Agent Constrained POMDPs: Strong Duality and Primal-Dual Reinforcement Learning with Approximate Information States,Vijay Subramanian,Programme,,scrl2025.txt
+1,2025,invited,Oracle-Efficient Reinforcement Learning for Max Value Ensembles,Jessica Sorrell,Programme,,scrl2025.txt
+1,2025,invited,A General-Purpose Theorem for High-Probability Convergence Bounds of Stochastic Approximation with Polyak Averaging,Sajad Khodadadian,Programme,,scrl2025.txt
+1,2025,invited,Online Learning in Risk Sensitive Constrained MDP,Mehrdad Moharrami,Programme,,scrl2025.txt
+1,2025,invited,Reasoning and Acting with LLM: An RL Framework,Zhaoran Wang,Programme,,scrl2025.txt
+1,2025,invited,Direct Online Preference Learning for Restless Bandits,Jian Li,Programme,,scrl2025.txt
+1,2025,invited,Asymptotic Optimality in Restless Bandit: The Model Predictive Control Approach,Nicolas Gast,Programme,,scrl2025.txt
+1,2025,invited,Sampling-based Methods for Non-convex Optimization: From Theory to Robotics,Guannan Qu,Programme,,scrl2025.txt
+1,2025,invited,A New Design Tool for Bayesian Optimization Algorithms: The Gittins Index,Ziv Scully,Programme,,scrl2025.txt
+2,2026,session,Organizers,,,,scrl2026.txt
+2,2026,talk,Organizing committee,Gauri Joshi (organizer); Mehrdad Moharrami (organizer); Srinivas Shakkottai (organizer),Organizers,,scrl2026.txt
+2,2026,session,Programme,,,,scrl2026.txt
+2,2026,invited,Finite-Sample Convergence in Average Reward Networked MARL: Decentralization Pitfalls and Entropy Remedies,Yashaswini Murthy,Programme,,scrl2026.txt
+2,2026,invited,Natural Policy Gradient: All Roads Lead Back to Bellman,Zaiwei Chen,Programme,,scrl2026.txt
+2,2026,invited,Sign Is All You Need,Lei Ying,Programme,,scrl2026.txt
+2,2026,invited,Maximum Likelihood Reinforcement Learning,Andrea Zanette,Programme,,scrl2026.txt
+2,2026,invited,Tail Distribution of Regret in Optimistic Reinforcement Learning,Mehrdad Moharrami,Programme,,scrl2026.txt
+2,2026,invited,Reinforcement Learning in MDPs with Information-Ordered Policies,Sean R. Sinclair,Programme,,scrl2026.txt
+2,2026,invited,Robust Decision Making Without Compromising Learning Efficiency,Laixi Shi,Programme,,scrl2026.txt
+2,2026,invited,HiPER: Hierarchical Reinforcement Learning with Explicit Credit Assignment for Large Language Model Agents,Mingyi Hong,Programme,,scrl2026.txt
+2,2026,invited,The BAR-SOT: An Optimal Transport Approach to Scheduling in Stochastic Networks,Harsha Honnappa; Sharan Srinivasan; Berke Turkay,Programme,,scrl2026.txt
+2,2026,invited,Not All Turns Are Equally Hard: Adaptive Thinking Budgets For Efficient Multi-Turn Reasoning,Gauri Joshi,Programme,,scrl2026.txt

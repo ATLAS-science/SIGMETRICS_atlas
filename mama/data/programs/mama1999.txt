@@ -1,0 +1,15 @@
+# MAMA 1999 (1st MAMA), held with SIGMETRICS 1999
+# source: https://www.sigmetrics.org/mama/history.shtml; https://dblp.org/rec/journals/sigmetrics/CoffmanRS99.html; https://dblp.org/rec/journals/sigmetrics/CaceresDHPFT99.html; https://dblp.org/rec/journals/sigmetrics/EpemaJ99.html; https://dblp.org/rec/journals/sigmetrics/BertsimasGT99.html; https://dblp.org/rec/journals/sigmetrics/Herzog99.html; https://dblp.org/rec/journals/sigmetrics/GyorfiRDLRT99.html; https://dblp.org/rec/journals/sigmetrics/JunejaS99.html; https://dblp.org/rec/journals/sigmetrics/LiuT99.html; https://dblp.org/rec/journals/sigmetrics/SquillanteYZ99.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+The interval packing process of linear networks | Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}; Philippe Robert {Philippe Robert Dblpjhxhdg}; Alexander L. Stolyar {Alexander L. Stolyar Dblpgfxecch}
+Statistical inference of internal network loss and topology | Ramón Cáceres {Ramón Cáceres Dblpgjxbhbe}; Nick G. Duffield {Nick G. Duffield Dblpdxnickgduffield}; Joseph Horowitz {Joseph Horowitz Dblpabxbhjd}; Francesco Lo Presti {Francesco Lo Presti Dblpjdxfbdb}; Donald F. Towsley {Don Towsley Dblptxdonaldftowsley}
+Proportional-share scheduling in single-server and multiple-server computing systems | Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}; Jan F. C. M. de Jongh {Jan F. C. M. de Jongh Dblpbdxdcic}
+Performance analysis of multiclass queueing networks | Dimitris Bertsimas {Dimitris Bertsimas Dblpdbxbcfi}; David Gamarnik {David Gamarnik Dblphexeaha}; John N. Tsitsiklis {John N. Tsitsiklis Dblpaaxefgd}
+Process algebras are getting mature for performance evaluation?! | Ulrich Herzog {Ulrich Herzog Dblpdaxbbjg}
+Distribution-free confidence intervals for measurement of effective bandwidths | László Györfi {László Györfi Dblpeixgdab}; András Rácz {András Rácz Dblpidxbegc}; Ken Duffy {Ken Duffy Dblpdxkenrduffy}; John T. Lewis {John T. Lewis Dblpfexbeci}; Raymond Russell {Raymond Russell Dblpeaxfeec}; Fergal Toomey {Fergal Toomey Dblpbfxegff}
+Simulating heavy tailed processes using delayed hazard rate twisting (extended abstract) | Sandeep Juneja {Sandeep Juneja Dblpjixfdjj}; Perwez Shahabuddin {Perwez Shahabuddin Dblpiexdadf}
+Stochastic bounds for queueing systems with multiple Markov modulated sources | Zhen Liu {Zhen Liu Dblphhxdfyb}; Donald F. Towsley {Don Towsley Dblptxdonaldftowsley}
+Web traffic modeling and Web server performance analysis | Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; David D. Yao {David D. Yao Dblpyxdaviddyao}; Li Zhang {Li Zhang Dblpijxfjjcyc}

@@ -1,0 +1,16 @@
+# CarbonMetrics 2025 (1st CarbonMetrics), held with SIGMETRICS 2025
+# source: https://noman-bashir.github.io/CarbonMetrics/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Noman Bashir {Noman Bashir Dblpbegxhibj} [organizer]; Adam Lechowicz {Adam Lechowicz Dblpdahxfbjj} [organizer]; Walid Hanafy {Walid Hanafy Dblpcdixgefi} [organizer]; Mohammad Shahrad {Mohammad Shahrad Dblpbggxdbgf} [organizer]; David Irwin {David Irwin Dblpcixhgayb} [organizer]; Prashant Shenoy {Prashant Shenoy Dblpsxprashantjshenoy} [organizer]
+@session Programme | 
+@talk Toward Optimal Carbon-Aware Scheduling of Server Replacement | Ankur Sharma {Ankur Sharma Dblpbdcxicejyb}
+@talk Green GPU: Integrating Carbon Metrics into GPU Manufacturing with Minimal Disruption | Wenkai Guan {Wenkai Guan Dblpcbgxicbd}
+@talk Metrics for Data Center Embodied Carbon | Leo Han {Leo Han Dblpeaixabha}
+@talk The Case for Accurate Lifetime Accounting in Carbon Metrics | Yujin Huang {Yujin Huang Dblpcfaxfcca}
+@talk Fair Carbon Disaggregation and Scoped Attribution for Cloud Applications | Prateek Sharma {Prateek Sharma Dblpiixijadyb}
+@talk Fair, Practical, and Efficient Carbon Attribution for LLM Serving | Yueying Li {Yueying Li Dblpcfexafbd}
+@talk How Carbon Metrics Impact Device Selection | Debajyoti Halder {Debajyoti Halder Dblpcjcxhjcg}
+@talk Moving Beyond Marginal Carbon Intensity: A Poor Metric for Both Carbon Accounting and Grid Flexibility | Philipp Wiesner {Philipp Wiesner Dblpcdhxbaef}
+@panel Measurements and Metrics for Sustainable Computing | David Irwin {David Irwin Dblpcixhgayb}; Prateek Sharma {Prateek Sharma Dblpiixijadyb}; Noman Bashir {Noman Bashir Dblpbegxhibj}

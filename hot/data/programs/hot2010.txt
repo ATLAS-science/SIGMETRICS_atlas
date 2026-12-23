@@ -1,0 +1,15 @@
+# HotMetrics 2010 (3rd HotMetrics), held with SIGMETRICS 2010
+# source: https://www.sigmetrics.org/sigmetrics2010/workshops.shtml; https://dblp.org/rec/journals/sigmetrics/LiLU10.html; https://dblp.org/rec/journals/sigmetrics/KulkarniPS10.html; https://dblp.org/rec/journals/sigmetrics/ShepardRTZK10.html; https://dblp.org/rec/journals/sigmetrics/HahnLWBM10.html; https://dblp.org/rec/journals/sigmetrics/ShakkottaiYS10.html; https://dblp.org/rec/journals/sigmetrics/GopalakrishnanMW10.html; https://dblp.org/rec/journals/sigmetrics/YaoCL10.html; https://dblp.org/rec/journals/sigmetrics/JoumblattTCT10.html; https://dblp.org/rec/journals/sigmetrics/AdhikariJZ10.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni} [organizer]; Adam Wierman {Adam Wierman Dblpfgxeeeh} [organizer]
+@session Papers | 
+Reliability analysis of deduplicated and erasure-coded storage | Xiaozhou Li {Xiaozhou Li Dblplxxiaozhousteveli}; Mark Lillibridge {Mark Lillibridge Dblpjjxgaji}; Mustafa Uysal {Mustafa Uysal Dblphjxcbie}
+Towards architecture independent metrics for multicore performance analysis | Milind Kulkarni {Milind Kulkarni Dblpehxbaad}; Vijay S. Pai {Vijay S. Pai Dblpafxefba}; Derek L. Schuff {Derek L. Schuff Dblpifxfhfb}
+LiveLab: measuring wireless networks and smartphone users in the field | Clayton Shepard {Clayton Shepard Dblpeaxhdfe}; Ahmad Rahmati {Ahmad Rahmati Dblpibxbhce}; Chad Tossell {Chad Tossell Dblpbjxijbb}; Lin Zhong {Lin Zhong Dblpchxcffcyb}; Philip T. Kortum {Philip T. Kortum Dblpdjxbfca}
+Using virtualization and live migration in a scalable mobile wireless testbed | Dongwoon Hahn {Dongwoon Hahn Dblpjexjahb}; Ginnah Lee {Ginnah Lee Dblpfixiahc}; Brenton D. Walker {Brenton D. Walker Dblphjxcajf}; Matthew Beecher {Matthew Beecher Dblpajxbaaj}; Padma Mundur {Padma Mundur Dblpffxcdjj}
+Targeted coupon distribution using social networks | Srinivas Shakkottai {Srinivas Shakkottai Dblpadxdfd}; Lei Ying {Lei Ying Dblpchxeibi}; Sankalp Sah {Sankalp Sah Dblpiixjahb}
+An architectural view of game theoretic control | Ragavendran Gopalakrishnan {Ragavendran Gopalakrishnan Dblpgxrgopalakrishnan}; Jason R. Marden {Jason R. Marden Dblpggxegch}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+In-degree dynamics of large-scale P2P systems | Zhongmei Yao {Zhongmei Yao Dblpbgxgadc}; Daren B. H. Cline {Daren B. H. Cline Dblpaixjahc}; Dmitri Loguinov {Dmitri Loguinov Dblplxdmitriloguinov}
+HostView: annotating end-host performance measurements with user feedback | Diana Joumblatt {Diana Joumblatt Dblpagxegih}; Renata Teixeira {Renata Teixeira Dblpgexeiif}; Jaideep Chandrashekar {Jaideep Chandrashekar Dblpbdxiag}; Nina Taft {Nina Taft Dblptxninataft}
+From traffic matrix to routing matrix: PoP level traffic characteristics for a Tier-1 ISP | Vijay Kumar Adhikari {Vijay Kumar Adhikari Dblpifxiegd}; Sourabh Jain {Sourabh Jain Dblpigxgifi}; Zhi-Li Zhang {Zhi-Li Zhang Dblpahxfjaf}

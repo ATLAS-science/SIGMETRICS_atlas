@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Organizers,,,,cins2017.txt
+1,2017,talk,Organizing committee,My T. Thai (organizer); Arunabha Sen (organizer),Organizers,,cins2017.txt
+1,2017,session,Papers,,,,cins2017.txt
+1,2017,paper,Interdependencies in Critical Infrastructure Modeling,Andjelka Kelic,Papers,,cins2017.txt
+1,2017,paper,Monotonicity Properties and Spectral Characterization of Power Redistribution in Cascading Failures,Linqi Guo; Chen Liang; Steven H. Low,Papers,,cins2017.txt
+1,2017,paper,Computing the Impact of Disasters on Networks,Jorik Oostenbrink; Fernando A. Kuipers,Papers,,cins2017.txt
+1,2017,paper,Algorithms for Power Grid State Estimation after Cyber-Physical Attacks,Saleh Soltan; Gil Zussman,Papers,,cins2017.txt
+1,2017,paper,Computing undetectable attacks on power grids,Daniel Bienstock; Mauro Escobar,Papers,,cins2017.txt
+1,2017,paper,Interdependency analysis of junctions for congestion mitigation in Transportation Infrastructures,George Stergiopoulos; Evangelos Valvis; Foivos Anagnou-Misyris; Nick Bozovic; Dimitris Gritzalis,Papers,,cins2017.txt
+1,2017,paper,A Dynamic Game Analysis and Design of Infrastructure Network Protection and Recovery: 125,Juntao Chen; Corinne Touati; Quanyan Zhu,Papers,,cins2017.txt
+1,2017,paper,CPS-based Threat Modeling for Critical Infrastructure Protection,Jianguo Ding; Yacine Atif; Sten F. Andler; Birgitta Lindström; Manfred A. Jeusfeld,Papers,,cins2017.txt
+2,2018,session,Organizers,,,,cins2018.txt
+2,2018,talk,Organizing committee,My T. Thai (organizer); Arunabha Sen (organizer); Arun Das (organizer),Organizers,,cins2018.txt
+2,2018,session,Papers,,,,cins2018.txt
+2,2018,paper,REACT to Cyber-Physical Attacks on Power grids (Extended Abstract),Saleh Soltan; Mihalis Yannakakis; Gil Zussman,Papers,,cins2018.txt
+2,2018,paper,Adaptive Strategic Cyber Defense for Advanced Persistent Threats in Critical Infrastructure Networks,Linan Huang; Quanyan Zhu,Papers,,cins2018.txt
+2,2018,paper,Failure Localization in Power Systems via Tree Partitions,Linqi Guo; Chen Liang; Alessandro Zocca; Steven H. Low; Adam Wierman,Papers,,cins2018.txt
+2,2018,paper,Evaluating Local Disaster Recovery Strategies,Jorik Oostenbrink; Fernando A. Kuipers; Poul E. Heegaard; Bjarne E. Helvik,Papers,,cins2018.txt
+2,2018,paper,Vulnerability of Interdependent Infrastructures Under Random Attacks,Hana Khamfroush; Samuel Lofumbwa Iloo; Mahshid Rahnamay-Naeini,Papers,,cins2018.txt
+2,2018,paper,Cyber Risk in Critical Infrastructure,Andjelka Kelic,Papers,,cins2018.txt

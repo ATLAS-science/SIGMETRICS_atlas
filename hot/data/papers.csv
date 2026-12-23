@@ -1,0 +1,35 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,session,Papers,,,,hot2008.txt
+1,2008,paper,Image management in a virtualized data center,Tingxi Tan; Rob Simmonds; Bradley Arlt; Martin F. Arlitt; Bruce Walker,Papers,,hot2008.txt
+1,2008,paper,Co-designing the failure analysis and monitoring of large-scale systems,Abhishek Chandra; Rohini Prinja; Sourabh Jain; Zhi-Li Zhang,Papers,,hot2008.txt
+1,2008,paper,Automatic request categorization in internet services,Abhishek B. Sharma; Ranjita Bhagwan; Monojit Choudhury; Leana Golubchik; Ramesh Govindan; Geoffrey M. Voelker,Papers,,hot2008.txt
+1,2008,paper,Fine-grained energy profiling for power-aware application design,Aman Kansal; Feng Zhao,Papers,,hot2008.txt
+1,2008,paper,Long range mutual information,Nahur Fonseca; Mark Crovella; Kavé Salamatian,Papers,,hot2008.txt
+1,2008,paper,How to parameterize models with bursty workloads,Giuliano Casale; Ningfang Mi; Ludmila Cherkasova; Evgenia Smirni,Papers,,hot2008.txt
+1,2008,paper,DRAM is plenty fast for wirespeed statistics counting,Bill Lin; Jun (Jim) Xu,Papers,,hot2008.txt
+1,2008,paper,Towards realistic file-system benchmarks with CodeMRI,Nitin Agrawal; Andrea C. Arpaci-Dusseau; Remzi H. Arpaci-Dusseau,Papers,,hot2008.txt
+1,2008,paper,Synchronized network emulation: matching prototypes with complex simulations,Elias Weingärtner; Florian Schmidt; Tobias Heer; Klaus Wehrle,Papers,,hot2008.txt
+1,2008,paper,What are our standards for validation of measurement-based networking research?,Balachander Krishnamurthy; Walter Willinger,Papers,,hot2008.txt
+2,2009,session,Papers,,,,hot2009.txt
+2,2009,paper,Challenges in distributed energy adaptive computing,Krishna Kant,Papers,,hot2009.txt
+2,2009,paper,Ganesha: blackBox diagnosis of MapReduce systems,Xinghao Pan; Jiaqi Tan; Soila Kavulya; Rajeev Gandhi; Priya Narasimhan,Papers,,hot2009.txt
+2,2009,paper,NetReplay: a new network primitive,Ashok Anand; Aditya Akella,Papers,,hot2009.txt
+2,2009,paper,The quest for bandwidth estimation techniques for large-scale distributed systems,Daniele Croce; Marco Mellia; Emilio Leonardi,Papers,,hot2009.txt
+2,2009,paper,Do you know your IQ?: a research agenda for information quality in systems,Kimberly Keeton; Pankaj Mehra; John Wilkes,Papers,,hot2009.txt
+2,2009,paper,Automatically generating bursty benchmarks for multitier systems,Giuliano Casale; Amir S. Kalbasi; Diwakar Krishnamurthy; Jerry Rolia,Papers,,hot2009.txt
+2,2009,paper,Applying control theory in the real world: experience with building a controller for the .NET thread pool,Joseph L. Hellerstein; Vance Morrison; Eric Eilebrecht,Papers,,hot2009.txt
+2,2009,paper,Feasibility regions: exploiting tradeoffs between power and performance in disk drives,Alma Riska; Ningfang Mi; Evgenia Smirni; Giuliano Casale,Papers,,hot2009.txt
+2,2009,paper,Research on online social networks: time to face the real challenges,Walter Willinger; Reza Rejaie; Mojtaba Torkjazi; Masoud Valafar; Mauro Maggioni,Papers,,hot2009.txt
+2,2009,paper,Modeling virtual machine performance: challenges and approaches,Omesh Tickoo; Ravi R. Iyer; Ramesh Illikkal; Don Newell,Papers,,hot2009.txt
+3,2010,session,Organizers,,,,hot2010.txt
+3,2010,talk,Organizing committee,Evgenia Smirni (organizer); Adam Wierman (organizer),Organizers,,hot2010.txt
+3,2010,session,Papers,,,,hot2010.txt
+3,2010,paper,Reliability analysis of deduplicated and erasure-coded storage,Xiaozhou Li; Mark Lillibridge; Mustafa Uysal,Papers,,hot2010.txt
+3,2010,paper,Towards architecture independent metrics for multicore performance analysis,Milind Kulkarni; Vijay S. Pai; Derek L. Schuff,Papers,,hot2010.txt
+3,2010,paper,LiveLab: measuring wireless networks and smartphone users in the field,Clayton Shepard; Ahmad Rahmati; Chad Tossell; Lin Zhong; Philip T. Kortum,Papers,,hot2010.txt
+3,2010,paper,Using virtualization and live migration in a scalable mobile wireless testbed,Dongwoon Hahn; Ginnah Lee; Brenton D. Walker; Matthew Beecher; Padma Mundur,Papers,,hot2010.txt
+3,2010,paper,Targeted coupon distribution using social networks,Srinivas Shakkottai; Lei Ying; Sankalp Sah,Papers,,hot2010.txt
+3,2010,paper,An architectural view of game theoretic control,Ragavendran Gopalakrishnan; Jason R. Marden; Adam Wierman,Papers,,hot2010.txt
+3,2010,paper,In-degree dynamics of large-scale P2P systems,Zhongmei Yao; Daren B. H. Cline; Dmitri Loguinov,Papers,,hot2010.txt
+3,2010,paper,HostView: annotating end-host performance measurements with user feedback,Diana Joumblatt; Renata Teixeira; Jaideep Chandrashekar; Nina Taft,Papers,,hot2010.txt
+3,2010,paper,From traffic matrix to routing matrix: PoP level traffic characteristics for a Tier-1 ISP,Vijay Kumar Adhikari; Sourabh Jain; Zhi-Li Zhang,Papers,,hot2010.txt

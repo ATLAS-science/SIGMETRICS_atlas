@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,session,Organizers,,,,aicross2025.txt
+1,2025,talk,Organizing committee,Jian Li (organizer); Hao Wang (organizer); Devesh Tiwari (organizer); Jiawei Zhou (organizer),Organizers,,aicross2025.txt
+1,2025,session,Programme,,,,aicross2025.txt
+1,2025,keynote,AI-Coupled HPC Workflow Applications: A New Paradigm for Extreme-Scale Scientific Applications,Shantenu Jha,Programme,,aicross2025.txt
+1,2025,keynote,Leveraging Machine Learning for Boosting Performance of Power Systems Optimization Problems,Lei Wu,Programme,,aicross2025.txt
+1,2025,keynote,"AI, Energy, and Public Health",Shaolei Ren,Programme,,aicross2025.txt

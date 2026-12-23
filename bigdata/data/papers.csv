@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,session,Papers,,,,bigdata2013.txt
+1,2013,paper,Device analyzer: largescale mobile data collection,Daniel T. Wagner; Andrew C. Rice; Alastair R. Beresford,Papers,,bigdata2013.txt
+1,2013,paper,Optimizing cloud utilization via switching decisions,Eugene A. Feinberg; Xiaoxuan Zhang,Papers,,bigdata2013.txt
+1,2013,paper,A fast derivation of Karhunen-Loeve transform kernel for first-order autoregressive discrete process,Onur Yilmaz; Mustafa U. Torun; Ali N. Akansu,Papers,,bigdata2013.txt
+1,2013,paper,Attack tolerant architecture for big data file systems,Bharat B. Madan; Manoj Banik,Papers,,bigdata2013.txt
+1,2013,paper,Big data classification: problems and challenges in network intrusion prediction with machine learning,Shan Suthaharan,Papers,,bigdata2013.txt
+1,2013,paper,Modeling and analytics for cyber-physical systems in the age of big data,Abhishek B. Sharma; Franjo Ivancic; Alexandru Niculescu-Mizil; Haifeng Chen; Guofei Jiang,Papers,,bigdata2013.txt
+1,2013,paper,Analysis of influence maximization in large-scale social networks,Jie Hu; Kun Meng; Xiaomin Chen; Chuang Lin; Jiwei Huang,Papers,,bigdata2013.txt
+1,2013,paper,Security problems and challenges in a machine learning-based hybrid big data processing network systems,Jeff Whitworth; Shan Suthaharan,Papers,,bigdata2013.txt
+1,2013,paper,"Tactical big data analytics: challenges, use cases, and solutions",Onur Savas; Yalin Evren Sagduyu; Julia Deng; Jason H. Li,Papers,,bigdata2013.txt
+1,2013,paper,A fast online learning algorithm for distributed mining of BigData,Yu Zhang; Daby M. Sow; Deepak S. Turaga; Mihaela van der Schaar,Papers,,bigdata2013.txt
+1,2013,paper,Beyond graphs: toward scalable hypergraph analysis systems,Benjamin Heintz; Abhishek Chandra,Papers,,bigdata2013.txt
+1,2013,paper,Dual direction big data download and analysis,Jameela Al-Jaroodi; Nader Mohamed; Abdulla Eid,Papers,,bigdata2013.txt
+1,2013,paper,Locality analysis: a nonillion time window problem,Jacob Brock; Hao Luo; Chen Ding,Papers,,bigdata2013.txt

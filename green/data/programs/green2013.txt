@@ -1,0 +1,21 @@
+# GreenMetrics 2013 (5th GreenMetrics), held with SIGMETRICS 2013
+# source: https://www.sigmetrics.org/greenmetrics/2013/; https://dblp.org/rec/journals/sigmetrics/TempleM13.html; https://dblp.org/rec/journals/sigmetrics/SinglaGK13.html; https://dblp.org/rec/journals/sigmetrics/GanWTCL13.html; https://dblp.org/rec/journals/sigmetrics/YangW13.html; https://dblp.org/rec/journals/sigmetrics/ChanPGVR13.html; https://dblp.org/rec/journals/sigmetrics/WangHLR13.html; https://dblp.org/rec/journals/sigmetrics/PervilaRK13.html; https://dblp.org/rec/journals/sigmetrics/WidjajaWLXC13.html; https://dblp.org/rec/journals/sigmetrics/HouZAWL13.html; https://dblp.org/rec/journals/sigmetrics/WangZVHL13.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Martin F. Arlitt {Martin F. Arlitt Dblphgxgddj} [organizer]; Niklas Carlsson {Niklas Carlsson Dblpebxffgb} [organizer]; Nidhi Hegde {Nidhi Hegde Dblpbfxgbfi} [organizer]; Adam Wierman {Adam Wierman Dblpfgxeeeh} [organizer]
+@session Programme | 
+@keynote Leveraging Renewable Energy in Datacenters: Present and Future | Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}
+@keynote Engineering IT-Enabled Sustainable Electricity Services: The Tale of Two Low-Cost Green Azores Islands | Marija Ilić {Marija Ilić Dblpcixbjja}
+@keynote Demand Side Energy Management in Smart Buildings | Prashant Shenoy {Prashant Shenoy Dblpsxprashantjshenoy}
+@keynote Towards the Design and Operation of Net-Zero Energy Data Centers | Yuan Chen {Yuan Chen Dblpffxgjfiyb}
+@session Papers | 
+Monotonic marginal pricing: demand response with price certainty | William G. Temple {William G. Temple Dblpbdjxedci}; Richard T. B. Ma {Richard T. B. Ma Dblphaxddbc}
+Battery provisioning and scheduling for a hybrid battery-diesel generator system | Sahil Singla {Sahil Singla Dblpffxijbb}; Yashar Ghiassi-Farrokhfal {Yashar Ghiassi-Farrokhfal Dblpjjxidcj}; Srinivasan Keshav {Srinivasan Keshav Dblpfjxhdj}
+Real-time deferrable load control: handling the uncertainties of renewable generation | Lingwen Gan {Lingwen Gan Dblpagxbbaei}; Adam Wierman {Adam Wierman Dblpfgxeeeh}; Ufuk Topcu {Ufuk Topcu Dblpbcxggfj}; Niangjun Chen {Niangjun Chen Dblpbbhxjdfj}; Steven H. Low {Steven H. Low Dblplxstevenhlow}
+Outage-capacity tradeoff for smart grid with renewables | Kai Yang {Kai Yang Dblpbhxccehyb}; Anwar Walid {Anwar Walid Dblphfxgeeg}
+Correcting vibration-induced performance degradation in enterprise servers | Christine S. Chan {Christine S. Chan Dblpbbhxdbgc}; Boxiang Pan {Boxiang Pan Dblpbebxddcb}; Kenny C. Gross {Kenny C. Gross Dblpadxfffi}; Kalyan Vaidyanathan {Kalyan Vaidyanathan Dblpjdxeced}; Tajana Simunic Rosing {Tajana Simunic Rosing Dblpsxtajanasimunic}
+Exploring smart grid and data center interactions for electric power load balancing | Hao Wang {Hao Wang Dblpwxhaowangybg}; Jianwei Huang {Jianwei Huang Dblphhxgcdyb}; Xiaojun Lin {Xiaojun Lin Dblpdixfjfhyb}; Hamed Mohsenian Rad {Hamed Mohsenian Rad Dblpgixccai}
+Harvesting heat in an urban greenhouse | Mikko Pervilä {Mikko Pervilä Dblpdjxidjh}; Lassi Remes {Lassi Remes Dblpbebxdhdf}; Jussi Kangasharju {Jussi Kangasharju Dblpbbxbhae}
+Switch sizing for energy-efficient datacenter networks | Indra Widjaja {Indra Widjaja Dblphixcgcj}; Anwar Walid {Anwar Walid Dblphfxgeeg}; Yanbin Luo {Yanbin Luo Dblphgxdehf}; Yang Xu {Yang Xu Dblpgbxdjagyba}; H. Jonathan Chao {H. Jonathan Chao Dblpeixbcbf}
+A hop-by-hop energy efficient distributed routing scheme | Chenying Hou {Chenying Hou Dblpdhxbaeia}; Fa Zhang {Fa Zhang Dblpbaxbiejyb}; Antonio Fernández Anta {Antonio Fernández Anta Dblpfxantoniofernandezanta}; Lin Wang {Lin Wang Dblpbhxghcjybf}; Zhiyong Liu {Zhiyong Liu Dblpbgxfcafyc}
+Joint virtual machine assignment and traffic engineering for green data center networks | Lin Wang {Lin Wang Dblpbhxghcjybf}; Fa Zhang {Fa Zhang Dblpbaxbiejyb}; Athanasios V. Vasilakos {Athanasios V. Vasilakos Dblpeaxeheh}; Chenying Hou {Chenying Hou Dblpdhxbaeia}; Zhiyong Liu {Zhiyong Liu Dblpbgxfcafyc}

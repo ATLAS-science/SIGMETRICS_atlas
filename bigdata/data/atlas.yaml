@@ -1,0 +1,23 @@
+# Settings of the Big Data Analytics atlas. It has no repository of its own: it lives in the folder bigdata/ of the SIGMETRICS atlas,
+# and its page is docs/bigdata/ (build: ATLAS_SUB=bigdata).
+id: bigdata
+short: "Big Data Analytics"
+name: "Workshop on Big Data Analytics"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SIGMETRICS_atlas
+site: https://atlas-science.github.io/SIGMETRICS_atlas/bigdata/
+intro: >-
+  Every circle is a person who took part in Big Data Analytics, the Workshop on Big Data Analytics:
+  a workshop on very large collections of data and on how to compute with them quickly.
+  It met with SIGMETRICS 2013.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from the bulletin Performance Evaluation Review as listed by dblp (https://dblp.org/db/journals/sigmetrics/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the organizers and the exact day.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

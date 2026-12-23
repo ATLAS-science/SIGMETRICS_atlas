@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:amit-mandelbaum-dblpbiixgbei, dblp: "188/6148"}
+  - {id: name:ayalvadi-ganesh-dblpgxayalvadijganesh, dblp: "g/AyalvadiJGanesh"}
+  - {id: name:benjamin-fuhrer-dblpcigxajcb, dblp: "286/0921"}
+  - {id: name:bin-li-dblpijxghgeybe, dblp: "89/6764-14"}
+  - {id: name:carrie-rucker-dblpdchxigef, dblp: "327/8645"}
+  - {id: name:chen-tessler-dblpbhjxcdij, dblp: "179/2389"}
+  - {id: name:christina-lee-yu-dblpcegxehge, dblp: "246/4764"}
+  - {id: name:christopher-archer-dblpbeixjggj, dblp: "148/9669"}
+  - {id: name:conor-newton-dblpdacxdica, dblp: "302/3820"}
+  - {id: name:doron-haritan-kazakov-dblpcigxbigd, dblp: "286/1863"}
+  - {id: name:francisco-robledo-dblpdchxhihi, dblp: "327/7878"}
+  - {id: name:gal-chechik-dblpcxgalchechik, dblp: "c/GalChechik"}
+  - {id: name:gal-dalal-dblpbggxbgaf, dblp: "166/1605"}
+  - {id: name:henry-w-j-reeve-dblpbhcxbecc, dblp: "172/1422"}
+  - {id: name:konstantin-avrachenkov-dblpaxkonstantinavrachenkov, dblp: "a/KonstantinAvrachenkov"}
+  - {id: name:lei-ying-dblpchxeibi, dblp: "27/4818"}
+  - {id: name:max-solberg-dblpdchxhhdi, dblp: "327/7738"}
+  - {id: name:mayleen-cortez-dblpdcbxeehc, dblp: "321/4472"}
+  - {id: name:neil-walton-dblpffxhgac, dblp: "55/7602"}
+  - {id: name:nicolas-gast-dblpgexedgh, dblp: "64/4367"}
+  - {id: name:pengyi-shi-dblpbhfxagij, dblp: "175/0689"}
+  - {id: name:qiaomin-xie-dblpdhxbacgj, dblp: "37/10269"}
+  - {id: name:sean-r-sinclair-dblpcfbxdchd, dblp: "251/3273"}
+  - {id: name:shie-mannor-dblpcaxbggj, dblp: "20/1669"}
+  - {id: name:siddhartha-banerjee-dblpiixjbie, dblp: "88/9184"}
+  - {id: name:urtzi-ayesta-dblpabxcijd, dblp: "01/2893"}
+  - {id: name:vivek-s-borkar-dblpeexjc, dblp: "44/92"}
+  - {id: name:xin-liu-dblphgxbicayej, dblp: "76/1820-49"}
+  - {id: name:yuval-shpigelman-dblpcigxbiah, dblp: "286/1807"}

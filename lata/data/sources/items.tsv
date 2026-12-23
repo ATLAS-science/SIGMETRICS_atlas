@@ -1,0 +1,64 @@
+# One row per programme item of LATA. Read by tools/import_items.py.
+year	kind	title	people	source
+2023	session	Organizers		https://learning-augmented-algorithms.github.io/2023/program/
+2023	talk	Organizing committee	Spyros Angelopoulos [organizer]#00/4199;Mohammad Hajiesmaili [organizer]#49/7911;Shahin Kamali [organizer]#59/577;Shaolei Ren [organizer]#60/4548;Adam Wierman [organizer]#56/4447	https://learning-augmented-algorithms.github.io/2023/program/
+2023	session	Programme		https://learning-augmented-algorithms.github.io/2023/program/
+2023	talk	Uniform Bounds for Scheduling with Job Size Estimates	Ziv Scully#122/3070	https://learning-augmented-algorithms.github.io/2023/program/
+2023	talk	Machine learning for algorithm design with provable guarantees	Maria-Florina Balcan#b/MariaFlorinaBalcan	https://learning-augmented-algorithms.github.io/2023/program/
+2023	talk	Linear Bandits with Hints and Queries	Manish Purohit#125/2167	https://learning-augmented-algorithms.github.io/2023/program/
+2023	talk	Learning-augmented dynamic algorithms: going beyond fine-grained lower bounds using predictions	Adam Polak#47/11430	https://learning-augmented-algorithms.github.io/2023/program/
+2023	talk	Flow Time Scheduling with Uncertain Processing Time	Yossi Azar#a/YAzar	https://learning-augmented-algorithms.github.io/2023/program/
+2023	poster	Towards a Learning-Only Approach for Non-Convex Sum-Rate Maximization	Qingyu Song#266/7092-2;Guochen Liu#159/5523;Hong Xu#01/5265-1	https://learning-augmented-algorithms.github.io/2023/program/
+2023	poster	Learning-Augmented Mechanism Design: Leveraging Predictions for Facility Location	Priyank Agrawal#230/8023;Eric Balkanski#132/1997;Vasilis Gkatzelis#72/7609;Tingting Ou#279/6553;Xizhi Tan#275/3566	https://learning-augmented-algorithms.github.io/2023/program/
+2023	poster	Robust Load Balancing with Machine Learned Advice	Binghui Peng#210/2619;Sara Ahmadian#31/9507;Hossein Esfandiari#146/7746;Vahab Mirrokni#m/VahabSMirrokni	https://learning-augmented-algorithms.github.io/2023/program/
+2023	poster	Online List Update with Predictions	Arghya Bhattacharya#213/6700;Shahin Kamali#59/577;Helen Xu#60/8527-1	https://learning-augmented-algorithms.github.io/2023/program/
+2023	poster	Learning-augmented Control via Online Adaptive Policy Selection: No Regret via Contractive Perturbations	Yiheng Lin#241/9496;James Preiss#;Emile Anand#334/5348;Yingying Li#;Yisong Yue#28/1244;Adam Wierman#56/4447	https://learning-augmented-algorithms.github.io/2023/program/
+2023	poster	Online Algorithms with Costly Predictions	Marina Drygala#306/8255;Sai Ganesh Nagarajan#171/6916;Ola Svensson#11/6945	https://learning-augmented-algorithms.github.io/2023/program/
+2023	poster	On Designing Prediction-Aware Online Algorithms for Energy Generation Scheduling in Microgrids	Ali Menati#307/5116;Sid Chi-Kin Chau#130/5040;Minghua Chen#12/4395-1	https://learning-augmented-algorithms.github.io/2023/program/
+2023	poster	Fair Online Knapsack with Value Density Predictions	Adam Lechowicz#307/5199;Rik Sengupta#151/8711;Bo Sun#35/892-4;Shahin Kamali#59/577;Mohammad Hajiesmaili#49/7911	https://learning-augmented-algorithms.github.io/2023/program/
+2023	poster	Competitive Online Optimization with Multiple Inventories: A Divide-and-Conquer Approach	Qiulin Lin#227/7167;Yanfang Mo#192/3257;Junyan Su#273/9313;Minghua Chen#12/4395-1	https://learning-augmented-algorithms.github.io/2023/program/
+2023	poster	Online Algorithms with Better-Than-Random Predictions	Cooper Sigrist#248/7962;Shahin Kamali#59/577;Bo Sun#35/892-4;Mohammad Hajiesmaili#49/7911	https://learning-augmented-algorithms.github.io/2023/program/
+2023	poster	Optimal robustness-consistency tradeoffs for learning-augmented metrical task systems	Nicolas Christianson#322/8648;Junxuan Shen#349/4349;Adam Wierman#56/4447	https://learning-augmented-algorithms.github.io/2023/program/
+2023	poster	Learning-Augmented Decentralized Online Convex Optimization in Networks	Pengfei Li#10/1749-8;Jianyi Yang#124/1315-1;Adam Wierman#56/4447;Shaolei Ren#60/4548	https://learning-augmented-algorithms.github.io/2023/program/
+2023	poster	Applied Learning-Augmented Algorithms with Heterogeneous Predictors	Jessica Maghakian#239/4791;Russell Lee#254/1418;Mohammad Hajiesmaili#49/7911;Jian Li#33/5448-8;Ramesh Sitaraman#s/RameshKSitaraman;Zhenhua Liu#02/1825-2	https://learning-augmented-algorithms.github.io/2023/program/
+2023	poster	Learning for Edge-Weighted Online Bipartite Matching with Robustness Guarantees	Pengfei Li#10/1749-8;Jianyi Yang#124/1315-1;Shaolei Ren#60/4548	https://learning-augmented-algorithms.github.io/2023/program/
+2023	poster	Partitioned Learned Count-Min Sketch	Thuy Trang Nguyen#;Cameron Musco#149/2327	https://learning-augmented-algorithms.github.io/2023/program/
+2023	poster	Ensuring DNN Solution Feasibility for Optimization Problems with Linear Constraints	Tianyu Zhao#139/3492-2;Xiang Pan#59/749;Minghua Chen#12/4395-1;Steven Low#l/StevenHLow	https://learning-augmented-algorithms.github.io/2023/program/
+2023	poster	Low Complexity Homeomorphic Projection to Ensure Neural-Network Solution Feasibility for Optimization over (Non-)Convex Set	Enming Liang#324/0566;Minghua Chen#12/4395-1;Steven Low#l/StevenHLow	https://learning-augmented-algorithms.github.io/2023/program/
+2024	session	Organizers		https://learning-augmented-algorithms.github.io/2024/program/
+2024	talk	Organizing committee	Spyros Angelopoulos [organizer]#00/4199;Nicolas Christianson [organizer]#322/8648;Shaolei Ren [organizer]#60/4548;Bo Sun [organizer]#35/892-4	https://learning-augmented-algorithms.github.io/2024/program/
+2024	session	Programme		https://learning-augmented-algorithms.github.io/2024/program/
+2024	talk	Learning-Augmented Online Algorithms: The Case for the Infused Advice Model and an Application to Datacenter Switch Buffer Sharing with ML Predictions	Stefan Schmid#58/3289-1	https://learning-augmented-algorithms.github.io/2024/program/
+2024	talk	Sorting and Priority Queues with Predictions	Christian Coester#195/5890	https://learning-augmented-algorithms.github.io/2024/program/
+2024	talk	Approximation Algorithms with Predictions	Adam Polak#47/11430	https://learning-augmented-algorithms.github.io/2024/program/
+2024	poster	Information Design with Predictions	Keegan Harris#294/5044;Zhiwei Steven Wu#137/8350;Maria-Florina Balcan#b/MariaFlorinaBalcan	https://learning-augmented-algorithms.github.io/2024/program/
+2024	poster	Online bipartite matching with imperfect advice	Davin Choo#230/4363;Themistoklis Gouleakis#122/9933;Chun Kai Ling#172/1134;Arnab Bhattacharyya#64/574	https://learning-augmented-algorithms.github.io/2024/program/
+2024	poster	Decentralized Scheduling with QoS Constraints: Achieving O(1) QoS Regret of Multi-Player Bandits	Qingsong Liu#16/866-1;Zhixuan Fang#179/2243	https://learning-augmented-algorithms.github.io/2024/program/
+2024	poster	Chasing Convex Functions with Long-term Constraints: Optimal Consistency-Robustness Tradeoffs	Adam Lechowicz#307/5199;Nicolas Christianson#322/8648;Bo Sun#35/892-4;Noman Bashir#146/7819;Mohammad Hajiesmaili#49/7911;Adam Wierman#56/4447;Prashant J. Shenoy#s/PrashantJShenoy	https://learning-augmented-algorithms.github.io/2024/program/
+2024	poster	Contract Scheduling with Distributional and Multiple Advice	Spyros Angelopoulos#00/4199;Marcin Bienkowski#63/6155;Christoph Dürr#d/ChristophDurr;Bertrand Simon#153/2020	https://learning-augmented-algorithms.github.io/2024/program/
+2024	poster	Anytime-Competitive Reinforcement Learning with Policy Prior	Jianyi Yang#124/1315-1;Pengfei Li#10/1749-8;Tongxin Li#140/7353-1;Adam Wierman#56/4447;Shaolei Ren#60/4548	https://learning-augmented-algorithms.github.io/2024/program/
+2024	poster	Fast and Reliable N-k Contingency Screening with Input-Convex Neural Networks	Nicolas Christianson#322/8648;Wenqi Cui#253/7356;Steven H. Low#l/StevenHLow;Weiwei Yang#09/6743;Baosen Zhang#63/8760	https://learning-augmented-algorithms.github.io/2024/program/
+2024	poster	Online Conversion under Unknown Horizon: Beating 1 + ln θ with a Single Trusted Query	Ying Cao#13/5716-7;Hasti Nourmohammadi#;Bo Sun#35/892-4;Xiaoqi Tan#139/4363;Danny H. K. Tsang#72/5231	https://learning-augmented-algorithms.github.io/2024/program/
+2025	session	Organizers		https://learning-augmented-algorithms.github.io/2025/program/
+2025	talk	Organizing committee	Adam Lechowicz [organizer]#307/5199;Xutong Liu [organizer]#70/3372-2;Pengfei Li [organizer]#10/1749-8;Bo Sun [organizer]#35/892-4;Shahin Kamali [organizer]#59/577;Nicolas Christianson [organizer]#322/8648	https://learning-augmented-algorithms.github.io/2025/program/
+2025	session	Programme		https://learning-augmented-algorithms.github.io/2025/program/
+2025	talk	Mechanism Design with Predictions	Eric Balkanski#132/1997	https://learning-augmented-algorithms.github.io/2025/program/
+2025	talk	Online Virtual Machine Allocation with Predictions	Konstantina Mellou#278/7899	https://learning-augmented-algorithms.github.io/2025/program/
+2025	talk	Scheduling with Uncertain Holding Costs and its Application to Content Moderation	Thodoris Lykouris#150/7250	https://learning-augmented-algorithms.github.io/2025/program/
+2025	talk	Active, Noise-Tolerant, and Strategic Online Classification	Hedyeh Beyhaghi#125/4162	https://learning-augmented-algorithms.github.io/2025/program/
+2025	talk	Algorithms with (Distributional) Predictions	Sergei Vassilvitskii#31/6854	https://learning-augmented-algorithms.github.io/2025/program/
+2025	talk	Infused Advice in Randomized Algorithms	Julien Dallot#367/5617	https://learning-augmented-algorithms.github.io/2025/program/
+2025	poster	Learning-Augmented Algorithms for the Bahncard Problem	Hailiang Zhao#19/538;Xueyan Tang#23/2460;Peng Chen#27/7017-51;Shuiguang Deng#d/ShuiguangDeng	https://learning-augmented-algorithms.github.io/2025/program/
+2025	poster	Value-Oblivious Secretaries with Advice	Hasti Nourmohammadi#;Ying Cao#13/5716-7;Bo Sun#35/892-4;Xiaoqi Tan#139/4363	https://learning-augmented-algorithms.github.io/2025/program/
+2025	poster	Dual-Learning-Augmented Algorithm for Edge-Weighted Online Bipartite Matching	Jianyi Yang#124/1315-1	https://learning-augmented-algorithms.github.io/2025/program/
+2025	poster	Heterogeneous Multi-Agent Bandits with Parsimonious Hints	Amirmahdi Mirfakhar#307/5248;Xuchuang Wang#319/5123;Jinhang Zuo#179/8179;Yair Zick#90/9924;Mohammad Hajiesmaili#49/7911	https://learning-augmented-algorithms.github.io/2025/program/
+2025	poster	Cost-Driven Data Caching with Predictions	Tianyu Zuo#158/4649;Xueyan Tang#23/2460;Bu-Sung Lee#l/BuSungLee	https://learning-augmented-algorithms.github.io/2025/program/
+2025	poster	Distributionally Robust Learning for Smoothed Online Optimization via Generative Ambiguity Modeling	Calvin Glisson#394/9839;Pengfei Li#10/1749-8;Qiuxiao Chen#57/6707;Jianyi Yang#124/1315-1	https://learning-augmented-algorithms.github.io/2025/program/
+2025	poster	From Prediction to Performance: Consistency and Robustness in Online Knapsack	Helia Karisani#251/8986;Mohammadreza Daneshvaramoli#249/7756;Adam Lechowicz#307/5199;Bo Sun#35/892-4;Cameron Musco#149/2327;Mohammad Hajiesmaili#49/7911	https://learning-augmented-algorithms.github.io/2025/program/
+2025	poster	Online Mechanism Design with Predictions	Eric Balkanski#132/1997;Vasilis Gkatzelis#72/7609;Xizhi Tan#275/3566;Cherlin Zhu#282/0806	https://learning-augmented-algorithms.github.io/2025/program/
+2026	session	Organizers		https://learning-augmented-algorithms.github.io/program/
+2026	talk	Organizing committee	Nicolas Christianson [organizer]#322/8648;Adam Lechowicz [organizer]#307/5199;Xuchuang Wang [organizer]#319/5123;Bo Sun [organizer]#35/892-4	https://learning-augmented-algorithms.github.io/program/
+2026	session	Programme		https://learning-augmented-algorithms.github.io/program/
+2026	invited	Can machine learning fix its own problems? Hyperparameter tuning of machine learning with provable guarantees	Maria-Florina Balcan#b/MariaFlorinaBalcan	https://learning-augmented-algorithms.github.io/program/
+2026	invited	Beating Classical Streaming Barriers with Noisy Predictions	Ali Vakilian#116/4679	https://learning-augmented-algorithms.github.io/program/
+2026	invited	Learning-Augmented Algorithms for Efficient LLM Systems	Rana Shahout#218/6048	https://learning-augmented-algorithms.github.io/program/

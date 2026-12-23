@@ -1,0 +1,20 @@
+# MAMA 2008 (10th MAMA), held with SIGMETRICS 2008
+# source: https://www.sigmetrics.org/mama/history.shtml; https://dblp.org/rec/journals/sigmetrics/GarikiparthiLM08.html; https://dblp.org/rec/journals/sigmetrics/JelenkovicK08.html; https://dblp.org/rec/journals/sigmetrics/Gupta08.html; https://dblp.org/rec/journals/sigmetrics/BachmatS08.html; https://dblp.org/rec/journals/sigmetrics/ChenMW08.html; https://dblp.org/rec/journals/sigmetrics/WuT08.html; https://dblp.org/rec/journals/sigmetrics/LiLX08.html; https://dblp.org/rec/journals/sigmetrics/JelenkovicK08a.html; https://dblp.org/rec/journals/sigmetrics/SimatosT08.html; https://dblp.org/rec/journals/sigmetrics/MomcilovicS08.html; https://dblp.org/rec/journals/sigmetrics/GuptaH08.html; https://dblp.org/rec/journals/sigmetrics/KwakBC08.html; https://dblp.org/rec/journals/sigmetrics/Casale08.html; https://dblp.org/rec/journals/sigmetrics/DiekerGS08.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+Busy period analysis of finite QBD processes | Chaitanya Garikiparthi {Chaitanya Garikiparthi Dblpcexbcbg}; Appie van de Liefvoort {Appie van de Liefvoort Dblpcjxecdc}; Kenneth Mitchell {Kenneth Mitchell Dblpbfxbejb}
+Is fair resource sharing responsible for spreading long delays? | Predrag R. Jelenkovic {Predrag R. Jelenkovic Dblpfcxbfeh}; Xiaozhu Kang {Xiaozhu Kang Dblpihxbhd}
+Finding the optimal quantum size: Sensitivity analysis of the M/G/1 round-robin queue | Varun Gupta {Varun Gupta Dblpbjxebia}
+Analysis of size interval task assignment policies | Eitan Bachmat {Eitan Bachmat Dblpbxeitanbachmat}; Hagit Sarfati {Hagit Sarfati Dblpjfxhhdg}
+The effect of local scheduling in load balancing designs | Ho-Lin Chen {Ho-Lin Chen Dblpidxghah}; Jason R. Marden {Jason R. Marden Dblpggxegch}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+Joint rate-and-power allocation for multi-channel spectrum sharing networks | Yuan Wu {Yuan Wu Dblpebxfbhgyb}; Danny H. K. Tsang {Danny H. K. Tsang Dblphcxfcdb}
+A stochastic model for BitTorrent-like systems | Pei Li {Pei Li Dblpihxdfff}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}; Yinlong Xu {Yinlong Xu Dblpeaxgijyb}
+Characterizing the miss sequence of the LRU cache | Predrag R. Jelenkovic {Predrag R. Jelenkovic Dblpfcxbfeh}; Xiaozhu Kang {Xiaozhu Kang Dblpihxbhd}
+Study of a stochastic model for mobile networks | Florian Simatos {Florian Simatos Dblpgdxbiag}; Danielle Tibi {Danielle Tibi Dblpdcxecib}
+On throughput in stochastic linear loss networks | Petar Momcilovic {Petar Momcilovic Dblpjbxcacd}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}
+Fluid level in a reservoir with an on-off source | Varun Gupta {Varun Gupta Dblpbjxebia}; Peter G. Harrison {Peter G. Harrison Dblphxpetergharrison}
+Self-assembling sweep-and-sleep sensor systems | Kyung Joon Kwak {Kyung Joon Kwak Dblpjgxcdff}; Yuliy M. Baryshnikov {Yuliy M. Baryshnikov Dblpefxda}; Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}
+CoMoM: class-oriented evaluation of multiclass models | Giuliano Casale {Giuliano Casale Dblpbgxcdgf}
+Capacity optimization in feedforward Brownian networks | A. B. Dieker {A. B. Dieker Dblpeaxbiaf}; Soumyadip Ghosh {Soumyadip Ghosh Dblpdgxdiib}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}

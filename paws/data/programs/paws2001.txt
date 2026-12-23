@@ -1,0 +1,13 @@
+# PAWS 2001, held with SIGMETRICS 2001
+# source: https://www.cs.umd.edu/conference/sigmetrics2001/workshops.html; https://dblp.org/rec/journals/sigmetrics/KantM01.html; https://dblp.org/rec/journals/sigmetrics/DalalJ01.html; https://dblp.org/rec/journals/sigmetrics/CardelliniCCM01.html; https://dblp.org/rec/journals/sigmetrics/VoigtG01.html; https://dblp.org/rec/journals/sigmetrics/WangMWH01.html; https://dblp.org/rec/journals/sigmetrics/ChenZ01.html; https://dblp.org/rec/journals/sigmetrics/ArdaizFN01.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Krishna Kant {Krishna Kant Dblpcfxcfhe} [organizer]
+@session Papers | 
+Current research trends in internet servers | Krishna Kant {Krishna Kant Dblpcfxcfheyb}; Prasant Mohapatra {Prasant Mohapatra Dblpmxprasantmohapatra}
+An optimal service ordering for a world wide web server | Amy Csizmar Dalal {Amy Csizmar Dalal Dblphgxfgi}; Scott Jordan {Scott Jordan Dblpicxcjeb}
+Web switch support for differentiated services | Valeria Cardellini {Valeria Cardellini Dblpcxvaleriacardellini}; Emiliano Casalicchio {Emiliano Casalicchio Dblpbaxcedi}; Michele Colajanni {Michele Colajanni Dblpcxmichelecolajanni}; Marco Mambelli {Marco Mambelli Dblpiexfehi}
+Kernel-based control of persistent web server connections | Thiemo Voigt {Thiemo Voigt Dblpegxfabg}; Per Gunningberg {Per Gunningberg Dblpfgxgahg}
+Boosting I/O performance of internet servers with user-level custom file systems | Jun Wang {Jun Wang Dblpwxjunwangb}; Rui Min {Rui Min Dblphhxgihh}; Zhuying Wu {Zhuying Wu Dblpdfxffgi}; Yiming Hu {Yiming Hu Dblpgixfbgj}
+Coordinated data prefetching by utilizing reference information at both proxy and web servers | Xin Chen {Xin Chen Dblpcexbfbiyde}; Xiaodong Zhang {Xiaodong Zhang Dblpdhxedfgyb}
+Improving the service time of web clients using server redirection | Oscar Ardaiz {Oscar Ardaiz Dblphixcecg}; Felix Freitag {Felix Freitag Dblpdfxdaej}; Leandro Navarro {Leandro Navarro Dblpnxlnavarrom}

@@ -1,0 +1,21 @@
+# MAMA 2006 (8th MAMA), held with SIGMETRICS 2006
+# source: https://www.sigmetrics.org/mama/history.shtml; https://dblp.org/rec/journals/sigmetrics/NakassisM06.html; https://dblp.org/rec/journals/sigmetrics/YaziciKOC06.html; https://dblp.org/rec/journals/sigmetrics/LuanTK06.html; https://dblp.org/rec/journals/sigmetrics/MundingerWW06a.html; https://dblp.org/rec/journals/sigmetrics/RazLA06.html; https://dblp.org/rec/journals/sigmetrics/Brown06.html; https://dblp.org/rec/journals/sigmetrics/Wierman06.html; https://dblp.org/rec/journals/sigmetrics/SheahanLFA06.html; https://dblp.org/rec/journals/sigmetrics/SilveiraS06.html; https://dblp.org/rec/journals/sigmetrics/OttS06.html; https://dblp.org/rec/journals/sigmetrics/BaryshnikovCFM06.html; https://dblp.org/rec/journals/sigmetrics/CarofiglioCGL06.html; https://dblp.org/rec/journals/sigmetrics/Osogami06.html; https://dblp.org/rec/journals/sigmetrics/YaoY06.html; https://dblp.org/rec/journals/sigmetrics/BayatiSS06.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+Towards power and QoS aware wireless networks | Anastase Nakassis {Anastase Nakassis Dblpfhxeahe}; Vladimir Marbukh {Vladimir Marbukh Dblpejxdfdj}
+Exact probability distributions for peer-to-peer epidemic information diffusion | Emine Sule Yazici {Emine Sule Yazici Dblpbdxffjh}; Selda Küçükçifçi {Selda Küçükçifçi Dblpcexfihc}; Öznur Özkasap {Öznur Özkasap Dblpoxoznuroskasap}; Mine Çaglar {Mine Çaglar Dblpdexbiga}
+Media overlay construction via a Markov chain Monte Carlo method | Hao Luan {Hao Luan Dblpdcxegff}; Danny H. K. Tsang {Danny H. K. Tsang Dblphcxfcdb}; Kin Wah Kwong {Kin Wah Kwong Dblpiixbgdc}
+Analysis of peer-to-peer file dissemination | Jochen Mundinger {Jochen Mundinger Dblpjexjeb}; Richard R. Weber {Richard R. Weber Dblpgcxehic}; Gideon Weiss {Gideon Weiss Dblpbjxfehd}
+On the twin measure and system predictability and fairness | David Raz {David Raz Dblpdfxffa}; Hanoch Levy {Hanoch Levy Dblpcgxeddc}; Benjamin Avi-Itzhak {Benjamin Avi-Itzhak Dblphhxgajg}
+Comparing FB and PS scheduling policies | Patrick Brown {Patrick Brown Dblphdxcigiyb}
+On the effect of inexact size information in size based policies | Adam Wierman {Adam Wierman Dblpfgxeeeh}
+On the completion time distribution for tasks that must restart from the beginning if a failure occurs | Robert Sheahan {Robert Sheahan Dblpcgxdejd}; Lester Lipsky {Lester Lipsky Dblpdgxegfe}; Pierre M. Fiorini {Pierre M. Fiorini Dblpfxpmfiorini}; Søren Asmussen {Søren Asmussen Dblpgaxedhj}
+Modeling the short-term dynamics of packet losses | Fernando Silveira {Fernando Silveira Dblpcixfeie}; Edmundo de Souza e Silva {Edmundo de Souza e Silva Dblpjgxfbdh}
+Stationarity of some processes in transport protocols | Teunis J. Ott {Teunis J. Ott Dblpdaxfdfj}; Jason Swanson {Jason Swanson Dblpcaxjgj}
+Free-Drop TCP | Yuliy M. Baryshnikov {Yuliy M. Baryshnikov Dblpefxda}; Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}; Jing Feng {Jing Feng Dblpgjxgdca}; Vishal Misra {Vishal Misra Dblpcjxghce}
+Analysis of route stability under the random direction mobility model | Giovanna Carofiglio {Giovanna Carofiglio Dblpjdxbhaa}; Carla Fabiana Chiasserini {Carla Fabiana Chiasserini Dblpcxcfchiasserini}; Michele Garetto {Michele Garetto Dblpjexcbhc}; Emilio Leonardi {Emilio Leonardi Dblpbjxehei}
+Finding probably best system configurations quickly | Takayuki Osogami {Takayuki Osogami Dblpjfxfgdb}
+Asymptotic optimality of threshold control in a stochastic network based on a fixed-point approximation | David D. Yao {David D. Yao Dblpyxdaviddyao}; Heng-Qing Ye {Heng-Qing Ye Dblpgjxdgbb}
+Optimal scheduling in a multiserver stochastic network | Mohsen Bayati {Mohsen Bayati Dblphdxgeaf}; Mayank Sharma {Mayank Sharma Dblpiixcbf}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}

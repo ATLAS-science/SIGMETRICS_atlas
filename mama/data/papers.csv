@@ -1,0 +1,484 @@
+edition,year,kind,title,people,session,track,programme
+1,1999,session,Organizers,,,,mama1999.txt
+1,1999,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama1999.txt
+1,1999,session,Papers,,,,mama1999.txt
+1,1999,paper,The interval packing process of linear networks,Edward G. Coffman Jr.; Philippe Robert; Alexander L. Stolyar,Papers,,mama1999.txt
+1,1999,paper,Statistical inference of internal network loss and topology,Ramón Cáceres; Nick G. Duffield; Joseph Horowitz; Francesco Lo Presti; Don Towsley,Papers,,mama1999.txt
+1,1999,paper,Proportional-share scheduling in single-server and multiple-server computing systems,Dick H. J. Epema; Jan F. C. M. de Jongh,Papers,,mama1999.txt
+1,1999,paper,Performance analysis of multiclass queueing networks,Dimitris Bertsimas; David Gamarnik; John N. Tsitsiklis,Papers,,mama1999.txt
+1,1999,paper,Process algebras are getting mature for performance evaluation?!,Ulrich Herzog,Papers,,mama1999.txt
+1,1999,paper,Distribution-free confidence intervals for measurement of effective bandwidths,László Györfi; András Rácz; Ken Duffy; John T. Lewis; Raymond Russell; Fergal Toomey,Papers,,mama1999.txt
+1,1999,paper,Simulating heavy tailed processes using delayed hazard rate twisting (extended abstract),Sandeep Juneja; Perwez Shahabuddin,Papers,,mama1999.txt
+1,1999,paper,Stochastic bounds for queueing systems with multiple Markov modulated sources,Zhen Liu; Don Towsley,Papers,,mama1999.txt
+1,1999,paper,Web traffic modeling and Web server performance analysis,Mark S. Squillante; David D. Yao; Li Zhang,Papers,,mama1999.txt
+2,2000,session,Organizers,,,,mama2000.txt
+2,2000,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2000.txt
+2,2000,session,Papers,,,,mama2000.txt
+2,2000,paper,Job placement with unknown duration and no preemption,Mor Harchol-Balter,Papers,,mama2000.txt
+2,2000,paper,Open problems for threshold-based systems,Leana Golubchik; John C. S. Lui,Papers,,mama2000.txt
+2,2000,paper,Threshold policies for single-resource reservation systems,Edward G. Coffman Jr.; Predrag R. Jelenkovic,Papers,,mama2000.txt
+2,2000,paper,Load balancing for clustered web farms,Joel L. Wolf; Philip S. Yu,Papers,,mama2000.txt
+2,2000,paper,Transient analysis applied to traffic modeling,Edmundo de Souza e Silva; Rosa M. M. Leão; Morganna C. Diniz,Papers,,mama2000.txt
+2,2000,paper,A fixed point approximation of TCP behavior in a network,Tian Bu; Don Towsley,Papers,,mama2000.txt
+2,2000,paper,Large deviation analysis for multiplexing independent regulated inputs,Cheng-Shang Chang; Yuh-Ming Chiu; Wheyming Tina Song,Papers,,mama2000.txt
+2,2000,paper,Convex stability and asymptotic convex ordering for non-stationary arrival processes,Lei Kuang; Armand M. Makowski,Papers,,mama2000.txt
+2,2000,paper,Recent results in mathematical modeling and performance evaluation of disks and disk array,Eitan Bachmat,Papers,,mama2000.txt
+2,2000,paper,Graph cutting algorithms for distributed applications partitioning,Karin Högstedt; Doug Kimelman; V. T. Rajan; Tova Roth; Mark N. Wegman,Papers,,mama2000.txt
+2,2000,paper,Triangular solution of linear systems in tensor product format,Paulo Fernandes; Brigitte Plateau,Papers,,mama2000.txt
+2,2000,paper,On the use of partial symmetries for lumping Markov chains,Lorenzo Capra; Claude Dutheillet; Giuliana Franceschinis; Jean-Michel Ilié,Papers,,mama2000.txt
+2,2000,paper,Estimation of delays in non-regenerative discrete-event stochastic systems,Peter J. Haas,Papers,,mama2000.txt
+2,2000,paper,On deciding stability of constrained random walks and queueing systems,David Gamarnik,Papers,,mama2000.txt
+2,2000,paper,Analysis of queues under correlated arrivals with applications to web server performance,Mark S. Squillante; Baffelly Woo; Li Zhang,Papers,,mama2000.txt
+3,2001,session,Organizers,,,,mama2001.txt
+3,2001,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2001.txt
+3,2001,session,Programme,,,,mama2001.txt
+3,2001,talk,Performance Optimization and Limitations for Complex Systems,Yu-Chi Ho,Programme,,mama2001.txt
+3,2001,talk,"The Struggle for Efficiency in a Random World: Reference Models, Part I",Edward G. Coffman Jr.,Programme,,mama2001.txt
+3,2001,session,Papers,,,,mama2001.txt
+3,2001,paper,Analysis of M/G/1/SRPT under transient overload,Nikhil Bansal; Mor Harchol-Balter,Papers,,mama2001.txt
+3,2001,paper,Average case analysis for batched disk scheduling and increasing subsequences,Eitan Bachmat,Papers,,mama2001.txt
+3,2001,paper,Scheduling periodic task graphs with communication delays,Anton Riabov; Jay Sethuraman,Papers,,mama2001.txt
+3,2001,paper,G-networks with resets,Jean-Michel Fourneau; Erol Gelenbe,Papers,,mama2001.txt
+3,2001,paper,Queueing analysis for polling and prioritized service of aggregated regenerative variable rate ON-OFF traffic sources,Michael Shalmon,Papers,,mama2001.txt
+3,2001,paper,Modelling the performance of distributed admission control for adaptive applications,Alan Bain; Peter B. Key,Papers,,mama2001.txt
+3,2001,paper,Load balanced Birkhoff-von Neumann switches with resequencing,Cheng-Shang Chang; Duan-Shin Lee; Ching-Ming Lien,Papers,,mama2001.txt
+3,2001,paper,Asymptotic expansions for probability distributions in large loss and closed queueing networks,Yaakov Kogan,Papers,,mama2001.txt
+3,2001,paper,Kelly's LAN model revisited,Yuliy M. Baryshnikov; Edward G. Coffman Jr.; Predrag R. Jelenkovic,Papers,,mama2001.txt
+3,2001,paper,Stochastic online binpacking problem: exact conditions for bounded expected queue lengths under the best fit packing heuristic,David Gamarnik,Papers,,mama2001.txt
+3,2001,paper,Stability comparison in single-server-multiple-queue systems,Sum Lam; Rocky K. C. Chang,Papers,,mama2001.txt
+3,2001,paper,GI/G/1 type processes: a non-inversive matrix analytical solution,Árpád Szlávik,Papers,,mama2001.txt
+3,2001,paper,Simulating tail probabilities in GI/GI/1 queues and insurance risk processes with subexponential distributions (extended abstract),Nam Kyoo Boots; Perwez Shahabuddin,Papers,,mama2001.txt
+3,2001,paper,Generalized processor sharing with heterogeneous traffic classes,Sem C. Borst; Michel Mandjes; Miranda van Uitert,Papers,,mama2001.txt
+3,2001,paper,On maximizing service-level-agreement profits,Zhen Liu; Mark S. Squillante; Joel L. Wolf,Papers,,mama2001.txt
+3,2001,paper,Performance analysis of assemble-to-order systems through strong approximations,Yingdong Lu; Jing-Sheng Song; Weian Zheng,Papers,,mama2001.txt
+3,2001,paper,Optimal scheduling in queueing network models of high-volume commercial web sites,Mark S. Squillante; Cathy H. Xia; Li Zhang,Papers,,mama2001.txt
+4,2002,session,Organizers,,,,mama2002.txt
+4,2002,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2002.txt
+4,2002,session,Papers,,,,mama2002.txt
+4,2002,paper,Automatic and portable performance modeling for parallel I/O: a machine-learning approach,Shengke Yu; Marianne Winslett; Jonghyun Lee; Xiaosong Ma,Papers,,mama2002.txt
+4,2002,paper,Efficient fitting of long-tailed data sets into phase-type distributions,Alma Riska; Vesselin Diev; Evgenia Smirni,Papers,,mama2002.txt
+4,2002,paper,Understanding the slowdown of large jobs in an M/GI/1 system,Mor Harchol-Balter; Karl Sigman; Adam Wierman,Papers,,mama2002.txt
+4,2002,paper,Multi-path streaming: is it worth the trouble?,Leana Golubchik; John C. S. Lui,Papers,,mama2002.txt
+4,2002,paper,Flood search under the California split strategy,Yuliy M. Baryshnikov; Edward G. Coffman Jr.; Predrag R. Jelenkovic; Petar Momcilovic; Dan Rubenstein,Papers,,mama2002.txt
+4,2002,paper,Robust traffic engineering: game theoretic perspective,Vladimir Marbukh,Papers,,mama2002.txt
+4,2002,paper,An analytical study of CANIT algorithm in TCP protocol,Hafssa Benaboud; Amine Berqia; Noufissa Mikou,Papers,,mama2002.txt
+4,2002,paper,Modeling TCP Reno with RED-based routers,Ahmed E. Kamal,Papers,,mama2002.txt
+4,2002,paper,Modeling throughput in TCP vegas,Charalampos (Babis) Samios; Mary K. Vernon,Papers,,mama2002.txt
+4,2002,paper,Mathematical analysis of the use of application-level traffic measurements for capacity engineering,Y. Chandramouli; Arnold L. Neidhardt,Papers,,mama2002.txt
+4,2002,paper,Traffic modeling and performance analysis of commercial web sites,Cathy H. Xia; Zhen Liu; Mark S. Squillante; Li Zhang; Naceur Malouch,Papers,,mama2002.txt
+4,2002,paper,On the validity of long-run estimation methods for discrete-event systems,Peter J. Haas; Peter W. Glynn,Papers,,mama2002.txt
+4,2002,paper,Computing stationary probability distributions and large deviation rates for constrained random walks.: the undecidability results,David Gamarnik,Papers,,mama2002.txt
+4,2002,paper,Product-forms from a CAT and DOG,Peter G. Harrison,Papers,,mama2002.txt
+5,2003,session,Organizers,,,,mama2003.txt
+5,2003,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2003.txt
+5,2003,session,Papers,,,,mama2003.txt
+5,2003,paper,G-networks with propagating resets via RCAT,Peter G. Harrison,Papers,,mama2003.txt
+5,2003,paper,Modeling TCP-vegas under on/off traffic,Adam Wierman; Takayuki Osogami; Jörgen Olsén,Papers,,mama2003.txt
+5,2003,paper,Weak instability in stochastic and fluid queueing networks,David Gamarnik; John J. Hasenbein,Papers,,mama2003.txt
+5,2003,paper,An adaptive FEC algorithm using hidden Markov chains,Flávio P. Duarte; Edmundo de Souza e Silva; Don Towsley,Papers,,mama2003.txt
+5,2003,paper,An asymptotically optimal greedy algorithm for large optical burst switching systems,Lachlan L. H. Andrew; Yuliy M. Baryshnikov; Edward G. Coffman Jr.; Stephen V. Hanly; Jolyon White,Papers,,mama2003.txt
+5,2003,paper,Towards mean field theory of wireless networks,Vladimir Marbukh,Papers,,mama2003.txt
+5,2003,paper,Per-queue stability analysis of a dynamic quota sharing scheme for wireless networks,Sum Lam; Rocky K. C. Chang,Papers,,mama2003.txt
+5,2003,paper,Incentive P2P networks: a protocol to encourage information sharing and contribution,Richard T. B. Ma; Sam C. M. Lee; John C. S. Lui; David K. Y. Yau,Papers,,mama2003.txt
+5,2003,paper,On the performance of D-redundant storage systems,Eitan Bachmat,Papers,,mama2003.txt
+5,2003,paper,An aggregation-based method for the exact analysis of a class of GI/G/1-type processes,Alma Riska; Evgenia Smirni; Gianfranco Ciardo,Papers,,mama2003.txt
+5,2003,paper,Hard deadline queueing system with application to unified messaging service,Wuqin Lin; Zhen Liu; Harry Stavropoulos; Cathy H. Xia,Papers,,mama2003.txt
+5,2003,paper,On the average sojourn time under M/M/1/SRPT,Nikhil Bansal,Papers,,mama2003.txt
+5,2003,paper,Mixed scheduling disciplines for network flows,Hanhua Feng; Vishal Misra,Papers,,mama2003.txt
+5,2003,paper,Revisiting correlations and scheduling in Web servers,Soumyadip Ghosh; Mark S. Squillante,Papers,,mama2003.txt
+6,2004,session,Organizers,,,,mama2004.txt
+6,2004,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2004.txt
+6,2004,session,Papers,,,,mama2004.txt
+6,2004,paper,A recursive analysis technique for multi-dimensionally infinite Markov chains,Takayuki Osogami; Adam Wierman; Mor Harchol-Balter; Alan Scheller-Wolf,Papers,,mama2004.txt
+6,2004,paper,An efficient approximate technique for solving fluid models,Ana Paula Couto da Silva; Rosa M. M. Leão; Edmundo de Souza e Silva,Papers,,mama2004.txt
+6,2004,paper,Two problems in internet reliability: new questions for old models,Yaakov Kogan; Gagan L. Choudhury,Papers,,mama2004.txt
+6,2004,paper,Formalizing SMART scheduling,Adam Wierman; Mor Harchol-Balter,Papers,,mama2004.txt
+6,2004,paper,How fair is queue prioritization?,David Raz; Benjamin Avi-Itzhak; Hanoch Levy,Papers,,mama2004.txt
+6,2004,paper,On the relationship between coefficient of variation and the performance of M/G/1-FB queues,Hanhua Feng; Vishal Misra,Papers,,mama2004.txt
+6,2004,paper,Dynamic scheduling of multiclass open queueing networks in a slowly changing environment,Junxia Chang; Hayriye Ayhan; Jian Gang Dai,Papers,,mama2004.txt
+6,2004,paper,"A knowledge plane as a pricing mechanism for aggregate, user-centric utility maximization",Vladimir Marbukh,Papers,,mama2004.txt
+6,2004,paper,Cost minimization of multi-tiered e-business infrastructure with end-to-end delay guarantees,Wuqin Lin; Zhen Liu; Cathy H. Xia; Li Zhang,Papers,,mama2004.txt
+6,2004,paper,Two optimal peer selection problems,Micah Adler; Rakesh Kumar; Keith W. Ross; Dan Rubenstein; David A. Turner; David D. Yao,Papers,,mama2004.txt
+6,2004,paper,Content distribution for seamless transmission,Edward G. Coffman Jr.; Andreas Constantinides; Dan Rubenstein; F. Bruce Shepherd; Angelos Stavrou,Papers,,mama2004.txt
+6,2004,paper,An asymptotic optimality of the transposition rule for linear lists,David Gamarnik; Petar Momcilovic,Papers,,mama2004.txt
+6,2004,paper,Self assembly times in DNA-based computation,Yuliy M. Baryshnikov; Edward G. Coffman Jr.; Petar Momcilovic,Papers,,mama2004.txt
+6,2004,paper,Performance of a distributed scheduling protocol for TWIN,Iraj Saniee; Indra Widjaja; John Morrison,Papers,,mama2004.txt
+6,2004,paper,Integration of TCP-friendly streaming sessions and heavy-tailed elastic flows,René Bekker; Sem C. Borst; Rudesindo Núñez-Queija,Papers,,mama2004.txt
+6,2004,paper,Asymptotic regimes and approximations for discriminatory processor sharing,Gijs van Kessel; Rudesindo Núñez-Queija; Sem C. Borst,Papers,,mama2004.txt
+6,2004,paper,Optimal distributed multicast routing using network coding: theory and applications,Yi Cui; Yuan Xue; Klara Nahrstedt,Papers,,mama2004.txt
+6,2004,paper,Control and pricing in stochastic networks with concurrent resource occupancy,Xuan Li; David D. Yao,Papers,,mama2004.txt
+6,2004,paper,Optimal probabilistic routing in distributed parallel queues,Xin Guo; Yingdong Lu; Mark S. Squillante,Papers,,mama2004.txt
+7,2005,session,Organizers,,,,mama2005.txt
+7,2005,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2005.txt
+7,2005,session,Papers,,,,mama2005.txt
+7,2005,paper,A statistical physics approach for modelling P2P systems,Giovanna Carofiglio; Rossano Gaeta; Michele Garetto; Paolo Giaccone; Emilio Leonardi; Matteo Sereno,Papers,,mama2005.txt
+7,2005,paper,An optimization problem in adaptive virtual environments,Ananth I. Sundararaj; Manan Sanghi; John R. Lange; Peter A. Dinda,Papers,,mama2005.txt
+7,2005,paper,Optimized pre-copy calibration of hard drives,David M. Nicol,Papers,,mama2005.txt
+7,2005,paper,A spectral approach to compute performance measures in a correlated single server queue,Jayesh Kumaran; Kenneth Mitchell; Appie van de Liefvoort,Papers,,mama2005.txt
+7,2005,paper,On unreliable computing systems when heavy-tails appear as a result of the recovery procedure,Pierre M. Fiorini; Robert Sheahan; Lester Lipsky,Papers,,mama2005.txt
+7,2005,paper,Models of the departure process of a BMAP/MAP/1 queue,Qi Zhang; Armin Heindl; Evgenia Smirni,Papers,,mama2005.txt
+7,2005,paper,A population based approach to model network lifetime in wireless sensor networks,Krishna K. Ramachandran; Biplab Sikdar,Papers,,mama2005.txt
+7,2005,paper,Data persistence in sensor networks: towards optimal encoding for data recovery in partial network failures,Abhinav Kamra; Jon Feldman; Vishal Misra; Dan Rubenstein,Papers,,mama2005.txt
+7,2005,paper,Interaction of overlay networks: properties and implications,Wenjie Jiang; John C. S. Lui; Dah-Ming Chiu,Papers,,mama2005.txt
+7,2005,paper,Cooperative and non-cooperative models for slotted-aloha type MAC protocols,Richard T. B. Ma; Vishal Misra; Dan Rubenstein,Papers,,mama2005.txt
+7,2005,paper,Predictive modeling of streaming servers,Michele Covell; Sumit Roy; Beomjoo Seo,Papers,,mama2005.txt
+7,2005,paper,Robustness of threshold policies in beneficiary-donor model,Mor Harchol-Balter; Takayuki Osogami; Alan Scheller-Wolf,Papers,,mama2005.txt
+7,2005,paper,Locality of reference and the use of sojourn time variance for measuring queue unfairness: extended abstract,David Raz; Benjamin Avi-Itzhak; Hanoch Levy,Papers,,mama2005.txt
+7,2005,paper,Dynamic scheduling to optimize utility functions of sojourn time moments in queueing systems,Yingdong Lu; Mark S. Squillante,Papers,,mama2005.txt
+8,2006,session,Organizers,,,,mama2006.txt
+8,2006,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2006.txt
+8,2006,session,Papers,,,,mama2006.txt
+8,2006,paper,Towards power and QoS aware wireless networks,Anastase Nakassis; Vladimir Marbukh,Papers,,mama2006.txt
+8,2006,paper,Exact probability distributions for peer-to-peer epidemic information diffusion,Emine Sule Yazici; Selda Küçükçifçi; Öznur Özkasap; Mine Çaglar,Papers,,mama2006.txt
+8,2006,paper,Media overlay construction via a Markov chain Monte Carlo method,Hao Luan; Danny H. K. Tsang; Kin Wah Kwong,Papers,,mama2006.txt
+8,2006,paper,Analysis of peer-to-peer file dissemination,Jochen Mundinger; Richard R. Weber; Gideon Weiss,Papers,,mama2006.txt
+8,2006,paper,On the twin measure and system predictability and fairness,David Raz; Hanoch Levy; Benjamin Avi-Itzhak,Papers,,mama2006.txt
+8,2006,paper,Comparing FB and PS scheduling policies,Patrick Brown,Papers,,mama2006.txt
+8,2006,paper,On the effect of inexact size information in size based policies,Adam Wierman,Papers,,mama2006.txt
+8,2006,paper,On the completion time distribution for tasks that must restart from the beginning if a failure occurs,Robert Sheahan; Lester Lipsky; Pierre M. Fiorini; Søren Asmussen,Papers,,mama2006.txt
+8,2006,paper,Modeling the short-term dynamics of packet losses,Fernando Silveira; Edmundo de Souza e Silva,Papers,,mama2006.txt
+8,2006,paper,Stationarity of some processes in transport protocols,Teunis J. Ott; Jason Swanson,Papers,,mama2006.txt
+8,2006,paper,Free-Drop TCP,Yuliy M. Baryshnikov; Edward G. Coffman Jr.; Jing Feng; Vishal Misra,Papers,,mama2006.txt
+8,2006,paper,Analysis of route stability under the random direction mobility model,Giovanna Carofiglio; Carla Fabiana Chiasserini; Michele Garetto; Emilio Leonardi,Papers,,mama2006.txt
+8,2006,paper,Finding probably best system configurations quickly,Takayuki Osogami,Papers,,mama2006.txt
+8,2006,paper,Asymptotic optimality of threshold control in a stochastic network based on a fixed-point approximation,David D. Yao; Heng-Qing Ye,Papers,,mama2006.txt
+8,2006,paper,Optimal scheduling in a multiserver stochastic network,Mohsen Bayati; Mayank Sharma; Mark S. Squillante,Papers,,mama2006.txt
+9,2007,session,Organizers,,,,mama2007.txt
+9,2007,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2007.txt
+9,2007,session,Papers,,,,mama2007.txt
+9,2007,paper,Poisson-noise removal in self-similarity studies based on packet-counting: factorial-moment/strip-integral approach,Gabriele Gianini; Ernesto Damiani,Papers,,mama2007.txt
+9,2007,paper,Fair bandwidth sharing under flow arrivals/departures: effect of retransmissions on stability and performance,Vladimir Marbukh,Papers,,mama2007.txt
+9,2007,paper,Accuracy of measured throughputs and mean response times,Takayuki Osogami,Papers,,mama2007.txt
+9,2007,paper,The effect of higher moments of job size distribution on the performance of an M/G/s queueing system,Varun Gupta; Jian Gang Dai; Mor Harchol-Balter; Bert Zwart,Papers,,mama2007.txt
+9,2007,paper,Modeling of an online TV recording service,Tobias Hoßfeld; Kenji Leibnitz; Marie-Ange Remiche,Papers,,mama2007.txt
+9,2007,paper,An overview of tractable computation of optimal scheduling and routing in mesh networks,Peng Wang; Stephan Bohacek,Papers,,mama2007.txt
+9,2007,paper,Exponential supermartingales for evaluating end-to-end backlog bounds,Florin Ciucu,Papers,,mama2007.txt
+9,2007,paper,Insensitivity for PS server farms with JSQ routing,Varun Gupta; Karl Sigman; Mor Harchol-Balter; Ward Whitt,Papers,,mama2007.txt
+9,2007,paper,Characterization of moments and autocorrelation in MAPs,Giuliano Casale; Eddy Z. Zhang; Evgenia Smirni,Papers,,mama2007.txt
+9,2007,paper,Approximate analysis of a network of fluid queues,Tony Field; Peter G. Harrison,Papers,,mama2007.txt
+9,2007,paper,The time-correlated update problem,Joshua Reich; Vishal Misra; Dan Rubenstein,Papers,,mama2007.txt
+9,2007,paper,Product form stationary distributions for diffusion approximations to a flow-level model operating under a proportional fair sharing policy,W. N. Kang; Frank P. Kelly; N. H. Lee; Ruth J. Williams,Papers,,mama2007.txt
+9,2007,paper,Optimal capacity planning in stochastic loss networks,Yingdong Lu; Ana Radovanovic; Mark S. Squillante,Papers,,mama2007.txt
+10,2008,session,Organizers,,,,mama2008.txt
+10,2008,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2008.txt
+10,2008,session,Papers,,,,mama2008.txt
+10,2008,paper,Busy period analysis of finite QBD processes,Chaitanya Garikiparthi; Appie van de Liefvoort; Kenneth Mitchell,Papers,,mama2008.txt
+10,2008,paper,Is fair resource sharing responsible for spreading long delays?,Predrag R. Jelenkovic; Xiaozhu Kang,Papers,,mama2008.txt
+10,2008,paper,Finding the optimal quantum size: Sensitivity analysis of the M/G/1 round-robin queue,Varun Gupta,Papers,,mama2008.txt
+10,2008,paper,Analysis of size interval task assignment policies,Eitan Bachmat; Hagit Sarfati,Papers,,mama2008.txt
+10,2008,paper,The effect of local scheduling in load balancing designs,Ho-Lin Chen; Jason R. Marden; Adam Wierman,Papers,,mama2008.txt
+10,2008,paper,Joint rate-and-power allocation for multi-channel spectrum sharing networks,Yuan Wu; Danny H. K. Tsang,Papers,,mama2008.txt
+10,2008,paper,A stochastic model for BitTorrent-like systems,Pei Li; John C. S. Lui; Yinlong Xu,Papers,,mama2008.txt
+10,2008,paper,Characterizing the miss sequence of the LRU cache,Predrag R. Jelenkovic; Xiaozhu Kang,Papers,,mama2008.txt
+10,2008,paper,Study of a stochastic model for mobile networks,Florian Simatos; Danielle Tibi,Papers,,mama2008.txt
+10,2008,paper,On throughput in stochastic linear loss networks,Petar Momcilovic; Mark S. Squillante,Papers,,mama2008.txt
+10,2008,paper,Fluid level in a reservoir with an on-off source,Varun Gupta; Peter G. Harrison,Papers,,mama2008.txt
+10,2008,paper,Self-assembling sweep-and-sleep sensor systems,Kyung Joon Kwak; Yuliy M. Baryshnikov; Edward G. Coffman Jr.,Papers,,mama2008.txt
+10,2008,paper,CoMoM: class-oriented evaluation of multiclass models,Giuliano Casale,Papers,,mama2008.txt
+10,2008,paper,Capacity optimization in feedforward Brownian networks,A. B. Dieker; Soumyadip Ghosh; Mark S. Squillante,Papers,,mama2008.txt
+11,2009,session,Organizers,,,,mama2009.txt
+11,2009,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2009.txt
+11,2009,session,Papers,,,,mama2009.txt
+11,2009,paper,Who said that?: the send-receive correlation problem in network log analysis,Björn Scheuermann; Wolfgang Kiess,Papers,,mama2009.txt
+11,2009,paper,Selectively retrofitting monitoring in distributed systems,Animashree Anandkumar; Chatschik Bisdikian; Ting He; Dakshi Agrawal,Papers,,mama2009.txt
+11,2009,paper,Performance modeling of distributed multi-tier enterprise systems,Abhishek Dubey; Rajat Mehrotra; Sherif Abdelwahed; Asser N. Tantawi,Papers,,mama2009.txt
+11,2009,paper,Deriving cramér-rao bounds and maximum likelihood estimators for traffic matrix inference,Chao Wang; Xiaoli Ma,Papers,,mama2009.txt
+11,2009,paper,Greedy forwarding in scale-free networks embedded in hyperbolic metric spaces,Dmitri V. Krioukov; Fragkiskos Papadopoulos; Marián Boguñá; Amin Vahdat,Papers,,mama2009.txt
+11,2009,paper,Basic theorems on the backoff process in 802.11,Jeong-woo Cho; Yuming Jiang,Papers,,mama2009.txt
+11,2009,paper,Optimal job fragmentation,Jayakrishnan Nair; Steven H. Low,Papers,,mama2009.txt
+11,2009,paper,Extending Amdahl's law in the multicore era,Erlin Yao; Yungang Bao; Guangming Tan; Mingyu Chen,Papers,,mama2009.txt
+11,2009,paper,A local equilibrium model for P2P resource ranking,Dmitry G. Korzun; Andrei V. Gurtov,Papers,,mama2009.txt
+11,2009,paper,Modeling chunk availability in P2P swarming systems,Daniel Sadoc Menasché; Antônio Augusto de Aragão Rocha; Edmundo de Souza e Silva; Rosa M. M. Leão; Don Towsley; Arun Venkataramani,Papers,,mama2009.txt
+11,2009,paper,Viewing impaired video transmissions from a modeling perspective,Oliver Hohlfeld; Florin Ciucu,Papers,,mama2009.txt
+11,2009,paper,Workload optimality in switches without arrivals,Gagan Raj Gupta; Sujay Sanghavi; Ness B. Shroff,Papers,,mama2009.txt
+11,2009,paper,Optimal speed scaling under arbitrary power functions,Lachlan L. H. Andrew; Adam Wierman; Ao Tang,Papers,,mama2009.txt
+11,2009,paper,Heavy-traffic analysis of the M/PH/1 discriminatory processor sharing queue with phase-dependent weights,Ina Maria Verloop; Urtzi Ayesta; Rudesindo Núñez-Queija,Papers,,mama2009.txt
+11,2009,paper,Improved Approximations for Stochastic Loss Networks,Jonatha Anselmi; Yingdong Lu; Mayank Sharma; Mark S. Squillante,Papers,,mama2009.txt
+12,2010,session,Organizers,,,,mama2010.txt
+12,2010,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2010.txt
+12,2010,session,Papers,,,,mama2010.txt
+12,2010,paper,Asymptotic analysis of closed queueing networks and its implications to achievable service levels,David K. George; Cathy H. Xia,Papers,,mama2010.txt
+12,2010,paper,Stability of the bipartite matching model,Ana Busic; Varun Gupta; Jean Mairesse,Papers,,mama2010.txt
+12,2010,paper,On random walks in direction-aware network problems,Ali Tizghadam; Alberto Leon-Garcia,Papers,,mama2010.txt
+12,2010,paper,The average response time in a heavy-traffic srpt queue,Minghong Lin; Adam Wierman; Bert Zwart,Papers,,mama2010.txt
+12,2010,paper,Heavy-traffic limits for nearly deterministic queues,Karl Sigman; Ward Whitt,Papers,,mama2010.txt
+12,2010,paper,Diffusion limit of a two-class network: stationary distributions and interchange of limits,Heng-Qing Ye; David D. Yao,Papers,,mama2010.txt
+12,2010,paper,"A mean field approximation for the capacity of server-limited, gate-limited multi-server polling systems",Philippe Robert; Jim Roberts,Papers,,mama2010.txt
+12,2010,paper,A fluid approximation for large-scale service systems,Yunan Liu; Ward Whitt,Papers,,mama2010.txt
+12,2010,paper,Mean field limit of non-smooth systems and differential inclusions,Nicolas Gast; Bruno Gaujal,Papers,,mama2010.txt
+12,2010,paper,"Revenue maximization through ""smart"" inventory management in reservation-based online advertising",Ana Radovanovic; Assaf Zeevi,Papers,,mama2010.txt
+12,2010,paper,On the validity of the fixed point equation and decoupling assumption for analyzing the 802.11 mac protocol,Jeong-woo Cho; Jean-Yves Le Boudec; Yuming Jiang,Papers,,mama2010.txt
+12,2010,paper,Equalizing throughputs in random-access networks,Peter M. van de Ven; Sem C. Borst; Dee Denteneer; A. J. E. M. Janssen; Johan van Leeuwaarden,Papers,,mama2010.txt
+12,2010,paper,Reducing collision probability on a shared medium using a variational method,Michel Marot; Vincent Gauthier,Papers,,mama2010.txt
+12,2010,paper,On approximations for multiple multidimensional stochastic knapsacks,Yingdong Lu; Mark S. Squillante,Papers,,mama2010.txt
+12,2010,paper,Decomposition results for an m/m/k with staggered setup,Anshul Gandhi; Mor Harchol-Balter; Ivo J. B. F. Adan,Papers,,mama2010.txt
+12,2010,paper,On the economics of information security: the problem of designing optimal cyber-insurance contracts,Ranjan Pal; Leana Golubchik,Papers,,mama2010.txt
+12,2010,paper,Resiliency of distributed clock synchronization networks,Parijat Dube; Li Zhang,Papers,,mama2010.txt
+13,2011,session,Organizers,,,,mama2011.txt
+13,2011,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2011.txt
+13,2011,session,Papers,,,,mama2011.txt
+13,2011,paper,Path-vector routing stability analysis,Dimitri Papadimitriou; Florin Coras; Albert Cabellos,Papers,,mama2011.txt
+13,2011,paper,A deterministic algorithm of single failed node recovery in MSR-based distributed storage systems,Haotian Zhao; Yinlong Xu,Papers,,mama2011.txt
+13,2011,paper,Robust heterogeneous data center design: a principled approach,Siddharth Garg; Shreyas Sundaram; Hiren D. Patel,Papers,,mama2011.txt
+13,2011,paper,On robust wireless network optimization using network criticality,Ali Tizghadam; Alberto Leon-Garcia; Hassan Naser,Papers,,mama2011.txt
+13,2011,paper,Diffusion and cascading behavior in random networks,Marc Lelarge,Papers,,mama2011.txt
+13,2011,paper,Search in non-homogenous random environments?,Omer H. Abdelrahman; Erol Gelenbe,Papers,,mama2011.txt
+13,2011,paper,On estimation problems for the G/G/∞ Queue,Hanhua Feng; Parijat Dube; Li Zhang,Papers,,mama2011.txt
+13,2011,paper,Dispatching to incentivize fast service in multi-server queues,Sherwin Doroudi; Ragavendran Gopalakrishnan; Adam Wierman,Papers,,mama2011.txt
+13,2011,paper,The power of partial power of two choices,Osman T. Akgun; Rhonda Righter; Ronald Wolff,Papers,,mama2011.txt
+13,2011,paper,Settling for less: a QoS compromise mechanism for opportunistic mobile networks,Ranjan Pal; Sokol Kosta; Pan Hui,Papers,,mama2011.txt
+13,2011,paper,Investigating the effect of node heterogeneity and network externality on security adoption,Zichao Yang; John C. S. Lui,Papers,,mama2011.txt
+13,2011,paper,Implications of peer selection strategies by publishers on the performance of P2P swarming systems,Daniel Sadoc Menasché; Antônio Augusto de Aragão Rocha; Edmundo de Souza e Silva; Don Towsley; Rosa M. M. Leão,Papers,,mama2011.txt
+13,2011,paper,How impatience affects the performance and scalability of P2P video-on-demand systems,Samuli Aalto; Pasi E. Lassila; Petri Savolainen; Sasu Tarkoma,Papers,,mama2011.txt
+14,2012,session,Organizers,,,,mama2012.txt
+14,2012,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2012.txt
+14,2012,session,Papers,,,,mama2012.txt
+14,2012,paper,Uptime and downtime analysis for hierarchical redundant systems in telecommunications,Edward G. Coffman Jr.; Yakov A. Kogan; Wai Sum Lai; V. Ramaswami,Papers,,mama2012.txt
+14,2012,paper,Optimal congestion control of TCP flows for internet routers,Konstantin Avrachenkov; Urtzi Ayesta; Josu Doncel; Peter Jacko,Papers,,mama2012.txt
+14,2012,paper,Temporal load balancing for distributed backup scheduling,Angela Schörgendorfer; Peter M. van de Ven; Bo Zhang,Papers,,mama2012.txt
+14,2012,paper,Efficient replication in multi-regional peer-supported VoD systems,Yuval Rochman; Hanoch Levy; Eli Brosh,Papers,,mama2012.txt
+14,2012,paper,Pricing and queueing,Christian Borgs; Jennifer T. Chayes; Sherwin Doroudi; Mor Harchol-Balter; Kuang Xu,Papers,,mama2012.txt
+14,2012,paper,Stochastic bounds for randomized load balancing,Antonie S. Godtschalk; Florin Ciucu,Papers,,mama2012.txt
+14,2012,paper,Estimating queue length distributions for queues with random arrivals,Daniel S. Myers; Mary K. Vernon,Papers,,mama2012.txt
+14,2012,paper,Modeling response times in the Google ROADEF/EURO challenge,Paolo Cremonesi; Andrea Sansottera,Papers,,mama2012.txt
+14,2012,paper,Provisioning for large scale loss network systems with applications in cloud computing,Yue Tan; Yingdong Lu; Cathy H. Xia,Papers,,mama2012.txt
+14,2012,paper,CyberInsurance for cybersecurity a topological take on modulating insurance premiums,Ranjan Pal; Pan Hui,Papers,,mama2012.txt
+14,2012,paper,Meeting the fairness deadline in speed scaling systems: is turbocharging enough?,B. Maryam Elahi; Carey Williamson; Philipp Woelfel,Papers,,mama2012.txt
+14,2012,paper,Analysis of SITA queues with many servers and spacetime geometry,Eitan Bachmat; Assaf Natanzon,Papers,,mama2012.txt
+14,2012,paper,RateOptimal scheduling schemes for asynchronous InputQueued packet switches,Thomas Bonald; Davide Cuda,Papers,,mama2012.txt
+14,2012,paper,Online optimization with switching cost,Minghong Lin; Adam Wierman; Alan Roytman; Adam Meyerson; Lachlan L. H. Andrew,Papers,,mama2012.txt
+14,2012,paper,Farout vertices in weighted repeated configuration model,Bartlomiej Blaszczyszyn; Kumar Gaurav,Papers,,mama2012.txt
+14,2012,paper,Replaying the geometric growth of complex networks and application to the AS internet,Fragkiskos Papadopoulos; Constantinos Psomas; Dmitri V. Krioukov,Papers,,mama2012.txt
+14,2012,paper,Network criticality in vehicular networks,Ali Tizghadam; Weiwei Li; Alberto Leon-Garcia,Papers,,mama2012.txt
+15,2013,session,Organizers,,,,mama2013.txt
+15,2013,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2013.txt
+15,2013,session,Papers,,,,mama2013.txt
+15,2013,paper,Analysis of the GSTF disk scheduling algorithm,Eitan Bachmat; Ilan Elhanan,Papers,,mama2013.txt
+15,2013,paper,Joint optimization of overlapping phases in MapReduce,Minghong Lin; Li Zhang; Adam Wierman; Jian Tan,Papers,,mama2013.txt
+15,2013,paper,Random access in wireless networks: how much aggressiveness can cause instability?,Javad Ghaderi; Sem C. Borst; Phil Whiting,Papers,,mama2013.txt
+15,2013,paper,Queues with skill based parallel servers and a FCFS infinite matching model,Ivo J. B. F. Adan; Marko A. A. Boon; Ana Busic; Jean Mairesse; Gideon Weiss,Papers,,mama2013.txt
+15,2013,paper,Dynamic price optimization for an M/M/k/N queue with several customer types,Eugene A. Feinberg; Fenghsu Yang,Papers,,mama2013.txt
+15,2013,paper,Pricing of service in clouds: optimal response and strategic interactions,Bhuvan Urgaonkar; George Kesidis; Uday V. Shanbhag; Cheng Wang,Papers,,mama2013.txt
+15,2013,paper,Phase transition of multi-state diffusion process in networks,Sungsu Lim; Kyomin Jung; John C. S. Lui,Papers,,mama2013.txt
+15,2013,paper,Probing a M/G/1 queue with general input and service times,Nelson Antunes; Gonçalo Jacinto; António Pacheco,Papers,,mama2013.txt
+15,2013,paper,Sojourn time distributions in tandem batch-networks,Peter G. Harrison,Papers,,mama2013.txt
+15,2013,paper,Queueing with future information,Joel Spencer; Madhu Sudan; Kuang Xu,Papers,,mama2013.txt
+15,2013,paper,A martingale-envelope and applications,Felix Poloczek; Florin Ciucu,Papers,,mama2013.txt
+15,2013,paper,Fluid approximations of many-server queues with delayed feedback and heterogeneous service and patience times,Weining Kang; Hongyuan Lu; Guodong Pang,Papers,,mama2013.txt
+15,2013,paper,Diffusion approximations for large-scale buffered systems,A. B. Dieker; Tonghoon Suk,Papers,,mama2013.txt
+15,2013,paper,Asymptotics of a class of resource planning problems,Yingdong Lu; Mark S. Squillante; David D. Yao,Papers,,mama2013.txt
+15,2013,paper,Interchange of limits in heavy traffic analysis under a moment condition,Heng-Qing Ye; David D. Yao,Papers,,mama2013.txt
+15,2013,paper,A particle process underlying SSD storage structures,Edward G. Coffman Jr.; Petar Momcilovic,Papers,,mama2013.txt
+15,2013,paper,"Rewards, costs and flexibility in dynamic resource allocation: a stochastic optimal control approach",Xuefeng Gao; Yingdong Lu; Mayank Sharma; Mark S. Squillante; J. W. Bosman,Papers,,mama2013.txt
+16,2014,session,Organizers,,,,mama2014.txt
+16,2014,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2014.txt
+16,2014,session,Papers,,,,mama2014.txt
+16,2014,paper,A sensor node with energy harvesting,Erol Gelenbe,Papers,,mama2014.txt
+16,2014,paper,A cooperative sequential adsorption model for wireless gossiping,Thomas M. M. Meyfroyt,Papers,,mama2014.txt
+16,2014,paper,Maximum entropy traffic matrix synthesis,Paul Tune; Matthew Roughan,Papers,,mama2014.txt
+16,2014,paper,Scaling of capacity and reliability in data center networks,Milan Bradonjic; Iraj Saniee; Indra Widjaja,Papers,,mama2014.txt
+16,2014,paper,Efficient resource placement in cloud computing and network applications,Yuval Rochman; Hanoch Levy; Eli Brosh,Papers,,mama2014.txt
+16,2014,paper,Modeling crowdsourcing systems: design and analysis of incentive mechanism and rating system,Hong Xie; John C. S. Lui,Papers,,mama2014.txt
+16,2014,paper,Modeling D2D communications with LTE and WiFi,Arash Asadi; Peter Jacko; Vincenzo Mancuso,Papers,,mama2014.txt
+16,2014,paper,Egalitarian fairness framework for joint rate and power optimization in wireless networks,Liang Zheng; Chee-Wei Tan,Papers,,mama2014.txt
+16,2014,paper,Asymptotic optimality of constant capacity allocation policies for dynamic resource planning,David A. Goldberg; Dimitriy A. Katz; Yingdong Lu; Mayank Sharma; Mark S. Squillante,Papers,,mama2014.txt
+16,2014,paper,Asymptotic optimality of BestFit for stochastic bin packing,Javad Ghaderi; Yuan Zhong; R. Srikant,Papers,,mama2014.txt
+16,2014,paper,On the impact of subgraph insertion or removal on Moore-Penrose Laplacian and resistance distance,Ali Tizghadam; Alberto Leon-Garcia,Papers,,mama2014.txt
+16,2014,paper,Tail asymptotics of the stationary distribution for a two-node generalized Jackson network,Masakiyo Miyazawa,Papers,,mama2014.txt
+16,2014,paper,Improving the scalability of search in networks through multiple random walks,Mark S. Squillante; Don Towsley; Sean Kenneth Barker,Papers,,mama2014.txt
+17,2015,session,Organizers,,,,mama2015.txt
+17,2015,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2015.txt
+17,2015,session,Papers,,,,mama2015.txt
+17,2015,paper,Analysis of the Energy-Response Time Tradeoff for Delayed Mobile Cloud Offloading,Huaming Wu; Yi Sun; Katinka Wolter,Papers,,mama2015.txt
+17,2015,paper,Greening Multi-Tenant Data Center Demand Response,Niangjun Chen; Xiaoqi Ren; Shaolei Ren; Adam Wierman,Papers,,mama2015.txt
+17,2015,paper,Proactive Serving Decreases User Delay Exponentially,Shaoquan Zhang; Longbo Huang; Minghua Chen; Xin Liu,Papers,,mama2015.txt
+17,2015,paper,Speculation-aware Cluster Scheduling,Xiaoqi Ren; Ganesh Ananthanarayanan; Adam Wierman; Minlan Yu,Papers,,mama2015.txt
+17,2015,paper,Maximum Likelihood Estimation of Closed Queueing Network Demands from Queue Length Data,Weikun Wang; Giuliano Casale,Papers,,mama2015.txt
+17,2015,paper,Network calculus for parallel processing,George Kesidis; Yuquan Shan; Bhuvan Urgaonkar; Jörg Liebeherr,Papers,,mama2015.txt
+17,2015,paper,Exact Analysis of Some Split-Merge Queues,Pierre M. Fiorini; Lester Lipsky,Papers,,mama2015.txt
+17,2015,paper,Queues with Redundancy: Latency-Cost Analysis,Gauri Joshi; Emina Soljanin; Gregory W. Wornell,Papers,,mama2015.txt
+17,2015,paper,Maximizing Cache Hit Ratios by Variance Reduction,Daniel S. Berger; Sebastian A. Henningsen; Florin Ciucu; Jens B. Schmitt,Papers,,mama2015.txt
+17,2015,paper,Miss behavior for caching with lease,Jian Tan; Li Zhang; Yandong Wang,Papers,,mama2015.txt
+17,2015,paper,On the Optimality of Greedy Garbage Collection for SSDs,Yudong Yang; Vishal Misra; Dan Rubenstein,Papers,,mama2015.txt
+17,2015,paper,On the Impossibility of Localizing Multiple Rumor Sources in a Line Graph,Sam Spencer; R. Srikant,Papers,,mama2015.txt
+17,2015,paper,The Power of Two Choices on Graphs: the Pair-Approximation is Accurate?,Nicolas Gast,Papers,,mama2015.txt
+17,2015,paper,Heavy-Traffic Behavior of the MaxWeight Algorithm in a Switch with Uniform Traffic,Siva Theja Maguluri; R. Srikant,Papers,,mama2015.txt
+17,2015,paper,Approximate optimality with bounded regret in dynamic matching models,Ana Busic; Sean P. Meyn,Papers,,mama2015.txt
+17,2015,paper,On the Control of Epidemic-Like Stochastic Processes with Time-Varying Behavior?,Yingdong Lu; Mark S. Squillante; Chai Wah Wu; Bo Zhang,Papers,,mama2015.txt
+18,2016,session,Organizers,,,,mama2016.txt
+18,2016,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2016.txt
+18,2016,session,Papers,,,,mama2016.txt
+18,2016,paper,Estimation of the traffic intensity in a piecewise-stationary Mt/Gt/1 queue with probing,Nelson Antunes; Gonçalo Jacinto; António Pacheco; Cornelia Wichelhaus,Papers,,mama2016.txt
+18,2016,paper,Construction of Lyapunov Functions via Relative Entropy with Application to Caching,Nicolas Gast,Papers,,mama2016.txt
+18,2016,paper,Search and Placement in Tiered Cache Networks,Guilherme de Melo Baptista Domingues; Edmundo de Souza e Silva; Rosa M. M. Leão; Daniel Sadoc Menasché; Don Towsley,Papers,,mama2016.txt
+18,2016,paper,Generalization of Information Spreading Forensics via Sequential Dependent Snapshots,Kechao Cai; Hong Xie; John C. S. Lui,Papers,,mama2016.txt
+18,2016,paper,Agreement in Spins and Social Networks,Erol Gelenbe,Papers,,mama2016.txt
+18,2016,paper,Are Mean-field Games the Limits of Finite Stochastic Games?,Josu Doncel; Nicolas Gast; Bruno Gaujal,Papers,,mama2016.txt
+18,2016,paper,Structure of Optimal Solutions to Periodic-Review Total-Cost Stochastic Inventory Control Problems,Eugene A. Feinberg; Yan Liang,Papers,,mama2016.txt
+18,2016,paper,Analysis of Downgrading for Resource Allocation,Christine Fricker; Fabrice Guillemin; Philippe Robert,Papers,,mama2016.txt
+18,2016,paper,Risk-Based Dynamic Allocation of Computing Resources,Yingdong Lu; Siva Theja Maguluri; Mark S. Squillante; Chai Wah Wu,Papers,,mama2016.txt
+18,2016,paper,Inter-domain SDN: Analysing the Effects of Routing Centralization on BGP Convergence Time,Pavlos Sermpezis; Xenofontas A. Dimitropoulos,Papers,,mama2016.txt
+18,2016,paper,Understanding Response Time in the Redundancy-d System,Kristen Gardner; Samuel Zbarsky; Mark Velednitsky; Mor Harchol-Balter; Alan Scheller-Wolf,Papers,,mama2016.txt
+18,2016,paper,Universality of Power-of-d Load Balancing Schemes,Debankur Mukherjee; Sem C. Borst; Johan van Leeuwaarden; Phil Whiting,Papers,,mama2016.txt
+18,2016,paper,To Lounge or to Queue Up,Sandeep Juneja; D. Manjunath,Papers,,mama2016.txt
+18,2016,paper,Large-scale Service Systems with Packing Constraints and Heterogeneous Servers,Alexander L. Stolyar,Papers,,mama2016.txt
+18,2016,paper,Delay-Optimal Scheduling for Some Input-Queued Switches,Yingdong Lu; Siva Theja Maguluri; Mark S. Squillante; Tonghoon Suk,Papers,,mama2016.txt
+19,2017,session,Organizers,,,,mama2017.txt
+19,2017,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2017.txt
+19,2017,session,Papers,,,,mama2017.txt
+19,2017,paper,"On the Optimality of Reflection Control, with Production-Inventory Applications",Jiankui Yang; David D. Yao; Heng-Qing Ye,Papers,,mama2017.txt
+19,2017,paper,Strongly Polynomial Algorithms for Transient and Average-Cost MDPs,Eugene A. Feinberg; Jefferson Huang,Papers,,mama2017.txt
+19,2017,paper,Boosting Service Capacity via Adaptive Task Replication,Gauri Joshi,Papers,,mama2017.txt
+19,2017,paper,Effective Straggler Mitigation: Which Clones Should Attack and When?,Mehmet Fatih Aktas; Pei Peng; Emina Soljanin,Papers,,mama2017.txt
+19,2017,paper,Networked Cournot Competition in Platform Markets: Access Control and Efficiency Loss,Weixuan Lin; John Z. F. Pang; Eilyan Bitar; Adam Wierman,Papers,,mama2017.txt
+19,2017,paper,When is Anarchy Beneficial?,Tyler Maxey; Hakjin Chung; Hyun-Soo Ahn; Rhonda Righter,Papers,,mama2017.txt
+19,2017,paper,Hit Rate vs. Hit Probability Based Cache Utility Maximization,Nitish K. Panigrahy; Jian Li; Don Towsley,Papers,,mama2017.txt
+19,2017,paper,LRU Cache under Stationary Requests,Bo Jiang; Philippe Nain; Don Towsley,Papers,,mama2017.txt
+19,2017,paper,Thinking Fast and Slow: Optimization Decomposition Across Timescales,Gautam Goel; Niangjun Chen; Adam Wierman,Papers,,mama2017.txt
+19,2017,paper,Distributed Optimization via Local Computation Algorithms,Palma London; Niangjun Chen; Shai Vardi; Adam Wierman,Papers,,mama2017.txt
+19,2017,paper,Electric vehicle charging: a queueing approach,Angelos Aveklouris; Yorie Nakahira; Maria Vlasiou; Bert Zwart,Papers,,mama2017.txt
+19,2017,paper,Optimally Scheduling Jobs with Multiple Tasks,Ziv Scully; Guy E. Blelloch; Mor Harchol-Balter; Alan Scheller-Wolf,Papers,,mama2017.txt
+19,2017,paper,Large Deviations for Increasing Subsequences of Permutations and a Concurrency Application,Yuliy M. Baryshnikov; Abram Magner,Papers,,mama2017.txt
+19,2017,paper,A Large-Scale Network with Moving Servers,Arnab Ganguly; Kavita Ramanan; Philippe Robert; Wen Sun,Papers,,mama2017.txt
+19,2017,paper,Join-Idle-Queue system with general service times: Large-scale limit of stationary distributions,Sergey Foss; Alexander L. Stolyar,Papers,,mama2017.txt
+19,2017,paper,Nearly Completely Decomposable Epidemic-Like Stochastic Processes with Time-Varying Behavior,Yingdong Lu; Mark S. Squillante; Chai Wah Wu,Papers,,mama2017.txt
+20,2018,session,Organizers,,,,mama2018.txt
+20,2018,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2018.txt
+20,2018,session,Papers,,,,mama2018.txt
+20,2018,paper,A Markov Decision Process Approach to Analyze Discount & Reputation Trade-offs in E-commerce Systems,Hong Xie; John C. S. Lui,Papers,,mama2018.txt
+20,2018,paper,A Modeling Approach to Classifying Malicious Cloud Users via Shuffling,Yudong Yang; Vishal Misra; Dan Rubenstein,Papers,,mama2018.txt
+20,2018,paper,SRPT for Multiserver Systems,Isaac Grosof; Ziv Scully; Mor Harchol-Balter,Papers,,mama2018.txt
+20,2018,paper,Minimal-variance distributed scheduling under strict demands and deadlines,Yorie Nakahira; Andrés Ferragut; Adam Wierman,Papers,,mama2018.txt
+20,2018,paper,A Simple Steady-State Analysis of Load Balancing Algorithms in the Sub-Halfin-Whitt Regime,Xin Liu; Lei Ying,Papers,,mama2018.txt
+20,2018,paper,Join-Idle-Queue with Service Elasticity,Debankur Mukherjee; Alexander L. Stolyar,Papers,,mama2018.txt
+20,2018,paper,Fair Allocation of Heterogeneous and InterchangeableResources,Xiao Sun; Tan N. Le; Mosharaf Chowdhury; Zhenhua Liu,Papers,,mama2018.txt
+20,2018,paper,On redundancy-d with cancel-on-start a.k.a Join-shortest-work (d),Urtzi Ayesta,Papers,,mama2018.txt
+20,2018,paper,A queueing-theoretic model for resource allocation in one-dimensional distributed analytics network?,Nitish K. Panigrahy; Prithwish Basu; Don Towsley; Ananthram Swami; Kevin S. Chan; Kin K. Leung,Papers,,mama2018.txt
+20,2018,paper,A Refined Mean Field Approximation for Synchronous Population Processes,Nicolas Gast; Diego Latella; Mieke Massink,Papers,,mama2018.txt
+20,2018,paper,Stability of a standard decentralised medium access,Seva Shneer; Alexander L. Stolyar,Papers,,mama2018.txt
+20,2018,paper,OCCAM: An Optimization Based Approach to Network Inference,Anirudh Sabnis; Ramesh K. Sitaraman; Don Towsley,Papers,,mama2018.txt
+20,2018,paper,Convex Prophet Inequalities,Junjie Qin; Ram Rajagopal; Shai Vardi; Adam Wierman,Papers,,mama2018.txt
+20,2018,paper,Smoothed Online Convex Optimization via Online Balanced Descent,Gautam Goel,Papers,,mama2018.txt
+20,2018,paper,On Min-Max Optimization Over Large Data Sets,Soumyadip Ghosh; Mark S. Squillante; Ebisa D. Wollega,Papers,,mama2018.txt
+21,2019,session,Organizers,,,,mama2019.txt
+21,2019,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2019.txt
+21,2019,session,Papers,,,,mama2019.txt
+21,2019,paper,Do we need two forms of feedback in the Rate Control Protocol (RCP)?,Abuthahir; Gaurav Raina; Thomas Voice,Papers,,mama2019.txt
+21,2019,paper,An Online Algorithm for Smoothed Online Convex Optimization,Gautam Goel; Adam Wierman,Papers,,mama2019.txt
+21,2019,paper,Optimal Posted Prices for Online Resource Allocation with Supply Costs,Xiaoqi Tan; Alberto Leon-Garcia; Danny H. K. Tsang,Papers,,mama2019.txt
+21,2019,paper,Smart Dispatching in Heterogeneous Systems,Kristen Gardner; Cole Stephens,Papers,,mama2019.txt
+21,2019,paper,Redundancy with Processor Sharing servers,Elene Anton; Urtzi Ayesta; Matthieu Jonckheere; Ina Maria Verloop,Papers,,mama2019.txt
+21,2019,paper,heSRPT: Optimal Scheduling of Parallel Jobs with Known Sizes,Benjamin Berg; Rein Vesilo; Mor Harchol-Balter,Papers,,mama2019.txt
+21,2019,paper,Communication-Aware Scheduling of Precedence-Constrained Tasks,Yu Su; Xiaoqi Ren; Shai Vardi; Adam Wierman; Yuxiong He,Papers,,mama2019.txt
+21,2019,paper,Simple Near-Optimal Scheduling for the M/G/1,Ziv Scully; Mor Harchol-Balter; Alan Scheller-Wolf,Papers,,mama2019.txt
+21,2019,paper,On the Stochastic Analysis of a Quantum Entanglement Switch,Gayane Vardoyan; Saikat Guha; Philippe Nain; Don Towsley,Papers,,mama2019.txt
+21,2019,paper,Novel Solutions for Closed Queueing Networks with Load-Dependent Stations,Giuliano Casale; Peter G. Harrison; Ong Wai Hong,Papers,,mama2019.txt
+21,2019,paper,Tighter Lyapunov Truncation for Multi-Dimensional Continuous Time Markov Chains with Known Moments,Gagan Somashekar; Mohammad Delasay; Anshul Gandhi,Papers,,mama2019.txt
+21,2019,paper,Heavy-traffic Analysis of the Generalized Switch under Multidimensional State Space Collapse,Daniela Hurtado-Lange; Siva Theja Maguluri,Papers,,mama2019.txt
+22,2020,session,Organizers,,,,mama2020.txt
+22,2020,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2020.txt
+22,2020,session,Papers,,,,mama2020.txt
+22,2020,paper,Using Graph Convolutional Networks to Compute Approximations of Dominant Eigenvectors,Ping-En Lu; Cheng-Shang Chang,Papers,,mama2020.txt
+22,2020,paper,Competitive Algorithms for Minimizing the Maximum Age-of-Information,Rajarshi Bhattacharjee; Abhishek Sinha,Papers,,mama2020.txt
+22,2020,paper,Worst Case Attacks on Distributed Resources Systems,Hanoch Levy; Jhonatan Tavori,Papers,,mama2020.txt
+22,2020,paper,"Performance analysis, Optimization and Optics",Eitan Bachmat; Sveinung Erland,Papers,,mama2020.txt
+22,2020,paper,Routing into parallel collision channels,Mandar Datar; Eitan Altman; Ghilas Ferrat,Papers,,mama2020.txt
+22,2020,paper,A mean field analysis of a stochastic model for reservation in car-sharing systems,Christine Fricker; Hanene Mohamed; Cedric Bourdais,Papers,,mama2020.txt
+22,2020,paper,Machine Learning Data Center Workloads Using Generative Adversarial Networks,Boudewijn R. Haverkort; Felix Finkbeiner; Pieter-Tjerk de Boer,Papers,,mama2020.txt
+22,2020,paper,Caches and Timelines Operate Under Heavy Traffic,Daniel Sadoc Menasché; Mark Shifrin; Eduardo M. Hargreaves,Papers,,mama2020.txt
+22,2020,paper,TB/GI/1 queues with arrival traffic envelopes,George Kesidis; Takis Konstantopoulos,Papers,,mama2020.txt
+22,2020,paper,A General,Jazeem Abdul Jaleel; Alexander Wickeham; Sherwin Doroudi; Kristen Gardner,Papers,,mama2020.txt
+22,2020,paper,Optimal Multiserver Scheduling with Unknown Job Sizes in Heavy Traffic,Ziv Scully; Isaac Grosof; Mor Harchol-Balter,Papers,,mama2020.txt
+22,2020,paper,Optimal Delay-Cost Scheduling Control in Fluid Models of General nxn Input-Queued Switches,Yingdong Lu; Mark S. Squillante; Tonghoon Suk,Papers,,mama2020.txt
+23,2021,session,Organizers,,,,mama2021.txt
+23,2021,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2021.txt
+23,2021,session,Papers,,,,mama2021.txt
+23,2021,paper,Learning-Augmented Energy-Aware Scheduling of Precedence-Constrained Tasks,Yu Su; Jannie Yu; Vivek Anand; Adam Wierman,Papers,,mama2021.txt
+23,2021,paper,The Privacy Paradox and Optimal Bias-Variance Trade-offs in Data Acquisition,Guocheng Liao; Yu Su; Juba Ziani; Adam Wierman; Jianwei Huang,Papers,,mama2021.txt
+23,2021,paper,Continual Versus Occasional Spreading In Networks: Modeling Spreading Thresholds In Epidemic Processes,Jhonatan Tavori; Hanoch Levy,Papers,,mama2021.txt
+23,2021,paper,Mean field analysis for bike and e-bike sharing systems,Julien Ancel; Christine Fricker; Hanene Mohamed,Papers,,mama2021.txt
+23,2021,paper,A Resource Sharing Game for the Freshness of Status Updates,Fernando Miguelez; Josu Doncel; Urtzi Ayesta,Papers,,mama2021.txt
+23,2021,paper,When Does the Gittins Policy Have Asymptotically Optimal Response Time Tail?,Ziv Scully; Lucas van Kreveld,Papers,,mama2021.txt
+23,2021,paper,Performance Analysis of A Queueing System with Server Arrival and Departure,Yingdong Lu,Papers,,mama2021.txt
+23,2021,paper,Capacity Scaling Augmented With Unreliable Machine Learning Predictions,Daan Rutten; Debankur Mukherjee,Papers,,mama2021.txt
+23,2021,paper,EDF vehicle charging under deadline uncertainty,Andrés Ferragut; Lucas Narbondo; Fernando Paganini,Papers,,mama2021.txt
+23,2021,paper,Rank estimation for (approximately) low-rank matrices,Niloofar Bayat; Cody Morrin; Yuheng Wang; Vishal Misra,Papers,,mama2021.txt
+23,2021,paper,Are Covert DDoS Attacks Facing Multi-Feature Detectors Feasible?,Amir Reza Ramtin; Don Towsley; Philippe Nain; Edmundo de Souza e Silva; Daniel Sadoc Menasché,Papers,,mama2021.txt
+23,2021,paper,Bounding Mean Slowdown in Multiserver Systems,Ziv Scully,Papers,,mama2021.txt
+23,2021,paper,Unbiased Gradient Estimation for Robust Optimization,Soumyadip Ghosh; Mark S. Squillante,Papers,,mama2021.txt
+24,2022,session,Organizers,,,,mama2022.txt
+24,2022,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2022.txt
+24,2022,session,Papers,,,,mama2022.txt
+24,2022,paper,Ergodicity of Time Reversal Process of Stochastic Consensus Formation and Its Application,Shigeo Shioda; Kenta Takehara,Papers,,mama2022.txt
+24,2022,paper,Queueing-Network Based Applications Under Worst-case Attacks,Jhonatan Tavori; Hanoch Levy,Papers,,mama2022.txt
+24,2022,paper,Dynamic Learning in Large Matching Markets,Anand Kalvit; Assaf Zeevi,Papers,,mama2022.txt
+24,2022,paper,DOLL: Distributed OnLine Learning Using Preemptible Cloud Instances,Harry H. Jiang; Xiaoxi Zhang; Carlee Joe-Wong,Papers,,mama2022.txt
+24,2022,paper,Sojourn Time Minimization of Successful Jobs,Yuan Yao; Marco Paolieri; Leana Golubchik,Papers,,mama2022.txt
+24,2022,paper,Optimal Round-Robin Routing to Parallel Servers in Heavy Traffic,Heng-Qing Ye,Papers,,mama2022.txt
+24,2022,paper,Scheduling under redundancy,Elene Anton; Rhonda Righter; Ina Maria Verloop,Papers,,mama2022.txt
+24,2022,paper,Online Selection with Convex Costs,Xiaoqi Tan; Siyuan Yu; Raouf Boutaba,Papers,,mama2022.txt
+24,2022,paper,Optimized numerical inverse Laplace transformation,Illés Horváth; András Mészáros; Miklós Telek,Papers,,mama2022.txt
+24,2022,paper,CVaR Optimization for MDPs: Existence and Computation of Optimal Policies,Rui Ding; Eugene A. Feinberg,Papers,,mama2022.txt
+24,2022,paper,On Quantum Algorithms for Random Walks in the Nonnegative Quarter Plane,Vasileios Kalantzis; Mark S. Squillante; Shashanka Ubaru; Lior Horesh,Papers,,mama2022.txt
+25,2023,session,Organizers,,,,mama2023.txt
+25,2023,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2023.txt
+25,2023,session,Papers,,,,mama2023.txt
+25,2023,paper,Switching Constrained Online Convex Optimization with Predictions and Feedback Delays,Weici Pan; Zhenhua Liu,Papers,,mama2023.txt
+25,2023,paper,New Stability Results for Multiserver-job Models via Product-form Saturated Systems,Isaac Grosof; Mor Harchol-Balter; Alan Scheller-Wolf,Papers,,mama2023.txt
+25,2023,paper,The stationary distribution of the redundancy-d model with random order of service,Elene Anton; Kristen Gardner,Papers,,mama2023.txt
+25,2023,paper,Insensitivity for Loss Systems with Compatibilities,Runhan Xie; Kristen Gardner; Rhonda Righter,Papers,,mama2023.txt
+25,2023,paper,Fitting with matrix exponential mixtures generated by discrete probabilistic scaling,Julianna Bor; Giuliano Casale; William J. Knottenbelt; Evgenia Smirni; Andreas Stathopoulos,Papers,,mama2023.txt
+25,2023,paper,Optimal Rate-Matrix Pruning For Heterogeneous Systems,Zhisheng Zhao; Debankur Mukherjee,Papers,,mama2023.txt
+25,2023,paper,Distributed Rate Scaling in Large-Scale Service Systems,Daan Rutten; Martin Zubeldia; Debankur Mukherjee,Papers,,mama2023.txt
+25,2023,paper,Exponential Tail Bounds on Queues,Prakirt Raj Jhunjhunwala; Daniela Hurtado-Lange; Siva Theja Maguluri,Papers,,mama2023.txt
+25,2023,paper,On Ultra-Sharp Queueing Bounds,Florin Ciucu; Sima Mehri; Amr Rizk,Papers,,mama2023.txt
+25,2023,paper,What is an Optimal Policy in Time-Average MDP?,Nicolas Gast; Bruno Gaujal; Kimang Khun,Papers,,mama2023.txt
+25,2023,paper,"Performance of the Gittins Policy in the G/G/1 and G/G/k, With and Without Setup Times",Yige Hong; Ziv Scully,Papers,,mama2023.txt
+25,2023,paper,Reducing Heavy-Traffic Response Time with Asymmetric Dispatching,Runhan Xie; Ziv Scully,Papers,,mama2023.txt
+25,2023,paper,Markov Decision Process Framework for Control-Based Reinforcement Learning,Yingdong Lu; Mark S. Squillante; Chai Wah Wu,Papers,,mama2023.txt
+26,2024,session,Organizers,,,,mama2024.txt
+26,2024,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2024.txt
+26,2024,session,Programme,,,,mama2024.txt
+26,2024,talk,Online Conversion with Group Fairness Constraints,Hossein Nekouyan Jazi; Faraz Zargari; Bo Sun; Xiaoqi Tan,Programme,,mama2024.txt
+26,2024,session,Papers,,,,mama2024.txt
+26,2024,paper,Risk-Sensitive Online Algorithms,Nicolas Christianson; Bo Sun; Steven H. Low; Adam Wierman,Papers,,mama2024.txt
+26,2024,paper,Timer-based pre-fetching for increasing hazard rates,Andrés Ferragut; Matías Carrasco; Fernando Paganini,Papers,,mama2024.txt
+26,2024,paper,Hybrid Priority Queue and its Applications,Zhouzi Li; Mor Harchol-Balter; Alan Scheller-Wolf,Papers,,mama2024.txt
+26,2024,paper,A Gittins Policy for Optimizing Tail Latency,Amit Harlev; George Yu; Ziv Scully,Papers,,mama2024.txt
+26,2024,paper,Transform Analysis of Preemption Overhead in the M/G/1,Shefali Ramakrishna; Ziv Scully,Papers,,mama2024.txt
+26,2024,paper,Tail Optimality of the Nudge-M Scheduling Algorithm,Nils Charlet; Benny Van Houdt,Papers,,mama2024.txt
+26,2024,paper,Bounds on M/G/k Scheduling Under Moderate Load Improving on SRPT-k and Tightening Lower Bounds,Isaac Grosof; Ziyuan Wang,Papers,,mama2024.txt
+26,2024,paper,Simple Policies for Multiresource Job Scheduling,Zhongrui Chen; Isaac Grosof; Benjamin Berg,Papers,,mama2024.txt
+26,2024,paper,Optimizing Stochastic Control through State TransitionSeparability and Resource-Utility Exchange,Larkin Liu; Shiqi Liu; Matej Jusup,Papers,,mama2024.txt
+26,2024,paper,Non-stationary Bandits with Heavy Tail,Weici Pan; Zhenhua Liu,Papers,,mama2024.txt
+26,2024,paper,Pricing for Routing and Flow-Controlin Payment Channel Networks,Suryanarayana Sankagiri; Bruce E. Hajek,Papers,,mama2024.txt
+26,2024,paper,Steady-State Convergence of the Continuous-Time JSQ System with General Distributions in Heavy Traffic,Jian Gang Dai; Jin Guang; Yaosheng Xu,Papers,,mama2024.txt
+26,2024,paper,On Quantum Algorithms for Efficient Solutions of General Classes of Structured Markov Processes,Vasileios Kalantzis; Mark S. Squillante; Shashanka Ubaru,Papers,,mama2024.txt
+27,2025,session,Organizers,,,,mama2025.txt
+27,2025,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2025.txt
+27,2025,session,Programme,,,,mama2025.txt
+27,2025,talk,On the Busy Cycle Maxima in a Heterogeneous Fork-Join Queue,Pierre M. Fiorini,Programme,,mama2025.txt
+27,2025,talk,Real-Time Personalization with Simple Transformers,Lin An; Andrew A. Li; Vaisnavi Nemala; Gabriel Visotsky,Programme,,mama2025.txt
+27,2025,talk,Empirical Gittins: M/G/1 Scheduling from Job Size Samples,Shefali Ramakrishna; Amit Harlev; Ziv Scully,Programme,,mama2025.txt
+27,2025,talk,Improving Upon the generalized c-mu rule: a Whittle approach,Zhouzi Li; Keerthana Gurushankar; Mor Harchol-Balter; Alan Scheller-Wolf,Programme,,mama2025.txt
+27,2025,talk,On Mixed-Precision Iterative Methods and Analysis for Nearly Completely Decomposable Markov Processes,Vasileios Kalantzis; Mark S. Squillante; Chai Wah Wu,Programme,,mama2025.txt
+27,2025,talk,Robustness against Frustration in Community Detection,Lucas Lopes Felipe; Konstantin Avrachenkov; Daniel Sadoc Menasché,Programme,,mama2025.txt
+27,2025,talk,Extending No-Regret Hopping in FMCW Radar Interference Avoidance,Yunian Pan; Quanyan Zhu,Programme,,mama2025.txt
+27,2025,talk,Optimal non-preemptive scheduling with time-varying non-observable channels,Thomas Hira; Urtzi Ayesta; Rhonda Righter; Ina Maria Verloop,Programme,,mama2025.txt
+27,2025,talk,Online Experimental Design for Network Tomography,Xuchuang Wang; Yu-Zhen Janice Chen; Matheus Guedes de Andrade; Mohammad H. Hajiesmaili; John C. S. Lui; Ting He; Don Towsley,Programme,,mama2025.txt
+27,2025,talk,Stochastic Process Inference Without Trajectories: A Probabilistic Approach,David Hathcock; Mark S. Squillante; Yuhai Tu,Programme,,mama2025.txt
+28,2026,session,Organizers,,,,mama2026.txt
+28,2026,talk,Organizing committee,Mark S. Squillante (organizer),Organizers,,mama2026.txt
+28,2026,session,Programme,,,,mama2026.txt
+28,2026,talk,A Hybrid Classical/Quantum Algorithm to Estimate Network Violation Probabilities,Kahlil Dozier; Justin Beltran; H. Matousek; Dan Rubenstein,Programme,,mama2026.txt
+28,2026,talk,Deep Learning Method for Stationary Distribution of RBM,Jian Gang Dai; Zhanhao Zhang,Programme,,mama2026.txt
+28,2026,talk,Gaussian Partially Observable Inventory Control,Eugene A. Feinberg; Jefferson Huang; Pavlo O. Kasyanov; T. O'Neill,Programme,,mama2026.txt
+28,2026,talk,Optimality Extension for Discounted Finite Markov Decision Processes,Eugene A. Feinberg; Gaojin He,Programme,,mama2026.txt
+28,2026,talk,On the Convergence of Iterative Methods in Stochastic Computational Environments,Vasileios Kalantzis; Mark S. Squillante; Chai Wah Wu,Programme,,mama2026.txt
+28,2026,talk,On the Stability of Large MJQM With Correlated Arrivals,Diletta Olliaro; György Dán; Adityo Anggraito; Andrea Marin; Marco Ajmone Marsan,Programme,,mama2026.txt
+28,2026,talk,Product Forms in Closed Order Independent Queues,Ziyuan Wang; Isaac Grosof,Programme,,mama2026.txt
+28,2026,talk,Single-Server Size-Aware Scheduling with Abandonments,Ilan Adler; Douglas G. Down; Rhonda Righter,Programme,,mama2026.txt
+28,2026,talk,Non-preemptive Datacenter Scheduling via Scaling Cycles,Zhongrui Chen; H. Yao; Isaac Grosof; Benjamin Berg,Programme,,mama2026.txt
+28,2026,talk,Zero-Waiting Load Balancing with Heterogeneous Servers in Heavy Traffic,Xin Liu; Lei Ying,Programme,,mama2026.txt
+28,2026,talk,The Power of Clouds: The Power Metric for Cloud Auto-Scaling Under Attack,Jhonatan Tavori; Gil Zussman; Leonard Kleinrock,Programme,,mama2026.txt
+28,2026,talk,Optimization and Analysis of Resource Allocation in Quantum-Centric Supercomputing Environments,Mark S. Squillante; Asser N. Tantawi; Ming-Hung Chen,Programme,,mama2026.txt

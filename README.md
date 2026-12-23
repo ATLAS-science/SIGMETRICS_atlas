@@ -34,7 +34,8 @@ The meetings of 1973-2026. The exact numbers of the current build are in [`data/
 - **Papers**. Since 2017 the full text is printed in a journal, Proceedings of the ACM on Measurement and Analysis of
   Computing Systems (POMACS), and a short version in the proceedings and in the bulletin Performance Evaluation Review.
   These are the same papers, so each is counted **once**.
-- **Posters** and **demos**.
+- **Posters** and **demos**. A poster is a short work of one to three pages, shown on a stand.
+- **Workshops** with organizers of their own are atlases of their own: see [WORKSHOPS.md](WORKSHOPS.md).
 - **Programmes**: sessions with the works in them, keynotes, invited talks, tutorials, panels and session chairs
   for 2001, 2007 and 2009-2026. For 2007 the sessions and chairs are known, but not which paper belongs to which.
 
@@ -44,7 +45,8 @@ The meetings of 1973-2026. The exact numbers of the current build are in [`data/
   dblp gives every author an id of their own, so two people with the same name stay two circles. Five people whom dblp
   lists under two ids are joined by hand (`data/people.yaml`).
 - [Crossref](https://www.crossref.org/): the years were compared with it on 2026-12-23. dblp lacked 17 papers of 1973,
-  one paper of 2019, and the demos and posters of 2008, 2009 and 2011; six papers had an incomplete list of authors.
+  one paper of 2019, and the demos and posters of 2008, 2009, 2011, 2018 and 2021-2024 (printed in Performance
+  Evaluation Review); six papers had an incomplete list of authors.
   All are added (`data/sources/extra-sigmetrics.tsv`). For 1979, 1980 and 1986 this comparison was not possible.
 - The programmes: the pages of the conference. Each file in `data/programs/` names its source.
 

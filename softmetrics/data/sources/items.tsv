@@ -1,0 +1,25 @@
+# One row per programme item of Software Metrics. Read by tools/import_items.py.
+year	kind	title	people	source
+1982	session	Organizers		https://doi.org/10.1145/800002
+1982	talk	Organizing committee	Herbert D. Schwetman [organizer]#15/549	https://doi.org/10.1145/800002
+1982	session	Papers		https://doi.org/10.1145/800002
+1982	paper	Performance Evaluation Through Job Scheduler Modeling	M. K. Rajaraman#57/6735	https://dblp.org/rec/journals/sigmetrics/Rajaraman82.html
+1982	paper	Toward a Parametric Approach for Modeling Local Area Network Performance	Peter S. Mager#51/4529	https://dblp.org/rec/journals/sigmetrics/Mager82.html
+1982	paper	Score '82 - A Summary (At IBM Systems Research Institute, 3/23-3/24/82)	John E. Gaffney Jr.#42/4656	https://dblp.org/rec/journals/sigmetrics/Gaffney82.html
+1982	paper	The New Field of "Software Linguistics": An Early-Bird View	Linda D. Misek-Falkoff#63/3830	https://dblp.org/rec/journals/sigmetrics/Misek-Falkoff82.html
+1982	paper	Software Counting Rules: Will History Repeat Itself?	Mitchell G. Spiegel#60/1604	https://dblp.org/rec/journals/sigmetrics/Spiegel82.html
+1982	paper	Effect of Declarations on Software Metrics: An Experiment in Software Science	Krishna M. Kavi#k/KrishnaMKavi;U. B. Jackson#50/6379	https://dblp.org/rec/journals/sigmetrics/KaviJ82.html
+1982	paper	Machine Instruction Count Program	John E. Gaffney Jr.#42/4656	https://dblp.org/rec/journals/sigmetrics/Gaffney82a.html
+1982	paper	A Unification of Halstead's Software Science Counting Rules for Programs and English Text, and a Claim Space Approach to Extensions	Linda D. Misek-Falkoff#63/3830	https://dblp.org/rec/journals/sigmetrics/Misek-Falkoff82a.html
+1982	paper	Distinguishing the Potential Operands in Fortran Programs	George E. Estes#87/761	https://dblp.org/rec/journals/sigmetrics/Estes82.html
+1982	paper	On the Effect of Different Counting Rules for Control Flow Operators on Software Science Metrics in Fortran	Samuel D. Conte#79/273;Vincent Y. Shen#s/VincentYunShen;K. Dickey#58/3538	https://dblp.org/rec/journals/sigmetrics/ConteSD82.html
+1982	paper	A Priority Cutoff Flow Control Scheme for Integrated Voice-Data Multiplexers	J. George Shanthikumar#s/JGeorgeShanthikumar;Pramod K. Varshney#v/PKVarshney;K. Sriram#70/5860	https://dblp.org/rec/journals/sigmetrics/ShanthikumarVS82.html
+1982	paper	Data, Definition, Deduction: An Empirical View of Operational Analysis	Springer W. Cox#73/5023	https://dblp.org/rec/journals/sigmetrics/Cox82.html
+1982	paper	The Queue-Length Distribution of the M/C_k/1 Queue	Harry G. Perros#p/HarryGPerros	https://dblp.org/rec/journals/sigmetrics/Perros82.html
+1982	paper	Bernoulli Methods for Predicting Communication Processor Performance	Gordon E. Anderson#74/3281	https://dblp.org/rec/journals/sigmetrics/Anderson82.html
+1982	paper	APL and Halstead's Theory: A Measuring Tool and Some Experiments	Timo Laurmaa#35/6637;Markku Syrjänen#41/2149	https://dblp.org/rec/journals/sigmetrics/LaurmaaS82.html
+1982	paper	Foundations and Experiments in Software Science	Nicholas Beser#86/4292	https://dblp.org/rec/journals/sigmetrics/Beser82.html
+1982	paper	Product Assurance Program Analyzer (P.A.P.A.) A Tool for Program Complexity Evaluation	Karl Ernst Schnurer#27/4278	https://dblp.org/rec/journals/sigmetrics/Schnurer82.html
+1982	paper	Complexity Measurement of Electronic Switching System (ESS) Software	David R. Gross#52/134;Mary A. King#07/2173;Michael R. Murr#08/2448;Michael R. Eddy#27/3156	https://dblp.org/rec/journals/sigmetrics/GrossKME82.html
+1982	paper	A Counting Tool for RPG	Sandra D. Hartman#66/6509	https://dblp.org/rec/journals/sigmetrics/Hartman82.html
+1982	paper	An Application of Software Science to the Quantitative Measurement of Code Quality	Farid A. Naib#32/1921	https://dblp.org/rec/journals/sigmetrics/Naib82.html

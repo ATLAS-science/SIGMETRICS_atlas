@@ -613,8 +613,63 @@ conf/sigmetrics/MaM17	talk	2017	69-70	Routing Money, Not Packets: A Tutorial on 
 conf/sigmetrics/Dai18	invited	2018	1	Steady-state Approximations: Achievement Lecture.
 conf/sigmetrics/Martonosi18	keynote	2018	20	New Metrics and Models for a Post-ISA Era: Managing Complexity and Scaling Performance in Heterogeneous Parallelism and Internet-of-Things.
 conf/sigmetrics/Kleinberg18	keynote	2018	40	Inherent Trade-Offs in Algorithmic Fairness.
+journals/sigmetrics/LeSCL18	poster	2018	77-78	BoPF: Mitigating the Burstiness-Fairness Tradeoff in Multi-Resource Clusters.
+journals/sigmetrics/GuoLZLW18a	poster	2018	79-80	Failure Localization in Power Systems via Tree Partitions.
+journals/sigmetrics/Hurtado-LangeM18	poster	2018	81-82	A Novel View of the Drift: Method for Heavy Traffic Limits of Queueing Systems.
+journals/sigmetrics/RuanJ18	poster	2018	83-84	On the Economic Value of Vehicular Caching.
+journals/sigmetrics/QinRVW18a	poster	2018	85-86	Convex Prophet Inequalities.
+journals/sigmetrics/LeSCL18a	poster	2018	87-88	AlloX: Allocation across Computing Resources for Hybrid CPU/GPU clusters.
+journals/sigmetrics/ZuoZJ18	poster	2018	89-90	Observe Before Play: Multi-armed Bandit with Pre-Observations.
+journals/sigmetrics/WangBBS18	poster	2018	91-92	Maximizing Page-Level Cache Hit Ratios in LargeWeb Services.
+journals/sigmetrics/ShaoIR18	poster	2018	93-94	A First Look at Thermal Attacks in Multi-Tenant Data Centers.
+journals/sigmetrics/Shen18	poster	2018	95-96	An Efficient Network Monitor for SDN Networks.
 conf/sigmetrics/Hegde18	skip	2018	139	ACM Sigmetrics Performance Evaluation Review: A New Series on Diversity.
 conf/sigmetrics/GolubchikR18	skip	2018	140-142	Diversity in Faculty Recruiting: A WiSE Approach.
 conf/sigmetrics/Arora21	keynote	2021	1	Opening the Black Box of Deep Learning: Some Lessons and Take-aways.
 conf/sigmetrics/Hon21	keynote	2021	39-40	AI for System - Infusing AI into Cloud Computing Systems.
+journals/sigmetrics/Tuli22	poster	2021	63-65	SplitPlace: Intelligent Placement of Split Neural Nets in Mobile Edge Environments.
+journals/sigmetrics/Hong22	poster	2021	66-68	Sharp Zero-Queueing Bounds for Multi-Server Jobs.
 conf/sigmetrics/Tassiulas21	keynote	2021	69-70	Enabling Intelligent Services at the Network Edge.
+journals/sigmetrics/Ghasemi22	poster	2021	69-71	Auto-SDA: Automated Video-based Social Distancing Analyzer.
+journals/sigmetrics/Peng22	poster	2021	72-74	Exact Response Time Analysis of Preemptive Priority Scheduling with Switching Overhead.
+journals/sigmetrics/MarinRO23	poster	2022	2-4	A product-form network for systems with job stealing policies.
+journals/sigmetrics/KumarKM23	poster	2022	5-7	Application of Data Collected by Endpoint Detection and Response Systems for Implementation of a Network Security System based on Zero Trust Principles and the EigenTrust Algorithm.
+journals/sigmetrics/JinanGPA23	poster	2022	8-10	Asymptotic Analysis of Probabilistic Scheduling for Erasure-Coded Heterogeneous Systems.
+journals/sigmetrics/HwangKL23	poster	2022	11-13	Augmenting Epidemic Models with Graph Neural Networks.
+journals/sigmetrics/BiswasHGDSD23	poster	2022	14-16	Efficient Data Transfer Mechanism for DLMS/COSEM Enabled Smart Energy Metering Platform.
+journals/sigmetrics/UmrawalA23	poster	2022	17-19	Leveraging the Community Structure of a Social Network for Maximizing the Spread of Influence.
+journals/sigmetrics/GuptaZJJY23	poster	2022	20-22	Correlated Combinatorial Bandits for Online Resource Allocation.
+journals/sigmetrics/TalukderI23	poster	2022	23-25	Efficient Federated Learning with Self-Regulating Clients.
+journals/sigmetrics/JhunjhunwalaM23	poster	2022	26-28	Heavy Traffic Queue Length Distribution without Resource Pooling in an Input-Queued Switch.
+journals/sigmetrics/TuliCJ23	poster	2022	29-31	Learning to Dynamically Select Cost Optimal Schedulers in Cloud Computing Environments.
+journals/sigmetrics/SauravV23	poster	2022	32-34	Minimizing Age of Information under Arbitrary Arrival Model with Arbitrary Packet Size.
+journals/sigmetrics/PrakashKM23	poster	2022	35-37	On the Regret of Online Edge Service Hosting.
+journals/sigmetrics/ReiffersMassonA23	poster	2022	38-40	Online Multi-Agent Decentralized Byzantine-robust Gradient Estimation.
+journals/sigmetrics/SamCY23	poster	2022	41-43	Overcoming the Long Horizon Barrier for Sample-Efficient Reinforcement Learning with Latent Low-Rank Structure.
+journals/sigmetrics/LiC23	poster	2022	44-46	Peer to Peer Distributed Solar Energy Trading.
+journals/sigmetrics/Li23	poster	2022	47-49	Performance Analysis of Modified SRPT in Multiple-Processor Multitask Scheduling.
+journals/sigmetrics/HossenI23	poster	2022	50-52	Practical Efficient Microservice Autoscaling.
+journals/sigmetrics/ZhuDD23	poster	2022	53-55	RoSense.
+journals/sigmetrics/MittalJA23	poster	2022	56-58	Shift, scale and restart smaller models to estimate larger ones: Agent based simulators in epidemiology.
+journals/sigmetrics/ChoudhuryWJ23	poster	2022	59-61	Tackling Heterogeneous Traffic in Multi-access Systems via Erasure Coded Servers.
+journals/sigmetrics/RegmiS23	poster	2022	62-64	Towards Deep Learning Augmented Robust D-Band Millimeter-Wave Picocell Deployment.
+journals/sigmetrics/Oliveira24	poster	2023	3-5	Learning the Optimal Representation Dimension for Restricted Boltzmann Machines.
+journals/sigmetrics/Niu24	poster	2023	6-7	Graph Learning based Performance Analysis for Queueing Networks.
+journals/sigmetrics/Grosof24	poster	2023	8-9	The RESET Technique for Multiserver-Job Analysis.
+journals/sigmetrics/Hossen24	poster	2023	10-12	PEMA+: A Comprehensive Resource Manager for Microservices.
+journals/sigmetrics/Li24	poster	2023	13-15	Distributed Experimental Design Networks.
+journals/sigmetrics/He24	poster	2023	16-18	Zephyr: A Cost-Effective, Zero-Knowledge Light Client for Enhanced Blockchain Interoperability.
+journals/sigmetrics/SouzaMB24	poster	2023	19-21	An Energy-efficient Wireless Sensor Network Applied to Greenhouse Cultivation.
+journals/sigmetrics/AhmedRR24	poster	2023	22-24	Best Practices for Exoskeleton Evaluation Using DeepLabCut.
+journals/sigmetrics/HuangZN24	poster	2023	25-27	An End-to-End Benchmarking Tool for Analyzing the Hardware-Software Implications of Multi-modal DNNs.
+journals/sigmetrics/Aimuyo25	poster	2024	3-5	Aristos: Pipelining One-sided Communication in Distributed Mixture of Experts.
+journals/sigmetrics/Guida25	poster	2024	6-8	Toward Privacy-Preserving Training of Generative AI Models for Network Traffic Classification.
+journals/sigmetrics/Kuroda25	poster	2024	9-10	Differentiating between Hierarchical and Flat Communities.
+journals/sigmetrics/Rodio25	poster	2024	11-12	The Many Facets of Variance Reduction in Federated Learning.
+journals/sigmetrics/Ramakrishna25	poster	2024	13-14	Transform Analysis of Preemption Overhead in the M/G/1.
+doi/10.1145/3725536.3725544	poster	2024	15-16	Taming Client Availability in Federated Learning in the Presence of Arbitrary and Unknown Dynamics.
+journals/sigmetrics/Wang25	poster	2024	17-18	Time-Continuous Modeling of Zipfian Workload Locality.
+journals/sigmetrics/Hauseux25	poster	2024	19-20	How can we theoretically measure the performance of density-based clustering algorithms?
+journals/sigmetrics/Mimouni25	poster	2024	21-22	Whittle Index-Based Q-Learning for Contextual Restless Bandits: A Case Study in Email Marketing.
+journals/sigmetrics/HanP25	poster	2024	23-24	Turning Quantum Noise on its Head: Using the Noise for Diffusion Models to Generate Images.
+journals/sigmetrics/Yao25	poster	2024	25-27	MLFD: The Implementation and Performance Evaluation of an LSTM-based, SmartNIC-Offloadable Failure Detector.

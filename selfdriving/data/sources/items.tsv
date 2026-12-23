@@ -1,0 +1,14 @@
+# One row per programme item of Self-Driving Networks. Read by tools/import_items.py.
+year	kind	title	people	source
+2023	session	Organizers		https://doi.org/10.1145/3626570.3626601
+2023	talk	Organizing committee	Arpit Gupta [organizer]#122/9141;Ramakrishnan Durairajan [organizer]#134/6345;Walter Willinger [organizer]#w/WalterWillinger	https://doi.org/10.1145/3626570.3626601
+2023	session	Papers		https://doi.org/10.1145/3626570.3626601
+2023	paper	Designing Traffic Monitoring Systems for Self-Driving Networks	Chris Misa#245/5608	https://dblp.org/rec/journals/sigmetrics/Misa23.html
+2023	paper	Making Decisions at Data Plane Speeds	Srinivas Narayana#03/1245	https://dblp.org/rec/journals/sigmetrics/Narayana23.html
+2023	paper	Toward Fast Query Serving in Key-Value Store Migration with Approximate Telemetry	Alexander Braverman#218/7456;Zaoxing Liu#166/6255	https://dblp.org/rec/journals/sigmetrics/BravermanL23.html
+2023	paper	Tackling Deployability Challenges in ML-Powered Networks	Noga H. Rotman#228/6908	https://dblp.org/rec/journals/sigmetrics/Rotman23.html
+2023	paper	Engineering Autonomous Self-Driving Networks	Mariam Kiran#86/578	https://dblp.org/rec/journals/sigmetrics/Kiran23.html
+2023	paper	Towards Future-Based Explanations for Deep RL Network Controllers	Sagar Patel#88/7407;Sangeetha Abdu Jyothi#142/2461;Nina Narodytska#87/3366	https://dblp.org/rec/journals/sigmetrics/PatelJN23.html
+2023	paper	Enabling Perception-Driven Optimization in Networking	Yihua Cheng#226/4171;Xu Zhang#98/5660;Junchen Jiang#49/8398	https://dblp.org/rec/journals/sigmetrics/ChengZJ23.html
+2023	paper	A NetAI Manifesto (Part I): Less Explorimentation, More Science	Walter Willinger#w/WalterWillinger;Arpit Gupta#122/9141;Arthur Selle Jacobs#144/9529;Roman Beltiukov#274/8328;Ronaldo A. Ferreira#63/3999;Lisandro Z. Granville#52/4475	https://dblp.org/rec/journals/sigmetrics/WillingerGJBFG23.html
+2023	paper	A NetAI Manifesto (Part II): Less Hubris, more Humility	Walter Willinger#w/WalterWillinger;Arpit Gupta#122/9141;Roman Beltiukov#274/8328;Wenbo Guo#144/1238-2	https://dblp.org/rec/journals/sigmetrics/WillingerGBG23.html

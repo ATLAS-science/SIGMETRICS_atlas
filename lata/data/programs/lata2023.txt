@@ -1,0 +1,29 @@
+# LATA 2023 (1st LATA), held with SIGMETRICS 2023
+# source: https://learning-augmented-algorithms.github.io/2023/program/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Spyros Angelopoulos {Spyros Angelopoulos Dblpaaxebjj} [organizer]; Mohammad Hajiesmaili {Mohammad Hajiesmaili Dblpejxhjbb} [organizer]; Shahin Kamali {Shahin Kamali Dblpfjxfhh} [organizer]; Shaolei Ren {Shaolei Ren Dblpgaxefei} [organizer]; Adam Wierman {Adam Wierman Dblpfgxeeeh} [organizer]
+@session Programme | 
+@talk Uniform Bounds for Scheduling with Job Size Estimates | Ziv Scully {Ziv Scully Dblpbccxdaha}
+@talk Machine learning for algorithm design with provable guarantees | Maria-Florina Balcan {Maria-Florina Balcan Dblpbxmariaflorinabalcan}
+@talk Linear Bandits with Hints and Queries | Manish Purohit {Manish Purohit Dblpbcfxcbgh}
+@talk Learning-augmented dynamic algorithms: going beyond fine-grained lower bounds using predictions | Adam Polak {Adam Polak Dblpehxbbeda}
+@talk Flow Time Scheduling with Uncertain Processing Time | Yossi Azar {Yossi Azar Dblpaxyazar}
+@poster Towards a Learning-Only Approach for Non-Convex Sum-Rate Maximization | Qingyu Song {Qingyu Song Dblpcggxhajcyc}; Guochen Liu {Guochen Liu Dblpbfjxffcd}; Hong Xu {Hong Xu Dblpabxfcgfyb}
+@poster Learning-Augmented Mechanism Design: Leveraging Predictions for Facility Location | Priyank Agrawal {Priyank Agrawal Dblpcdaxiacd}; Eric Balkanski {Eric Balkanski Dblpbdcxbjjh}; Vasilis Gkatzelis {Vasilis Gkatzelis Dblphcxhgaj}; Tingting Ou {Tingting Ou Dblpchjxgffd}; Xizhi Tan {Xizhi Tan Dblpchfxdfgg}
+@poster Robust Load Balancing with Machine Learned Advice | Binghui Peng {Binghui Peng Dblpcbaxcgbj}; Sara Ahmadian {Sara Ahmadian Dblpdbxjfah}; Hossein Esfandiari {Hossein Esfandiari Dblpbegxhheg}; Vahab Mirrokni {Vahab Mirrokni Dblpmxvahabsmirrokni}
+@poster Online List Update with Predictions | Arghya Bhattacharya {Arghya Bhattacharya Dblpcbdxghaa}; Shahin Kamali {Shahin Kamali Dblpfjxfhh}; Helen Xu {Helen Xu Dblpgaxifchyb}
+@poster Learning-augmented Control via Online Adaptive Policy Selection: No Regret via Contractive Perturbations | Yiheng Lin {Yiheng Lin Dblpcebxjejg}; James Preiss; Emile Anand {Emile Anand Dblpddexfdei}; Yingying Li; Yisong Yue {Yisong Yue Dblpcixbcee}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+@poster Online Algorithms with Costly Predictions | Marina Drygala {Marina Drygala Dblpdagxicff}; Sai Ganesh Nagarajan {Sai Ganesh Nagarajan Dblpbhbxgjbg}; Ola Svensson {Ola Svensson Dblpbbxgjef}
+@poster On Designing Prediction-Aware Online Algorithms for Energy Generation Scheduling in Microgrids | Ali Menati {Ali Menati Dblpdahxfbbg}; Sid Chi-Kin Chau {Sid Chi-Kin Chau Dblpbdaxfaea}; Minghua Chen {Minghua Chen Dblpbcxedjfyb}
+@poster Fair Online Knapsack with Value Density Predictions | Adam Lechowicz {Adam Lechowicz Dblpdahxfbjj}; Rik Sengupta {Rik Sengupta Dblpbfbxihbb}; Bo Sun {Bo Sun Dblpdfxijcye}; Shahin Kamali {Shahin Kamali Dblpfjxfhh}; Mohammad Hajiesmaili {Mohammad Hajiesmaili Dblpejxhjbb}
+@poster Competitive Online Optimization with Multiple Inventories: A Divide-and-Conquer Approach | Qiulin Lin {Qiulin Lin Dblpcchxhbgh}; Yanfang Mo {Yanfang Mo Dblpbjcxdcfh}; Junyan Su {Junyan Su Dblpchdxjdbd}; Minghua Chen {Minghua Chen Dblpbcxedjfyb}
+@poster Online Algorithms with Better-Than-Random Predictions | Cooper Sigrist {Cooper Sigrist Dblpceixhjgc}; Shahin Kamali {Shahin Kamali Dblpfjxfhh}; Bo Sun {Bo Sun Dblpdfxijcye}; Mohammad Hajiesmaili {Mohammad Hajiesmaili Dblpejxhjbb}
+@poster Optimal robustness-consistency tradeoffs for learning-augmented metrical task systems | Nicolas Christianson {Nicolas Christianson Dblpdccxigei}; Junxuan Shen {Junxuan Shen Dblpdejxedej}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+@poster Learning-Augmented Decentralized Online Convex Optimization in Networks | Pengfei Li {Pengfei Li Dblpbaxbhejyi}; Jianyi Yang {Jianyi Yang Dblpbcexbdbfyb}; Adam Wierman {Adam Wierman Dblpfgxeeeh}; Shaolei Ren {Shaolei Ren Dblpgaxefei}
+@poster Applied Learning-Augmented Algorithms with Heterogeneous Predictors | Jessica Maghakian {Jessica Maghakian Dblpcdjxehjb}; Russell Lee {Russell Lee Dblpcfexbebi}; Mohammad Hajiesmaili {Mohammad Hajiesmaili Dblpejxhjbb}; Jian Li {Jian Li Dblpddxfeeiyi}; Ramesh Sitaraman {Ramesh Sitaraman Dblpsxrameshksitaraman}; Zhenhua Liu {Zhenhua Liu Dblpacxbicfyc}
+@poster Learning for Edge-Weighted Online Bipartite Matching with Robustness Guarantees | Pengfei Li {Pengfei Li Dblpbaxbhejyi}; Jianyi Yang {Jianyi Yang Dblpbcexbdbfyb}; Shaolei Ren {Shaolei Ren Dblpgaxefei}
+@poster Partitioned Learned Count-Min Sketch | Thuy Trang Nguyen; Cameron Musco {Cameron Musco Dblpbejxcdch}
+@poster Ensuring DNN Solution Feasibility for Optimization Problems with Linear Constraints | Tianyu Zhao {Tianyu Zhao Dblpbdjxdejcyc}; Xiang Pan {Xiang Pan Dblpfjxhej}; Minghua Chen {Minghua Chen Dblpbcxedjfyb}; Steven Low {Steven Low Dblplxstevenhlow}
+@poster Low Complexity Homeomorphic Projection to Ensure Neural-Network Solution Feasibility for Optimization over (Non-)Convex Set | Enming Liang {Enming Liang Dblpdcexafgg}; Minghua Chen {Minghua Chen Dblpbcxedjfyb}; Steven Low {Steven Low Dblplxstevenhlow}

@@ -1,0 +1,22 @@
+# One row per programme item of WISP. Read by tools/import_items.py.
+year	kind	title	people	source
+1998	session	Organizers		https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	talk	Organizing committee	Pei Cao [organizer]#87/3674;Sekhar R. Sarukkai [organizer]#06/4449	https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	session	Programme		https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	keynote	From Javabean to Database -- Building Multi-Tier Systems from Object Web Servers	Geoffrey Fox#328/2670	https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	paper	Predicting the QoS of an Electronic Commerce Server: Those Mean Percentiles	Diwakar Krishnamurthy#36/3062;Jerome Rolia#r/JerryRolia	https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	paper	SWEB++: Partitioning and scheduling for adaptive client-server computing on WWW	Daniel Andresen#00/5318;Tao Yang#67/1120-9	https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	paper	Java in next-generation database systems	Praveen Seshadri#s/PraveenSeshadri	https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	paper	Improving Secure Web Server Performance by Caching SSL Session Keys	Arthur Goldberg#49/1910;Robert Buff#32/1167;Andrew Schmitt#25/1941	https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	paper	httperf -- A tool for measuring web server performance	David Mosberger#12/2629;Tai Jin#26/6960	https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	paper	Better operating system features for faster network servers	Gaurav Banga#55/2641;Peter Druschel#d/PDruschel;Jeffrey C. Mogul#m/JeffreyCMogul	https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	paper	Multicast delivery of web pages OR how to make web servers pushy	Mostafa Ammar#a/MHAmmar;Zongming Fei#33/2201;Kevin C. Almeroth#05/5182;Russ Clark#91/3070-1	https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	paper	Providing differentiated levels of service in web content hosting	Jussara Almeida#34/5480;Mihaela Dabu#;Anand Manikutty#65/2392;Pei Cao#87/3674	https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	paper	Research update: Allocation of server resources in HTTP servers	Raju Pandey#26/1479;J. Fritz Barnes#95/6556;Ronald A. Olsson#90/1985	https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	paper	Internet service performance failure detection	Amy Ward#57/3299;Peter Glynn#g/PeterWGlynn;Kathy Richardson#85/3987	https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	paper	Web proxy caching: the devil is in the details	Ramon Caceres#69/1714;Fred Douglis#d/FredDouglis;Anja Feldmann#f/AnjaFeldmann;Gideon Glass#44/4142;Michael Rabinovich#r/MRabinovich	https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	paper	A new and efficient caching policy for the world wide web	Nicolas Niclausse#74/6062;Zhen Liu#77/35-1;Philippe Nain#92/6042	https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	paper	A taste of crispy squid	Syam Gadde#93/1949;Jeff Chase#98/6257;Michael Rabinovich#r/MRabinovich	https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	paper	Selection algorithms for replicated web servers	Mehmet Sayal#45/177;Peter Scheuermann#s/PeterScheuermann;Radek Vingralek#40/6597	https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	paper	Research update: Performance monitoring for dynamic server selection	Ellen Zegura#z/EllenWZegura;Mostafa H. Ammar#a/MHAmmar;Zongming Fei#33/2201;Samrat Bhattacharjee#40/2150	https://pages.cs.wisc.edu/~cao/WISP98-program.html
+1998	paper	Research update: WebWave: Globally load balanced fully distributed caching of hot published documents	Abdelsalam Heddaya#h/AbdelsalamHeddaya;Sulaiman Mirdad#11/739	https://pages.cs.wisc.edu/~cao/WISP98-program.html

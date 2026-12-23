@@ -1,0 +1,23 @@
+# Settings of the GreenMetrics atlas. It has no repository of its own: it lives in the folder green/ of the SIGMETRICS atlas,
+# and its page is docs/green/ (build: ATLAS_SUB=green).
+id: green
+short: "GreenMetrics"
+name: "GreenMetrics Workshop"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SIGMETRICS_atlas
+site: https://atlas-science.github.io/SIGMETRICS_atlas/green/
+intro: >-
+  Every circle is a person who took part in GreenMetrics, the GreenMetrics Workshop:
+  a workshop on energy: how to make data centres, networks and power grids use less electricity and more sun and wind.
+  It met with SIGMETRICS from 2009 to 2017, except 2015.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from the bulletin Performance Evaluation Review as listed by dblp (https://dblp.org/db/journals/sigmetrics/), the talks and organizers from the pages of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the organizers of 2009, and some talks without a paper.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

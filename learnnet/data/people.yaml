@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:ahmad-khonsari-dblpjgxeffb, dblp: "96/4551"}
+  - {id: name:amin-shali-dblpffxfjd, dblp: "55/593"}
+  - {id: name:anwar-walid-dblphfxgeeg, dblp: "75/6446"}
+  - {id: name:aresh-dadlani-dblpjgxcha, dblp: "96/270"}
+  - {id: name:b-s-manoj-dblpehxfbda, dblp: "47/5130"}
+  - {id: name:benoit-donnet-dblpchxdcib, dblp: "27/3281"}
+  - {id: name:bheemarjuna-reddy-tamma-dblpcgxeacf, dblp: "26/4025"}
+  - {id: name:chris-ramming-dblpiexdfja, dblp: "84/3590"}
+  - {id: name:chuanyi-ji-dblpcdxbgf, dblp: "23/165"}
+  - {id: name:ehsan-valavi-dblpjcxifib, dblp: "92/8581"}
+  - {id: name:elena-meshkova-dblpegxebgi, dblp: "46/4168"}
+  - {id: name:erol-gelenbe-dblpgxerolgelenbe, dblp: "g/ErolGelenbe"}
+  - {id: name:frederic-thouin-dblpdaxejhe, dblp: "30/4974"}
+  - {id: name:giwan-choi-dblpjjxjcee, dblp: "99/9244"}
+  - {id: name:janne-riihijarvi-dblpjhxbgbc, dblp: "97/1612"}
+  - {id: name:jean-c-walrand-dblpwxjeancwalrand, dblp: "w/JeanCWalrand"}
+  - {id: name:jiwoong-lee-dblphgxgcgf, dblp: "76/6265"}
+  - {id: name:john-c-platt-dblpchxbebi, dblp: "27/1418"}
+  - {id: name:jun-xu-dblpibxgfef, dblp: "81/6545"}
+  - {id: name:karen-zita-haigh-dblphxkarenzitahaigh, dblp: "h/KarenZitaHaigh"}
+  - {id: name:mark-coates-dblpcxmarkcoates, dblp: "c/MarkCoates"}
+  - {id: name:michael-g-rabbat-dblpehxbhee, dblp: "47/1744"}
+  - {id: name:petri-mahonen-dblpmxpetrimahonen, dblp: "m/PetriMahonen"}
+  - {id: name:pierre-dupont-dblpgdxcead, dblp: "63/2403"}
+  - {id: name:ramesh-r-rao-dblprxrameshrrao, dblp: "r/RameshRRao"}
+  - {id: name:ritu-chadha-dblpbaxccab, dblp: "10/2201"}
+  - {id: name:tongqing-qiu-dblpgixegi, dblp: "68/468"}
+  - {id: name:xiaoli-ma-dblpfixfgi, dblp: "58/568"}

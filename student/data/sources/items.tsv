@@ -1,0 +1,21 @@
+# One row per programme item of Student Workshop. Read by tools/import_items.py.
+year	kind	title	people	source
+2007	session	Organizers		https://doi.org/10.1145/1328690.1328705
+2007	talk	Organizing committee	Vishal Misra [organizer]#29/6724	https://doi.org/10.1145/1328690.1328705
+2007	session	Papers		https://doi.org/10.1145/1328690.1328705
+2007	paper	Light-weight application monitoring and tuning with embedded gossip	Wenbin Zhu#75/905;Patrick G. Bridges#97/3677;Arthur B. Maccabe#m/ArthurBMaccabe	https://dblp.org/rec/journals/sigmetrics/ZhuBM07.html
+2007	paper	Interference-aware SINR-based routing: algorithms and evaluation	Riadh M. Kortebi#10/3630;Yvon Gourhant#42/2567;Nazim Agoulmine#14/2269	https://dblp.org/rec/journals/sigmetrics/KortebiGA07.html
+2007	paper	Optimal resource allocation for multicast flows in multihop wireless networks	Loc Bui#72/1537;R. Srikant#s/RSrikant;Alexander L. Stolyar#65/4227	https://dblp.org/rec/journals/sigmetrics/BuiSS07.html
+2007	paper	Performance impacts of autocorrelated flows in multi-tiered systems	Ningfang Mi#03/4718	https://dblp.org/rec/journals/sigmetrics/Mi07.html
+2007	paper	Resource co-allocation using advance reservations with flexible time-windows	Neena R. Kaushik#k/NeenaRKaushik;Silvia M. Figueira#39/2656;Stephen A. Chiappari#45/6518	https://dblp.org/rec/journals/sigmetrics/KaushikFC07.html
+2007	paper	Efficient resource allocation in bandwidth-sharing networks	Maaike Verloop#07/5833;Rudesindo Núñez-Queija#q/RNunezQueija	https://dblp.org/rec/journals/sigmetrics/VerloopN07.html
+2007	paper	Tandem queue with server slow-down	Denis I. Miretskiy#02/2085;Werner R. W. Scheinhardt#61/6280;Michel Mandjes#51/5275	https://dblp.org/rec/journals/sigmetrics/MiretskiySM07.html
+2007	paper	Stochastic models for web ranking	Yana Volkovich#54/6610;Debora Donato#d/DeboraDonato;Nelly Litvak#30/2609	https://dblp.org/rec/journals/sigmetrics/VolkovichDL07.html
+2007	paper	Hard drive power consumption uncovered	Anthony Hylick#93/564;Andrew C. Rice#82/8305;Brian Jones#16/3345;Ripduman Sohan#01/1718	https://dblp.org/rec/journals/sigmetrics/HylickRJS07.html
+2007	paper	Towards fairness and efficiency in storage systems	Ajay Gulati#87/1601;Peter J. Varman#73/1597;Arif Merchant#40/3294;Mustafa Uysal#79/2184	https://dblp.org/rec/journals/sigmetrics/GulatiVMU07.html
+2007	paper	End-to-end vs. hop-by-hop transport	Simon Heimlicher#95/2755;Pavan Nuggehalli#17/288;Martin May#75/592	https://dblp.org/rec/journals/sigmetrics/HeimlicherNM07.html
+2007	paper	A simulation platform: for testing and optimization of ENUM architecture	Sandoche Balakrichenan#77/909;Thomas Bugnazet#03/2105;Monique Becker#40/6964	https://dblp.org/rec/journals/sigmetrics/BalakrichenanBB07.html
+2007	paper	Scalable event-based performance measurement in high-end environments	Kathryn Mohror#05/772;Karen L. Karavanic#57/1941	https://dblp.org/rec/journals/sigmetrics/MohrorK07.html
+2007	paper	Dynamic replica placement and traffic redirection in content delivery networks	Claudio Vicari#43/3250;Chiara Petrioli#57/6354;Francesco Lo Presti#93/5131	https://dblp.org/rec/journals/sigmetrics/VicariPP07.html
+2007	paper	Predicting the performance of internet-like networks using scaled-down replicas	Fragkiskos Papadopoulos#01/4127;Konstantinos Psounis#68/3430	https://dblp.org/rec/journals/sigmetrics/PapadopoulosP07.html
+2007	paper	PSON: predictable service overlay networks	Jawwad Shamsi#37/5723;Monica Brockmeyer#40/6845	https://dblp.org/rec/journals/sigmetrics/ShamsiB07.html

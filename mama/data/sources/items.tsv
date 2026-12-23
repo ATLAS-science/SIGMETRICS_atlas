@@ -1,0 +1,485 @@
+# One row per programme item of MAMA. Read by tools/import_items.py.
+year	kind	title	people	source
+1999	session	Organizers		https://www.sigmetrics.org/mama/history.shtml
+1999	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/history.shtml
+1999	session	Papers		https://www.sigmetrics.org/mama/history.shtml
+1999	paper	The interval packing process of linear networks	Edward G. Coffman Jr.#c/EdwardGCoffmanJr;Philippe Robert#97/736;Alexander L. Stolyar#65/4227	https://dblp.org/rec/journals/sigmetrics/CoffmanRS99.html
+1999	paper	Statistical inference of internal network loss and topology	Ramón Cáceres#69/1714;Nick G. Duffield#d/NickGDuffield;Joseph Horowitz#01/1793;Francesco Lo Presti#93/5131;Donald F. Towsley#t/DonaldFTowsley	https://dblp.org/rec/journals/sigmetrics/CaceresDHPFT99.html
+1999	paper	Proportional-share scheduling in single-server and multiple-server computing systems	Dick H. J. Epema#e/DickHJEpema;Jan F. C. M. de Jongh#13/3282	https://dblp.org/rec/journals/sigmetrics/EpemaJ99.html
+1999	paper	Performance analysis of multiclass queueing networks	Dimitris Bertsimas#31/1258;David Gamarnik#74/4070;John N. Tsitsiklis#00/4563	https://dblp.org/rec/journals/sigmetrics/BertsimasGT99.html
+1999	paper	Process algebras are getting mature for performance evaluation?!	Ulrich Herzog#30/1196	https://dblp.org/rec/journals/sigmetrics/Herzog99.html
+1999	paper	Distribution-free confidence intervals for measurement of effective bandwidths	László Györfi#48/6301;András Rácz#83/1462;Ken Duffy#d/KenRDuffy;John T. Lewis#54/1428;Raymond Russell#40/5442;Fergal Toomey#15/4655	https://dblp.org/rec/journals/sigmetrics/GyorfiRDLRT99.html
+1999	paper	Simulating heavy tailed processes using delayed hazard rate twisting (extended abstract)	Sandeep Juneja#98/5399;Perwez Shahabuddin#84/3035	https://dblp.org/rec/journals/sigmetrics/JunejaS99.html
+1999	paper	Stochastic bounds for queueing systems with multiple Markov modulated sources	Zhen Liu#77/35-1;Donald F. Towsley#t/DonaldFTowsley	https://dblp.org/rec/journals/sigmetrics/LiuT99.html
+1999	paper	Web traffic modeling and Web server performance analysis	Mark S. Squillante#67/3865;David D. Yao#y/DavidDYao;Li Zhang#89/5992-2	https://dblp.org/rec/journals/sigmetrics/SquillanteYZ99.html
+2000	session	Organizers		https://www.cs.umd.edu/conference/sigmetrics2000/mama2000/program.html
+2000	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.cs.umd.edu/conference/sigmetrics2000/mama2000/program.html
+2000	session	Papers		https://www.cs.umd.edu/conference/sigmetrics2000/mama2000/program.html
+2000	paper	Job placement with unknown duration and no preemption	Mor Harchol-Balter#01/3967	https://dblp.org/rec/journals/sigmetrics/Harchol-Balter01.html
+2000	paper	Open problems for threshold-based systems	Leana Golubchik#g/LeanaGolubchik;John C. S. Lui#l/JohnCSLui	https://dblp.org/rec/journals/sigmetrics/GolubchikL01.html
+2000	paper	Threshold policies for single-resource reservation systems	Edward G. Coffman Jr.#c/EdwardGCoffmanJr;Predrag R. Jelenkovic#52/1547	https://dblp.org/rec/journals/sigmetrics/CoffmanJ01.html
+2000	paper	Load balancing for clustered web farms	Joel L. Wolf#32/3383;Philip S. Yu#y/PhilipSYu	https://dblp.org/rec/journals/sigmetrics/WolfY01.html
+2000	paper	Transient analysis applied to traffic modeling	Edmundo de Souza e Silva#96/5137;Rosa M. M. Leão#l/RosaMMLeao;Morganna C. Diniz#16/2798	https://dblp.org/rec/journals/sigmetrics/SilvaLD01.html
+2000	paper	A fixed point approximation of TCP behavior in a network	Tian Bu#64/2242;Donald F. Towsley#t/DonaldFTowsley	https://dblp.org/rec/journals/sigmetrics/BuT01.html
+2000	paper	Large deviation analysis for multiplexing independent regulated inputs	Cheng-Shang Chang#58/2564;Yuh-Ming Chiu#27/4462;Wheyming Tina Song#85/4359	https://dblp.org/rec/journals/sigmetrics/ChangCS01.html
+2000	paper	Convex stability and asymptotic convex ordering for non-stationary arrival processes	Lei Kuang#76/6397;Armand M. Makowski#81/4670	https://dblp.org/rec/journals/sigmetrics/KuangM01.html
+2000	paper	Recent results in mathematical modeling and performance evaluation of disks and disk array	Eitan Bachmat#b/EitanBachmat	https://dblp.org/rec/journals/sigmetrics/Bachmat01a.html
+2000	paper	Graph cutting algorithms for distributed applications partitioning	Karin Högstedt#17/6172;Doug Kimelman#92/6514;V. T. Rajan#44/3960;Tova Roth#44/5251;Mark N. Wegman#99/95	https://dblp.org/rec/journals/sigmetrics/HogstedtKRRW01.html
+2000	paper	Triangular solution of linear systems in tensor product format	Paulo Fernandes#f/PauloFernandes;Brigitte Plateau#21/4555	https://dblp.org/rec/journals/sigmetrics/FernandesP01.html
+2000	paper	On the use of partial symmetries for lumping Markov chains	Lorenzo Capra#75/1101;Claude Dutheillet#22/2660;Giuliana Franceschinis#f/GFranceschinis;Jean-Michel Ilié#i/JMIlie	https://dblp.org/rec/journals/sigmetrics/CapraDFI01.html
+2000	paper	Estimation of delays in non-regenerative discrete-event stochastic systems	Peter J. Haas#h/PeterJHaas	https://dblp.org/rec/journals/sigmetrics/Haas01.html
+2000	paper	On deciding stability of constrained random walks and queueing systems	David Gamarnik#74/4070	https://dblp.org/rec/journals/sigmetrics/Gamarnik01a.html
+2000	paper	Analysis of queues under correlated arrivals with applications to web server performance	Mark S. Squillante#67/3865;Baffelly Woo#00/5382;Li Zhang#89/5992-2	https://dblp.org/rec/journals/sigmetrics/SquillanteWZ01.html
+2001	session	Organizers		https://www.cs.umd.edu/conference/sigmetrics2001/mama2001/program.html
+2001	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.cs.umd.edu/conference/sigmetrics2001/mama2001/program.html
+2001	session	Programme		https://www.cs.umd.edu/conference/sigmetrics2001/mama2001/program.html
+2001	talk	Performance Optimization and Limitations for Complex Systems	Yu-Chi Ho#82/3624	https://www.cs.umd.edu/conference/sigmetrics2001/mama2001/program.html
+2001	talk	The Struggle for Efficiency in a Random World: Reference Models, Part I	Edward G. Coffman Jr.#c/EdwardGCoffmanJr	https://www.cs.umd.edu/conference/sigmetrics2001/mama2001/program.html
+2001	session	Papers		https://www.cs.umd.edu/conference/sigmetrics2001/mama2001/program.html
+2001	paper	Analysis of M/G/1/SRPT under transient overload	Nikhil Bansal#69/5601;Mor Harchol-Balter#01/3967	https://dblp.org/rec/journals/sigmetrics/BansalH01.html
+2001	paper	Average case analysis for batched disk scheduling and increasing subsequences	Eitan Bachmat#b/EitanBachmat	https://dblp.org/rec/journals/sigmetrics/Bachmat01.html
+2001	paper	Scheduling periodic task graphs with communication delays	Anton Riabov#80/5282;Jay Sethuraman#69/704	https://dblp.org/rec/journals/sigmetrics/RiabovS01.html
+2001	paper	G-networks with resets	Jean-Michel Fourneau#34/200;Erol Gelenbe#g/ErolGelenbe	https://dblp.org/rec/journals/sigmetrics/FourneauG01.html
+2001	paper	Queueing analysis for polling and prioritized service of aggregated regenerative variable rate ON-OFF traffic sources	Michael Shalmon#21/4864	https://dblp.org/rec/journals/sigmetrics/Shalmon01.html
+2001	paper	Modelling the performance of distributed admission control for adaptive applications	Alan Bain#55/4091;Peter B. Key#22/3458	https://dblp.org/rec/journals/sigmetrics/BainK01.html
+2001	paper	Load balanced Birkhoff-von Neumann switches with resequencing	Cheng-Shang Chang#58/2564;Duan-Shin Lee#63/4845;Ching-Ming Lien#59/741	https://dblp.org/rec/journals/sigmetrics/ChangLL01.html
+2001	paper	Asymptotic expansions for probability distributions in large loss and closed queueing networks	Yaakov Kogan#12/252	https://dblp.org/rec/journals/sigmetrics/Kogan01.html
+2001	paper	Kelly's LAN model revisited	Yuliy M. Baryshnikov#45/30;Edward G. Coffman Jr.#c/EdwardGCoffmanJr;Predrag R. Jelenkovic#52/1547	https://dblp.org/rec/journals/sigmetrics/BaryshnikovCJ01.html
+2001	paper	Stochastic online binpacking problem: exact conditions for bounded expected queue lengths under the best fit packing heuristic	David Gamarnik#74/4070	https://dblp.org/rec/journals/sigmetrics/Gamarnik01.html
+2001	paper	Stability comparison in single-server-multiple-queue systems	Sum Lam#16/6321;Rocky K. C. Chang#87/4986	https://dblp.org/rec/journals/sigmetrics/LamC01.html
+2001	paper	GI/G/1 type processes: a non-inversive matrix analytical solution	Árpád Szlávik#21/59	https://dblp.org/rec/journals/sigmetrics/Szlavik01.html
+2001	paper	Simulating tail probabilities in GI/GI/1 queues and insurance risk processes with subexponential distributions (extended abstract)	Nam Kyoo Boots#86/5774;Perwez Shahabuddin#84/3035	https://dblp.org/rec/journals/sigmetrics/BootsS01.html
+2001	paper	Generalized processor sharing with heterogeneous traffic classes	Sem C. Borst#b/SemCBorst;Michel Mandjes#51/5275;Miranda van Uitert#68/3289	https://dblp.org/rec/journals/sigmetrics/BorstMU01.html
+2001	paper	On maximizing service-level-agreement profits	Zhen Liu#77/35-1;Mark S. Squillante#67/3865;Joel L. Wolf#32/3383	https://dblp.org/rec/journals/sigmetrics/LiuSW01.html
+2001	paper	Performance analysis of assemble-to-order systems through strong approximations	Yingdong Lu#21/2133;Jing-Sheng Song#34/1753;Weian Zheng#10/5693	https://dblp.org/rec/journals/sigmetrics/LuSZ01.html
+2001	paper	Optimal scheduling in queueing network models of high-volume commercial web sites	Mark S. Squillante#67/3865;Cathy H. Xia#x/CathyHXia;Li Zhang#89/5992-2	https://dblp.org/rec/journals/sigmetrics/SquillanteXZ01.html
+2002	session	Organizers		https://www.sigmetrics.org/mama/history.shtml
+2002	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/history.shtml
+2002	session	Papers		https://www.sigmetrics.org/mama/history.shtml
+2002	paper	Automatic and portable performance modeling for parallel I/O: a machine-learning approach	Shengke Yu#50/2964;Marianne Winslett#w/MarianneWinslett;Jonghyun Lee#10/7030-1;Xiaosong Ma#m/XiaosongMa	https://dblp.org/rec/journals/sigmetrics/YuWLM02.html
+2002	paper	Efficient fitting of long-tailed data sets into phase-type distributions	Alma Riska#88/4059;Vesselin Diev#58/5186;Evgenia Smirni#s/EvgeniaSmirni	https://dblp.org/rec/journals/sigmetrics/RiskaDS02.html
+2002	paper	Understanding the slowdown of large jobs in an M/GI/1 system	Mor Harchol-Balter#01/3967;Karl Sigman#39/5543;Adam Wierman#56/4447	https://dblp.org/rec/journals/sigmetrics/Harchol-BalterSW02.html
+2002	paper	Multi-path streaming: is it worth the trouble?	Leana Golubchik#g/LeanaGolubchik;John C. S. Lui#l/JohnCSLui	https://dblp.org/rec/journals/sigmetrics/GolubchikL02.html
+2002	paper	Flood search under the California split strategy	Yuliy M. Baryshnikov#45/30;Edward G. Coffman Jr.#c/EdwardGCoffmanJr;Predrag R. Jelenkovic#52/1547;Petar Momcilovic#91/2023;Dan Rubenstein#r/DanRubenstein	https://dblp.org/rec/journals/sigmetrics/BaryshnikovCJMR02.html
+2002	paper	Robust traffic engineering: game theoretic perspective	Vladimir Marbukh#49/3539	https://dblp.org/rec/journals/sigmetrics/Marbukh02.html
+2002	paper	An analytical study of CANIT algorithm in TCP protocol	Hafssa Benaboud#69/7005;Amine Berqia#53/4829;Noufissa Mikou#35/726	https://dblp.org/rec/journals/sigmetrics/BenaboudBM02.html
+2002	paper	Modeling TCP Reno with RED-based routers	Ahmed E. Kamal#94/5698	https://dblp.org/rec/journals/sigmetrics/Kamal02.html
+2002	paper	Modeling throughput in TCP vegas	Charalampos (Babis) Samios#85/1210;Mary K. Vernon#v/MaryKVernon	https://dblp.org/rec/journals/sigmetrics/SamiosV02.html
+2002	paper	Mathematical analysis of the use of application-level traffic measurements for capacity engineering	Y. Chandramouli#46/3851;Arnold L. Neidhardt#40/1687	https://dblp.org/rec/journals/sigmetrics/ChandramouliN02.html
+2002	paper	Traffic modeling and performance analysis of commercial web sites	Cathy H. Xia#x/CathyHXia;Zhen Liu#77/35-1;Mark S. Squillante#67/3865;Li Zhang#89/5992-2;Naceur Malouch#61/2796	https://dblp.org/rec/journals/sigmetrics/XiaLSZM02.html
+2002	paper	On the validity of long-run estimation methods for discrete-event systems	Peter J. Haas#h/PeterJHaas;Peter W. Glynn#g/PeterWGlynn	https://dblp.org/rec/journals/sigmetrics/HaasG02.html
+2002	paper	Computing stationary probability distributions and large deviation rates for constrained random walks.: the undecidability results	David Gamarnik#74/4070	https://dblp.org/rec/journals/sigmetrics/Gamarnik02.html
+2002	paper	Product-forms from a CAT and DOG	Peter G. Harrison#h/PeterGHarrison	https://dblp.org/rec/journals/sigmetrics/Harrison02.html
+2003	session	Organizers		https://www.sigmetrics.org/mama/history.shtml
+2003	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/history.shtml
+2003	session	Papers		https://www.sigmetrics.org/mama/history.shtml
+2003	paper	G-networks with propagating resets via RCAT	Peter G. Harrison#h/PeterGHarrison	https://dblp.org/rec/journals/sigmetrics/Harrison03.html
+2003	paper	Modeling TCP-vegas under on/off traffic	Adam Wierman#56/4447;Takayuki Osogami#95/5631;Jörgen Olsén#81/271	https://dblp.org/rec/journals/sigmetrics/WiermanOO03.html
+2003	paper	Weak instability in stochastic and fluid queueing networks	David Gamarnik#74/4070;John J. Hasenbein#20/5787	https://dblp.org/rec/journals/sigmetrics/GamarnikH03.html
+2003	paper	An adaptive FEC algorithm using hidden Markov chains	Flávio P. Duarte#62/3008;Edmundo de Souza e Silva#96/5137;Donald F. Towsley#t/DonaldFTowsley	https://dblp.org/rec/journals/sigmetrics/DuarteST03.html
+2003	paper	An asymptotically optimal greedy algorithm for large optical burst switching systems	Lachlan L. H. Andrew#22/58;Yuliy M. Baryshnikov#45/30;Edward G. Coffman Jr.#c/EdwardGCoffmanJr;Stephen V. Hanly#25/3433;Jolyon White#64/1925	https://dblp.org/rec/journals/sigmetrics/AndrewBCHW03.html
+2003	paper	Towards mean field theory of wireless networks	Vladimir Marbukh#49/3539	https://dblp.org/rec/journals/sigmetrics/Marbukh03.html
+2003	paper	Per-queue stability analysis of a dynamic quota sharing scheme for wireless networks	Sum Lam#16/6321;Rocky K. C. Chang#87/4986	https://dblp.org/rec/journals/sigmetrics/LamC03.html
+2003	paper	Incentive P2P networks: a protocol to encourage information sharing and contribution	Richard T. B. Ma#70/3312;Sam C. M. Lee#65/403;John C. S. Lui#l/JohnCSLui;David K. Y. Yau#47/5905	https://dblp.org/rec/journals/sigmetrics/MaLLY03.html
+2003	paper	On the performance of D-redundant storage systems	Eitan Bachmat#b/EitanBachmat	https://dblp.org/rec/journals/sigmetrics/Bachmat03.html
+2003	paper	An aggregation-based method for the exact analysis of a class of GI/G/1-type processes	Alma Riska#88/4059;Evgenia Smirni#s/EvgeniaSmirni;Gianfranco Ciardo#c/GianfrancoCiardo	https://dblp.org/rec/journals/sigmetrics/RiskaSC03.html
+2003	paper	Hard deadline queueing system with application to unified messaging service	Wuqin Lin#76/6875;Zhen Liu#77/35-1;Harry Stavropoulos#92/4593;Cathy H. Xia#x/CathyHXia	https://dblp.org/rec/journals/sigmetrics/LinLSX03.html
+2003	paper	On the average sojourn time under M/M/1/SRPT	Nikhil Bansal#69/5601	https://dblp.org/rec/journals/sigmetrics/Bansal03.html
+2003	paper	Mixed scheduling disciplines for network flows	Hanhua Feng#83/1026;Vishal Misra#29/6724	https://dblp.org/rec/journals/sigmetrics/FengM03.html
+2003	paper	Revisiting correlations and scheduling in Web servers	Soumyadip Ghosh#36/3881;Mark S. Squillante#67/3865	https://dblp.org/rec/journals/sigmetrics/GhoshS03.html
+2004	session	Organizers		https://www.sigmetrics.org/mama/history.shtml
+2004	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/history.shtml
+2004	session	Papers		https://www.sigmetrics.org/mama/history.shtml
+2004	paper	A recursive analysis technique for multi-dimensionally infinite Markov chains	Takayuki Osogami#95/5631;Adam Wierman#56/4447;Mor Harchol-Balter#01/3967;Alan Scheller-Wolf#41/1698	https://dblp.org/rec/journals/sigmetrics/OsogamiWHS04.html
+2004	paper	An efficient approximate technique for solving fluid models	Ana Paula Couto da Silva#47/2795;Rosa M. M. Leão#l/RosaMMLeao;Edmundo de Souza e Silva#96/5137	https://dblp.org/rec/journals/sigmetrics/SilvaLS04.html
+2004	paper	Two problems in internet reliability: new questions for old models	Yaakov Kogan#12/252;Gagan L. Choudhury#86/3733	https://dblp.org/rec/journals/sigmetrics/KoganC04.html
+2004	paper	Formalizing SMART scheduling	Adam Wierman#56/4447;Mor Harchol-Balter#01/3967	https://dblp.org/rec/journals/sigmetrics/WiermanH04.html
+2004	paper	How fair is queue prioritization?	David Raz#35/550;Benjamin Avi-Itzhak#77/6096;Hanoch Levy#26/4332	https://dblp.org/rec/journals/sigmetrics/RazAL04.html
+2004	paper	On the relationship between coefficient of variation and the performance of M/G/1-FB queues	Hanhua Feng#83/1026;Vishal Misra#29/6724	https://dblp.org/rec/journals/sigmetrics/FengM04.html
+2004	paper	Dynamic scheduling of multiclass open queueing networks in a slowly changing environment	Junxia Chang#29/1636;Hayriye Ayhan#a/HayriyeAyhan;Jian Gang Dai#79/4973	https://dblp.org/rec/journals/sigmetrics/ChangAD04.html
+2004	paper	A knowledge plane as a pricing mechanism for aggregate, user-centric utility maximization	Vladimir Marbukh#49/3539	https://dblp.org/rec/journals/sigmetrics/Marbukh04.html
+2004	paper	Cost minimization of multi-tiered e-business infrastructure with end-to-end delay guarantees	Wuqin Lin#76/6875;Zhen Liu#77/35-1;Cathy H. Xia#x/CathyHXia;Li Zhang#89/5992-2	https://dblp.org/rec/journals/sigmetrics/LinLXZ04.html
+2004	paper	Two optimal peer selection problems	Micah Adler#a/MicahAdler;Rakesh Kumar#98/4371-14;Keith W. Ross#r/KWRoss;Dan Rubenstein#r/DanRubenstein;David A. Turner#15/3482;David D. Yao#y/DavidDYao	https://dblp.org/rec/journals/sigmetrics/AdlerKRRTY04.html
+2004	paper	Content distribution for seamless transmission	Edward G. Coffman Jr.#c/EdwardGCoffmanJr;Andreas Constantinides#24/1722;Dan Rubenstein#r/DanRubenstein;F. Bruce Shepherd#01/4088;Angelos Stavrou#14/5349	https://dblp.org/rec/journals/sigmetrics/CoffmanCRSS04.html
+2004	paper	An asymptotic optimality of the transposition rule for linear lists	David Gamarnik#74/4070;Petar Momcilovic#91/2023	https://dblp.org/rec/journals/sigmetrics/GamarnikM04.html
+2004	paper	Self assembly times in DNA-based computation	Yuliy M. Baryshnikov#45/30;Edward G. Coffman Jr.#c/EdwardGCoffmanJr;Petar Momcilovic#91/2023	https://dblp.org/rec/journals/sigmetrics/BaryshnikovCM04.html
+2004	paper	Performance of a distributed scheduling protocol for TWIN	Iraj Saniee#45/170;Indra Widjaja#78/2629;John Morrison#28/3707	https://dblp.org/rec/journals/sigmetrics/SanieeWM04.html
+2004	paper	Integration of TCP-friendly streaming sessions and heavy-tailed elastic flows	René Bekker#b/ReneBekker;Sem C. Borst#b/SemCBorst;Rudesindo Núñez-Queija#q/RNunezQueija	https://dblp.org/rec/journals/sigmetrics/BekkerBN04.html
+2004	paper	Asymptotic regimes and approximations for discriminatory processor sharing	Gijs van Kessel#21/5253;Rudesindo Núñez-Queija#q/RNunezQueija;Sem C. Borst#b/SemCBorst	https://dblp.org/rec/journals/sigmetrics/KesselNB04.html
+2004	paper	Optimal distributed multicast routing using network coding: theory and applications	Yi Cui#65/2576-1;Yuan Xue#41/5526-1;Klara Nahrstedt#45/3224	https://dblp.org/rec/journals/sigmetrics/CuiXN04.html
+2004	paper	Control and pricing in stochastic networks with concurrent resource occupancy	Xuan Li#64/5016;David D. Yao#y/DavidDYao	https://dblp.org/rec/journals/sigmetrics/LiY04.html
+2004	paper	Optimal probabilistic routing in distributed parallel queues	Xin Guo#17/1430-1;Yingdong Lu#21/2133;Mark S. Squillante#67/3865	https://dblp.org/rec/journals/sigmetrics/GuoLS04.html
+2005	session	Organizers		https://www.sigmetrics.org/mama/history.shtml
+2005	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/history.shtml
+2005	session	Papers		https://www.sigmetrics.org/mama/history.shtml
+2005	paper	A statistical physics approach for modelling P2P systems	Giovanna Carofiglio#93/1700;Rossano Gaeta#g/RossanoGaeta;Michele Garetto#94/2172;Paolo Giaccone#67/4811;Emilio Leonardi#19/4748;Matteo Sereno#s/MatteoSereno	https://dblp.org/rec/journals/sigmetrics/CarofiglioGGGLS05.html
+2005	paper	An optimization problem in adaptive virtual environments	Ananth I. Sundararaj#22/447;Manan Sanghi#34/6134;John R. Lange#65/3740;Peter A. Dinda#95/2040	https://dblp.org/rec/journals/sigmetrics/SundararajSLD05.html
+2005	paper	Optimized pre-copy calibration of hard drives	David M. Nicol#n/DavidMNicol	https://dblp.org/rec/journals/sigmetrics/Nicol05.html
+2005	paper	A spectral approach to compute performance measures in a correlated single server queue	Jayesh Kumaran#97/1055;Kenneth Mitchell#15/1491;Appie van de Liefvoort#29/4232	https://dblp.org/rec/journals/sigmetrics/KumaranML05.html
+2005	paper	On unreliable computing systems when heavy-tails appear as a result of the recovery procedure	Pierre M. Fiorini#f/PMFiorini;Robert Sheahan#26/3493;Lester Lipsky#36/4654	https://dblp.org/rec/journals/sigmetrics/FioriniSL05.html
+2005	paper	Models of the departure process of a BMAP/MAP/1 queue	Qi Zhang#52/323-12;Armin Heindl#98/4913;Evgenia Smirni#s/EvgeniaSmirni	https://dblp.org/rec/journals/sigmetrics/ZhangHS05.html
+2005	paper	A population based approach to model network lifetime in wireless sensor networks	Krishna K. Ramachandran#53/4783;Biplab Sikdar#s/BiplabSikdar	https://dblp.org/rec/journals/sigmetrics/RamachandranS05.html
+2005	paper	Data persistence in sensor networks: towards optimal encoding for data recovery in partial network failures	Abhinav Kamra#05/6342;Jon Feldman#08/5406;Vishal Misra#29/6724;Dan Rubenstein#r/DanRubenstein	https://dblp.org/rec/journals/sigmetrics/KamraFMR05.html
+2005	paper	Interaction of overlay networks: properties and implications	Wenjie Jiang#03/3399;John C. S. Lui#l/JohnCSLui;Dah-Ming Chiu#24/4603	https://dblp.org/rec/journals/sigmetrics/JiangLC05.html
+2005	paper	Cooperative and non-cooperative models for slotted-aloha type MAC protocols	Richard T. B. Ma#70/3312;Vishal Misra#29/6724;Dan Rubenstein#r/DanRubenstein	https://dblp.org/rec/journals/sigmetrics/MaMR05.html
+2005	paper	Predictive modeling of streaming servers	Michele Covell#39/399;Sumit Roy#57/3191-2;Beomjoo Seo#53/4216	https://dblp.org/rec/journals/sigmetrics/CovellRS05.html
+2005	paper	Robustness of threshold policies in beneficiary-donor model	Mor Harchol-Balter#01/3967;Takayuki Osogami#95/5631;Alan Scheller-Wolf#41/1698	https://dblp.org/rec/journals/sigmetrics/Harchol-BalterOS05.html
+2005	paper	Locality of reference and the use of sojourn time variance for measuring queue unfairness: extended abstract	David Raz#35/550;Benjamin Avi-Itzhak#77/6096;Hanoch Levy#26/4332	https://dblp.org/rec/journals/sigmetrics/RazAL05.html
+2005	paper	Dynamic scheduling to optimize utility functions of sojourn time moments in queueing systems	Yingdong Lu#21/2133;Mark S. Squillante#67/3865	https://dblp.org/rec/journals/sigmetrics/LuS05.html
+2006	session	Organizers		https://www.sigmetrics.org/mama/history.shtml
+2006	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/history.shtml
+2006	session	Papers		https://www.sigmetrics.org/mama/history.shtml
+2006	paper	Towards power and QoS aware wireless networks	Anastase Nakassis#57/4074;Vladimir Marbukh#49/3539	https://dblp.org/rec/journals/sigmetrics/NakassisM06.html
+2006	paper	Exact probability distributions for peer-to-peer epidemic information diffusion	Emine Sule Yazici#13/5597;Selda Küçükçifçi#24/5872;Öznur Özkasap#o/OznurOskasap;Mine Çaglar#34/1860	https://dblp.org/rec/journals/sigmetrics/YaziciKOC06.html
+2006	paper	Media overlay construction via a Markov chain Monte Carlo method	Hao Luan#32/4655;Danny H. K. Tsang#72/5231;Kin Wah Kwong#88/1632	https://dblp.org/rec/journals/sigmetrics/LuanTK06.html
+2006	paper	Analysis of peer-to-peer file dissemination	Jochen Mundinger#94/941;Richard R. Weber#62/4782;Gideon Weiss#19/5473	https://dblp.org/rec/journals/sigmetrics/MundingerWW06a.html
+2006	paper	On the twin measure and system predictability and fairness	David Raz#35/550;Hanoch Levy#26/4332;Benjamin Avi-Itzhak#77/6096	https://dblp.org/rec/journals/sigmetrics/RazLA06.html
+2006	paper	Comparing FB and PS scheduling policies	Patrick Brown#73/2868-1	https://dblp.org/rec/journals/sigmetrics/Brown06.html
+2006	paper	On the effect of inexact size information in size based policies	Adam Wierman#56/4447	https://dblp.org/rec/journals/sigmetrics/Wierman06.html
+2006	paper	On the completion time distribution for tasks that must restart from the beginning if a failure occurs	Robert Sheahan#26/3493;Lester Lipsky#36/4654;Pierre M. Fiorini#f/PMFiorini;Søren Asmussen#60/4379	https://dblp.org/rec/journals/sigmetrics/SheahanLFA06.html
+2006	paper	Modeling the short-term dynamics of packet losses	Fernando Silveira#28/5484;Edmundo de Souza e Silva#96/5137	https://dblp.org/rec/journals/sigmetrics/SilveiraS06.html
+2006	paper	Stationarity of some processes in transport protocols	Teunis J. Ott#30/5359;Jason Swanson#20/969	https://dblp.org/rec/journals/sigmetrics/OttS06.html
+2006	paper	Free-Drop TCP	Yuliy M. Baryshnikov#45/30;Edward G. Coffman Jr.#c/EdwardGCoffmanJr;Jing Feng#69/6320;Vishal Misra#29/6724	https://dblp.org/rec/journals/sigmetrics/BaryshnikovCFM06.html
+2006	paper	Analysis of route stability under the random direction mobility model	Giovanna Carofiglio#93/1700;Carla Fabiana Chiasserini#c/CFChiasserini;Michele Garetto#94/2172;Emilio Leonardi#19/4748	https://dblp.org/rec/journals/sigmetrics/CarofiglioCGL06.html
+2006	paper	Finding probably best system configurations quickly	Takayuki Osogami#95/5631	https://dblp.org/rec/journals/sigmetrics/Osogami06.html
+2006	paper	Asymptotic optimality of threshold control in a stochastic network based on a fixed-point approximation	David D. Yao#y/DavidDYao;Heng-Qing Ye#69/3611	https://dblp.org/rec/journals/sigmetrics/YaoY06.html
+2006	paper	Optimal scheduling in a multiserver stochastic network	Mohsen Bayati#73/6405;Mayank Sharma#88/215;Mark S. Squillante#67/3865	https://dblp.org/rec/journals/sigmetrics/BayatiSS06.html
+2007	session	Organizers		https://www.sigmetrics.org/mama/history.shtml
+2007	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/history.shtml
+2007	session	Papers		https://www.sigmetrics.org/mama/history.shtml
+2007	paper	Poisson-noise removal in self-similarity studies based on packet-counting: factorial-moment/strip-integral approach	Gabriele Gianini#62/2977;Ernesto Damiani#d/EDamiani	https://dblp.org/rec/journals/sigmetrics/GianiniD07.html
+2007	paper	Fair bandwidth sharing under flow arrivals/departures: effect of retransmissions on stability and performance	Vladimir Marbukh#49/3539	https://dblp.org/rec/journals/sigmetrics/Marbukh07.html
+2007	paper	Accuracy of measured throughputs and mean response times	Takayuki Osogami#95/5631	https://dblp.org/rec/journals/sigmetrics/Osogami07.html
+2007	paper	The effect of higher moments of job size distribution on the performance of an M/G/s queueing system	Varun Gupta#19/4180-4;Jian Gang Dai#79/4973;Mor Harchol-Balter#01/3967;Bert Zwart#32/6762	https://dblp.org/rec/journals/sigmetrics/GuptaDHZ07.html
+2007	paper	Modeling of an online TV recording service	Tobias Hoßfeld#88/66;Kenji Leibnitz#91/2069;Marie-Ange Remiche#01/4947	https://dblp.org/rec/journals/sigmetrics/HossfeldLR07.html
+2007	paper	An overview of tractable computation of optimal scheduling and routing in mesh networks	Peng Wang#95/4442-16;Stephan Bohacek#11/3015	https://dblp.org/rec/journals/sigmetrics/WangB07.html
+2007	paper	Exponential supermartingales for evaluating end-to-end backlog bounds	Florin Ciucu#63/4153	https://dblp.org/rec/journals/sigmetrics/Ciucu07.html
+2007	paper	Insensitivity for PS server farms with JSQ routing	Varun Gupta#19/4180-4;Karl Sigman#39/5543;Mor Harchol-Balter#01/3967;Ward Whitt#89/3911	https://dblp.org/rec/journals/sigmetrics/GuptaSHW07.html
+2007	paper	Characterization of moments and autocorrelation in MAPs	Giuliano Casale#16/2365;Eddy Z. Zhang#93/1040;Evgenia Smirni#s/EvgeniaSmirni	https://dblp.org/rec/journals/sigmetrics/CasaleZS07.html
+2007	paper	Approximate analysis of a network of fluid queues	Tony Field#f/AJField;Peter G. Harrison#h/PeterGHarrison	https://dblp.org/rec/journals/sigmetrics/FieldH07.html
+2007	paper	The time-correlated update problem	Joshua Reich#44/1523;Vishal Misra#29/6724;Dan Rubenstein#r/DanRubenstein	https://dblp.org/rec/journals/sigmetrics/ReichMR07.html
+2007	paper	Product form stationary distributions for diffusion approximations to a flow-level model operating under a proportional fair sharing policy	W. N. Kang#53/3442;Frank P. Kelly#44/2129;N. H. Lee#65/1616;Ruth J. Williams#14/3176	https://dblp.org/rec/journals/sigmetrics/KangKLW07.html
+2007	paper	Optimal capacity planning in stochastic loss networks	Yingdong Lu#21/2133;Ana Radovanovic#63/5230;Mark S. Squillante#67/3865	https://dblp.org/rec/journals/sigmetrics/LuRS07.html
+2008	session	Organizers		https://www.sigmetrics.org/mama/history.shtml
+2008	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/history.shtml
+2008	session	Papers		https://www.sigmetrics.org/mama/history.shtml
+2008	paper	Busy period analysis of finite QBD processes	Chaitanya Garikiparthi#24/1216;Appie van de Liefvoort#29/4232;Kenneth Mitchell#15/1491	https://dblp.org/rec/journals/sigmetrics/GarikiparthiLM08.html
+2008	paper	Is fair resource sharing responsible for spreading long delays?	Predrag R. Jelenkovic#52/1547;Xiaozhu Kang#87/173	https://dblp.org/rec/journals/sigmetrics/JelenkovicK08.html
+2008	paper	Finding the optimal quantum size: Sensitivity analysis of the M/G/1 round-robin queue	Varun Gupta#19/4180	https://dblp.org/rec/journals/sigmetrics/Gupta08.html
+2008	paper	Analysis of size interval task assignment policies	Eitan Bachmat#b/EitanBachmat;Hagit Sarfati#95/7736	https://dblp.org/rec/journals/sigmetrics/BachmatS08.html
+2008	paper	The effect of local scheduling in load balancing designs	Ho-Lin Chen#83/6707;Jason R. Marden#66/4627;Adam Wierman#56/4447	https://dblp.org/rec/journals/sigmetrics/ChenMW08.html
+2008	paper	Joint rate-and-power allocation for multi-channel spectrum sharing networks	Yuan Wu#41/5176-1;Danny H. K. Tsang#72/5231	https://dblp.org/rec/journals/sigmetrics/WuT08.html
+2008	paper	A stochastic model for BitTorrent-like systems	Pei Li#87/3555;John C. S. Lui#l/JohnCSLui;Yinlong Xu#40/689-1	https://dblp.org/rec/journals/sigmetrics/LiLX08.html
+2008	paper	Characterizing the miss sequence of the LRU cache	Predrag R. Jelenkovic#52/1547;Xiaozhu Kang#87/173	https://dblp.org/rec/journals/sigmetrics/JelenkovicK08a.html
+2008	paper	Study of a stochastic model for mobile networks	Florian Simatos#63/1806;Danielle Tibi#32/4281	https://dblp.org/rec/journals/sigmetrics/SimatosT08.html
+2008	paper	On throughput in stochastic linear loss networks	Petar Momcilovic#91/2023;Mark S. Squillante#67/3865	https://dblp.org/rec/journals/sigmetrics/MomcilovicS08.html
+2008	paper	Fluid level in a reservoir with an on-off source	Varun Gupta#19/4180;Peter G. Harrison#h/PeterGHarrison	https://dblp.org/rec/journals/sigmetrics/GuptaH08.html
+2008	paper	Self-assembling sweep-and-sleep sensor systems	Kyung Joon Kwak#96/2355;Yuliy M. Baryshnikov#45/30;Edward G. Coffman Jr.#c/EdwardGCoffmanJr	https://dblp.org/rec/journals/sigmetrics/KwakBC08.html
+2008	paper	CoMoM: class-oriented evaluation of multiclass models	Giuliano Casale#16/2365	https://dblp.org/rec/journals/sigmetrics/Casale08.html
+2008	paper	Capacity optimization in feedforward Brownian networks	A. B. Dieker#40/1805;Soumyadip Ghosh#36/3881;Mark S. Squillante#67/3865	https://dblp.org/rec/journals/sigmetrics/DiekerGS08.html
+2009	session	Organizers		https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_mama.shtml
+2009	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_mama.shtml
+2009	session	Papers		https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_mama.shtml
+2009	paper	Who said that?: the send-receive correlation problem in network log analysis	Björn Scheuermann#15/503-1;Wolfgang Kiess#46/5566	https://dblp.org/rec/journals/sigmetrics/ScheuermannK09.html
+2009	paper	Selectively retrofitting monitoring in distributed systems	Animashree Anandkumar#25/1529;Chatschik Bisdikian#18/1840;Ting He#52/854-1;Dakshi Agrawal#98/601	https://dblp.org/rec/journals/sigmetrics/AnandkumarBHA09.html
+2009	paper	Performance modeling of distributed multi-tier enterprise systems	Abhishek Dubey#67/525;Rajat Mehrotra#20/8271;Sherif Abdelwahed#a/SherifAbdelwahed;Asser N. Tantawi#57/2116	https://dblp.org/rec/journals/sigmetrics/DubeyMAT09.html
+2009	paper	Deriving cramér-rao bounds and maximum likelihood estimators for traffic matrix inference	Chao Wang#188/7759;Xiaoli Ma#58/568	https://dblp.org/rec/journals/sigmetrics/WangM09.html
+2009	paper	Greedy forwarding in scale-free networks embedded in hyperbolic metric spaces	Dmitri V. Krioukov#k/DVKrioukov;Fragkiskos Papadopoulos#01/4127;Marián Boguñá#55/427;Amin Vahdat#v/AminVahdat	https://dblp.org/rec/journals/sigmetrics/KrioukovPBV09.html
+2009	paper	Basic theorems on the backoff process in 802.11	Jeong-woo Cho#42/1986;Yuming Jiang#52/146	https://dblp.org/rec/journals/sigmetrics/ChoJ09.html
+2009	paper	Optimal job fragmentation	Jayakrishnan Nair#32/4677;Steven H. Low#l/StevenHLow	https://dblp.org/rec/journals/sigmetrics/NairL09.html
+2009	paper	Extending Amdahl's law in the multicore era	Erlin Yao#61/124;Yungang Bao#08/6937;Guangming Tan#80/2272;Mingyu Chen#62/5558	https://dblp.org/rec/journals/sigmetrics/YaoBTC09.html
+2009	paper	A local equilibrium model for P2P resource ranking	Dmitry G. Korzun#09/9959;Andrei V. Gurtov#04/6586	https://dblp.org/rec/journals/sigmetrics/KorzunG09.html
+2009	paper	Modeling chunk availability in P2P swarming systems	Daniel Sadoc Menasché#44/4915;Antônio Augusto de Aragão Rocha#209/2422;Edmundo de Souza e Silva#96/5137;Rosa Maria Meri Leão#l/RosaMMLeao;Donald F. Towsley#t/DonaldFTowsley;Arun Venkataramani#v/ArunVenkataramani	https://dblp.org/rec/journals/sigmetrics/MenascheRSLTV09.html
+2009	paper	Viewing impaired video transmissions from a modeling perspective	Oliver Hohlfeld#75/6403;Florin Ciucu#63/4153	https://dblp.org/rec/journals/sigmetrics/HohlfeldC09.html
+2009	paper	Workload optimality in switches without arrivals	Gagan Raj Gupta#20/860-1;Sujay Sanghavi#69/4911;Ness B. Shroff#67/1991	https://dblp.org/rec/journals/sigmetrics/GuptaSS09.html
+2009	paper	Optimal speed scaling under arbitrary power functions	Lachlan L. H. Andrew#22/58;Adam Wierman#56/4447;Ao Tang#85/4619	https://dblp.org/rec/journals/sigmetrics/AndrewWT09.html
+2009	paper	Heavy-traffic analysis of the M/PH/1 discriminatory processor sharing queue with phase-dependent weights	Ina Maria Verloop#07/5833;Urtzi Ayesta#01/2893;Rudesindo Núñez-Queija#q/RNunezQueija	https://dblp.org/rec/journals/sigmetrics/VerloopAN09.html
+2009	paper	Improved Approximations for Stochastic Loss Networks	Jonatha Anselmi#98/6095;Yingdong Lu#21/2133;Mayank Sharma#88/215;Mark S. Squillante#67/3865	https://dblp.org/rec/journals/sigmetrics/AnselmiLSS09.html
+2010	session	Organizers		https://www.sigmetrics.org/sigmetrics2010/mama_schedule.shtml
+2010	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/sigmetrics2010/mama_schedule.shtml
+2010	session	Papers		https://www.sigmetrics.org/sigmetrics2010/mama_schedule.shtml
+2010	paper	Asymptotic analysis of closed queueing networks and its implications to achievable service levels	David K. George#14/8783;Cathy H. Xia#x/CathyHXia	https://dblp.org/rec/journals/sigmetrics/GeorgeX10.html
+2010	paper	Stability of the bipartite matching model	Ana Busic#57/3580;Varun Gupta#19/4180-4;Jean Mairesse#87/1132	https://dblp.org/rec/journals/sigmetrics/BusicGM10.html
+2010	paper	On random walks in direction-aware network problems	Ali Tizghadam#68/3516;Alberto Leon-Garcia#58/4358	https://dblp.org/rec/journals/sigmetrics/TizghadamL10.html
+2010	paper	The average response time in a heavy-traffic srpt queue	Minghong Lin#20/906;Adam Wierman#56/4447;Bert Zwart#32/6762	https://dblp.org/rec/journals/sigmetrics/LinWZ10.html
+2010	paper	Heavy-traffic limits for nearly deterministic queues	Karl Sigman#39/5543;Ward Whitt#89/3911	https://dblp.org/rec/journals/sigmetrics/SigmanW10.html
+2010	paper	Diffusion limit of a two-class network: stationary distributions and interchange of limits	Heng-Qing Ye#69/3611;David D. Yao#y/DavidDYao	https://dblp.org/rec/journals/sigmetrics/YeY10.html
+2010	paper	A mean field approximation for the capacity of server-limited, gate-limited multi-server polling systems	Philippe Robert#97/736;Jim Roberts#88/5008	https://dblp.org/rec/journals/sigmetrics/RobertR10.html
+2010	paper	A fluid approximation for large-scale service systems	Yunan Liu#19/8783-2;Ward Whitt#89/3911	https://dblp.org/rec/journals/sigmetrics/LiuW10.html
+2010	paper	Mean field limit of non-smooth systems and differential inclusions	Nicolas Gast#64/4367;Bruno Gaujal#67/1197	https://dblp.org/rec/journals/sigmetrics/GastG10.html
+2010	paper	Revenue maximization through "smart" inventory management in reservation-based online advertising	Ana Radovanovic#63/5230;Assaf Zeevi#85/2086	https://dblp.org/rec/journals/sigmetrics/RadovanovicZ10.html
+2010	paper	On the validity of the fixed point equation and decoupling assumption for analyzing the 802.11 mac protocol	Jeong-woo Cho#42/1986;Jean-Yves Le Boudec#l/JYLeBoudec;Yuming Jiang#52/146	https://dblp.org/rec/journals/sigmetrics/ChoBJ10.html
+2010	paper	Equalizing throughputs in random-access networks	Peter M. van de Ven#20/8199;Sem C. Borst#b/SemCBorst;Dee Denteneer#93/68;A. J. E. M. Janssen#j/AugustusJEMJanssen;J. S. H. van Leeuwaarden#j/JohanvanLeeuwaarden	https://dblp.org/rec/journals/sigmetrics/VenBDJL10.html
+2010	paper	Reducing collision probability on a shared medium using a variational method	Michel Marot#27/6088;Vincent Gauthier#10/5018	https://dblp.org/rec/journals/sigmetrics/MarotG10.html
+2010	paper	On approximations for multiple multidimensional stochastic knapsacks	Yingdong Lu#21/2133;Mark S. Squillante#67/3865	https://dblp.org/rec/journals/sigmetrics/LuS10.html
+2010	paper	Decomposition results for an m/m/k with staggered setup	Anshul Gandhi#62/2403;Mor Harchol-Balter#01/3967;Ivo J. B. F. Adan#23/3380	https://dblp.org/rec/journals/sigmetrics/GandhiHA10.html
+2010	paper	On the economics of information security: the problem of designing optimal cyber-insurance contracts	Ranjan Pal#78/790;Leana Golubchik#g/LeanaGolubchik	https://dblp.org/rec/journals/sigmetrics/PalG10.html
+2010	paper	Resiliency of distributed clock synchronization networks	Parijat Dube#77/277;Li Zhang#89/5992-2	https://dblp.org/rec/journals/sigmetrics/DubeZ10.html
+2011	session	Organizers		https://www.sigmetrics.org/sigmetrics2011/mama_schedule.shtml
+2011	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/sigmetrics2011/mama_schedule.shtml
+2011	session	Papers		https://www.sigmetrics.org/sigmetrics2011/mama_schedule.shtml
+2011	paper	Path-vector routing stability analysis	Dimitri Papadimitriou#29/1825;Florin Coras#46/8705;Albert Cabellos#42/2223	https://dblp.org/rec/journals/sigmetrics/PapadimitriouCC11.html
+2011	paper	A deterministic algorithm of single failed node recovery in MSR-based distributed storage systems	Haotian Zhao#92/11205;Yinlong Xu#40/689-1	https://dblp.org/rec/journals/sigmetrics/ZhaoX11.html
+2011	paper	Robust heterogeneous data center design: a principled approach	Siddharth Garg#94/3807;Shreyas Sundaram#51/3744;Hiren D. Patel#65/5699	https://dblp.org/rec/journals/sigmetrics/GargSP11.html
+2011	paper	On robust wireless network optimization using network criticality	Ali Tizghadam#68/3516;Alberto Leon-Garcia#58/4358;Hassan Naser#37/4143	https://dblp.org/rec/journals/sigmetrics/TizghadamLN11.html
+2011	paper	Diffusion and cascading behavior in random networks	Marc Lelarge#21/462	https://dblp.org/rec/journals/sigmetrics/Lelarge11.html
+2011	paper	Search in non-homogenous random environments?	Omer H. Abdelrahman#03/7171;Erol Gelenbe#g/ErolGelenbe	https://dblp.org/rec/journals/sigmetrics/AbdelrahmanG11.html
+2011	paper	On estimation problems for the G/G/∞ Queue	Hanhua Feng#83/1026;Parijat Dube#77/277;Li Zhang#89/5992-2	https://dblp.org/rec/journals/sigmetrics/FengDZ11.html
+2011	paper	Dispatching to incentivize fast service in multi-server queues	Sherwin Doroudi#87/11206;Ragavendran Gopalakrishnan#g/RGopalakrishnan;Adam Wierman#56/4447	https://dblp.org/rec/journals/sigmetrics/DoroudiGW11.html
+2011	paper	The power of partial power of two choices	Osman T. Akgun#80/11206;Rhonda Righter#37/4845;Ronald Wolff#14/8799	https://dblp.org/rec/journals/sigmetrics/AkgunRW11.html
+2011	paper	Settling for less: a QoS compromise mechanism for opportunistic mobile networks	Ranjan Pal#78/790;Sokol Kosta#21/9006;Pan Hui#62/1272-1	https://dblp.org/rec/journals/sigmetrics/PalKH11.html
+2011	paper	Investigating the effect of node heterogeneity and network externality on security adoption	Zichao Yang#07/8707;John C. S. Lui#l/JohnCSLui	https://dblp.org/rec/journals/sigmetrics/YangL11.html
+2011	paper	Implications of peer selection strategies by publishers on the performance of P2P swarming systems	Daniel Sadoc Menasché#44/4915;Antônio Augusto de Aragão Rocha#209/2422;Edmundo de Souza e Silva#96/5137;Don Towsley#t/DonaldFTowsley;Rosa Maria Meri Leão#l/RosaMMLeao	https://dblp.org/rec/journals/sigmetrics/MenascheRSTL11.html
+2011	paper	How impatience affects the performance and scalability of P2P video-on-demand systems	Samuli Aalto#70/4170;Pasi E. Lassila#45/159;Petri Savolainen#78/473;Sasu Tarkoma#66/5629	https://dblp.org/rec/journals/sigmetrics/AaltoLST11.html
+2012	session	Organizers		https://www.sigmetrics.org/mama/2012/program.shtml
+2012	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/2012/program.shtml
+2012	session	Papers		https://www.sigmetrics.org/mama/2012/program.shtml
+2012	paper	Uptime and downtime analysis for hierarchical redundant systems in telecommunications	Edward G. Coffman Jr.#c/EdwardGCoffmanJr;Yakov A. Kogan#45/150;Wai Sum Lai#67/6470;V. Ramaswami#48/2625	https://dblp.org/rec/journals/sigmetrics/CoffmanKLR12.html
+2012	paper	Optimal congestion control of TCP flows for internet routers	Konstantin Avrachenkov#a/KonstantinAvrachenkov;Urtzi Ayesta#01/2893;Josu Doncel#119/4786;Peter Jacko#31/1866	https://dblp.org/rec/journals/sigmetrics/AvrachenkovADJ12.html
+2012	paper	Temporal load balancing for distributed backup scheduling	Angela Schörgendorfer#125/8095;Peter M. van de Ven#20/8199;Bo Zhang#36/2259	https://dblp.org/rec/journals/sigmetrics/SchorgendorferVZ12.html
+2012	paper	Efficient replication in multi-regional peer-supported VoD systems	Yuval Rochman#122/1265;Hanoch Levy#26/4332;Eli Brosh#75/1552	https://dblp.org/rec/journals/sigmetrics/RochmanLB12.html
+2012	paper	Pricing and queueing	Christian Borgs#b/ChristianBorgs;Jennifer T. Chayes#c/JenniferTChayes;Sherwin Doroudi#87/11206;Mor Harchol-Balter#01/3967;Kuang Xu#67/1187	https://dblp.org/rec/journals/sigmetrics/BorgsCDHX12.html
+2012	paper	Stochastic bounds for randomized load balancing	Antonie S. Godtschalk#125/8058;Florin Ciucu#63/4153	https://dblp.org/rec/journals/sigmetrics/GodtschalkC12.html
+2012	paper	Estimating queue length distributions for queues with random arrivals	Daniel S. Myers#05/1975;Mary K. Vernon#v/MaryKVernon	https://dblp.org/rec/journals/sigmetrics/MyersV12.html
+2012	paper	Modeling response times in the Google ROADEF/EURO challenge	Paolo Cremonesi#03/3233;Andrea Sansottera#43/8216	https://dblp.org/rec/journals/sigmetrics/CremonesiS12.html
+2012	paper	Provisioning for large scale loss network systems with applications in cloud computing	Yue Tan#28/4386;Yingdong Lu#21/2133;Cathy H. Xia#x/CathyHXia	https://dblp.org/rec/journals/sigmetrics/TanLX12.html
+2012	paper	CyberInsurance for cybersecurity a topological take on modulating insurance premiums	Ranjan Pal#78/790;Pan Hui#62/1272-1	https://dblp.org/rec/journals/sigmetrics/PalH12.html
+2012	paper	Meeting the fairness deadline in speed scaling systems: is turbocharging enough?	B. Maryam Elahi#09/4086;Carey Williamson#65/2966;Philipp Woelfel#w/PhilippWoelfel	https://dblp.org/rec/journals/sigmetrics/ElahiWW12.html
+2012	paper	Analysis of SITA queues with many servers and spacetime geometry	Eitan Bachmat#b/EitanBachmat;Assaf Natanzon#78/5258	https://dblp.org/rec/journals/sigmetrics/BachmatN12.html
+2012	paper	RateOptimal scheduling schemes for asynchronous InputQueued packet switches	Thomas Bonald#313/7424;Davide Cuda#01/5152	https://dblp.org/rec/journals/sigmetrics/BonaldC12.html
+2012	paper	Online optimization with switching cost	Minghong Lin#20/906;Adam Wierman#56/4447;Alan Roytman#02/7164;Adam Meyerson#m/AMeyerson;Lachlan L. H. Andrew#22/58	https://dblp.org/rec/journals/sigmetrics/LinWRMA12.html
+2012	paper	Farout vertices in weighted repeated configuration model	Bartlomiej Blaszczyszyn#88/4182;Kumar Gaurav#119/5082	https://dblp.org/rec/journals/sigmetrics/BlaszczyszynG12.html
+2012	paper	Replaying the geometric growth of complex networks and application to the AS internet	Fragkiskos Papadopoulos#01/4127;Constantinos Psomas#85/11470;Dmitri V. Krioukov#k/DVKrioukov	https://dblp.org/rec/journals/sigmetrics/PapadopoulosPK12.html
+2012	paper	Network criticality in vehicular networks	Ali Tizghadam#68/3516;Weiwei Li#45/3709-4;Alberto Leon-Garcia#58/4358	https://dblp.org/rec/journals/sigmetrics/TizghadamLL12.html
+2013	session	Organizers		https://www.sigmetrics.org/mama/2013/program.shtml
+2013	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/2013/program.shtml
+2013	session	Papers		https://www.sigmetrics.org/mama/2013/program.shtml
+2013	paper	Analysis of the GSTF disk scheduling algorithm	Eitan Bachmat#b/EitanBachmat;Ilan Elhanan#141/3684	https://dblp.org/rec/journals/sigmetrics/BachmatE13.html
+2013	paper	Joint optimization of overlapping phases in MapReduce	Minghong Lin#20/906;Li Zhang#89/5992-2;Adam Wierman#56/4447;Jian Tan#51/2627-1	https://dblp.org/rec/journals/sigmetrics/LinZWT13.html
+2013	paper	Random access in wireless networks: how much aggressiveness can cause instability?	Javad Ghaderi#70/1367;Sem C. Borst#b/SemCBorst;Phil Whiting#21/6087	https://dblp.org/rec/journals/sigmetrics/GhaderiBW13.html
+2013	paper	Queues with skill based parallel servers and a FCFS infinite matching model	Ivo J. B. F. Adan#23/3380;Marko A. A. Boon#58/7602;Ana Busic#57/3580;Jean Mairesse#87/1132;Gideon Weiss#19/5473	https://dblp.org/rec/journals/sigmetrics/AdanBBMW13.html
+2013	paper	Dynamic price optimization for an M/M/k/N queue with several customer types	Eugene A. Feinberg#77/7006;Fenghsu Yang#48/2995	https://dblp.org/rec/journals/sigmetrics/FeinbergY13.html
+2013	paper	Pricing of service in clouds: optimal response and strategic interactions	Bhuvan Urgaonkar#61/6430;George Kesidis#79/5571;Uday V. Shanbhag#76/8131;Cheng Wang#54/2062-14	https://dblp.org/rec/journals/sigmetrics/UrgaonkarKSW13.html
+2013	paper	Phase transition of multi-state diffusion process in networks	Sungsu Lim#34/10641;Kyomin Jung#48/3867;John C. S. Lui#l/JohnCSLui	https://dblp.org/rec/journals/sigmetrics/LimJL13.html
+2013	paper	Probing a M/G/1 queue with general input and service times	Nelson Antunes#48/1570;Gonçalo Jacinto#33/5824;António Pacheco#83/5463	https://dblp.org/rec/journals/sigmetrics/AntunesJP13.html
+2013	paper	Sojourn time distributions in tandem batch-networks	Peter G. Harrison#h/PeterGHarrison	https://dblp.org/rec/journals/sigmetrics/Harrison13.html
+2013	paper	Queueing with future information	Joel Spencer#s/JoelHSpencer;Madhu Sudan#s/MadhuSudan;Kuang Xu#67/1187	https://dblp.org/rec/journals/sigmetrics/SpencerSX13.html
+2013	paper	A martingale-envelope and applications	Felix Poloczek#127/6749;Florin Ciucu#63/4153	https://dblp.org/rec/journals/sigmetrics/PoloczekC13.html
+2013	paper	Fluid approximations of many-server queues with delayed feedback and heterogeneous service and patience times	Weining Kang#141/3472;Hongyuan Lu#139/4326;Guodong Pang#56/7602	https://dblp.org/rec/journals/sigmetrics/KangLP13.html
+2013	paper	Diffusion approximations for large-scale buffered systems	A. B. Dieker#40/1805;Tonghoon Suk#146/7836	https://dblp.org/rec/journals/sigmetrics/DiekerS13.html
+2013	paper	Asymptotics of a class of resource planning problems	Yingdong Lu#21/2133;Mark S. Squillante#67/3865;David D. Yao#y/DavidDYao	https://dblp.org/rec/journals/sigmetrics/LuSY13.html
+2013	paper	Interchange of limits in heavy traffic analysis under a moment condition	Heng-Qing Ye#69/3611;David D. Yao#y/DavidDYao	https://dblp.org/rec/journals/sigmetrics/YeY13.html
+2013	paper	A particle process underlying SSD storage structures	Edward G. Coffman Jr.#c/EdwardGCoffmanJr;Petar Momcilovic#91/2023	https://dblp.org/rec/journals/sigmetrics/CoffmanM13.html
+2013	paper	Rewards, costs and flexibility in dynamic resource allocation: a stochastic optimal control approach	Xuefeng Gao#19/10560;Yingdong Lu#21/2133;Mayank Sharma#88/215;Mark S. Squillante#67/3865;J. W. Bosman#32/8968	https://dblp.org/rec/journals/sigmetrics/GaoLSSB13a.html
+2014	session	Organizers		https://www.sigmetrics.org/mama/2014/program.shtml
+2014	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/2014/program.shtml
+2014	session	Papers		https://www.sigmetrics.org/mama/2014/program.shtml
+2014	paper	A sensor node with energy harvesting	Erol Gelenbe#g/ErolGelenbe	https://dblp.org/rec/journals/sigmetrics/Gelenbe14.html
+2014	paper	A cooperative sequential adsorption model for wireless gossiping	Thomas M. M. Meyfroyt#146/7823	https://dblp.org/rec/journals/sigmetrics/Meyfroyt14.html
+2014	paper	Maximum entropy traffic matrix synthesis	Paul Tune#99/4473;Matthew Roughan#72/6960	https://dblp.org/rec/journals/sigmetrics/TuneR14.html
+2014	paper	Scaling of capacity and reliability in data center networks	Milan Bradonjic#29/5448;Iraj Saniee#45/170;Indra Widjaja#78/2629	https://dblp.org/rec/journals/sigmetrics/BradonjicSW14.html
+2014	paper	Efficient resource placement in cloud computing and network applications	Yuval Rochman#122/1265;Hanoch Levy#26/4332;Eli Brosh#75/1552	https://dblp.org/rec/journals/sigmetrics/RochmanLB14.html
+2014	paper	Modeling crowdsourcing systems: design and analysis of incentive mechanism and rating system	Hong Xie#39/3657-4;John C. S. Lui#l/JohnCSLui	https://dblp.org/rec/journals/sigmetrics/XieL14.html
+2014	paper	Modeling D2D communications with LTE and WiFi	Arash Asadi#57/8044;Peter Jacko#31/1866;Vincenzo Mancuso#46/1660	https://dblp.org/rec/journals/sigmetrics/AsadiJM14.html
+2014	paper	Egalitarian fairness framework for joint rate and power optimization in wireless networks	Liang Zheng#61/7360-2;Chee-Wei Tan#04/3030	https://dblp.org/rec/journals/sigmetrics/ZhengT14.html
+2014	paper	Asymptotic optimality of constant capacity allocation policies for dynamic resource planning	David A. Goldberg#39/6353;Dimitriy A. Katz#36/6476;Yingdong Lu#21/2133;Mayank Sharma#88/215;Mark S. Squillante#67/3865	https://dblp.org/rec/journals/sigmetrics/GoldbergKLSS14.html
+2014	paper	Asymptotic optimality of BestFit for stochastic bin packing	Javad Ghaderi#70/1367;Yuan Zhong#20/8000-1;R. Srikant#s/RSrikant	https://dblp.org/rec/journals/sigmetrics/GhaderiZS14.html
+2014	paper	On the impact of subgraph insertion or removal on Moore-Penrose Laplacian and resistance distance	Ali Tizghadam#68/3516;Alberto Leon-Garcia#58/4358	https://dblp.org/rec/journals/sigmetrics/TizghadamL14.html
+2014	paper	Tail asymptotics of the stationary distribution for a two-node generalized Jackson network	Masakiyo Miyazawa#50/5760	https://dblp.org/rec/journals/sigmetrics/Miyazawa14.html
+2014	paper	Improving the scalability of search in networks through multiple random walks	Mark S. Squillante#67/3865;Don Towsley#t/DonaldFTowsley;Sean Kenneth Barker#15/9256	https://dblp.org/rec/journals/sigmetrics/SquillanteTB14.html
+2015	session	Organizers		https://www.sigmetrics.org/mama/2015/program.shtml
+2015	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/2015/program.shtml
+2015	session	Papers		https://www.sigmetrics.org/mama/2015/program.shtml
+2015	paper	Analysis of the Energy-Response Time Tradeoff for Delayed Mobile Cloud Offloading	Huaming Wu#00/4558;Yi Sun#65/2709;Katinka Wolter#10/5050	https://dblp.org/rec/journals/sigmetrics/WuSW15.html
+2015	paper	Greening Multi-Tenant Data Center Demand Response	Niangjun Chen#117/9359;Xiaoqi Ren#146/8107;Shaolei Ren#60/4548;Adam Wierman#56/4447	https://dblp.org/rec/journals/sigmetrics/ChenRRW15.html
+2015	paper	Proactive Serving Decreases User Delay Exponentially	Shaoquan Zhang#81/8398;Longbo Huang#79/7077;Minghua Chen#12/4395-1;Xin Liu#76/1820-2	https://dblp.org/rec/journals/sigmetrics/ZhangHCL15.html
+2015	paper	Speculation-aware Cluster Scheduling	Xiaoqi Ren#146/8107;Ganesh Ananthanarayanan#08/5351;Adam Wierman#56/4447;Minlan Yu#89/6345	https://dblp.org/rec/journals/sigmetrics/RenAWY15.html
+2015	paper	Maximum Likelihood Estimation of Closed Queueing Network Demands from Queue Length Data	Weikun Wang#121/4448;Giuliano Casale#16/2365	https://dblp.org/rec/journals/sigmetrics/WangC15.html
+2015	paper	Network calculus for parallel processing	George Kesidis#79/5571;Yuquan Shan#150/6375;Bhuvan Urgaonkar#61/6430;Jörg Liebeherr#l/JLiebeherr	https://dblp.org/rec/journals/sigmetrics/KesidisSUL15.html
+2015	paper	Exact Analysis of Some Split-Merge Queues	Pierre M. Fiorini#f/PMFiorini;Lester Lipsky#36/4654	https://dblp.org/rec/journals/sigmetrics/FioriniL15.html
+2015	paper	Queues with Redundancy: Latency-Cost Analysis	Gauri Joshi#119/3872;Emina Soljanin#00/6219;Gregory W. Wornell#94/5969	https://dblp.org/rec/journals/sigmetrics/JoshiSW15.html
+2015	paper	Maximizing Cache Hit Ratios by Variance Reduction	Daniel S. Berger#142/2630;Sebastian A. Henningsen#148/1961;Florin Ciucu#63/4153;Jens B. Schmitt#s/JensBSchmitt	https://dblp.org/rec/journals/sigmetrics/BergerHCS15.html
+2015	paper	Miss behavior for caching with lease	Jian Tan#51/2627-1;Li Zhang#89/5992-2;Yandong Wang#54/6926-1	https://dblp.org/rec/journals/sigmetrics/TanZW15.html
+2015	paper	On the Optimality of Greedy Garbage Collection for SSDs	Yudong Yang#38/5425;Vishal Misra#29/6724;Dan Rubenstein#r/DanRubenstein	https://dblp.org/rec/journals/sigmetrics/YangMR15.html
+2015	paper	On the Impossibility of Localizing Multiple Rumor Sources in a Line Graph	Sam Spencer#168/3522;R. Srikant#s/RSrikant	https://dblp.org/rec/journals/sigmetrics/SpencerS15.html
+2015	paper	The Power of Two Choices on Graphs: the Pair-Approximation is Accurate?	Nicolas Gast#64/4367	https://dblp.org/rec/journals/sigmetrics/Gast15.html
+2015	paper	Heavy-Traffic Behavior of the MaxWeight Algorithm in a Switch with Uniform Traffic	Siva Theja Maguluri#40/11045;R. Srikant#s/RSrikant	https://dblp.org/rec/journals/sigmetrics/MaguluriS15.html
+2015	paper	Approximate optimality with bounded regret in dynamic matching models	Ana Busic#57/3580;Sean P. Meyn#25/6516	https://dblp.org/rec/journals/sigmetrics/BuyicM15.html
+2015	paper	On the Control of Epidemic-Like Stochastic Processes with Time-Varying Behavior?	Yingdong Lu#21/2133;Mark S. Squillante#67/3865;Chai Wah Wu#40/1513;Bo Zhang#36/2259	https://dblp.org/rec/journals/sigmetrics/LuSWZ15.html
+2016	session	Organizers		https://www.sigmetrics.org/mama/2016/program.shtml
+2016	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/2016/program.shtml
+2016	session	Papers		https://www.sigmetrics.org/mama/2016/program.shtml
+2016	paper	Estimation of the traffic intensity in a piecewise-stationary Mt/Gt/1 queue with probing	Nelson Antunes#48/1570;Gonçalo Jacinto#33/5824;António Pacheco#83/5463;Cornelia Wichelhaus#w/CorneliaWichelhaus	https://dblp.org/rec/journals/sigmetrics/AntunesJPW16.html
+2016	paper	Construction of Lyapunov Functions via Relative Entropy with Application to Caching	Nicolas Gast#64/4367	https://dblp.org/rec/journals/sigmetrics/Gast16.html
+2016	paper	Search and Placement in Tiered Cache Networks	Guilherme de Melo Baptista Domingues#01/5053;Edmundo de Souza e Silva#96/5137;Rosa M. M. Leão#l/RosaMMLeao;Daniel S. Menasché#44/4915;Don Towsley#t/DonaldFTowsley	https://dblp.org/rec/journals/sigmetrics/DominguesSLMT16.html
+2016	paper	Generalization of Information Spreading Forensics via Sequential Dependent Snapshots	Kechao Cai#117/4384;Hong Xie#39/3657-4;John C. S. Lui#l/JohnCSLui	https://dblp.org/rec/journals/sigmetrics/CaiXL16.html
+2016	paper	Agreement in Spins and Social Networks	Erol Gelenbe#g/ErolGelenbe	https://dblp.org/rec/journals/sigmetrics/Gelenbe16.html
+2016	paper	Are Mean-field Games the Limits of Finite Stochastic Games?	Josu Doncel#119/4786;Nicolas Gast#64/4367;Bruno Gaujal#67/1197	https://dblp.org/rec/journals/sigmetrics/DoncelGG16.html
+2016	paper	Structure of Optimal Solutions to Periodic-Review Total-Cost Stochastic Inventory Control Problems	Eugene A. Feinberg#77/7006;Yan Liang#08/2359	https://dblp.org/rec/journals/sigmetrics/FeinbergL16.html
+2016	paper	Analysis of Downgrading for Resource Allocation	Christine Fricker#22/1355;Fabrice Guillemin#37/6765;Philippe Robert#97/736	https://dblp.org/rec/journals/sigmetrics/FrickerGR16.html
+2016	paper	Risk-Based Dynamic Allocation of Computing Resources	Yingdong Lu#21/2133;Siva Theja Maguluri#40/11045;Mark S. Squillante#67/3865;Chai Wah Wu#40/1513	https://dblp.org/rec/journals/sigmetrics/LuMSW16.html
+2016	paper	Inter-domain SDN: Analysing the Effects of Routing Centralization on BGP Convergence Time	Pavlos Sermpezis#128/5106;Xenofontas A. Dimitropoulos#88/3080	https://dblp.org/rec/journals/sigmetrics/SermpezisD16.html
+2016	paper	Understanding Response Time in the Redundancy-d System	Kristen Gardner#163/5559;Samuel Zbarsky#130/3692;Mark Velednitsky#187/5552;Mor Harchol-Balter#01/3967;Alan Scheller-Wolf#41/1698	https://dblp.org/rec/journals/sigmetrics/GardnerZVHS16.html
+2016	paper	Universality of Power-of-d Load Balancing Schemes	Debankur Mukherjee#183/1159;Sem C. Borst#b/SemCBorst;Johan van Leeuwaarden#j/JohanvanLeeuwaarden;Phil Whiting#21/6087	https://dblp.org/rec/journals/sigmetrics/MukherjeeBLW16.html
+2016	paper	To Lounge or to Queue Up	Sandeep Juneja#98/5399;D. Manjunath#71/5073	https://dblp.org/rec/journals/sigmetrics/JunejaM16.html
+2016	paper	Large-scale Service Systems with Packing Constraints and Heterogeneous Servers	Alexander L. Stolyar#65/4227	https://dblp.org/rec/journals/sigmetrics/Stolyar16.html
+2016	paper	Delay-Optimal Scheduling for Some Input-Queued Switches	Yingdong Lu#21/2133;Siva Theja Maguluri#40/11045;Mark S. Squillante#67/3865;Tonghoon Suk#146/7836	https://dblp.org/rec/journals/sigmetrics/LuMSS16.html
+2017	session	Organizers		https://www.sigmetrics.org/mama/2017/program.shtml
+2017	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/2017/program.shtml
+2017	session	Papers		https://www.sigmetrics.org/mama/2017/program.shtml
+2017	paper	On the Optimality of Reflection Control, with Production-Inventory Applications	Jiankui Yang#13/3116;David D. Yao#y/DavidDYao;Heng-Qing Ye#69/3611	https://dblp.org/rec/journals/sigmetrics/YangYY17.html
+2017	paper	Strongly Polynomial Algorithms for Transient and Average-Cost MDPs	Eugene A. Feinberg#77/7006;Jefferson Huang#127/9230	https://dblp.org/rec/journals/sigmetrics/FeinbergH17.html
+2017	paper	Boosting Service Capacity via Adaptive Task Replication	Gauri Joshi#119/3872	https://dblp.org/rec/journals/sigmetrics/Joshi17.html
+2017	paper	Effective Straggler Mitigation: Which Clones Should Attack and When?	Mehmet Fatih Aktas#161/6584;Pei Peng#207/7514;Emina Soljanin#00/6219	https://dblp.org/rec/journals/sigmetrics/AktasPS17.html
+2017	paper	Networked Cournot Competition in Platform Markets: Access Control and Efficiency Loss	Weixuan Lin#137/8686;John Z. F. Pang#142/4208;Eilyan Bitar#47/9187;Adam Wierman#56/4447	https://dblp.org/rec/journals/sigmetrics/LinPBW17.html
+2017	paper	When is Anarchy Beneficial?	Tyler Maxey#207/8696;Hakjin Chung#207/8798;Hyun-Soo Ahn#25/373;Rhonda Righter#37/4845	https://dblp.org/rec/journals/sigmetrics/MaxeyCAR17.html
+2017	paper	Hit Rate vs. Hit Probability Based Cache Utility Maximization	Nitish K. Panigrahy#151/0080;Jian Li#33/5448-8;Don Towsley#t/DonaldFTowsley	https://dblp.org/rec/journals/sigmetrics/PanigrahyLT17.html
+2017	paper	LRU Cache under Stationary Requests	Bo Jiang#34/2005-3;Philippe Nain#92/6042;Don Towsley#t/DonaldFTowsley	https://dblp.org/rec/journals/sigmetrics/JiangNT17.html
+2017	paper	Thinking Fast and Slow: Optimization Decomposition Across Timescales	Gautam Goel#56/5940;Niangjun Chen#117/9359;Adam Wierman#56/4447	https://dblp.org/rec/journals/sigmetrics/GoelCW17.html
+2017	paper	Distributed Optimization via Local Computation Algorithms	Palma London#127/7418;Niangjun Chen#117/9359;Shai Vardi#29/9507;Adam Wierman#56/4447	https://dblp.org/rec/journals/sigmetrics/LondonCVW17.html
+2017	paper	Electric vehicle charging: a queueing approach	Angelos Aveklouris#207/8813;Yorie Nakahira#13/11431;Maria Vlasiou#58/4236;Bert Zwart#32/6762	https://dblp.org/rec/journals/sigmetrics/AveklourisNVZ17.html
+2017	paper	Optimally Scheduling Jobs with Multiple Tasks	Ziv Scully#122/3070;Guy E. Blelloch#b/GEBlelloch;Mor Harchol-Balter#01/3967;Alan Scheller-Wolf#41/1698	https://dblp.org/rec/journals/sigmetrics/ScullyBHS17.html
+2017	paper	Large Deviations for Increasing Subsequences of Permutations and a Concurrency Application	Yuliy M. Baryshnikov#45/30;Abram Magner#141/2242	https://dblp.org/rec/journals/sigmetrics/BaryshnikovM17.html
+2017	paper	A Large-Scale Network with Moving Servers	Arnab Ganguly#116/4616-2;Kavita Ramanan#98/1785;Philippe Robert#97/736;Wen Sun#69/1010	https://dblp.org/rec/journals/sigmetrics/GangulyRRS17.html
+2017	paper	Join-Idle-Queue system with general service times: Large-scale limit of stationary distributions	Sergey Foss#32/8705;Alexander L. Stolyar#65/4227	https://dblp.org/rec/journals/sigmetrics/FossS17.html
+2017	paper	Nearly Completely Decomposable Epidemic-Like Stochastic Processes with Time-Varying Behavior	Yingdong Lu#21/2133;Mark S. Squillante#67/3865;Chai Wah Wu#40/1513	https://dblp.org/rec/journals/sigmetrics/LuSW17.html
+2018	session	Organizers		https://www.sigmetrics.org/mama/2018/program.shtml
+2018	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/2018/program.shtml
+2018	session	Papers		https://www.sigmetrics.org/mama/2018/program.shtml
+2018	paper	A Markov Decision Process Approach to Analyze Discount & Reputation Trade-offs in E-commerce Systems	Hong Xie#39/3657-4;John C. S. Lui#l/JohnCSLui	https://dblp.org/rec/journals/sigmetrics/XieL18.html
+2018	paper	A Modeling Approach to Classifying Malicious Cloud Users via Shuffling	Yudong Yang#38/5425;Vishal Misra#29/6724;Dan Rubenstein#r/DanRubenstein	https://dblp.org/rec/journals/sigmetrics/YangMR18.html
+2018	paper	SRPT for Multiserver Systems	Isaac Grosof#167/5100;Ziv Scully#122/3070;Mor Harchol-Balter#01/3967	https://dblp.org/rec/journals/sigmetrics/GrosofSH18.html
+2018	paper	Minimal-variance distributed scheduling under strict demands and deadlines	Yorie Nakahira#13/11431;Andrés Ferragut#91/5347;Adam Wierman#56/4447	https://dblp.org/rec/journals/sigmetrics/NakahiraFW18.html
+2018	paper	A Simple Steady-State Analysis of Load Balancing Algorithms in the Sub-Halfin-Whitt Regime	Xin Liu#76/1820-49;Lei Ying#27/4818	https://dblp.org/rec/journals/sigmetrics/LiuY18.html
+2018	paper	Join-Idle-Queue with Service Elasticity	Debankur Mukherjee#183/1159;Alexander L. Stolyar#65/4227	https://dblp.org/rec/journals/sigmetrics/MukherjeeS18.html
+2018	paper	Fair Allocation of Heterogeneous and InterchangeableResources	Xiao Sun#30/202-4;Tan N. Le#77/9920;Mosharaf Chowdhury#42/1518;Zhenhua Liu#02/1825-2	https://dblp.org/rec/journals/sigmetrics/SunLCL18.html
+2018	paper	On redundancy-d with cancel-on-start a.k.a Join-shortest-work (d)	Urtzi Ayesta#01/2893	https://dblp.org/rec/journals/sigmetrics/Ayesta18.html
+2018	paper	A queueing-theoretic model for resource allocation in one-dimensional distributed analytics network?	Nitish K. Panigrahy#151/0080;Prithwish Basu#31/5615;Don Towsley#t/DonaldFTowsley;Ananthram Swami#89/5072;Kevin S. Chan#129/2261;Kin K. Leung#04/2707	https://dblp.org/rec/journals/sigmetrics/PanigrahyBTSCL18.html
+2018	paper	A Refined Mean Field Approximation for Synchronous Population Processes	Nicolas Gast#64/4367;Diego Latella#90/2520;Mieke Massink#79/1724	https://dblp.org/rec/journals/sigmetrics/GastLM18.html
+2018	paper	Stability of a standard decentralised medium access	Seva Shneer#00/8705;Alexander L. Stolyar#65/4227	https://dblp.org/rec/journals/sigmetrics/ShneerS18.html
+2018	paper	OCCAM: An Optimization Based Approach to Network Inference	Anirudh Sabnis#194/2387;Ramesh K. Sitaraman#s/RameshKSitaraman;Donald F. Towsley#t/DonaldFTowsley	https://dblp.org/rec/journals/sigmetrics/SabnisST18.html
+2018	paper	Convex Prophet Inequalities	Junjie Qin#02/1454;Ram Rajagopal#69/3555;Shai Vardi#29/9507;Adam Wierman#56/4447	https://dblp.org/rec/journals/sigmetrics/QinRVW18.html
+2018	paper	Smoothed Online Convex Optimization via Online Balanced Descent	Gautam Goel#56/5940	https://dblp.org/rec/journals/sigmetrics/Goel18.html
+2018	paper	On Min-Max Optimization Over Large Data Sets	Soumyadip Ghosh#36/3881;Mark S. Squillante#67/3865;Ebisa D. Wollega#193/7468	https://dblp.org/rec/journals/sigmetrics/GhoshSW18.html
+2019	session	Organizers		https://www.sigmetrics.org/mama/2019/program.shtml
+2019	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/2019/program.shtml
+2019	session	Papers		https://www.sigmetrics.org/mama/2019/program.shtml
+2019	paper	Do we need two forms of feedback in the Rate Control Protocol (RCP)?	Abuthahir#228/6839;Gaurav Raina#83/6857;Thomas Voice#16/635	https://dblp.org/rec/journals/sigmetrics/AbuthahirRV19.html
+2019	paper	An Online Algorithm for Smoothed Online Convex Optimization	Gautam Goel#56/5940;Adam Wierman#56/4447	https://dblp.org/rec/journals/sigmetrics/GoelW19.html
+2019	paper	Optimal Posted Prices for Online Resource Allocation with Supply Costs	Xiaoqi Tan#139/4363;Alberto Leon-Garcia#58/4358;Danny H. K. Tsang#72/5231	https://dblp.org/rec/journals/sigmetrics/TanLT19.html
+2019	paper	Smart Dispatching in Heterogeneous Systems	Kristen Gardner#163/5559;Cole Stephens#255/0473	https://dblp.org/rec/journals/sigmetrics/GardnerS19.html
+2019	paper	Redundancy with Processor Sharing servers	Elene Anton#255/0454;Urtzi Ayesta#01/2893;Matthieu Jonckheere#17/2427;Ina Maria Verloop#07/5833	https://dblp.org/rec/journals/sigmetrics/AntonAJV19.html
+2019	paper	heSRPT: Optimal Scheduling of Parallel Jobs with Known Sizes	Benjamin Berg#203/8647;Rein Vesilo#32/6975;Mor Harchol-Balter#01/3967	https://dblp.org/rec/journals/sigmetrics/BergVH19.html
+2019	paper	Communication-Aware Scheduling of Precedence-Constrained Tasks	Yu Su#38/1070-13;Xiaoqi Ren#146/8107;Shai Vardi#29/9507;Adam Wierman#56/4447;Yuxiong He#50/174	https://dblp.org/rec/journals/sigmetrics/SuRVWH19.html
+2019	paper	Simple Near-Optimal Scheduling for the M/G/1	Ziv Scully#122/3070;Mor Harchol-Balter#01/3967;Alan Scheller-Wolf#41/1698	https://dblp.org/rec/journals/sigmetrics/ScullyHS19.html
+2019	paper	On the Stochastic Analysis of a Quantum Entanglement Switch	Gayane Vardoyan#148/6663;Saikat Guha#42/5459-1;Philippe Nain#92/6042;Don Towsley#t/DonaldFTowsley	https://dblp.org/rec/journals/sigmetrics/VardoyanGNT19.html
+2019	paper	Novel Solutions for Closed Queueing Networks with Load-Dependent Stations	Giuliano Casale#16/2365;Peter G. Harrison#h/PeterGHarrison;Ong Wai Hong#255/0345	https://dblp.org/rec/journals/sigmetrics/CasaleHH19.html
+2019	paper	Tighter Lyapunov Truncation for Multi-Dimensional Continuous Time Markov Chains with Known Moments	Gagan Somashekar#255/0512;Mohammad Delasay#80/10525;Anshul Gandhi#62/2403	https://dblp.org/rec/journals/sigmetrics/SomashekarDG19.html
+2019	paper	Heavy-traffic Analysis of the Generalized Switch under Multidimensional State Space Collapse	Daniela Hurtado-Lange#236/2708;Siva Theja Maguluri#40/11045	https://dblp.org/rec/journals/sigmetrics/Hurtado-LangeM19.html
+2020	session	Organizers		https://www.sigmetrics.org/mama/2020/program.shtml
+2020	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/2020/program.shtml
+2020	session	Papers		https://www.sigmetrics.org/mama/2020/program.shtml
+2020	paper	Using Graph Convolutional Networks to Compute Approximations of Dominant Eigenvectors	Ping-En Lu#207/2003;Cheng-Shang Chang#58/2564	https://dblp.org/rec/journals/sigmetrics/LuC20.html
+2020	paper	Competitive Algorithms for Minimizing the Maximum Age-of-Information	Rajarshi Bhattacharjee#255/5945;Abhishek Sinha#47/9175	https://dblp.org/rec/journals/sigmetrics/BhattacharjeeS20.html
+2020	paper	Worst Case Attacks on Distributed Resources Systems	Hanoch Levy#26/4332;Jhonatan Tavori#280/0881	https://dblp.org/rec/journals/sigmetrics/LevyT20.html
+2020	paper	Performance analysis, Optimization and Optics	Eitan Bachmat#b/EitanBachmat;Sveinung Erland#279/9975	https://dblp.org/rec/journals/sigmetrics/BachmatE20.html
+2020	paper	Routing into parallel collision channels	Mandar Datar#141/0549;Eitan Altman#a/EitanAltman;Ghilas Ferrat#280/0495	https://dblp.org/rec/journals/sigmetrics/DatarAF20.html
+2020	paper	A mean field analysis of a stochastic model for reservation in car-sharing systems	Christine Fricker#22/1355;Hanene Mohamed#80/262;Cedric Bourdais#280/0916	https://dblp.org/rec/journals/sigmetrics/FrickerMB20.html
+2020	paper	Machine Learning Data Center Workloads Using Generative Adversarial Networks	Boudewijn R. Haverkort#h/BRHaverkort;Felix Finkbeiner#280/0977;Pieter-Tjerk de Boer#b/PieterTjerkdeBoer	https://dblp.org/rec/journals/sigmetrics/HaverkortFB20.html
+2020	paper	Caches and Timelines Operate Under Heavy Traffic	Daniel S. Menasché#44/4915;Mark Shifrin#10/6671;Eduardo M. Hargreaves#27/9959	https://dblp.org/rec/journals/sigmetrics/MenascheSH20.html
+2020	paper	TB/GI/1 queues with arrival traffic envelopes	George Kesidis#79/5571;Takis Konstantopoulos#39/6218	https://dblp.org/rec/journals/sigmetrics/KesidisK20.html
+2020	paper	A General	Jazeem Abdul Jaleel#251/9347;Alexander Wickeham#268/5400;Sherwin Doroudi#87/11206;Kristen Gardner#163/5559	https://dblp.org/rec/journals/sigmetrics/JaleelWDG20.html
+2020	paper	Optimal Multiserver Scheduling with Unknown Job Sizes in Heavy Traffic	Ziv Scully#122/3070;Isaac Grosof#167/5100;Mor Harchol-Balter#01/3967	https://dblp.org/rec/journals/sigmetrics/ScullyGH20.html
+2020	paper	Optimal Delay-Cost Scheduling Control in Fluid Models of General nxn Input-Queued Switches	Yingdong Lu#21/2133;Mark S. Squillante#67/3865;Tonghoon Suk#146/7836	https://dblp.org/rec/journals/sigmetrics/LuSS20.html
+2021	session	Organizers		https://www.sigmetrics.org/mama/2021/program.shtml
+2021	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/2021/program.shtml
+2021	session	Papers		https://www.sigmetrics.org/mama/2021/program.shtml
+2021	paper	Learning-Augmented Energy-Aware Scheduling of Precedence-Constrained Tasks	Yu Su#38/1070-13;Jannie Yu#327/8161;Vivek Anand#123/1458;Adam Wierman#56/4447	https://dblp.org/rec/journals/sigmetrics/SuYAW22.html
+2021	paper	The Privacy Paradox and Optimal Bias-Variance Trade-offs in Data Acquisition	Guocheng Liao#213/0876;Yu Su#38/1070-13;Juba Ziani#157/3784;Adam Wierman#56/4447;Jianwei Huang#77/623-1	https://dblp.org/rec/journals/sigmetrics/LiaoSZWH22.html
+2021	paper	Continual Versus Occasional Spreading In Networks: Modeling Spreading Thresholds In Epidemic Processes	Jhonatan Tavori#280/0881;Hanoch Levy#26/4332	https://dblp.org/rec/journals/sigmetrics/TavoriL22.html
+2021	paper	Mean field analysis for bike and e-bike sharing systems	Julien Ancel#327/7861;Christine Fricker#22/1355;Hanene Mohamed#80/262	https://dblp.org/rec/journals/sigmetrics/AncelFM22.html
+2021	paper	A Resource Sharing Game for the Freshness of Status Updates	Fernando Miguelez#322/4248;Josu Doncel#119/4786;Urtzi Ayesta#01/2893	https://dblp.org/rec/journals/sigmetrics/MiguelezDA22.html
+2021	paper	When Does the Gittins Policy Have Asymptotically Optimal Response Time Tail?	Ziv Scully#122/3070;Lucas van Kreveld#266/2372	https://dblp.org/rec/journals/sigmetrics/ScullyK22.html
+2021	paper	Performance Analysis of A Queueing System with Server Arrival and Departure	Yingdong Lu#21/2133	https://dblp.org/rec/journals/sigmetrics/Lu22.html
+2021	paper	Capacity Scaling Augmented With Unreliable Machine Learning Predictions	Daan Rutten#272/8977;Debankur Mukherjee#183/1159	https://dblp.org/rec/journals/sigmetrics/RuttenM22.html
+2021	paper	EDF vehicle charging under deadline uncertainty	Andrés Ferragut#91/5347;Lucas Narbondo#327/7924;Fernando Paganini#42/6821	https://dblp.org/rec/journals/sigmetrics/FerragutNP22.html
+2021	paper	Rank estimation for (approximately) low-rank matrices	Niloofar Bayat#255/4879;Cody Morrin#223/1746;Yuheng Wang#85/4469;Vishal Misra#29/6724	https://dblp.org/rec/journals/sigmetrics/BayatMWM22.html
+2021	paper	Are Covert DDoS Attacks Facing Multi-Feature Detectors Feasible?	Amir Reza Ramtin#267/7626;Don Towsley#t/DonaldFTowsley;Philippe Nain#92/6042;Edmundo de Souza e Silva#96/5137;Daniel Sadoc Menasché#44/4915	https://dblp.org/rec/journals/sigmetrics/RamtinTNSM22.html
+2021	paper	Bounding Mean Slowdown in Multiserver Systems	Ziv Scully#122/3070	https://dblp.org/rec/journals/sigmetrics/Scully22.html
+2021	paper	Unbiased Gradient Estimation for Robust Optimization	Soumyadip Ghosh#36/3881;Mark S. Squillante#67/3865	https://dblp.org/rec/journals/sigmetrics/GhoshS22.html
+2022	session	Organizers		https://www.sigmetrics.org/mama/2022/program.shtml
+2022	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/2022/program.shtml
+2022	session	Papers		https://www.sigmetrics.org/mama/2022/program.shtml
+2022	paper	Ergodicity of Time Reversal Process of Stochastic Consensus Formation and Its Application	Shigeo Shioda#98/2475;Kenta Takehara#354/1301	https://dblp.org/rec/journals/sigmetrics/ShiodaT22.html
+2022	paper	Queueing-Network Based Applications Under Worst-case Attacks	Jhonatan Tavori#280/0881;Hanoch Levy#26/4332	https://dblp.org/rec/journals/sigmetrics/TavoriL22a.html
+2022	paper	Dynamic Learning in Large Matching Markets	Anand Kalvit#223/9514;Assaf Zeevi#85/2086	https://dblp.org/rec/journals/sigmetrics/KalvitZ22.html
+2022	paper	DOLL: Distributed OnLine Learning Using Preemptible Cloud Instances	Harry H. Jiang#356/9189;Xiaoxi Zhang#62/5337-1;Carlee Joe-Wong#40/9937	https://dblp.org/rec/journals/sigmetrics/JiangZJ22.html
+2022	paper	Sojourn Time Minimization of Successful Jobs	Yuan Yao#25/4120;Marco Paolieri#07/165;Leana Golubchik#g/LeanaGolubchik	https://dblp.org/rec/journals/sigmetrics/YaoPG22.html
+2022	paper	Optimal Round-Robin Routing to Parallel Servers in Heavy Traffic	Heng-Qing Ye#69/3611	https://dblp.org/rec/journals/sigmetrics/Ye22.html
+2022	paper	Scheduling under redundancy	Elene Anton#255/0454;Rhonda Righter#37/4845;Ina Maria Verloop#07/5833	https://dblp.org/rec/journals/sigmetrics/AntonRV22.html
+2022	paper	Online Selection with Convex Costs	Xiaoqi Tan#139/4363;Siyuan Yu#84/11243;Raouf Boutaba#b/RaoufBoutaba	https://dblp.org/rec/journals/sigmetrics/TanYB22.html
+2022	paper	Optimized numerical inverse Laplace transformation	Illés Horváth#59/7058;András Mészáros#124/6083;Miklós Telek#51/1636	https://dblp.org/rec/journals/sigmetrics/HorvathMT22.html
+2022	paper	CVaR Optimization for MDPs: Existence and Computation of Optimal Policies	Rui Ding#55/5564-10;Eugene A. Feinberg#77/7006	https://dblp.org/rec/journals/sigmetrics/DingF22.html
+2022	paper	On Quantum Algorithms for Random Walks in the Nonnegative Quarter Plane	Vasileios Kalantzis#189/1234;Mark S. Squillante#67/3865;Shashanka Ubaru#164/7307;Lior Horesh#14/10384	https://dblp.org/rec/journals/sigmetrics/KalantzisSUH22.html
+2023	session	Organizers		https://www.sigmetrics.org/mama/2023/program.shtml
+2023	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/2023/program.shtml
+2023	session	Papers		https://www.sigmetrics.org/mama/2023/program.shtml
+2023	paper	Switching Constrained Online Convex Optimization with Predictions and Feedback Delays	Weici Pan#305/3694;Zhenhua Liu#02/1825	https://dblp.org/rec/journals/sigmetrics/PanL23.html
+2023	paper	New Stability Results for Multiserver-job Models via Product-form Saturated Systems	Isaac Grosof#167/5100;Mor Harchol-Balter#01/3967;Alan Scheller-Wolf#41/1698	https://dblp.org/rec/journals/sigmetrics/GrosofHS23.html
+2023	paper	The stationary distribution of the redundancy-d model with random order of service	Elene Anton#255/0454;Kristy Gardner#163/5559	https://dblp.org/rec/journals/sigmetrics/AntonG23.html
+2023	paper	Insensitivity for Loss Systems with Compatibilities	Runhan Xie#365/9201;Kristen Gardner#163/5559;Rhonda Righter#37/4845	https://dblp.org/rec/journals/sigmetrics/XieGR23.html
+2023	paper	Fitting with matrix exponential mixtures generated by discrete probabilistic scaling	Julianna Bor#299/7855;Giuliano Casale#16/2365;William J. Knottenbelt#37/1901;Evgenia Smirni#s/EvgeniaSmirni;Andreas Stathopoulos#21/3612	https://dblp.org/rec/journals/sigmetrics/BorCKSS23.html
+2023	paper	Optimal Rate-Matrix Pruning For Heterogeneous Systems	Zhisheng Zhao#179/7255;Debankur Mukherjee#183/1159	https://dblp.org/rec/journals/sigmetrics/ZhaoM23.html
+2023	paper	Distributed Rate Scaling in Large-Scale Service Systems	Daan Rutten#272/8977;Martin Zubeldia#129/1064;Debankur Mukherjee#183/1159	https://dblp.org/rec/journals/sigmetrics/RuttenZM23.html
+2023	paper	Exponential Tail Bounds on Queues	Prakirt Raj Jhunjhunwala#243/0189;Daniela Hurtado-Lange#236/2708;Siva Theja Maguluri#40/11045	https://dblp.org/rec/journals/sigmetrics/JhunjhunwalaHM23.html
+2023	paper	On Ultra-Sharp Queueing Bounds	Florin Ciucu#63/4153;Sima Mehri#206/9032;Amr Rizk#30/6511	https://dblp.org/rec/journals/sigmetrics/CiucuMR23.html
+2023	paper	What is an Optimal Policy in Time-Average MDP?	Nicolas Gast#64/4367;Bruno Gaujal#67/1197;Kimang Khun#295/8885	https://dblp.org/rec/journals/sigmetrics/GastGK23.html
+2023	paper	Performance of the Gittins Policy in the G/G/1 and G/G/k, With and Without Setup Times	Yige Hong#301/8925;Ziv Scully#122/3070	https://dblp.org/rec/journals/sigmetrics/HongS23.html
+2023	paper	Reducing Heavy-Traffic Response Time with Asymmetric Dispatching	Runhan Xie#365/9201;Ziv Scully#122/3070	https://dblp.org/rec/journals/sigmetrics/XieS23.html
+2023	paper	Markov Decision Process Framework for Control-Based Reinforcement Learning	Yingdong Lu#21/2133;Mark S. Squillante#67/3865;Chai Wah Wu#40/1513	https://dblp.org/rec/journals/sigmetrics/LuSW23.html
+2024	session	Organizers		https://www.sigmetrics.org/mama/2024/program.shtml
+2024	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/2024/program.shtml
+2024	session	Programme		https://www.sigmetrics.org/mama/2024/program.shtml
+2024	talk	Online Conversion with Group Fairness Constraints	Hossein Nekouyan Jazi#390/0225;Faraz Zargari#364/2827;Bo Sun#35/892-4;Xiaoqi Tan#139/4363	https://www.sigmetrics.org/mama/2024/program.shtml
+2024	session	Papers		https://www.sigmetrics.org/mama/2024/program.shtml
+2024	paper	Risk-Sensitive Online Algorithms	Nicolas Christianson#322/8648;Bo Sun#35/892-4;Steven H. Low#l/StevenHLow;Adam Wierman#56/4447	https://dblp.org/rec/journals/sigmetrics/ChristiansonSLW24.html
+2024	paper	Timer-based pre-fetching for increasing hazard rates	Andrés Ferragut#91/5347;Matías Carrasco#354/9542;Fernando Paganini#42/6821	https://dblp.org/rec/journals/sigmetrics/FerragutCP24.html
+2024	paper	Hybrid Priority Queue and its Applications	Zhouzi Li#325/4839;Mor Harchol-Balter#01/3967;Alan Scheller-Wolf#41/1698	https://dblp.org/rec/journals/sigmetrics/LiHS24.html
+2024	paper	A Gittins Policy for Optimizing Tail Latency	Amit Harlev#333/5458;George Yu#48/11520;Ziv Scully#122/3070	https://dblp.org/rec/journals/sigmetrics/HarlevYS24.html
+2024	paper	Transform Analysis of Preemption Overhead in the M/G/1	Shefali Ramakrishna#356/9792;Ziv Scully#122/3070	https://dblp.org/rec/journals/sigmetrics/RamakrishnaS24.html
+2024	paper	Tail Optimality of the Nudge-M Scheduling Algorithm	Nils Charlet#372/1362;Benny Van Houdt#h/BennyVanHoudt	https://dblp.org/rec/journals/sigmetrics/CharletH24.html
+2024	paper	Bounds on M/G/k Scheduling Under Moderate Load Improving on SRPT-k and Tightening Lower Bounds	Isaac Grosof#167/5100;Ziyuan Wang#21/3543	https://dblp.org/rec/journals/sigmetrics/GrosofW24.html
+2024	paper	Simple Policies for Multiresource Job Scheduling	Zhongrui Chen#356/9704;Isaac Grosof#167/5100;Benjamin Berg#203/8647	https://dblp.org/rec/journals/sigmetrics/ChenGB24.html
+2024	paper	Optimizing Stochastic Control through State TransitionSeparability and Resource-Utility Exchange	Larkin Liu#236/5732;Shiqi Liu#136/9439;Matej Jusup#339/8758	https://dblp.org/rec/journals/sigmetrics/LiuLJ24.html
+2024	paper	Non-stationary Bandits with Heavy Tail	Weici Pan#305/3694;Zhenhua Liu#02/1825	https://dblp.org/rec/journals/sigmetrics/PanL24.html
+2024	paper	Pricing for Routing and Flow-Controlin Payment Channel Networks	Suryanarayana Sankagiri#185/3642;Bruce E. Hajek#h/BruceEHajek	https://dblp.org/rec/journals/sigmetrics/SankagiriH24.html
+2024	paper	Steady-State Convergence of the Continuous-Time JSQ System with General Distributions in Heavy Traffic	Jian Gang Dai#425/4525;Jin Guang#75/10186;Yaosheng Xu#250/2352	https://dblp.org/rec/journals/sigmetrics/DaiGX24.html
+2024	paper	On Quantum Algorithms for Efficient Solutions of General Classes of Structured Markov Processes	Vasileios Kalantzis#189/1234;Mark S. Squillante#67/3865;Shashanka Ubaru#164/7307	https://dblp.org/rec/journals/sigmetrics/KalantzisSU24.html
+2025	session	Organizers		https://www.sigmetrics.org/mama/2025/program.shtml
+2025	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/2025/program.shtml
+2025	session	Programme		https://www.sigmetrics.org/mama/2025/program.shtml
+2025	talk	On the Busy Cycle Maxima in a Heterogeneous Fork-Join Queue	Pierre M. Fiorini#f/PMFiorini	https://www.sigmetrics.org/mama/2025/program.shtml
+2025	talk	Real-Time Personalization with Simple Transformers	Lin An#117/0651;Andrew A. Li#152/1538;Vaisnavi Nemala#358/8642;Gabriel Visotsky#371/2956	https://www.sigmetrics.org/mama/2025/program.shtml
+2025	talk	Empirical Gittins: M/G/1 Scheduling from Job Size Samples	Shefali Ramakrishna#356/9792;Amit Harlev#333/5458;Ziv Scully#122/3070	https://www.sigmetrics.org/mama/2025/program.shtml
+2025	talk	Improving Upon the generalized c-mu rule: a Whittle approach	Zhouzi Li#325/4839;Keerthana Gurushankar#303/4881;Mor Harchol-Balter#01/3967;Alan Scheller-Wolf#41/1698	https://www.sigmetrics.org/mama/2025/program.shtml
+2025	talk	On Mixed-Precision Iterative Methods and Analysis for Nearly Completely Decomposable Markov Processes	Vasileios Kalantzis#189/1234;Mark S. Squillante#67/3865;Chai Wah Wu#40/1513	https://www.sigmetrics.org/mama/2025/program.shtml
+2025	talk	Robustness against Frustration in Community Detection	Lucas Lopes Felipe#352/2888;Konstantin Avrachenkov#a/KonstantinAvrachenkov;Daniel Sadoc Menasché#44/4915	https://www.sigmetrics.org/mama/2025/program.shtml
+2025	talk	Extending No-Regret Hopping in FMCW Radar Interference Avoidance	Yunian Pan#282/0796;Quanyan Zhu#03/6207	https://www.sigmetrics.org/mama/2025/program.shtml
+2025	talk	Optimal non-preemptive scheduling with time-varying non-observable channels	Thomas Hira#440/3793;Urtzi Ayesta#01/2893;Rhonda Righter#37/4845;Ina Maria Verloop#07/5833	https://www.sigmetrics.org/mama/2025/program.shtml
+2025	talk	Online Experimental Design for Network Tomography	Xuchuang Wang#319/5123;Yu-Zhen Janice Chen#227/7171;Matheus Guedes de Andrade#307/4617;Mohammad H. Hajiesmaili#49/7911;John C. S. Lui#l/JohnCSLui;Ting He#52/854-1;Donald F. Towsley#t/DonaldFTowsley	https://www.sigmetrics.org/mama/2025/program.shtml
+2025	talk	Stochastic Process Inference Without Trajectories: A Probabilistic Approach	David Hathcock#196/6582;Mark S. Squillante#67/3865;Yuhai Tu#35/2153	https://www.sigmetrics.org/mama/2025/program.shtml
+2026	session	Organizers		https://www.sigmetrics.org/mama/program.shtml
+2026	talk	Organizing committee	Mark S. Squillante [organizer]#67/3865	https://www.sigmetrics.org/mama/program.shtml
+2026	session	Programme		https://www.sigmetrics.org/mama/program.shtml
+2026	talk	A Hybrid Classical/Quantum Algorithm to Estimate Network Violation Probabilities	Kahlil Dozier#366/3398;Justin Beltran#390/1524;H. Matousek#;Dan Rubenstein#r/DanRubenstein	https://www.sigmetrics.org/mama/program.shtml
+2026	talk	Deep Learning Method for Stationary Distribution of RBM	Jian Gang Dai#79/4973;Zhanhao Zhang#290/4882	https://www.sigmetrics.org/mama/program.shtml
+2026	talk	Gaussian Partially Observable Inventory Control	Eugene A. Feinberg#77/7006;Jefferson Huang#127/9230;Pavlo O. Kasyanov#60/8904;T. O'Neill#	https://www.sigmetrics.org/mama/program.shtml
+2026	talk	Optimality Extension for Discounted Finite Markov Decision Processes	Eugene A. Feinberg#77/7006;Gaojin He#174/4389	https://www.sigmetrics.org/mama/program.shtml
+2026	talk	On the Convergence of Iterative Methods in Stochastic Computational Environments	Vasileios Kalantzis#189/1234;Mark S. Squillante#67/3865;Chai Wah Wu#40/1513	https://www.sigmetrics.org/mama/program.shtml
+2026	talk	On the Stability of Large MJQM With Correlated Arrivals	Diletta Olliaro#354/0152;György Dán#12/2336;Adityo Anggraito#306/9253;Andrea Marin#73/6512;Marco Ajmone Marsan#m/MarcoAjmoneMarsan	https://www.sigmetrics.org/mama/program.shtml
+2026	talk	Product Forms in Closed Order Independent Queues	Ziyuan Wang#21/3543;Isaac Grosof#167/5100	https://www.sigmetrics.org/mama/program.shtml
+2026	talk	Single-Server Size-Aware Scheduling with Abandonments	Ilan Adler#14/4190;Douglas G. Down#80/1851;Rhonda Righter#37/4845	https://www.sigmetrics.org/mama/program.shtml
+2026	talk	Non-preemptive Datacenter Scheduling via Scaling Cycles	Zhongrui Chen#356/9704;H. Yao#;Isaac Grosof#167/5100;Benjamin Berg#203/8647	https://www.sigmetrics.org/mama/program.shtml
+2026	talk	Zero-Waiting Load Balancing with Heterogeneous Servers in Heavy Traffic	Xin Liu#76/1820-49;Lei Ying#27/4818	https://www.sigmetrics.org/mama/program.shtml
+2026	talk	The Power of Clouds: The Power Metric for Cloud Auto-Scaling Under Attack	Jhonatan Tavori#280/0881;Gil Zussman#18/6910;Leonard Kleinrock#k/LKleinrock	https://www.sigmetrics.org/mama/program.shtml
+2026	talk	Optimization and Analysis of Resource Allocation in Quantum-Centric Supercomputing Environments	Mark S. Squillante#67/3865;Asser N. Tantawi#57/2116;Ming-Hung Chen#66/4912	https://www.sigmetrics.org/mama/program.shtml

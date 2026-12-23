@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2000,session,Organizers,,,,paws2000.txt
+1,2000,talk,Organizing committee,Krishna Kant (organizer),Organizers,,paws2000.txt
+1,2000,session,Papers,,,,paws2000.txt
+1,2000,paper,Scalable internet servers: issues and challenges,Krishna Kant; Prasant Mohapatra,Papers,,paws2000.txt
+1,2000,paper,Crawler-Friendly Web Servers,Onn Brandman; Junghoo Cho; Hector Garcia-Molina; Narayanan Shivakumar,Papers,,paws2000.txt
+1,2000,paper,Consistency and locking for distributing updates to web servers using a file system,Randal C. Burns; Darrell D. E. Long; Robert M. Rees,Papers,,paws2000.txt
+1,2000,paper,Providing a differentiated quality of service in a World Wide Web server,Nikolaos Vasiliou; Hanan Lutfiyya,Papers,,paws2000.txt
+1,2000,paper,Bistro: a framework for building scalable wide-area Upload applications,Samrat Bhattacharjee; William C. Cheng; Cheng-Fu Chou; Leana Golubchik; Samir Khuller,Papers,,paws2000.txt
+1,2000,paper,Minimizing the impact of orphan requests in e-commerce services,E. Kraemer; Goedson T. Paixão; Dorgival Olavo Guedes Neto; Wagner Meira Jr.; Virgílio A. F. Almeida,Papers,,paws2000.txt
+1,2000,paper,Pushing politely: improving Web responsiveness one packet at a time,Brian D. Davison; Vincenzo Liberatore,Papers,,paws2000.txt
+1,2000,paper,Characterizing Web user sessions,Martin F. Arlitt,Papers,,paws2000.txt
+1,2000,paper,End to End Performance Modeling of Web Sewer Architectures,R. Hadharan; Willa K. Ehrlich; D. Cura; Paul Reeser,Papers,,paws2000.txt
+2,2001,session,Organizers,,,,paws2001.txt
+2,2001,talk,Organizing committee,Krishna Kant (organizer),Organizers,,paws2001.txt
+2,2001,session,Papers,,,,paws2001.txt
+2,2001,paper,Current research trends in internet servers,Krishna Kant; Prasant Mohapatra,Papers,,paws2001.txt
+2,2001,paper,An optimal service ordering for a world wide web server,Amy Csizmar Dalal; Scott Jordan,Papers,,paws2001.txt
+2,2001,paper,Web switch support for differentiated services,Valeria Cardellini; Emiliano Casalicchio; Michele Colajanni; Marco Mambelli,Papers,,paws2001.txt
+2,2001,paper,Kernel-based control of persistent web server connections,Thiemo Voigt; Per Gunningberg,Papers,,paws2001.txt
+2,2001,paper,Boosting I/O performance of internet servers with user-level custom file systems,Jun Wang; Rui Min; Zhuying Wu; Yiming Hu,Papers,,paws2001.txt
+2,2001,paper,Coordinated data prefetching by utilizing reference information at both proxy and web servers,Xin Chen; Xiaodong Zhang,Papers,,paws2001.txt
+2,2001,paper,Improving the service time of web clients using server redirection,Oscar Ardaiz; Felix Freitag; Leandro Navarro,Papers,,paws2001.txt

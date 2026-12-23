@@ -1,0 +1,5 @@
+# One row per edition of HotMetrics. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2008	1	sigmetrics	June 2-6, 2008	Annapolis, MD, USA	https://dl.acm.org/toc/sigmetrics/2008/36/2
+2	2009	2	sigmetrics	June 19, 2009	Seattle, WA, USA	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_hotmetrics.shtml
+3	2010	3	sigmetrics	June 18, 2010	New York, NY, USA	https://www.sigmetrics.org/sigmetrics2010/workshops.shtml

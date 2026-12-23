@@ -24,34 +24,6 @@
      "authors": [
       "Rayid Ghani {Rayid Ghani Dblpbjxggih}"
      ]
-    },
-    {
-     "kind": "keynote",
-     "title": "Leveraging Renewable Energy in Datacenters: Present and Future",
-     "authors": [
-      "Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}"
-     ]
-    },
-    {
-     "kind": "keynote",
-     "title": "Engineering IT-Enabled Sustainable Electricity Services: The Tale of Two Low-Cost Green Azores Islands",
-     "authors": [
-      "Marija Ilić {Marija D. Ilic Dblpcixbjja}"
-     ]
-    },
-    {
-     "kind": "keynote",
-     "title": "Demand Side Energy Management in Smart Buildings",
-     "authors": [
-      "Prashant Shenoy {Prashant J. Shenoy Dblpsxprashantjshenoy}"
-     ]
-    },
-    {
-     "kind": "keynote",
-     "title": "Towards the Design and Operation of Net-Zero Energy Data Centers",
-     "authors": [
-      "Yuan Chen {Yuan Chen Dblpffxgjfiyb}"
-     ]
     }
    ]
   },
@@ -458,10 +430,6 @@
  ],
  "dblp": {
   "Dblpbjxggih": "19/6687",
-  "Dblpifxchcc": "85/2722",
-  "Dblpcixbjja": "28/1990",
-  "Dblpsxprashantjshenoy": "s/PrashantJShenoy",
-  "Dblpffxgjfiyb": "55/6958-1",
   "Dblpgfxcjgg": "65/2966",
   "Dblpeaxbiaf": "40/1805",
   "Dblphfxgeeg": "75/6446",

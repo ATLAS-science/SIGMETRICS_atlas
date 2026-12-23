@@ -1,0 +1,63 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,session,Organizers,,,,lata2023.txt
+1,2023,talk,Organizing committee,Spyros Angelopoulos (organizer); Mohammad Hajiesmaili (organizer); Shahin Kamali (organizer); Shaolei Ren (organizer); Adam Wierman (organizer),Organizers,,lata2023.txt
+1,2023,session,Programme,,,,lata2023.txt
+1,2023,talk,Uniform Bounds for Scheduling with Job Size Estimates,Ziv Scully,Programme,,lata2023.txt
+1,2023,talk,Machine learning for algorithm design with provable guarantees,Maria-Florina Balcan,Programme,,lata2023.txt
+1,2023,talk,Linear Bandits with Hints and Queries,Manish Purohit,Programme,,lata2023.txt
+1,2023,talk,Learning-augmented dynamic algorithms: going beyond fine-grained lower bounds using predictions,Adam Polak,Programme,,lata2023.txt
+1,2023,talk,Flow Time Scheduling with Uncertain Processing Time,Yossi Azar,Programme,,lata2023.txt
+1,2023,poster,Towards a Learning-Only Approach for Non-Convex Sum-Rate Maximization,Qingyu Song; Guochen Liu; Hong Xu,Programme,,lata2023.txt
+1,2023,poster,Learning-Augmented Mechanism Design: Leveraging Predictions for Facility Location,Priyank Agrawal; Eric Balkanski; Vasilis Gkatzelis; Tingting Ou; Xizhi Tan,Programme,,lata2023.txt
+1,2023,poster,Robust Load Balancing with Machine Learned Advice,Binghui Peng; Sara Ahmadian; Hossein Esfandiari; Vahab Mirrokni,Programme,,lata2023.txt
+1,2023,poster,Online List Update with Predictions,Arghya Bhattacharya; Shahin Kamali; Helen Xu,Programme,,lata2023.txt
+1,2023,poster,Learning-augmented Control via Online Adaptive Policy Selection: No Regret via Contractive Perturbations,Yiheng Lin; James Preiss; Emile Anand; Yingying Li; Yisong Yue; Adam Wierman,Programme,,lata2023.txt
+1,2023,poster,Online Algorithms with Costly Predictions,Marina Drygala; Sai Ganesh Nagarajan; Ola Svensson,Programme,,lata2023.txt
+1,2023,poster,On Designing Prediction-Aware Online Algorithms for Energy Generation Scheduling in Microgrids,Ali Menati; Sid Chi-Kin Chau; Minghua Chen,Programme,,lata2023.txt
+1,2023,poster,Fair Online Knapsack with Value Density Predictions,Adam Lechowicz; Rik Sengupta; Bo Sun; Shahin Kamali; Mohammad Hajiesmaili,Programme,,lata2023.txt
+1,2023,poster,Competitive Online Optimization with Multiple Inventories: A Divide-and-Conquer Approach,Qiulin Lin; Yanfang Mo; Junyan Su; Minghua Chen,Programme,,lata2023.txt
+1,2023,poster,Online Algorithms with Better-Than-Random Predictions,Cooper Sigrist; Shahin Kamali; Bo Sun; Mohammad Hajiesmaili,Programme,,lata2023.txt
+1,2023,poster,Optimal robustness-consistency tradeoffs for learning-augmented metrical task systems,Nicolas Christianson; Junxuan Shen; Adam Wierman,Programme,,lata2023.txt
+1,2023,poster,Learning-Augmented Decentralized Online Convex Optimization in Networks,Pengfei Li; Jianyi Yang; Adam Wierman; Shaolei Ren,Programme,,lata2023.txt
+1,2023,poster,Applied Learning-Augmented Algorithms with Heterogeneous Predictors,Jessica Maghakian; Russell Lee; Mohammad Hajiesmaili; Jian Li; Ramesh Sitaraman; Zhenhua Liu,Programme,,lata2023.txt
+1,2023,poster,Learning for Edge-Weighted Online Bipartite Matching with Robustness Guarantees,Pengfei Li; Jianyi Yang; Shaolei Ren,Programme,,lata2023.txt
+1,2023,poster,Partitioned Learned Count-Min Sketch,Thuy Trang Nguyen; Cameron Musco,Programme,,lata2023.txt
+1,2023,poster,Ensuring DNN Solution Feasibility for Optimization Problems with Linear Constraints,Tianyu Zhao; Xiang Pan; Minghua Chen; Steven Low,Programme,,lata2023.txt
+1,2023,poster,Low Complexity Homeomorphic Projection to Ensure Neural-Network Solution Feasibility for Optimization over (Non-)Convex Set,Enming Liang; Minghua Chen; Steven Low,Programme,,lata2023.txt
+2,2024,session,Organizers,,,,lata2024.txt
+2,2024,talk,Organizing committee,Spyros Angelopoulos (organizer); Nicolas Christianson (organizer); Shaolei Ren (organizer); Bo Sun (organizer),Organizers,,lata2024.txt
+2,2024,session,Programme,,,,lata2024.txt
+2,2024,talk,Learning-Augmented Online Algorithms: The Case for the Infused Advice Model and an Application to Datacenter Switch Buffer Sharing with ML Predictions,Stefan Schmid,Programme,,lata2024.txt
+2,2024,talk,Sorting and Priority Queues with Predictions,Christian Coester,Programme,,lata2024.txt
+2,2024,talk,Approximation Algorithms with Predictions,Adam Polak,Programme,,lata2024.txt
+2,2024,poster,Information Design with Predictions,Keegan Harris; Zhiwei Steven Wu; Maria-Florina Balcan,Programme,,lata2024.txt
+2,2024,poster,Online bipartite matching with imperfect advice,Davin Choo; Themistoklis Gouleakis; Chun Kai Ling; Arnab Bhattacharyya,Programme,,lata2024.txt
+2,2024,poster,Decentralized Scheduling with QoS Constraints: Achieving O(1) QoS Regret of Multi-Player Bandits,Qingsong Liu; Zhixuan Fang,Programme,,lata2024.txt
+2,2024,poster,Chasing Convex Functions with Long-term Constraints: Optimal Consistency-Robustness Tradeoffs,Adam Lechowicz; Nicolas Christianson; Bo Sun; Noman Bashir; Mohammad Hajiesmaili; Adam Wierman; Prashant J. Shenoy,Programme,,lata2024.txt
+2,2024,poster,Contract Scheduling with Distributional and Multiple Advice,Spyros Angelopoulos; Marcin Bienkowski; Christoph Dürr; Bertrand Simon,Programme,,lata2024.txt
+2,2024,poster,Anytime-Competitive Reinforcement Learning with Policy Prior,Jianyi Yang; Pengfei Li; Tongxin Li; Adam Wierman; Shaolei Ren,Programme,,lata2024.txt
+2,2024,poster,Fast and Reliable N-k Contingency Screening with Input-Convex Neural Networks,Nicolas Christianson; Wenqi Cui; Steven Low; Weiwei Yang; Baosen Zhang,Programme,,lata2024.txt
+2,2024,poster,Online Conversion under Unknown Horizon: Beating 1 + ln θ with a Single Trusted Query,Ying Cao; Hasti Nourmohammadi; Bo Sun; Xiaoqi Tan; Danny H. K. Tsang,Programme,,lata2024.txt
+3,2025,session,Organizers,,,,lata2025.txt
+3,2025,talk,Organizing committee,Adam Lechowicz (organizer); Xutong Liu (organizer); Pengfei Li (organizer); Bo Sun (organizer); Shahin Kamali (organizer); Nicolas Christianson (organizer),Organizers,,lata2025.txt
+3,2025,session,Programme,,,,lata2025.txt
+3,2025,talk,Mechanism Design with Predictions,Eric Balkanski,Programme,,lata2025.txt
+3,2025,talk,Online Virtual Machine Allocation with Predictions,Konstantina Mellou,Programme,,lata2025.txt
+3,2025,talk,Scheduling with Uncertain Holding Costs and its Application to Content Moderation,Thodoris Lykouris,Programme,,lata2025.txt
+3,2025,talk,"Active, Noise-Tolerant, and Strategic Online Classification",Hedyeh Beyhaghi,Programme,,lata2025.txt
+3,2025,talk,Algorithms with (Distributional) Predictions,Sergei Vassilvitskii,Programme,,lata2025.txt
+3,2025,talk,Infused Advice in Randomized Algorithms,Julien Dallot,Programme,,lata2025.txt
+3,2025,poster,Learning-Augmented Algorithms for the Bahncard Problem,Hailiang Zhao; Xueyan Tang; Peng Chen; Shuiguang Deng,Programme,,lata2025.txt
+3,2025,poster,Value-Oblivious Secretaries with Advice,Hasti Nourmohammadi; Ying Cao; Bo Sun; Xiaoqi Tan,Programme,,lata2025.txt
+3,2025,poster,Dual-Learning-Augmented Algorithm for Edge-Weighted Online Bipartite Matching,Jianyi Yang,Programme,,lata2025.txt
+3,2025,poster,Heterogeneous Multi-Agent Bandits with Parsimonious Hints,Amirmahdi Mirfakhar; Xuchuang Wang; Jinhang Zuo; Yair Zick; Mohammad Hajiesmaili,Programme,,lata2025.txt
+3,2025,poster,Cost-Driven Data Caching with Predictions,Tianyu Zuo; Xueyan Tang; Bu-Sung Lee,Programme,,lata2025.txt
+3,2025,poster,Distributionally Robust Learning for Smoothed Online Optimization via Generative Ambiguity Modeling,Calvin Glisson; Pengfei Li; Qiuxiao Chen; Jianyi Yang,Programme,,lata2025.txt
+3,2025,poster,From Prediction to Performance: Consistency and Robustness in Online Knapsack,Helia Karisani; Mohammadreza Daneshvaramoli; Adam Lechowicz; Bo Sun; Cameron Musco; Mohammad Hajiesmaili,Programme,,lata2025.txt
+3,2025,poster,Online Mechanism Design with Predictions,Eric Balkanski; Vasilis Gkatzelis; Xizhi Tan; Cherlin Zhu,Programme,,lata2025.txt
+4,2026,session,Organizers,,,,lata2026.txt
+4,2026,talk,Organizing committee,Nicolas Christianson (organizer); Adam Lechowicz (organizer); Xuchuang Wang (organizer); Bo Sun (organizer),Organizers,,lata2026.txt
+4,2026,session,Programme,,,,lata2026.txt
+4,2026,invited,Can machine learning fix its own problems? Hyperparameter tuning of machine learning with provable guarantees,Maria-Florina Balcan,Programme,,lata2026.txt
+4,2026,invited,Beating Classical Streaming Barriers with Noisy Predictions,Ali Vakilian,Programme,,lata2026.txt
+4,2026,invited,Learning-Augmented Algorithms for Efficient LLM Systems,Rana Shahout,Programme,,lata2026.txt

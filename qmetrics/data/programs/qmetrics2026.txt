@@ -1,0 +1,12 @@
+# QMETRICS 2026 (1st QMETRICS), held with SIGMETRICS 2026
+# source: https://neilwalton.github.io/QMETRICS/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Harsha Honnappa {Harsha Honnappa Dblpbjxgjbd} [organizer]; Thirupathaiah Vasantam {Thirupathaiah Vasantam Dblpcafxceac} [organizer]; Guanyang Wang {Guanyang Wang Dblpccexaajd} [organizer]; Neil Walton {Neil Walton Dblpffxhgac} [organizer]
+@session Programme | 
+@keynote Quantum Computers based on Atomic Qubits | Christopher Monroe {Christopher Monroe Dblpdaexegci}
+@keynote On the Entanglement of Performance Evaluation and Quantum Computing | Mark S. Squillante {Mark S. Squillante Dblpghxdigf}
+@talk Quantum Estimation of Tail Probabilities in Stochastic Networks | R. Srikant {R. Srikant Dblpsxrsrikant}
+@talk A Framework for Distributed Resource Allocation in Quantum Networks | Nitish K. Panigrahy {Nitish K. Panigrahy Dblpbfbxaaia}
+@talk Sequential vs. Simultaneous Entanglement Swapping: The Connection-less Penalty in Memory-Constrained Quantum Networks | Kaushik P. Seshadreesan {Kaushik P. Seshadreesan Dblpbedxhfca}

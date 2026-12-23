@@ -1,0 +1,19 @@
+# MAMA 2007 (9th MAMA), held with SIGMETRICS 2007
+# source: https://www.sigmetrics.org/mama/history.shtml; https://dblp.org/rec/journals/sigmetrics/GianiniD07.html; https://dblp.org/rec/journals/sigmetrics/Marbukh07.html; https://dblp.org/rec/journals/sigmetrics/Osogami07.html; https://dblp.org/rec/journals/sigmetrics/GuptaDHZ07.html; https://dblp.org/rec/journals/sigmetrics/HossfeldLR07.html; https://dblp.org/rec/journals/sigmetrics/WangB07.html; https://dblp.org/rec/journals/sigmetrics/Ciucu07.html; https://dblp.org/rec/journals/sigmetrics/GuptaSHW07.html; https://dblp.org/rec/journals/sigmetrics/CasaleZS07.html; https://dblp.org/rec/journals/sigmetrics/FieldH07.html; https://dblp.org/rec/journals/sigmetrics/ReichMR07.html; https://dblp.org/rec/journals/sigmetrics/KangKLW07.html; https://dblp.org/rec/journals/sigmetrics/LuRS07.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+Poisson-noise removal in self-similarity studies based on packet-counting: factorial-moment/strip-integral approach | Gabriele Gianini {Gabriele Gianini Dblpgcxcjhh}; Ernesto Damiani {Ernesto Damiani Dblpdxedamiani}
+Fair bandwidth sharing under flow arrivals/departures: effect of retransmissions on stability and performance | Vladimir Marbukh {Vladimir Marbukh Dblpejxdfdj}
+Accuracy of measured throughputs and mean response times | Takayuki Osogami {Takayuki Osogami Dblpjfxfgdb}
+The effect of higher moments of job size distribution on the performance of an M/G/s queueing system | Varun Gupta {Varun Gupta Dblpbjxebiaye}; Jian Gang Dai {Jian Gang Dai Dblphjxejhd}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}; Bert Zwart {Bert Zwart Dblpdcxghgc}
+Modeling of an online TV recording service | Tobias Hoßfeld {Tobias Hoßfeld Dblpiixgg}; Kenji Leibnitz {Kenji Leibnitz Dblpjbxcagj}; Marie-Ange Remiche {Marie-Ange Remiche Dblpabxejeh}
+An overview of tractable computation of optimal scheduling and routing in mesh networks | Peng Wang {Peng Wang Dblpjfxeeecybg}; Stephan Bohacek {Stephan Bohacek Dblpbbxdabf}
+Exponential supermartingales for evaluating end-to-end backlog bounds | Florin Ciucu {Florin Ciucu Dblpgdxebfd}
+Insensitivity for PS server farms with JSQ routing | Varun Gupta {Varun Gupta Dblpbjxebiaye}; Karl Sigman {Karl Sigman Dblpdjxffed}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}; Ward Whitt {Ward Whitt Dblpijxdjbb}
+Characterization of moments and autocorrelation in MAPs | Giuliano Casale {Giuliano Casale Dblpbgxcdgf}; Eddy Z. Zhang {Eddy Z. Zhang Dblpjdxbaea}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}
+Approximate analysis of a network of fluid queues | Tony Field {Tony Field Dblpfxajfield}; Peter G. Harrison {Peter G. Harrison Dblphxpetergharrison}
+The time-correlated update problem | Joshua Reich {Joshua Reich Dblpeexbfcd}; Vishal Misra {Vishal Misra Dblpcjxghce}; Dan Rubenstein {Dan Rubenstein Dblprxdanrubenstein}
+Product form stationary distributions for diffusion approximations to a flow-level model operating under a proportional fair sharing policy | W. N. Kang {W. N. Kang Dblpfdxdeec}; Frank P. Kelly {Frank P. Kelly Dblpeexcbcj}; N. H. Lee {N. H. Lee Dblpgfxbgbg}; Ruth J. Williams {Ruth J. Williams Dblpbexdbhg}
+Optimal capacity planning in stochastic loss networks | Yingdong Lu {Yingdong Lu Dblpcbxcbdd}; Ana Radovanovic {Ana Radovanovic Dblpgdxfcda}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}

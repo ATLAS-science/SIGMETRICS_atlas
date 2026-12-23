@@ -1,0 +1,12 @@
+# GreenMetrics 2010 (2nd GreenMetrics), held with SIGMETRICS 2010
+# source: https://www.sigmetrics.org/sigmetrics2010/greenmetrics_schedule.shtml; https://dblp.org/rec/journals/sigmetrics/KrishnanAGS10.html; https://dblp.org/rec/journals/sigmetrics/PhillipsWFM10.html; https://dblp.org/rec/journals/sigmetrics/Sikdar10.html; https://dblp.org/rec/journals/sigmetrics/PrabhakarNJSPN10.html; https://dblp.org/rec/journals/sigmetrics/LombardoPS10.html; https://dblp.org/rec/journals/sigmetrics/BianzinoRR10.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Martin F. Arlitt {Martin F. Arlitt Dblphgxgddj} [organizer]; Niklas Carlsson {Niklas Carlsson Dblpebxffgb} [organizer]; Jerome A. Rolia {Jerome A. Rolia Dblprxjerryrolia} [organizer]
+@session Papers | 
+VM power metering: feasibility and challenges | Bhavani Krishnan {Bhavani Krishnan Dblpddxjahb}; Hrishikesh Amur {Hrishikesh Amur Dblpaexichj}; Ada Gavrilovska {Ada Gavrilovska Dblphgxdccj}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+A regression approach to infer electricity consumption of legacy telecom equipment | Steven Phillips {Steven Phillips Dblpcixbehe}; Sheryl L. Woodward {Sheryl L. Woodward Dblpgjxjahb}; Mark D. Feuer {Mark D. Feuer Dblpffxbbig}; Peter D. Magill {Peter D. Magill Dblpjexfdad}
+Environmental impact of IEEE 802.11 access points: a case study | Biplab Sikdar {Biplab Sikdar Dblpsxbiplabsikdar}
+A novel DTN based energy neutral transfer scheme for energy harvested WSN Gateways | Tamma V. Prabhakar {Tamma V. Prabhakar Dblpjaxghdc}; S. N. Akshay Uttama Nambi {S. N. Akshay Uttama Nambi Dblpccjxbeej}; H. S. Jamadagni {H. S. Jamadagni Dblpbhxgad}; Krishna Swaroop {Krishna Swaroop Dblpcbxjahc}; R. Venkatesha Prasad {R. Venkatesha Prasad Dblpabxghef}; Ignas G. Niemegeers {Ignas G. Niemegeers Dblpcdxdjcc}
+Achieving energy savings and QoS in internet access routers | Alfio Lombardo {Alfio Lombardo Dblpfaxfaa}; Carla Panarello {Carla Panarello Dblpejxfcef}; Giovanni Schembra {Giovanni Schembra Dblpfexgcei}
+Apples-to-apples: a framework analysis for energy-efficiency in networks | Aruna Prem Bianzino {Aruna Prem Bianzino Dblpihxigfg}; Anand Kishore Raju {Anand Kishore Raju Dblpeexhfdb}; Dario Rossi {Dario Rossi Dblpbexddea}

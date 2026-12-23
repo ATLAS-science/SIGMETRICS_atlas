@@ -1,0 +1,25 @@
+# One row per programme item of ExpCS. Read by tools/import_items.py.
+year	kind	title	people	source
+2007	session	Papers		https://doi.org/10.1145/1281700
+2007	paper	What is the science in experimental computer science?	David S. Johnson#j/DavidSJohnson	https://dblp.org/rec/conf/expcs/Johnson07.html
+2007	paper	Quantifying the cost of context switch	Chuanpeng Li#28/3076;Chen Ding#83/2822-1;Kai Shen#80/1422	https://dblp.org/rec/conf/expcs/LiDS07.html
+2007	paper	Context switch overheads for Linux on ARM platforms	Francis M. David#29/2709;Jeffrey C. Carlyle#47/3006;Roy H. Campbell#c/RoyHCampbell	https://dblp.org/rec/conf/expcs/DavidCC07.html
+2007	paper	The context-switch overhead inflicted by hardware interrupts (and the enigma of do-nothing loops)	Dan Tsafrir#26/914	https://dblp.org/rec/conf/expcs/Tsafrir07.html
+2007	paper	Analysis of input-dependent program behavior using active profiling	Xipeng Shen#36/4172;Michael L. Scott#s/MichaelLScott;Chengliang Zhang#65/1556;Sandhya Dwarkadas#62/1421;Chen Ding#83/2822-1;Mitsunori Ogihara#o/MitsunoriOgihara	https://dblp.org/rec/conf/expcs/ShenSZDDO07.html
+2007	paper	Quantifying the performance isolation properties of virtualization systems	Jeanna Neefe Matthews#81/5025;Wenjin Hu#13/4896;Madhujith Hapuarachchi#84/66;Todd Deshane#11/271;Demetrios Dimatos#26/3644;Gary Hamilton#67/1713;Michael McCabe#56/706;James Owens#90/6572	https://dblp.org/rec/conf/expcs/MatthewsHHDDHMO07.html
+2007	paper	An analysis of XML compression efficiency	Christopher J. Augeri#28/395;Dursun A. Bulutoglu#87/1882;Barry E. Mullins#56/5722;Rusty O. Baldwin#92/4138;Leemon C. Baird III#b/LCBaird	https://dblp.org/rec/conf/expcs/AugeriBMBB07.html
+2007	paper	Towards user-centric metrics for denial-of-service measurement	Jelena Mirkovic#89/6100;Alefiya Hussain#13/2327;Brett Wilson#54/2345;Sonia Fahmy#f/SoniaFahmy;Peter L. Reiher#r/PLReiher;Roshan K. Thomas#09/613;Wei-Min Yao#49/4881;Stephen Schwab#83/3126	https://dblp.org/rec/conf/expcs/MirkovicHWFRTYS07.html
+2007	paper	Report on education roundtable: experimentaion in the computer science curriculum	Larry Rudolph#56/3748;Daniel A. Menascé#m/DAMenasce;Fabián E. Bustamante#b/FabianEBustamante;Catherine C. McGeoch#m/CatherineCMcGeoch;Ethan L. Miller#m/EthanLMiller	https://dblp.org/rec/conf/expcs/RudolphMBMM07.html
+2007	paper	The user in experimental computer systems research	Peter A. Dinda#95/2040;Gokhan Memik#10/2386;Robert P. Dick#84/523;Bin Lin#11/1186-2;Arindam Mallik#70/2885;Ashish Gupta#27/4744-3;Samuel Rossoff#26/4317	https://dblp.org/rec/conf/expcs/DindaMDLMGR07.html
+2007	paper	Experimental economics and experimental computer science: a survey	Jens Grossklags#28/3855	https://dblp.org/rec/conf/expcs/Grossklags07.html
+2007	paper	High-contrast algorithm behavior: observation, hypothesis, and experimental design	Matthias F. M. Stallmann#00/5524;Franc Brglez#53/1366	https://dblp.org/rec/conf/expcs/StallmannB07.html
+2007	paper	Performance testing of combinatorial solvers with isomorph class instances	Franc Brglez#53/1366;Jason A. Osborne#39/3514	https://dblp.org/rec/conf/expcs/BrglezO07.html
+2007	paper	EXACT: the experimental algorithmics computational toolkit	William E. Hart#01/687;Jonathan W. Berry#48/646;Robert T. Heaphy#47/5426;Cynthia A. Phillips#18/1807	https://dblp.org/rec/conf/expcs/HartBHP07.html
+2007	paper	Pipeline spectroscopy	Thomas R. Puzak#83/2353;Allan Hartstein#78/2657;Philip G. Emma#39/1637;Viji Srinivasan#05/6204;Arthur Nadas#70/4478	https://dblp.org/rec/conf/expcs/PuzakHESN07.html
+2007	paper	Measuring performance, power, and temperature from real processors	Francisco J. Mesa-Martinez#29/5943;Michael Brown#18/1120;Joseph Nayfach-Battilana#90/5294;Jose Renau#81/6097	https://dblp.org/rec/conf/expcs/Mesa-MartinezBNR07.html
+2007	paper	Introducing entropies for representing program behavior and branch predictor performance	Takashi Yokota#93/2272;Kanemitsu Ootsu#98/1693;Takanobu Baba#77/3260	https://dblp.org/rec/conf/expcs/YokotaOB07.html
+2007	paper	Empirical performance assessment using soft-core processors on reconfigurable hardware	Richard Hough#57/5270;Praveen Krishnamurthy#90/2711;Roger D. Chamberlain#12/2696;Ron K. Cytron#c/RCytron;John W. Lockwood#31/1714;Jason E. Fritts#92/3416	https://dblp.org/rec/conf/expcs/HoughKCCLF07.html
+2007	paper	RA: ResearchAssistant for the computational sciences	Daniel Ramage#47/5036;Adam J. Oliner#29/5231	https://dblp.org/rec/conf/expcs/RamageO07.html
+2007	paper	An active approach to measuring routing dynamics induced by autonomous systems	Samantha Lo#73/203;Rocky K. C. Chang#87/4986;Lorenzo Colitti#22/3308	https://dblp.org/rec/conf/expcs/LoCC07.html
+2007	paper	RiceNIC: a reconfigurable network interface for experimental research and education	Jeffrey Shafer#70/1323;Scott Rixner#44/5161	https://dblp.org/rec/conf/expcs/ShaferR07.html
+2007	paper	Rapid file system development using ptrace	Richard P. Spillane#20/5759;Charles P. Wright#51/5214;Gopalan Sivathanu#27/5472;Erez Zadok#71/1341	https://dblp.org/rec/conf/expcs/SpillaneWSZ07.html

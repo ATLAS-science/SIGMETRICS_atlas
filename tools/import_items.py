@@ -4,7 +4,7 @@
 A workshop with a repository of its own keeps them in data/sources/; a workshop that lives in a folder of the
 atlas of its host conference keeps them in <folder>/data/sources/ (run with ATLAS_SUB=<folder>).
 
-  data/sources/editions.tsv  one row per edition: n, year, own number, host conference, dates, place, web
+  data/sources/editions.tsv  one row per edition: n, year, own number (0: not known), host conference, dates, place, web
   data/sources/items.tsv     one row per programme item: edition, kind, title, people, source
 
 edition: the year (2019); when two editions met in the same year, the second is 2019b, the third 2019c
@@ -25,20 +25,19 @@ import yaml  # noqa: E402
 from atlas_lib import DATA, name_key  # noqa: E402
 
 MARK = "# dblp ids, written by tools/import_items.py (do not edit by hand below this line)"
-HOSTS = {"pldi": "PLDI (ACM SIGPLAN Conference on Programming Language Design and Implementation)",
-         "popl": "POPL (ACM SIGPLAN Symposium on Principles of Programming Languages)",
-         "oopsla": "OOPSLA (ACM SIGPLAN Conference on Object-Oriented Programming, Systems, Languages, and Applications)",
-         "splash": "SPLASH (ACM SIGPLAN Conference on Systems, Programming, Languages, and Applications: Software for Humanity)",
-         "icfp": "ICFP (ACM SIGPLAN International Conference on Functional Programming)",
-         "ecoop": "ECOOP (European Conference on Object-Oriented Programming)",
-         "cpsweek": "CPSWeek (Cyber-Physical Systems and Internet of Things Week)",
-         "asplos": "ASPLOS (ACM International Conference on Architectural Support for Programming Languages and Operating Systems)",
-         "fse": "FSE (ACM Symposium on the Foundations of Software Engineering)",
-         "ccs": "CCS (ACM Conference on Computer and Communications Security)",
-         "vldb": "VLDB (International Conference on Very Large Data Bases)",
-         "sigmod": "SIGMOD (ACM International Conference on Management of Data)",
-         "ipdps": "IPDPS (IEEE International Parallel and Distributed Processing Symposium)",
-         "isca": "ISCA (International Symposium on Computer Architecture)"}
+HOSTS = {"sigmetrics": "SIGMETRICS (ACM International Conference on Measurement and Modeling of Computer Systems)",
+         "performance": "IFIP Performance (IFIP WG 7.3 International Symposium on Computer Performance, Modeling, Measurements and Evaluation)",
+         "sigcomm": "SIGCOMM (ACM Conference on Data Communication)",
+         "ec": "EC (ACM Conference on Economics and Computation)",
+         "infocom": "INFOCOM (IEEE International Conference on Computer Communications)",
+         "osdi": "OSDI (USENIX Symposium on Operating Systems Design and Implementation)",
+         "podc": "PODC (ACM Symposium on Principles of Distributed Computing)",
+         "disc": "DISC (International Symposium on Distributed Computing)",
+         "ucc": "UCC (IEEE/ACM International Conference on Utility and Cloud Computing)",
+         "icdcs": "ICDCS (IEEE International Conference on Distributed Computing Systems)",
+         "ipdps": "IPDPS (IPPS) (IEEE International Parallel and Distributed Processing Symposium)",
+         "hpdc": "HPDC (International ACM Symposium on High-Performance Parallel and Distributed Computing)",
+         "ics": "ICS (ACM International Conference on Supercomputing)"}
 ROLE = re.compile(r"\s*\[([a-z ]+)\]$")
 PREFIX = {"paper": "", "poster": "@poster ", "demo": "@demo ", "industry": "@industry ",
           "keynote": "@keynote ", "invited": "@invited ", "panel": "@panel ", "talk": "@talk ", "session": "@session "}
@@ -50,6 +49,9 @@ def code(pid):
 
 
 def ordinal(n):
+    """1 -> 1st; 0 (the number is not known) -> nothing"""
+    if not n:
+        return ""
     return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
 
 
@@ -104,7 +106,7 @@ def main():
             prog = f"{wid}{key}.txt"
             read = list(dict.fromkeys(r[4] for r in its))
             head = [f"# {short} {year}" + (f" ({ordinal(num)} {short})" if num else "") + (f", held with {host.upper()} {year}" if host else ""),
-                    "# source: " + "; ".join(read) + " (read 2026-12-23)",
+                    "# source: " + "; ".join(read) + " (read 2026-12-22)",
                     "# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21."]
             if not any(r[1] == "session" for r in its):
                 head.append("# GAP: no sessions or session chairs yet.")
@@ -114,7 +116,7 @@ def main():
             (progs / prog).write_text("\n".join(head + body) + "\n", encoding="utf-8")
         out.append("- {n: %s, year: %d, dates: \"%s\", place: \"%s\", web: \"%s\", program: \"%s\", checked: %s%s}   # %s %s"
                    % (n, year, dates, place, web, prog, "true" if dates and its else "false",
-                      f", host: {host}" if host else "", ordinal(num) if num else "own number not known:", short))
+                      f", host: {host}" if host else "", ordinal(num), short))
     head = [f"# All {short} workshops. host = the bigger conference it was held together with: "
             + ", ".join(f"{k} = {v}" for k, v in HOSTS.items() if any(e[3] == k for e in eds)) + ".",
             "# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,",

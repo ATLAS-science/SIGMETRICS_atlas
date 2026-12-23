@@ -1,0 +1,19 @@
+# MAMA 2021 (23rd MAMA), held with SIGMETRICS 2021
+# source: https://www.sigmetrics.org/mama/2021/program.shtml; https://dblp.org/rec/journals/sigmetrics/SuYAW22.html; https://dblp.org/rec/journals/sigmetrics/LiaoSZWH22.html; https://dblp.org/rec/journals/sigmetrics/TavoriL22.html; https://dblp.org/rec/journals/sigmetrics/AncelFM22.html; https://dblp.org/rec/journals/sigmetrics/MiguelezDA22.html; https://dblp.org/rec/journals/sigmetrics/ScullyK22.html; https://dblp.org/rec/journals/sigmetrics/Lu22.html; https://dblp.org/rec/journals/sigmetrics/RuttenM22.html; https://dblp.org/rec/journals/sigmetrics/FerragutNP22.html; https://dblp.org/rec/journals/sigmetrics/BayatMWM22.html; https://dblp.org/rec/journals/sigmetrics/RamtinTNSM22.html; https://dblp.org/rec/journals/sigmetrics/Scully22.html; https://dblp.org/rec/journals/sigmetrics/GhoshS22.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+Learning-Augmented Energy-Aware Scheduling of Precedence-Constrained Tasks | Yu Su {Yu Su Dblpdixbahaybd}; Jannie Yu {Jannie Yu Dblpdchxibgb}; Vivek Anand {Vivek Anand Dblpbcdxbefi}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+The Privacy Paradox and Optimal Bias-Variance Trade-offs in Data Acquisition | Guocheng Liao {Guocheng Liao Dblpcbdxaihg}; Yu Su {Yu Su Dblpdixbahaybd}; Juba Ziani {Juba Ziani Dblpbfhxdhie}; Adam Wierman {Adam Wierman Dblpfgxeeeh}; Jianwei Huang {Jianwei Huang Dblphhxgcdyb}
+Continual Versus Occasional Spreading In Networks: Modeling Spreading Thresholds In Epidemic Processes | Jhonatan Tavori {Jhonatan Tavori Dblpciaxaiib}; Hanoch Levy {Hanoch Levy Dblpcgxeddc}
+Mean field analysis for bike and e-bike sharing systems | Julien Ancel {Julien Ancel Dblpdchxhigb}; Christine Fricker {Christine Fricker Dblpccxbdff}; Hanene Mohamed {Hanene Mohamed Dblpiaxcgc}
+A Resource Sharing Game for the Freshness of Status Updates | Fernando Miguelez {Fernando Miguelez Dblpdccxecei}; Josu Doncel {Josu Doncel Dblpbbjxehig}; Urtzi Ayesta {Urtzi Ayesta Dblpabxcijd}
+When Does the Gittins Policy Have Asymptotically Optimal Response Time Tail? | Ziv Scully {Ziv Scully Dblpbccxdaha}; Lucas van Kreveld {Lucas van Kreveld Dblpcggxcdhc}
+Performance Analysis of A Queueing System with Server Arrival and Departure | Yingdong Lu {Yingdong Lu Dblpcbxcbdd}
+Capacity Scaling Augmented With Unreliable Machine Learning Predictions | Daan Rutten {Daan Rutten Dblpchcxijhh}; Debankur Mukherjee {Debankur Mukherjee Dblpbidxbbfj}
+EDF vehicle charging under deadline uncertainty | Andrés Ferragut {Andrés Ferragut Dblpjbxfdeh}; Lucas Narbondo {Lucas Narbondo Dblpdchxhjce}; Fernando Paganini {Fernando Paganini Dblpecxgicb}
+Rank estimation for (approximately) low-rank matrices | Niloofar Bayat {Niloofar Bayat Dblpcffxeihj}; Cody Morrin {Cody Morrin Dblpccdxbheg}; Yuheng Wang {Yuheng Wang Dblpifxeegj}; Vishal Misra {Vishal Misra Dblpcjxghce}
+Are Covert DDoS Attacks Facing Multi-Feature Detectors Feasible? | Amir Reza Ramtin {Amir Reza Ramtin Dblpcghxhgcg}; Don Towsley {Don Towsley Dblptxdonaldftowsley}; Philippe Nain {Philippe Nain Dblpjcxgaec}; Edmundo de Souza e Silva {Edmundo de Souza e Silva Dblpjgxfbdh}; Daniel Sadoc Menasché {Daniel Sadoc Menasché Dblpeexejbf}
+Bounding Mean Slowdown in Multiserver Systems | Ziv Scully {Ziv Scully Dblpbccxdaha}
+Unbiased Gradient Estimation for Robust Optimization | Soumyadip Ghosh {Soumyadip Ghosh Dblpdgxdiib}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}

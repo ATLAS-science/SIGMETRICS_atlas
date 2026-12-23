@@ -1,0 +1,20 @@
+# MAMA 2003 (5th MAMA), held with SIGMETRICS 2003
+# source: https://www.sigmetrics.org/mama/history.shtml; https://dblp.org/rec/journals/sigmetrics/Harrison03.html; https://dblp.org/rec/journals/sigmetrics/WiermanOO03.html; https://dblp.org/rec/journals/sigmetrics/GamarnikH03.html; https://dblp.org/rec/journals/sigmetrics/DuarteST03.html; https://dblp.org/rec/journals/sigmetrics/AndrewBCHW03.html; https://dblp.org/rec/journals/sigmetrics/Marbukh03.html; https://dblp.org/rec/journals/sigmetrics/LamC03.html; https://dblp.org/rec/journals/sigmetrics/MaLLY03.html; https://dblp.org/rec/journals/sigmetrics/Bachmat03.html; https://dblp.org/rec/journals/sigmetrics/RiskaSC03.html; https://dblp.org/rec/journals/sigmetrics/LinLSX03.html; https://dblp.org/rec/journals/sigmetrics/Bansal03.html; https://dblp.org/rec/journals/sigmetrics/FengM03.html; https://dblp.org/rec/journals/sigmetrics/GhoshS03.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+G-networks with propagating resets via RCAT | Peter G. Harrison {Peter G. Harrison Dblphxpetergharrison}
+Modeling TCP-vegas under on/off traffic | Adam Wierman {Adam Wierman Dblpfgxeeeh}; Takayuki Osogami {Takayuki Osogami Dblpjfxfgdb}; Jörgen Olsén {Jörgen Olsén Dblpibxchb}
+Weak instability in stochastic and fluid queueing networks | David Gamarnik {David Gamarnik Dblphexeaha}; John J. Hasenbein {John J. Hasenbein Dblpcaxfhih}
+An adaptive FEC algorithm using hidden Markov chains | Flávio P. Duarte {Flávio P. Duarte Dblpgcxdaai}; Edmundo de Souza e Silva {Edmundo de Souza e Silva Dblpjgxfbdh}; Donald F. Towsley {Don Towsley Dblptxdonaldftowsley}
+An asymptotically optimal greedy algorithm for large optical burst switching systems | Lachlan L. H. Andrew {Lachlan L. H. Andrew Dblpccxfi}; Yuliy M. Baryshnikov {Yuliy M. Baryshnikov Dblpefxda}; Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}; Stephen V. Hanly {Stephen V. Hanly Dblpcfxdedd}; Jolyon White {Jolyon White Dblpgexbjcf}
+Towards mean field theory of wireless networks | Vladimir Marbukh {Vladimir Marbukh Dblpejxdfdj}
+Per-queue stability analysis of a dynamic quota sharing scheme for wireless networks | Sum Lam {Sum Lam Dblpbgxgdcb}; Rocky K. C. Chang {Rocky K. C. Chang Dblpihxejig}
+Incentive P2P networks: a protocol to encourage information sharing and contribution | Richard T. B. Ma {Richard T. B. Ma Dblphaxddbc}; Sam C. M. Lee {Sam C. M. Lee Dblpgfxead}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}; David K. Y. Yau {David K. Y. Yau Dblpehxfjaf}
+On the performance of D-redundant storage systems | Eitan Bachmat {Eitan Bachmat Dblpbxeitanbachmat}
+An aggregation-based method for the exact analysis of a class of GI/G/1-type processes | Alma Riska {Alma Riska Dblpiixeafj}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}; Gianfranco Ciardo {Gianfranco Ciardo Dblpcxgianfrancociardo}
+Hard deadline queueing system with application to unified messaging service | Wuqin Lin {Wuqin Lin Dblphgxgihf}; Zhen Liu {Zhen Liu Dblphhxdfyb}; Harry Stavropoulos {Harry Stavropoulos Dblpjcxefjd}; Cathy H. Xia {Cathy H. Xia Dblpxxcathyhxia}
+On the average sojourn time under M/M/1/SRPT | Nikhil Bansal {Nikhil Bansal Dblpgjxfgab}
+Mixed scheduling disciplines for network flows | Hanhua Feng {Hanhua Feng Dblpidxbacg}; Vishal Misra {Vishal Misra Dblpcjxghce}
+Revisiting correlations and scheduling in Web servers | Soumyadip Ghosh {Soumyadip Ghosh Dblpdgxdiib}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}

@@ -1,0 +1,29 @@
+# One row per programme item of SC&RL. Read by tools/import_items.py.
+year	kind	title	people	source
+2025	session	Organizers		https://sites.google.com/view/scrl/home
+2025	talk	Organizing committee	Gauri Joshi [organizer]#119/3872;Mehrdad Moharrami [organizer]#145/5522;Srinivas Shakkottai [organizer]#03/353	https://sites.google.com/view/scrl/home
+2025	session	Programme		https://sites.google.com/view/scrl/home
+2025	invited	A New Lyapunov Approach for Fully Heterogeneous Weakly-Coupled MDPs	Weina Wang#88/2200	https://sites.google.com/view/scrl/home
+2025	invited	Recurrent Natural Policy Gradient for POMDPs	Atilla Eryilmaz#56/5751	https://sites.google.com/view/scrl/home
+2025	invited	Cooperative Multi-Agent Constrained POMDPs: Strong Duality and Primal-Dual Reinforcement Learning with Approximate Information States	Vijay Subramanian#412/9225	https://sites.google.com/view/scrl/home
+2025	invited	Oracle-Efficient Reinforcement Learning for Max Value Ensembles	Jessica Sorrell#222/3271	https://sites.google.com/view/scrl/home
+2025	invited	A General-Purpose Theorem for High-Probability Convergence Bounds of Stochastic Approximation with Polyak Averaging	Sajad Khodadadian#213/7669	https://sites.google.com/view/scrl/home
+2025	invited	Online Learning in Risk Sensitive Constrained MDP	Mehrdad Moharrami#145/5522	https://sites.google.com/view/scrl/home
+2025	invited	Reasoning and Acting with LLM: An RL Framework	Zhaoran Wang#117/2756-1	https://sites.google.com/view/scrl/home
+2025	invited	Direct Online Preference Learning for Restless Bandits	Jian Li#33/5448-8	https://sites.google.com/view/scrl/home
+2025	invited	Asymptotic Optimality in Restless Bandit: The Model Predictive Control Approach	Nicolas Gast#64/4367	https://sites.google.com/view/scrl/home
+2025	invited	Sampling-based Methods for Non-convex Optimization: From Theory to Robotics	Guannan Qu#09/152	https://sites.google.com/view/scrl/home
+2025	invited	A New Design Tool for Bayesian Optimization Algorithms: The Gittins Index	Ziv Scully#122/3070	https://sites.google.com/view/scrl/home
+2026	session	Organizers		https://sites.google.com/view/scrl2026/
+2026	talk	Organizing committee	Gauri Joshi [organizer]#119/3872;Mehrdad Moharrami [organizer]#145/5522;Srinivas Shakkottai [organizer]#03/353	https://sites.google.com/view/scrl2026/
+2026	session	Programme		https://sites.google.com/view/scrl2026/
+2026	invited	Finite-Sample Convergence in Average Reward Networked MARL: Decentralization Pitfalls and Entropy Remedies	Yashaswini Murthy#230/4629	https://sites.google.com/view/scrl2026/
+2026	invited	Natural Policy Gradient: All Roads Lead Back to Bellman	Zaiwei Chen#241/9840	https://sites.google.com/view/scrl2026/
+2026	invited	Sign Is All You Need	Lei Ying#27/4818	https://sites.google.com/view/scrl2026/
+2026	invited	Maximum Likelihood Reinforcement Learning	Andrea Zanette#222/9859	https://sites.google.com/view/scrl2026/
+2026	invited	Tail Distribution of Regret in Optimistic Reinforcement Learning	Mehrdad Moharrami#145/5522	https://sites.google.com/view/scrl2026/
+2026	invited	Reinforcement Learning in MDPs with Information-Ordered Policies	Sean R. Sinclair#251/3273	https://sites.google.com/view/scrl2026/
+2026	invited	Robust Decision Making Without Compromising Learning Efficiency	Laixi Shi#211/7965	https://sites.google.com/view/scrl2026/
+2026	invited	HiPER: Hierarchical Reinforcement Learning with Explicit Credit Assignment for Large Language Model Agents	Mingyi Hong#57/8053	https://sites.google.com/view/scrl2026/
+2026	invited	The BAR-SOT: An Optimal Transport Approach to Scheduling in Stochastic Networks	Harsha Honnappa#19/6913;Sharan Srinivasan#424/6062;Berke Turkay#	https://sites.google.com/view/scrl2026/
+2026	invited	Not All Turns Are Equally Hard: Adaptive Thinking Budgets For Efficient Multi-Turn Reasoning	Gauri Joshi#119/3872	https://sites.google.com/view/scrl2026/

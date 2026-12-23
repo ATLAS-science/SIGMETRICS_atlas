@@ -1,0 +1,24 @@
+# Causal Inference 2025 (2nd Causal Inference), held with SIGMETRICS 2025
+# source: https://sites.google.com/view/causal-inference-workshop/home (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Devavrat Shah {Devavrat Shah Dblphdxdiib} [organizer]; Dennis Shen {Dennis Shen Dblpbhixjcii} [organizer]; Christina Lee Yu {Christina Lee Yu Dblpcegxehge} [organizer]
+@session Programme | 
+@invited Considerations in Designing Experiments under Network Interference | Christina Lee Yu {Christina Lee Yu Dblpcegxehge}
+@invited Bootstrapping and Differentially Private Experimentation at Tech companies | Jean Pouget-Abadie {Jean Pouget-Abadie Dblpbehxejaf}
+@invited Learning Surrogate Indices from Historical A/Bs: Adversarial ML for Debiased Inference on Functionals of Ill-Posed Inverses | Nathan Kallus {Nathan Kallus Dblpbecxcjaa}
+@invited AI Agents for Root Cause Analysis | Raaz Dwivedi {Raaz Dwivedi Dblpbiaxjaag}
+@invited Randomized Controlled Trials of Service Interventions: The Impact of Capacity Constraints | Hannah Li {Hannah Li Dblpcacxcfed}
+@invited Understanding Price Elasticity with Causal Inference using Observational Data: A Case Study | Abdullah Alomar {Abdullah Alomar Dblpcacxabff}
+@invited The Ordinary Least Squares Interpolator for Econometrics | Dennis Shen {Dennis Shen Dblpbhixjcii}
+@poster Synthetic Blip Effects: Generalizing Synthetic Controls for the Dynamic Treatment Regime | Dwaipayan Saha {Dwaipayan Saha Dblpbjxejeb}
+@poster Distributional Matrix Completion via Nearest Neighbors in the Wasserstein Space | Jacob Feitelberg {Jacob Feitelberg Dblpdcixdajb}
+@poster K-SVD with Gradient Descent | Yassir Jedra {Yassir Jedra Dblpcdixadfi}
+@poster Exploiting Exogenous Structure for Sample-Efficient Reinforcement Learning | Jia Wan {Jia Wan Dblpbdxgfae}
+@poster Experimentation under Unknown Network Interference | Sadegh Shirani {Sadegh Shirani Dblpdjcxecjf}
+@poster Optimal Design under Interference, Homophily, and Robustness Tradeoffs | Vydhourie Thiyageswaran {Vydhourie Thiyageswaran Dblpcjexbfci}
+@poster Clustered Switchback Experiments | Su Jia {Su Jia Dblpbdixjafi}
+@poster Off-Policy Causal Estimation under Network Interference | Sahil Loomba {Sahil Loomba Dblpbhaxeiih}
+@poster Fairness is More Than Algorithms: Racial Disparities in Recidivism | Jessy Xinyi Han {Jessy Xinyi Han Dblpcgexchba}
+@poster Match Made with Matrix Completion: Efficient Offline and Online Learning in Matching Markets | Kan Xu {Kan Xu Dblpidxjjah}

@@ -1,0 +1,57 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:abdelsalam-heddaya-dblphxabdelsalamheddaya, dblp: "h/AbdelsalamHeddaya"}
+  - {id: name:amy-ward-dblpfhxdcjj, dblp: "57/3299"}
+  - {id: name:anand-manikutty-dblpgfxcdjc, dblp: "65/2392"}
+  - {id: name:andrew-schmitt-dblpcfxbjeb, dblp: "25/1941"}
+  - {id: name:anja-feldmann-dblpfxanjafeldmann, dblp: "f/AnjaFeldmann"}
+  - {id: name:arthur-goldberg-dblpejxbjba, dblp: "49/1910"}
+  - {id: name:daniel-andresen-dblpaaxfdbi, dblp: "00/5318"}
+  - {id: name:david-mosberger-dblpbcxcgcj, dblp: "12/2629"}
+  - {id: name:diwakar-krishnamurthy-dblpdgxdagc, dblp: "36/3062"}
+  - {id: name:ellen-zegura-dblpzxellenwzegura, dblp: "z/EllenWZegura"}
+  - {id: name:fred-douglis-dblpdxfreddouglis, dblp: "d/FredDouglis"}
+  - {id: name:gaurav-banga-dblpffxcgeb, dblp: "55/2641"}
+  - {id: name:geoffrey-fox-dblpdcixcgha, dblp: "328/2670"}
+  - {id: name:gideon-glass-dblpeexebec, dblp: "44/4142"}
+  - {id: name:j-fritz-barnes-dblpjfxgffg, dblp: "95/6556"}
+  - {id: name:jeff-chase-dblpjixgcfh, dblp: "98/6257"}
+  - {id: name:jeffrey-c-mogul-dblpmxjeffreycmogul, dblp: "m/JeffreyCMogul"}
+  - {id: name:jerome-rolia-dblprxjerryrolia, dblp: "r/JerryRolia"}
+  - {id: name:jussara-almeida-dblpdexfeia, dblp: "34/5480"}
+  - {id: name:kathy-richardson-dblpifxdjih, dblp: "85/3987"}
+  - {id: name:kevin-c-almeroth-dblpafxfbic, dblp: "05/5182"}
+  - {id: name:mehmet-sayal-dblpefxbhh, dblp: "45/177"}
+  - {id: name:michael-rabinovich-dblprxmrabinovich, dblp: "r/MRabinovich"}
+  - {id: name:mostafa-ammar-dblpaxmhammar, dblp: "a/MHAmmar"}
+  - {id: name:nicolas-niclausse-dblphexgagc, dblp: "74/6062"}
+  - {id: name:pei-cao-dblpihxdghe, dblp: "87/3674"}
+  - {id: name:peter-druschel-dblpdxpdruschel, dblp: "d/PDruschel"}
+  - {id: name:peter-glynn-dblpgxpeterwglynn, dblp: "g/PeterWGlynn"}
+  - {id: name:peter-scheuermann-dblpsxpeterscheuermann, dblp: "s/PeterScheuermann"}
+  - {id: name:philippe-nain-dblpjcxgaec, dblp: "92/6042"}
+  - {id: name:praveen-seshadri-dblpsxpraveenseshadri, dblp: "s/PraveenSeshadri"}
+  - {id: name:radek-vingralek-dblpeaxgfjh, dblp: "40/6597"}
+  - {id: name:raju-pandey-dblpcgxbehj, dblp: "26/1479"}
+  - {id: name:ramon-caceres-dblpgjxbhbe, dblp: "69/1714"}
+  - {id: name:robert-buff-dblpdcxbbgh, dblp: "32/1167"}
+  - {id: name:ronald-a-olsson-dblpjaxbjif, dblp: "90/1985"}
+  - {id: name:russ-clark-dblpjbxdahayb, dblp: "91/3070-1"}
+  - {id: name:samrat-bhattacharjee-dblpeaxcbfa, dblp: "40/2150"}
+  - {id: name:sekhar-r-sarukkai-dblpagxeeej, dblp: "06/4449"}
+  - {id: name:sulaiman-mirdad-dblpbbxhdj, dblp: "11/739"}
+  - {id: name:syam-gadde-dblpjdxbjej, dblp: "93/1949"}
+  - {id: name:tai-jin-dblpcgxgjga, dblp: "26/6960"}
+  - {id: name:tao-yang-dblpghxbbcayj, dblp: "67/1120-9"}
+  - {id: name:zhen-liu-dblphhxdfyb, dblp: "77/35-1"}
+  - {id: name:zongming-fei-dblpddxccab, dblp: "33/2201"}

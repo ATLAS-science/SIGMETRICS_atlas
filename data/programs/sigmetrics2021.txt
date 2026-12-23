@@ -1,7 +1,11 @@
 # SIGMETRICS 2021
 # source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # programme: https://www.sigmetrics.org/sigmetrics2021/schedule.html (read 2026-12-23)
-#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 41 papers of the proceedings placed in their sessions, 7 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 41 papers of the proceedings placed in their sessions, 7 talks only in the programme, 4 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@poster SplitPlace: Intelligent Placement of Split Neural Nets in Mobile Edge Environments | Shreshth Tuli {Shreshth Tuli Dblpcdaxhjhj}
+@poster Sharp Zero-Queueing Bounds for Multi-Server Jobs | Yige Hong {Yige Hong Dblpdabxijcf}
+@poster Auto-SDA: Automated Video-based Social Distancing Analyzer | Mahshid Ghasemi {Mahshid Ghasemi Dblpdafxhede}
+@poster Exact Response Time Analysis of Preemptive Priority Scheduling with Switching Overhead | Edwin Peng {Edwin Peng Dblpdchxichc}
 @session Keynotes and award talks | 
 @keynote Opening the Black Box of Deep Learning: Some Lessons and Take-aways | Sanjeev Arora {Sanjeev Arora Dblpaxsarora}
 @keynote AI for System - Infusing AI into Cloud Computing Systems | Hsiao-Wuen Hon {Hsiao-Wuen Hon Dblpfaxefci}

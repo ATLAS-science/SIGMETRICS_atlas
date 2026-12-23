@@ -1,0 +1,19 @@
+# MAMA 2011 (13th MAMA), held with SIGMETRICS 2011
+# source: https://www.sigmetrics.org/sigmetrics2011/mama_schedule.shtml; https://dblp.org/rec/journals/sigmetrics/PapadimitriouCC11.html; https://dblp.org/rec/journals/sigmetrics/ZhaoX11.html; https://dblp.org/rec/journals/sigmetrics/GargSP11.html; https://dblp.org/rec/journals/sigmetrics/TizghadamLN11.html; https://dblp.org/rec/journals/sigmetrics/Lelarge11.html; https://dblp.org/rec/journals/sigmetrics/AbdelrahmanG11.html; https://dblp.org/rec/journals/sigmetrics/FengDZ11.html; https://dblp.org/rec/journals/sigmetrics/DoroudiGW11.html; https://dblp.org/rec/journals/sigmetrics/AkgunRW11.html; https://dblp.org/rec/journals/sigmetrics/PalKH11.html; https://dblp.org/rec/journals/sigmetrics/YangL11.html; https://dblp.org/rec/journals/sigmetrics/MenascheRSTL11.html; https://dblp.org/rec/journals/sigmetrics/AaltoLST11.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+Path-vector routing stability analysis | Dimitri Papadimitriou {Dimitri Papadimitriou Dblpcjxbicf}; Florin Coras {Florin Coras Dblpegxihaf}; Albert Cabellos {Albert Cabellos Dblpecxcccd}
+A deterministic algorithm of single failed node recovery in MSR-based distributed storage systems | Haotian Zhao {Haotian Zhao Dblpjcxbbcaf}; Yinlong Xu {Yinlong Xu Dblpeaxgijyb}
+Robust heterogeneous data center design: a principled approach | Siddharth Garg {Siddharth Garg Dblpjexdiah}; Shreyas Sundaram {Shreyas Sundaram Dblpfbxdhee}; Hiren D. Patel {Hiren D. Patel Dblpgfxfgjj}
+On robust wireless network optimization using network criticality | Ali Tizghadam {Ali Tizghadam Dblpgixdfbg}; Alberto Leon-Garcia {Alberto Leon-Garcia Dblpfixedfi}; Hassan Naser {Hassan Naser Dblpdhxebed}
+Diffusion and cascading behavior in random networks | Marc Lelarge {Marc Lelarge Dblpcbxegc}
+Search in non-homogenous random environments? | Omer H. Abdelrahman {Omer H. Abdelrahman Dblpadxhbhb}; Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}
+On estimation problems for the G/G/∞ Queue | Hanhua Feng {Hanhua Feng Dblpidxbacg}; Parijat Dube {Parijat Dube Dblphhxchh}; Li Zhang {Li Zhang Dblpijxfjjcyc}
+Dispatching to incentivize fast service in multi-server queues | Sherwin Doroudi {Sherwin Doroudi Dblpihxbbcag}; Ragavendran Gopalakrishnan {Ragavendran Gopalakrishnan Dblpgxrgopalakrishnan}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+The power of partial power of two choices | Osman T. Akgun {Osman T. Akgun Dblpiaxbbcag}; Rhonda Righter {Rhonda Righter Dblpdhxeief}; Ronald Wolff {Ronald Wolff Dblpbexihjj}
+Settling for less: a QoS compromise mechanism for opportunistic mobile networks | Ranjan Pal {Ranjan Pal Dblphixhja}; Sokol Kosta {Sokol Kosta Dblpcbxjaag}; Pan Hui {Pan Hui Dblpgcxbchcyb}
+Investigating the effect of node heterogeneity and network externality on security adoption | Zichao Yang {Zichao Yang Dblpahxihah}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}
+Implications of peer selection strategies by publishers on the performance of P2P swarming systems | Daniel Sadoc Menasché {Daniel Sadoc Menasché Dblpeexejbf}; Antônio Augusto de Aragão Rocha {Antônio Augusto de Aragão Rocha Dblpcajxcecc}; Edmundo de Souza e Silva {Edmundo de Souza e Silva Dblpjgxfbdh}; Don Towsley {Don Towsley Dblptxdonaldftowsley}; Rosa Maria Meri Leão {Rosa M. M. Leão Dblplxrosammleao}
+How impatience affects the performance and scalability of P2P video-on-demand systems | Samuli Aalto {Samuli Aalto Dblphaxebha}; Pasi E. Lassila {Pasi E. Lassila Dblpefxbfj}; Petri Savolainen {Petri Savolainen Dblphixehd}; Sasu Tarkoma {Sasu Tarkoma Dblpggxfgcj}

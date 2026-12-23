@@ -1,0 +1,10 @@
+# LATA 2026 (4th LATA), held with SIGMETRICS 2026
+# source: https://learning-augmented-algorithms.github.io/program/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Nicolas Christianson {Nicolas Christianson Dblpdccxigei} [organizer]; Adam Lechowicz {Adam Lechowicz Dblpdahxfbjj} [organizer]; Xuchuang Wang {Xuchuang Wang Dblpdbjxfbcd} [organizer]; Bo Sun {Bo Sun Dblpdfxijcye} [organizer]
+@session Programme | 
+@invited Can machine learning fix its own problems? Hyperparameter tuning of machine learning with provable guarantees | Maria-Florina Balcan {Maria-Florina Balcan Dblpbxmariaflorinabalcan}
+@invited Beating Classical Streaming Barriers with Noisy Predictions | Ali Vakilian {Ali Vakilian Dblpbbgxeghj}
+@invited Learning-Augmented Algorithms for Efficient LLM Systems | Rana Shahout {Rana Shahout Dblpcbixgaei}

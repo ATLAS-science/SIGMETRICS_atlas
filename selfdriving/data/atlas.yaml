@@ -1,0 +1,23 @@
+# Settings of the Self-Driving Networks atlas. It has no repository of its own: it lives in the folder selfdriving/ of the SIGMETRICS atlas,
+# and its page is docs/selfdriving/ (build: ATLAS_SUB=selfdriving).
+id: selfdriving
+short: "Self-Driving Networks"
+name: "ACM SIGMETRICS Workshop on Measurements for Self-Driving Networks"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SIGMETRICS_atlas
+site: https://atlas-science.github.io/SIGMETRICS_atlas/selfdriving/
+intro: >-
+  Every circle is a person who took part in Self-Driving Networks, the ACM SIGMETRICS Workshop on Measurements for Self-Driving Networks:
+  a workshop on networks that manage themselves, as a self-driving car does, and on the measurements they need for it.
+  It met with SIGMETRICS 2023.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from the bulletin Performance Evaluation Review as listed by dblp (https://dblp.org/db/journals/sigmetrics/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the talks without a paper, and the exact day.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

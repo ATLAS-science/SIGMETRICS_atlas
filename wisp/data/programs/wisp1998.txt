@@ -1,0 +1,23 @@
+# WISP 1998 (1st WISP), held with SIGMETRICS 1998
+# source: https://pages.cs.wisc.edu/~cao/WISP98-program.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Pei Cao {Pei Cao Dblpihxdghe} [organizer]; Sekhar R. Sarukkai {Sekhar R. Sarukkai Dblpagxeeej} [organizer]
+@session Programme | 
+@keynote From Javabean to Database -- Building Multi-Tier Systems from Object Web Servers | Geoffrey Fox {Geoffrey Fox Dblpdcixcgha}
+Predicting the QoS of an Electronic Commerce Server: Those Mean Percentiles | Diwakar Krishnamurthy {Diwakar Krishnamurthy Dblpdgxdagc}; Jerome Rolia {Jerome Rolia Dblprxjerryrolia}
+SWEB++: Partitioning and scheduling for adaptive client-server computing on WWW | Daniel Andresen {Daniel Andresen Dblpaaxfdbi}; Tao Yang {Tao Yang Dblpghxbbcayj}
+Java in next-generation database systems | Praveen Seshadri {Praveen Seshadri Dblpsxpraveenseshadri}
+Improving Secure Web Server Performance by Caching SSL Session Keys | Arthur Goldberg {Arthur Goldberg Dblpejxbjba}; Robert Buff {Robert Buff Dblpdcxbbgh}; Andrew Schmitt {Andrew Schmitt Dblpcfxbjeb}
+httperf -- A tool for measuring web server performance | David Mosberger {David Mosberger Dblpbcxcgcj}; Tai Jin {Tai Jin Dblpcgxgjga}
+Better operating system features for faster network servers | Gaurav Banga {Gaurav Banga Dblpffxcgeb}; Peter Druschel {Peter Druschel Dblpdxpdruschel}; Jeffrey C. Mogul {Jeffrey C. Mogul Dblpmxjeffreycmogul}
+Multicast delivery of web pages OR how to make web servers pushy | Mostafa Ammar {Mostafa Ammar Dblpaxmhammar}; Zongming Fei {Zongming Fei Dblpddxccab}; Kevin C. Almeroth {Kevin C. Almeroth Dblpafxfbic}; Russ Clark {Russ Clark Dblpjbxdahayb}
+Providing differentiated levels of service in web content hosting | Jussara Almeida {Jussara Almeida Dblpdexfeia}; Mihaela Dabu; Anand Manikutty {Anand Manikutty Dblpgfxcdjc}; Pei Cao {Pei Cao Dblpihxdghe}
+Research update: Allocation of server resources in HTTP servers | Raju Pandey {Raju Pandey Dblpcgxbehj}; J. Fritz Barnes {J. Fritz Barnes Dblpjfxgffg}; Ronald A. Olsson {Ronald A. Olsson Dblpjaxbjif}
+Internet service performance failure detection | Amy Ward {Amy Ward Dblpfhxdcjj}; Peter Glynn {Peter Glynn Dblpgxpeterwglynn}; Kathy Richardson {Kathy Richardson Dblpifxdjih}
+Web proxy caching: the devil is in the details | Ramon Caceres {Ramon Caceres Dblpgjxbhbe}; Fred Douglis {Fred Douglis Dblpdxfreddouglis}; Anja Feldmann {Anja Feldmann Dblpfxanjafeldmann}; Gideon Glass {Gideon Glass Dblpeexebec}; Michael Rabinovich {Michael Rabinovich Dblprxmrabinovich}
+A new and efficient caching policy for the world wide web | Nicolas Niclausse {Nicolas Niclausse Dblphexgagc}; Zhen Liu {Zhen Liu Dblphhxdfyb}; Philippe Nain {Philippe Nain Dblpjcxgaec}
+A taste of crispy squid | Syam Gadde {Syam Gadde Dblpjdxbjej}; Jeff Chase {Jeff Chase Dblpjixgcfh}; Michael Rabinovich {Michael Rabinovich Dblprxmrabinovich}
+Selection algorithms for replicated web servers | Mehmet Sayal {Mehmet Sayal Dblpefxbhh}; Peter Scheuermann {Peter Scheuermann Dblpsxpeterscheuermann}; Radek Vingralek {Radek Vingralek Dblpeaxgfjh}
+Research update: Performance monitoring for dynamic server selection | Ellen Zegura {Ellen Zegura Dblpzxellenwzegura}; Mostafa H. Ammar {Mostafa Ammar Dblpaxmhammar}; Zongming Fei {Zongming Fei Dblpddxccab}; Samrat Bhattacharjee {Samrat Bhattacharjee Dblpeaxcbfa}
+Research update: WebWave: Globally load balanced fully distributed caching of hot published documents | Abdelsalam Heddaya {Abdelsalam Heddaya Dblphxabdelsalamheddaya}; Sulaiman Mirdad {Sulaiman Mirdad Dblpbbxhdj}

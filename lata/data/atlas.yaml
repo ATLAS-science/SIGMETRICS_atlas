@@ -1,0 +1,23 @@
+# Settings of the LATA atlas. It has no repository of its own: it lives in the folder lata/ of the SIGMETRICS atlas,
+# and its page is docs/lata/ (build: ATLAS_SUB=lata).
+id: lata
+short: "LATA"
+name: "Workshop on Learning-augmented Algorithms: Theory and Applications"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SIGMETRICS_atlas
+site: https://atlas-science.github.io/SIGMETRICS_atlas/lata/
+intro: >-
+  Every circle is a person who took part in LATA, the Workshop on Learning-augmented Algorithms: Theory and Applications:
+  a workshop on algorithms that listen to a forecast: they win when the forecast is right and do not lose much when it is wrong.
+  It has met with SIGMETRICS every year since 2023.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://learning-augmented-algorithms.github.io/2023/program/, https://learning-augmented-algorithms.github.io/2024/program/, https://learning-augmented-algorithms.github.io/2025/program/, https://learning-augmented-algorithms.github.io/program/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the titles of the contributed talks of 2026.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

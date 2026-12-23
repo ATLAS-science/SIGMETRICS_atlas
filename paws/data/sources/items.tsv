@@ -1,0 +1,24 @@
+# One row per programme item of PAWS. Read by tools/import_items.py.
+year	kind	title	people	source
+2000	session	Organizers		https://doi.org/10.1145/362883.581257
+2000	talk	Organizing committee	Krishna Kant [organizer]#25/2574	https://doi.org/10.1145/362883.581257
+2000	session	Papers		https://doi.org/10.1145/362883.581257
+2000	paper	Scalable internet servers: issues and challenges	Krishna Kant#25/2574-1;Prasant Mohapatra#m/PrasantMohapatra	https://dblp.org/rec/journals/sigmetrics/KantM00.html
+2000	paper	Crawler-Friendly Web Servers	Onn Brandman#61/277;Junghoo Cho#76/4977;Hector Garcia-Molina#g/HGarciaMolina;Narayanan Shivakumar#s/NShivakumar	https://dblp.org/rec/journals/sigmetrics/BrandmanCGS00.html
+2000	paper	Consistency and locking for distributing updates to web servers using a file system	Randal C. Burns#b/RandalCBurns;Darrell D. E. Long#49/4298;Robert M. Rees#83/3633	https://dblp.org/rec/journals/sigmetrics/BurnsLR00.html
+2000	paper	Providing a differentiated quality of service in a World Wide Web server	Nikolaos Vasiliou#57/4054;Hanan Lutfiyya#l/HananLutfiyya	https://dblp.org/rec/journals/sigmetrics/VasiliouL00.html
+2000	paper	Bistro: a framework for building scalable wide-area Upload applications	Samrat Bhattacharjee#40/2150;William C. Cheng#18/2742;Cheng-Fu Chou#88/1480;Leana Golubchik#g/LeanaGolubchik;Samir Khuller#k/SamirKhuller	https://dblp.org/rec/journals/sigmetrics/BhattacharjeeCCGK00.html
+2000	paper	Minimizing the impact of orphan requests in e-commerce services	E. Kraemer#98/18;Goedson T. Paixão#68/4836;Dorgival Olavo Guedes Neto#n/DorgivalOlavoGuedesNeto;Wagner Meira Jr.#m/WagnerMeiraJr;Virgílio A. F. Almeida#a/VirgilioAlmeida	https://dblp.org/rec/journals/sigmetrics/KraemerPGMA00.html
+2000	paper	Pushing politely: improving Web responsiveness one packet at a time	Brian D. Davison#97/5257-1;Vincenzo Liberatore#05/2087	https://dblp.org/rec/journals/sigmetrics/DavisonL00.html
+2000	paper	Characterizing Web user sessions	Martin F. Arlitt#76/6339	https://dblp.org/rec/journals/sigmetrics/Arlitt00.html
+2000	paper	End to End Performance Modeling of Web Sewer Architectures	R. Hadharan#48/710;Willa K. Ehrlich#80/328;D. Cura#42/1033;Paul Reeser#72/2610	https://dblp.org/rec/journals/sigmetrics/HadharanECR00.html
+2001	session	Organizers		https://www.cs.umd.edu/conference/sigmetrics2001/workshops.html
+2001	talk	Organizing committee	Krishna Kant [organizer]#25/2574	https://www.cs.umd.edu/conference/sigmetrics2001/workshops.html
+2001	session	Papers		https://www.cs.umd.edu/conference/sigmetrics2001/workshops.html
+2001	paper	Current research trends in internet servers	Krishna Kant#25/2574-1;Prasant Mohapatra#m/PrasantMohapatra	https://dblp.org/rec/journals/sigmetrics/KantM01.html
+2001	paper	An optimal service ordering for a world wide web server	Amy Csizmar Dalal#76/568;Scott Jordan#82/2941	https://dblp.org/rec/journals/sigmetrics/DalalJ01.html
+2001	paper	Web switch support for differentiated services	Valeria Cardellini#c/ValeriaCardellini;Emiliano Casalicchio#10/2438;Michele Colajanni#c/MicheleColajanni;Marco Mambelli#84/5478	https://dblp.org/rec/journals/sigmetrics/CardelliniCCM01.html
+2001	paper	Kernel-based control of persistent web server connections	Thiemo Voigt#46/5016;Per Gunningberg#56/6076	https://dblp.org/rec/journals/sigmetrics/VoigtG01.html
+2001	paper	Boosting I/O performance of internet servers with user-level custom file systems	Jun Wang#w/JunWang1;Rui Min#77/6877;Zhuying Wu#35/5568;Yiming Hu#68/5169	https://dblp.org/rec/journals/sigmetrics/WangMWH01.html
+2001	paper	Coordinated data prefetching by utilizing reference information at both proxy and web servers	Xin Chen#24/1518-34;Xiaodong Zhang#37/4356-1	https://dblp.org/rec/journals/sigmetrics/ChenZ01.html
+2001	paper	Improving the service time of web clients using server redirection	Oscar Ardaiz#78/2426;Felix Freitag#35/3049;Leandro Navarro#n/LNavarroM	https://dblp.org/rec/journals/sigmetrics/ArdaizFN01.html

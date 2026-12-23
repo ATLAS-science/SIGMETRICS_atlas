@@ -1,0 +1,14 @@
+# CINS 2017 (1st CINS), held with SIGMETRICS 2017
+# source: https://www.sigmetrics.org/sigmetrics2017/workshops.html; https://dblp.org/rec/journals/sigmetrics/Kelic17.html; https://dblp.org/rec/journals/sigmetrics/GuoLL17.html; https://dblp.org/rec/journals/sigmetrics/OostenbrinkK17.html; https://dblp.org/rec/journals/sigmetrics/SoltanZ17.html; https://dblp.org/rec/journals/sigmetrics/BienstockE17.html; https://dblp.org/rec/journals/sigmetrics/StergiopoulosVA17.html; https://dblp.org/rec/journals/sigmetrics/ChenTZ17.html; https://dblp.org/rec/journals/sigmetrics/DingAALJ17.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | My T. Thai {My T. Thai Dblpgdxehbb} [organizer]; Arunabha Sen {Arunabha Sen Dblpsxarunabhasen} [organizer]
+@session Papers | 
+Interdependencies in Critical Infrastructure Modeling | Andjelka Kelic {Andjelka Kelic Dblpchxdgga}
+Monotonicity Properties and Spectral Characterization of Power Redistribution in Cascading Failures | Linqi Guo {Linqi Guo Dblpbjbxhhih}; Chen Liang {Chen Liang Dblpdfxdccb}; Steven H. Low {Steven H. Low Dblplxstevenhlow}
+Computing the Impact of Disasters on Networks | Jorik Oostenbrink {Jorik Oostenbrink Dblpbjexcfhj}; Fernando A. Kuipers {Fernando A. Kuipers Dblpffxcfbc}
+Algorithms for Power Grid State Estimation after Cyber-Physical Attacks | Saleh Soltan {Saleh Soltan Dblpbdaxjibd}; Gil Zussman {Gil Zussman Dblpbixgjba}
+Computing undetectable attacks on power grids | Daniel Bienstock {Daniel Bienstock Dblpjbxehbg}; Mauro Escobar {Mauro Escobar Dblpcahxiide}
+Interdependency analysis of junctions for congestion mitigation in Transportation Infrastructures | George Stergiopoulos {George Stergiopoulos Dblpfcxbaihi}; Evangelos Valvis {Evangelos Valvis Dblpbjbxiaeh}; Foivos Anagnou-Misyris {Foivos Anagnou-Misyris Dblpcahxiiaj}; Nick Bozovic {Nick Bozovic Dblpbdhxefdc}; Dimitris Gritzalis {Dimitris Gritzalis Dblpeixegge}
+A Dynamic Game Analysis and Design of Infrastructure Network Protection and Recovery: 125 | Juntao Chen {Juntao Chen Dblpbbxidjayd}; Corinne Touati {Corinne Touati Dblptxcorinnetouati}; Quanyan Zhu {Quanyan Zhu Dblpadxgcah}
+CPS-based Threat Modeling for Critical Infrastructure Protection | Jianguo Ding {Jianguo Ding Dblpacxdcjg}; Yacine Atif {Yacine Atif Dblpbfxgeda}; Sten F. Andler {Sten F. Andler Dblpaxstenfandler}; Birgitta Lindström {Birgitta Lindström Dblpijxedif}; Manfred A. Jeusfeld {Manfred A. Jeusfeld Dblpjxmanfredajeusfeld}

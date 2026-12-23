@@ -1,7 +1,18 @@
 # SIGMETRICS 2024
 # source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # programme: https://www.sigmetrics.org/sigmetrics2024/program.html (read 2026-12-23)
-#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 52 papers of the proceedings placed in their sessions, 15 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 52 papers of the proceedings placed in their sessions, 15 talks only in the programme, 11 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@poster Aristos: Pipelining One-sided Communication in Distributed Mixture of Experts | Osayamen Jonathan Aimuyo {Osayamen Jonathan Aimuyo Dblpeajxiajg}
+@poster Toward Privacy-Preserving Training of Generative AI Models for Network Traffic Classification | Ciro Guida {Ciro Guida Dblpdcjxdigd}
+@poster Differentiating between Hierarchical and Flat Communities | Daichi Kuroda {Daichi Kuroda Dblpdeixjcdg}
+@poster The Many Facets of Variance Reduction in Federated Learning | Angelo Rodio {Angelo Rodio Dblpcjgxiggc}
+@poster Transform Analysis of Preemption Overhead in the M/G/1 | Shefali Ramakrishna {Shefali Ramakrishna Dblpdfgxjhjc}
+@poster Taming Client Availability in Federated Learning in the Presence of Arbitrary and Unknown Dynamics | Ming Xiang {Ming Xiang Dblpiexgccf}
+@poster Time-Continuous Modeling of Zipfian Workload Locality | Yiyang Wang {Yiyang Wang Dblpdfxfigg}
+@poster How can we theoretically measure the performance of density-based clustering algorithms? | Louis Hauseux {Louis Hauseux Dblpdejxecie}
+@poster Whittle Index-Based Q-Learning for Contextual Restless Bandits: A Case Study in Email Marketing | Ibtihal El Mimouni {Ibtihal El Mimouni Dblpebdxbcib}
+@poster Turning Quantum Noise on its Head: Using the Noise for Diffusion Models to Generate Images | Jason Han {Jason Han Dblpeacxfdcd}; Tirthak Patel {Tirthak Patel Dblpcaixbidj}
+@poster MLFD: The Implementation and Performance Evaluation of an LSTM-based, SmartNIC-Offloadable Failure Detector | Yuncheng Yao {Yuncheng Yao Dblpebcxjici}
 @session Keynotes and award talks | 
 @keynote Keynote | Michele Zorzi {Michele Zorzi Dblpbexcjjb}
 @keynote Keynote | John Wilkes {John Wilkes Dblpwxjohnwilkes}

@@ -1,0 +1,15 @@
+# PAWS 2000, held with SIGMETRICS 2000
+# source: https://doi.org/10.1145/362883.581257; https://dblp.org/rec/journals/sigmetrics/KantM00.html; https://dblp.org/rec/journals/sigmetrics/BrandmanCGS00.html; https://dblp.org/rec/journals/sigmetrics/BurnsLR00.html; https://dblp.org/rec/journals/sigmetrics/VasiliouL00.html; https://dblp.org/rec/journals/sigmetrics/BhattacharjeeCCGK00.html; https://dblp.org/rec/journals/sigmetrics/KraemerPGMA00.html; https://dblp.org/rec/journals/sigmetrics/DavisonL00.html; https://dblp.org/rec/journals/sigmetrics/Arlitt00.html; https://dblp.org/rec/journals/sigmetrics/HadharanECR00.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Krishna Kant {Krishna Kant Dblpcfxcfhe} [organizer]
+@session Papers | 
+Scalable internet servers: issues and challenges | Krishna Kant {Krishna Kant Dblpcfxcfheyb}; Prasant Mohapatra {Prasant Mohapatra Dblpmxprasantmohapatra}
+Crawler-Friendly Web Servers | Onn Brandman {Onn Brandman Dblpgbxchh}; Junghoo Cho {Junghoo Cho Dblphgxejhh}; Hector Garcia-Molina {Hector Garcia-Molina Dblpgxhgarciamolina}; Narayanan Shivakumar {Narayanan Shivakumar Dblpsxnshivakumar}
+Consistency and locking for distributing updates to web servers using a file system | Randal C. Burns {Randal C. Burns Dblpbxrandalcburns}; Darrell D. E. Long {Darrell D. E. Long Dblpejxecji}; Robert M. Rees {Robert M. Rees Dblpidxdgdd}
+Providing a differentiated quality of service in a World Wide Web server | Nikolaos Vasiliou {Nikolaos Vasiliou Dblpfhxeafe}; Hanan Lutfiyya {Hanan Lutfiyya Dblplxhananlutfiyya}
+Bistro: a framework for building scalable wide-area Upload applications | Samrat Bhattacharjee {Samrat Bhattacharjee Dblpeaxcbfa}; William C. Cheng {William C. Cheng Dblpbixchec}; Cheng-Fu Chou {Cheng-Fu Chou Dblpiixbeia}; Leana Golubchik {Leana Golubchik Dblpgxleanagolubchik}; Samir Khuller {Samir Khuller Dblpkxsamirkhuller}
+Minimizing the impact of orphan requests in e-commerce services | E. Kraemer {E. Kraemer Dblpjixbi}; Goedson T. Paixão {Goedson T. Paixão Dblpgixeidg}; Dorgival Olavo Guedes Neto {Dorgival Olavo Guedes Neto Dblpnxdorgivalolavoguedesneto}; Wagner Meira Jr. {Wagner Meira Jr. Dblpmxwagnermeirajr}; Virgílio A. F. Almeida {Virgílio A. F. Almeida Dblpaxvirgilioalmeida}
+Pushing politely: improving Web responsiveness one packet at a time | Brian D. Davison {Brian D. Davison Dblpjhxfcfhyb}; Vincenzo Liberatore {Vincenzo Liberatore Dblpafxcaih}
+Characterizing Web user sessions | Martin F. Arlitt {Martin F. Arlitt Dblphgxgddj}
+End to End Performance Modeling of Web Sewer Architectures | R. Hadharan {R. Hadharan Dblpeixhba}; Willa K. Ehrlich {Willa K. Ehrlich Dblpiaxdci}; D. Cura {D. Cura Dblpecxbadd}; Paul Reeser {Paul Reeser Dblphcxcgba}

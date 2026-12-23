@@ -1,0 +1,17 @@
+# MAMA 2025 (27th MAMA), held with SIGMETRICS 2025
+# source: https://www.sigmetrics.org/mama/2025/program.shtml (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Programme | 
+@talk On the Busy Cycle Maxima in a Heterogeneous Fork-Join Queue | Pierre M. Fiorini {Pierre M. Fiorini Dblpfxpmfiorini}
+@talk Real-Time Personalization with Simple Transformers | Lin An {Lin An Dblpbbhxagfb}; Andrew A. Li {Andrew A. Li Dblpbfcxbfdi}; Vaisnavi Nemala {Vaisnavi Nemala Dblpdfixigec}; Gabriel Visotsky {Gabriel Visotsky Dblpdhbxcjfg}
+@talk Empirical Gittins: M/G/1 Scheduling from Job Size Samples | Shefali Ramakrishna {Shefali Ramakrishna Dblpdfgxjhjc}; Amit Harlev {Amit Harlev Dblpdddxfefi}; Ziv Scully {Ziv Scully Dblpbccxdaha}
+@talk Improving Upon the generalized c-mu rule: a Whittle approach | Zhouzi Li {Zhouzi Li Dblpdcfxeidj}; Keerthana Gurushankar {Keerthana Gurushankar Dblpdadxeiib}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}; Alan Scheller-Wolf {Alan Scheller-Wolf Dblpebxbgji}
+@talk On Mixed-Precision Iterative Methods and Analysis for Nearly Completely Decomposable Markov Processes | Vasileios Kalantzis {Vasileios Kalantzis Dblpbijxbcde}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Chai Wah Wu {Chai Wah Wu Dblpeaxbfbd}
+@talk Robustness against Frustration in Community Detection | Lucas Lopes Felipe {Lucas Lopes Felipe Dblpdfcxciii}; Konstantin Avrachenkov {Konstantin Avrachenkov Dblpaxkonstantinavrachenkov}; Daniel Sadoc Menasché {Daniel Sadoc Menasché Dblpeexejbf}
+@talk Extending No-Regret Hopping in FMCW Radar Interference Avoidance | Yunian Pan {Yunian Pan Dblpcicxahjg}; Quanyan Zhu {Quanyan Zhu Dblpadxgcah}
+@talk Optimal non-preemptive scheduling with time-varying non-observable channels | Thomas Hira {Thomas Hira Dblpeeaxdhjd}; Urtzi Ayesta {Urtzi Ayesta Dblpabxcijd}; Rhonda Righter {Rhonda Righter Dblpdhxeief}; Ina Maria Verloop {Ina Maria Verloop Dblpahxfidd}
+@talk Online Experimental Design for Network Tomography | Xuchuang Wang {Xuchuang Wang Dblpdbjxfbcd}; Yu-Zhen Janice Chen {Yu-Zhen Janice Chen Dblpcchxhbhb}; Matheus Guedes de Andrade {Matheus Guedes de Andrade Dblpdahxegbh}; Mohammad H. Hajiesmaili {Mohammad H. Hajiesmaili Dblpejxhjbb}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}; Ting He {Ting He Dblpfcxifeyb}; Donald F. Towsley {Don Towsley Dblptxdonaldftowsley}
+@talk Stochastic Process Inference Without Trajectories: A Probabilistic Approach | David Hathcock {David Hathcock Dblpbjgxgfic}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Yuhai Tu {Yuhai Tu Dblpdfxcbfd}

@@ -1,0 +1,8 @@
+# PADE 2012, held with SIGMETRICS 2012
+# source: http://pade12.mytestbed.net/; https://dblp.org/rec/journals/sigmetrics/MahmoodD13.html; https://dblp.org/rec/journals/sigmetrics/HuttonH13.html; https://dblp.org/rec/journals/sigmetrics/GuptaWJTNI13.html; https://dblp.org/rec/journals/sigmetrics/TschorschS13.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Two new economic models for privacy | Shah Mahmood {Shah Mahmood Dblpcbxbafef}; Yvo Desmedt {Yvo Desmedt Dblpdxyvodesmedt}
+An architecture for ethical and privacy-sensitive social network experiments | Luke Hutton {Luke Hutton Dblpbdaxfecd}; Tristan Henderson {Tristan Henderson Dblpeexgebf}
+On the linkability of complementary information from free versions of people databases | Minaxi Gupta {Minaxi Gupta Dblpfjxcadiyb}; Yuqing Melanie Wu {Yuqing Melanie Wu Dblpcaxehd}; Swapnil S. Joshi {Swapnil S. Joshi Dblpbdaxfecc}; Aparna Tiwari {Aparna Tiwari Dblpbdaxfefh}; Ashish Nair {Ashish Nair Dblpbdaxfech}; Ezhilan Ilangovan {Ezhilan Ilangovan Dblpbdaxfebf}
+How (not) to build a transport layer for anonymity overlays | Florian Tschorsch {Florian Tschorsch Dblpicxjdif}; Björn Scheuermann {Björn Scheuermann Dblpbfxfadyb}

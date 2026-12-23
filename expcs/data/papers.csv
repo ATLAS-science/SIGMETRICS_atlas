@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2007,session,Papers,,,,expcs2007.txt
+1,2007,paper,What is the science in experimental computer science?,David S. Johnson,Papers,,expcs2007.txt
+1,2007,paper,Quantifying the cost of context switch,Chuanpeng Li; Chen Ding; Kai Shen,Papers,,expcs2007.txt
+1,2007,paper,Context switch overheads for Linux on ARM platforms,Francis M. David; Jeffrey C. Carlyle; Roy H. Campbell,Papers,,expcs2007.txt
+1,2007,paper,The context-switch overhead inflicted by hardware interrupts (and the enigma of do-nothing loops),Dan Tsafrir,Papers,,expcs2007.txt
+1,2007,paper,Analysis of input-dependent program behavior using active profiling,Xipeng Shen; Michael L. Scott; Chengliang Zhang; Sandhya Dwarkadas; Chen Ding; Mitsunori Ogihara,Papers,,expcs2007.txt
+1,2007,paper,Quantifying the performance isolation properties of virtualization systems,Jeanna Neefe Matthews; Wenjin Hu; Madhujith Hapuarachchi; Todd Deshane; Demetrios Dimatos; Gary Hamilton; Michael McCabe; James Owens,Papers,,expcs2007.txt
+1,2007,paper,An analysis of XML compression efficiency,Christopher J. Augeri; Dursun A. Bulutoglu; Barry E. Mullins; Rusty O. Baldwin; Leemon C. Baird III,Papers,,expcs2007.txt
+1,2007,paper,Towards user-centric metrics for denial-of-service measurement,Jelena Mirkovic; Alefiya Hussain; Brett Wilson; Sonia Fahmy; Peter L. Reiher; Roshan K. Thomas; Wei-Min Yao; Stephen Schwab,Papers,,expcs2007.txt
+1,2007,paper,Report on education roundtable: experimentaion in the computer science curriculum,Larry Rudolph; Daniel A. Menascé; Fabián E. Bustamante; Catherine C. McGeoch; Ethan L. Miller,Papers,,expcs2007.txt
+1,2007,paper,The user in experimental computer systems research,Peter A. Dinda; Gokhan Memik; Robert P. Dick; Bin Lin; Arindam Mallik; Ashish Gupta; Samuel Rossoff,Papers,,expcs2007.txt
+1,2007,paper,Experimental economics and experimental computer science: a survey,Jens Grossklags,Papers,,expcs2007.txt
+1,2007,paper,"High-contrast algorithm behavior: observation, hypothesis, and experimental design",Matthias F. M. Stallmann; Franc Brglez,Papers,,expcs2007.txt
+1,2007,paper,Performance testing of combinatorial solvers with isomorph class instances,Franc Brglez; Jason A. Osborne,Papers,,expcs2007.txt
+1,2007,paper,EXACT: the experimental algorithmics computational toolkit,William E. Hart; Jonathan W. Berry; Robert T. Heaphy; Cynthia A. Phillips,Papers,,expcs2007.txt
+1,2007,paper,Pipeline spectroscopy,Thomas R. Puzak; Allan Hartstein; Philip G. Emma; Viji Srinivasan; Arthur Nadas,Papers,,expcs2007.txt
+1,2007,paper,"Measuring performance, power, and temperature from real processors",Francisco J. Mesa-Martinez; Michael Brown; Joseph Nayfach-Battilana; Jose Renau,Papers,,expcs2007.txt
+1,2007,paper,Introducing entropies for representing program behavior and branch predictor performance,Takashi Yokota; Kanemitsu Ootsu; Takanobu Baba,Papers,,expcs2007.txt
+1,2007,paper,Empirical performance assessment using soft-core processors on reconfigurable hardware,Richard Hough; Praveen Krishnamurthy; Roger D. Chamberlain; Ron K. Cytron; John W. Lockwood; Jason E. Fritts,Papers,,expcs2007.txt
+1,2007,paper,RA: ResearchAssistant for the computational sciences,Daniel Ramage; Adam J. Oliner,Papers,,expcs2007.txt
+1,2007,paper,An active approach to measuring routing dynamics induced by autonomous systems,Samantha Lo; Rocky K. C. Chang; Lorenzo Colitti,Papers,,expcs2007.txt
+1,2007,paper,RiceNIC: a reconfigurable network interface for experimental research and education,Jeffrey Shafer; Scott Rixner,Papers,,expcs2007.txt
+1,2007,paper,Rapid file system development using ptrace,Richard P. Spillane; Charles P. Wright; Gopalan Sivathanu; Erez Zadok,Papers,,expcs2007.txt

@@ -1,0 +1,10 @@
+# One row per programme item of RLNQ. Read by tools/import_items.py.
+year	kind	title	people	source
+2021	session	Organizers		https://doi.org/10.1145/3512798.3512814
+2021	talk	Organizing committee	Nicolas Gast [organizer]#64/4367;Neil Walton [organizer]#55/7602	https://doi.org/10.1145/3512798.3512814
+2021	session	Papers		https://doi.org/10.1145/3512798.3512814
+2021	paper	Reinforcement Learning for Datacenter Congestion Control	Chen Tessler#179/2389;Yuval Shpigelman#286/1807;Gal Dalal#166/1605;Amit Mandelbaum#188/6148;Doron Haritan Kazakov#286/1863;Benjamin Fuhrer#286/0921;Gal Chechik#c/GalChechik;Shie Mannor#20/1669	https://dblp.org/rec/journals/sigmetrics/TesslerSDMKFCM22.html
+2021	paper	QWI: Q-learning with Whittle Index	Francisco Robledo#327/7878;Vivek S. Borkar#44/92;Urtzi Ayesta#01/2893;Konstantin Avrachenkov#a/KonstantinAvrachenkov	https://dblp.org/rec/journals/sigmetrics/RobledoBAA22.html
+2021	paper	Asymptotic Optimality for Decentralised Bandits	Conor Newton#302/3820;Ayalvadi Ganesh#g/AyalvadiJGanesh;Henry W. J. Reeve#172/1422	https://dblp.org/rec/journals/sigmetrics/NewtonGR22.html
+2021	paper	A Constrained Bandit Approach for Online Dispatching	Xin Liu#76/1820-49;Bin Li#89/6764-14;Pengyi Shi#175/0689;Lei Ying#27/4818	https://dblp.org/rec/journals/sigmetrics/LiuLSY22.html
+2021	paper	ORSuite: Benchmarking Suite for Sequential Operations Models	Christopher Archer#148/9669;Siddhartha Banerjee#88/9184;Mayleen Cortez#321/4472;Carrie Rucker#327/8645;Sean R. Sinclair#251/3273;Max Solberg#327/7738;Qiaomin Xie#37/10269;Christina Lee Yu#246/4764	https://dblp.org/rec/journals/sigmetrics/ArcherBCRSSXY22.html

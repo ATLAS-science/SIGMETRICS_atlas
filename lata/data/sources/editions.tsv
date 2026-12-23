@@ -1,0 +1,6 @@
+# One row per edition of LATA. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2023	1	sigmetrics	June 19, 2023	Orlando, FL, USA	https://learning-augmented-algorithms.github.io/2023/program/
+2	2024	2	sigmetrics	June 14, 2024	Venice, Italy	https://learning-augmented-algorithms.github.io/2024/program/
+3	2025	3	sigmetrics	June 13, 2025	Stony Brook, NY, USA	https://learning-augmented-algorithms.github.io/2025/program/
+4	2026	4	sigmetrics	June 12, 2026	Ann Arbor, MI, USA	https://learning-augmented-algorithms.github.io/program/

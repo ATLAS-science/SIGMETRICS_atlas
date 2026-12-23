@@ -1,0 +1,21 @@
+# GreenMetrics 2012 (4th GreenMetrics), held with SIGMETRICS 2012
+# source: https://www.sigmetrics.org/greenmetrics/2012/; https://dblp.org/rec/journals/sigmetrics/HahnelDVH12.html; https://dblp.org/rec/journals/sigmetrics/MazzuccoM12.html; https://dblp.org/rec/journals/sigmetrics/GhumreLKGS12.html; https://dblp.org/rec/journals/sigmetrics/GastTB12.html; https://dblp.org/rec/journals/sigmetrics/BernsteinBHUZ12.html; https://dblp.org/rec/journals/sigmetrics/ArdakanianRK12.html; https://dblp.org/rec/journals/sigmetrics/ArdakanianRK12a.html; https://dblp.org/rec/journals/sigmetrics/ChiuSM12.html; https://dblp.org/rec/journals/sigmetrics/MenascheLSASTMHK12.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Martin F. Arlitt {Martin F. Arlitt Dblphgxgddj} [organizer]; Niklas Carlsson {Niklas Carlsson Dblpebxffgb} [organizer]; Nidhi Hegde {Nidhi Hegde Dblpbfxgbfi} [organizer]; Adam Wierman {Adam Wierman Dblpfgxeeeh} [organizer]
+@session Programme | 
+@keynote Challenges in Multi-Modal Transport Planning | Jochen Mundinger {Jochen Mundinger Dblpjexjeb}
+@keynote Stochastic Analysis of Real and Virtual Energy Storage in the Smart Grid | Jean-Yves Le Boudec {Jean-Yves Le Boudec Dblplxjyleboudec}
+@keynote Branch Flow Model: Relaxations, Convexification, Computation | Steven H. Low {Steven H. Low Dblplxstevenhlow}
+@keynote Evaluation of the Impacts of Geographically-Correlated Failures on Power Grids | Gil Zussman {Gil Zussman Dblpbixgjba}
+@keynote Real-Time Distributed Control of Electrical Vehicle Charging | Catherine Rosenberg {Catherine Rosenberg Dblpidxcghd}
+@session Papers | 
+Measuring energy consumption for short code paths using RAPL | Marcus Hähnel {Marcus Hähnel Dblpbcfxiacf}; Björn Döbel {Björn Döbel Dblpcaxhjdh}; Marcus Völp {Marcus Völp Dblpfcxgeje}; Hermann Härtig {Hermann Härtig Dblphxhhartig}
+Empirical evaluation of power saving policies for data centers | Michele Mazzucco {Michele Mazzucco Dblpidxfbb}; Isi Mitrani {Isi Mitrani Dblpjcxbcg}
+Evaluating the need for complexity in energy-aware management for cloud platforms | Pooja Ghumre {Pooja Ghumre Dblpbcfxiaac}; Junwei Li {Junwei Li Dblpagxehdc}; Mukil Kesavan {Mukil Kesavan Dblpedxfded}; Ada Gavrilovska {Ada Gavrilovska Dblphgxdccj}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+Optimal storage policies with wind forecast uncertainties | Nicolas Gast {Nicolas Gast Dblpgexedgh}; Dan-Cristian Tomozei {Dan-Cristian Tomozei Dblpeixdfba}; Jean-Yves Le Boudec {Jean-Yves Le Boudec Dblplxjyleboudec}
+Sensitivity analysis of the power grid vulnerability to large-scale cascading failures | Andrey Bernstein {Andrey Bernstein Dblpjcxbafg}; Daniel Bienstock {Daniel Bienstock Dblpjbxehbg}; David Hay {David Hay Dblpjhxcigh}; Meric Uzunoglu {Meric Uzunoglu Dblpbbgxcjff}; Gil Zussman {Gil Zussman Dblpbixgjba}
+RealTime distributed congestion control for electrical vehicle charging | Omid Ardakanian {Omid Ardakanian Dblpfjxhgeb}; Catherine Rosenberg {Catherine Rosenberg Dblpidxcghd}; Srinivasan Keshav {Srinivasan Keshav Dblpfjxhdj}
+On the impact of storage in residential power distribution systems | Omid Ardakanian {Omid Ardakanian Dblpfjxhgeb}; Catherine Rosenberg {Catherine Rosenberg Dblpidxcghd}; Srinivasan Keshav {Srinivasan Keshav Dblpfjxhdj}
+Electric grid balancing through lowcost workload migration | David Chiu {David Chiu Dblpgexebb}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}; Bart McManus {Bart McManus Dblpbcfxiacd}
+Survivability analysis of power distribution in smart grids with active and reactive power modeling | Daniel S. Menasché {Daniel S. Menasché Dblpeexejbf}; Rosa Maria Meri Leão {Rosa Maria Meri Leão Dblplxrosammleao}; Edmundo de Souza e Silva {Edmundo de Souza e Silva Dblpjgxfbdh}; Alberto Avritzer {Alberto Avritzer Dblpjjxfhci}; Sindhu Suresh {Sindhu Suresh Dblpbcfxiabb}; Kishor S. Trivedi {Kishor S. Trivedi Dblptxkishorstrivedi}; Raymond A. Marie {Raymond A. Marie Dblpgjxcjhh}; Lucia Happe {Lucia Happe Dblpecxhgda}; Anne Koziolek {Anne Koziolek Dblpfbxbhfh}

@@ -1,0 +1,18 @@
+# LATA 2024 (2nd LATA), held with SIGMETRICS 2024
+# source: https://learning-augmented-algorithms.github.io/2024/program/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Spyros Angelopoulos {Spyros Angelopoulos Dblpaaxebjj} [organizer]; Nicolas Christianson {Nicolas Christianson Dblpdccxigei} [organizer]; Shaolei Ren {Shaolei Ren Dblpgaxefei} [organizer]; Bo Sun {Bo Sun Dblpdfxijcye} [organizer]
+@session Programme | 
+@talk Learning-Augmented Online Algorithms: The Case for the Infused Advice Model and an Application to Datacenter Switch Buffer Sharing with ML Predictions | Stefan Schmid {Stefan Schmid Dblpfixdcijyb}
+@talk Sorting and Priority Queues with Predictions | Christian Coester {Christian Coester Dblpbjfxfija}
+@talk Approximation Algorithms with Predictions | Adam Polak {Adam Polak Dblpehxbbeda}
+@poster Information Design with Predictions | Keegan Harris {Keegan Harris Dblpcjexfaee}; Zhiwei Steven Wu {Zhiwei Steven Wu Dblpbdhxidfa}; Maria-Florina Balcan {Maria-Florina Balcan Dblpbxmariaflorinabalcan}
+@poster Online bipartite matching with imperfect advice | Davin Choo {Davin Choo Dblpcdaxedgd}; Themistoklis Gouleakis {Themistoklis Gouleakis Dblpbccxjjdd}; Chun Kai Ling {Chun Kai Ling Dblpbhcxbbde}; Arnab Bhattacharyya {Arnab Bhattacharyya Dblpgexfhe}
+@poster Decentralized Scheduling with QoS Constraints: Achieving O(1) QoS Regret of Multi-Player Bandits | Qingsong Liu {Qingsong Liu Dblpbgxiggyb}; Zhixuan Fang {Zhixuan Fang Dblpbhjxcced}
+@poster Chasing Convex Functions with Long-term Constraints: Optimal Consistency-Robustness Tradeoffs | Adam Lechowicz {Adam Lechowicz Dblpdahxfbjj}; Nicolas Christianson {Nicolas Christianson Dblpdccxigei}; Bo Sun {Bo Sun Dblpdfxijcye}; Noman Bashir {Noman Bashir Dblpbegxhibj}; Mohammad Hajiesmaili {Mohammad Hajiesmaili Dblpejxhjbb}; Adam Wierman {Adam Wierman Dblpfgxeeeh}; Prashant J. Shenoy {Prashant J. Shenoy Dblpsxprashantjshenoy}
+@poster Contract Scheduling with Distributional and Multiple Advice | Spyros Angelopoulos {Spyros Angelopoulos Dblpaaxebjj}; Marcin Bienkowski {Marcin Bienkowski Dblpgdxgbff}; Christoph Dürr {Christoph Dürr Dblpdxchristophdurr}; Bertrand Simon {Bertrand Simon Dblpbfdxcaca}
+@poster Anytime-Competitive Reinforcement Learning with Policy Prior | Jianyi Yang {Jianyi Yang Dblpbcexbdbfyb}; Pengfei Li {Pengfei Li Dblpbaxbhejyi}; Tongxin Li {Tongxin Li Dblpbeaxhdfdyb}; Adam Wierman {Adam Wierman Dblpfgxeeeh}; Shaolei Ren {Shaolei Ren Dblpgaxefei}
+@poster Fast and Reliable N-k Contingency Screening with Input-Convex Neural Networks | Nicolas Christianson {Nicolas Christianson Dblpdccxigei}; Wenqi Cui {Wenqi Cui Dblpcfdxhdfg}; Steven H. Low {Steven Low Dblplxstevenhlow}; Weiwei Yang {Weiwei Yang Dblpajxghed}; Baosen Zhang {Baosen Zhang Dblpgdxihga}
+@poster Online Conversion under Unknown Horizon: Beating 1 + ln θ with a Single Trusted Query | Ying Cao {Ying Cao Dblpbdxfhbgyh}; Hasti Nourmohammadi; Bo Sun {Bo Sun Dblpdfxijcye}; Xiaoqi Tan {Xiaoqi Tan Dblpbdjxedgd}; Danny H. K. Tsang {Danny H. K. Tsang Dblphcxfcdb}

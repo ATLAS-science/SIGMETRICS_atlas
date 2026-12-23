@@ -1,0 +1,12 @@
+# LSNI 2005, held with SIGMETRICS 2005
+# source: https://doi.org/10.1145/1111572.1111576; https://dblp.org/rec/journals/sigmetrics/ChandramouliN05.html; https://dblp.org/rec/journals/sigmetrics/BurchC05.html; https://dblp.org/rec/journals/sigmetrics/ChoiB05.html; https://dblp.org/rec/journals/sigmetrics/SouleSNT05.html; https://dblp.org/rec/journals/sigmetrics/LanceF05.html; https://dblp.org/rec/journals/sigmetrics/LawrenceMN05.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Konstantina Papagiannaki {Konstantina Papagiannaki Dblphaxdhci} [organizer]; Yin Zhang {Yin Zhang Dblpjbxdaef} [organizer]
+@session Papers | 
+Analysis of network congestion inference techniques | Y. Chandramouli {Y. Chandramouli Dblpegxdifb}; Arnold L. Neidhardt {Arnold L. Neidhardt Dblpeaxbgih}
+Monitoring link delays with one measurement host | Hal Burch {Hal Burch Dblpjhxcgdf}; Chris Chase {Chris Chase Dblpiixbbhh}
+Observations on Cisco sampled NetFlow | Baek-Young Choi {Baek-Young Choi Dblpagxejeb}; Supratik Bhattacharyya {Supratik Bhattacharyya Dblpbfxdgj}
+Traffic matrix tracking using Kalman filters | Augustin Soule {Augustin Soule Dblpaixgbj}; Kavé Salamatian {Kavé Salamatian Dblpagxbhad}; Antonio Nucci {Antonio Nucci Dblpidxegaa}; Nina Taft {Nina Taft Dblptxninataft}
+Round-trip time inference via passive monitoring | Ryan Lance {Ryan Lance Dblpagxccaj}; Ian Frommer {Ian Frommer Dblphcxbcaj}
+Local area network analysis using end-to-end delay tomography | Earl Lawrence {Earl Lawrence Dblpfixeaff}; George Michailidis {George Michailidis Dblpfhxfbef}; Vijay N. Nair {Vijay N. Nair Dblpgdxgbeg}

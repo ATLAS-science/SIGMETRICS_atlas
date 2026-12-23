@@ -1,0 +1,4 @@
+# One row per edition of SC&RL. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2025	1	sigmetrics	June 13, 2025	Stony Brook, NY, USA	https://sites.google.com/view/scrl/home
+2	2026	2	sigmetrics	June 12, 2026	Ann Arbor, MI, USA	https://sites.google.com/view/scrl2026/

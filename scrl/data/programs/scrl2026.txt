@@ -1,0 +1,17 @@
+# SC&RL 2026 (2nd SC&RL), held with SIGMETRICS 2026
+# source: https://sites.google.com/view/scrl2026/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Gauri Joshi {Gauri Joshi Dblpbbjxdihc} [organizer]; Mehrdad Moharrami {Mehrdad Moharrami Dblpbefxffcc} [organizer]; Srinivas Shakkottai {Srinivas Shakkottai Dblpadxdfd} [organizer]
+@session Programme | 
+@invited Finite-Sample Convergence in Average Reward Networked MARL: Decentralization Pitfalls and Entropy Remedies | Yashaswini Murthy {Yashaswini Murthy Dblpcdaxegcj}
+@invited Natural Policy Gradient: All Roads Lead Back to Bellman | Zaiwei Chen {Zaiwei Chen Dblpcebxjiea}
+@invited Sign Is All You Need | Lei Ying {Lei Ying Dblpchxeibi}
+@invited Maximum Likelihood Reinforcement Learning | Andrea Zanette {Andrea Zanette Dblpcccxjifj}
+@invited Tail Distribution of Regret in Optimistic Reinforcement Learning | Mehrdad Moharrami {Mehrdad Moharrami Dblpbefxffcc}
+@invited Reinforcement Learning in MDPs with Information-Ordered Policies | Sean R. Sinclair {Sean R. Sinclair Dblpcfbxdchd}
+@invited Robust Decision Making Without Compromising Learning Efficiency | Laixi Shi {Laixi Shi Dblpcbbxhjgf}
+@invited HiPER: Hierarchical Reinforcement Learning with Explicit Credit Assignment for Large Language Model Agents | Mingyi Hong {Mingyi Hong Dblpfhxiafd}
+@invited The BAR-SOT: An Optimal Transport Approach to Scheduling in Stochastic Networks | Harsha Honnappa {Harsha Honnappa Dblpbjxgjbd}; Sharan Srinivasan {Sharan Srinivasan Dblpecexgagc}; Berke Turkay
+@invited Not All Turns Are Equally Hard: Adaptive Thinking Budgets For Efficient Multi-Turn Reasoning | Gauri Joshi {Gauri Joshi Dblpbbjxdihc}

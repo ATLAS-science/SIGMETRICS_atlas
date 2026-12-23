@@ -1,0 +1,16 @@
+# One row per programme item of Big Data Analytics. Read by tools/import_items.py.
+year	kind	title	people	source
+2013	session	Papers		https://dl.acm.org/toc/sigmetrics/2014/41/4
+2013	paper	Device analyzer: largescale mobile data collection	Daniel T. Wagner#146/3527;Andrew C. Rice#82/8305;Alastair R. Beresford#29/361	https://dblp.org/rec/journals/sigmetrics/WagnerRB14.html
+2013	paper	Optimizing cloud utilization via switching decisions	Eugene A. Feinberg#77/7006;Xiaoxuan Zhang#28/11049	https://dblp.org/rec/journals/sigmetrics/FeinbergZ14.html
+2013	paper	A fast derivation of Karhunen-Loeve transform kernel for first-order autoregressive discrete process	Onur Yilmaz#00/10000;Mustafa U. Torun#35/9879;Ali N. Akansu#a/AliNAkansu	https://dblp.org/rec/journals/sigmetrics/YilmazTA14.html
+2013	paper	Attack tolerant architecture for big data file systems	Bharat B. Madan#05/405;Manoj Banik#86/9944	https://dblp.org/rec/journals/sigmetrics/MadanB14.html
+2013	paper	Big data classification: problems and challenges in network intrusion prediction with machine learning	Shan Suthaharan#85/5088	https://dblp.org/rec/journals/sigmetrics/Suthaharan14.html
+2013	paper	Modeling and analytics for cyber-physical systems in the age of big data	Abhishek B. Sharma#137/8732;Franjo Ivancic#i/FranjoIvancic;Alexandru Niculescu-Mizil#71/1974;Haifeng Chen#08/57;Guofei Jiang#47/4422	https://dblp.org/rec/journals/sigmetrics/SharmaINCJ14.html
+2013	paper	Analysis of influence maximization in large-scale social networks	Jie Hu#90/5064-3;Kun Meng#79/3122;Xiaomin Chen#57/1772;Chuang Lin#53/2571-2;Jiwei Huang#57/7478	https://dblp.org/rec/journals/sigmetrics/HuMCLH14.html
+2013	paper	Security problems and challenges in a machine learning-based hybrid big data processing network systems	Jeff Whitworth#146/3425;Shan Suthaharan#85/5088	https://dblp.org/rec/journals/sigmetrics/WhitworthS14.html
+2013	paper	Tactical big data analytics: challenges, use cases, and solutions	Onur Savas#07/2106;Yalin Evren Sagduyu#01/1945;Julia Deng#70/5799-1;Jason H. Li#62/3843	https://dblp.org/rec/journals/sigmetrics/SavasSDL14.html
+2013	paper	A fast online learning algorithm for distributed mining of BigData	Yu Zhang#50/671-25;Daby M. Sow#90/4024;Deepak S. Turaga#t/DSTuraga;Mihaela van der Schaar#s/MihaelavanderSchaar	https://dblp.org/rec/journals/sigmetrics/ZhangSTS14.html
+2013	paper	Beyond graphs: toward scalable hypergraph analysis systems	Benjamin Heintz#117/3629;Abhishek Chandra#97/3628	https://dblp.org/rec/journals/sigmetrics/HeintzC14.html
+2013	paper	Dual direction big data download and analysis	Jameela Al-Jaroodi#00/4055;Nader Mohamed#04/2984;Abdulla Eid#132/6673	https://dblp.org/rec/journals/sigmetrics/Al-JaroodiME14.html
+2013	paper	Locality analysis: a nonillion time window problem	Jacob Brock#130/7805;Hao Luo#14/3727-7;Chen Ding#83/2822-1	https://dblp.org/rec/journals/sigmetrics/BrockLD14.html

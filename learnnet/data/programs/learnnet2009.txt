@@ -1,0 +1,17 @@
+# Learning for Networking 2009 (1st Learning for Networking), held with SIGMETRICS 2009
+# source: https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_lnworkshop.shtml (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Chuanyi Ji {Chuanyi Ji Dblpcdxbgf} [organizer]; Anwar Walid {Anwar Walid Dblphfxgeeg} [organizer]
+@session Programme | 
+@keynote Keynote | Karen Zita Haigh {Karen Zita Haigh Dblphxkarenzitahaigh}
+@keynote Keynote | John C. Platt {John C. Platt Dblpchxbebi}
+@keynote Keynote | Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}
+Learning in Cross-Layer Wireless Network Optimization | Elena Meshkova {Elena Meshkova Dblpegxebgi}; Janne Riihijärvi {Janne Riihijärvi Dblpjhxbgbc}; Petri Mähönen {Petri Mähönen Dblpmxpetrimahonen}
+A Learning Framework for Autonomic Control of Wi-Fi Hotspots | Bheemarjuna Reddy Tamma {Bheemarjuna Reddy Tamma Dblpcgxeacf}; B. S. Manoj {B. S. Manoj Dblpehxfbda}; Ramesh R. Rao {Ramesh R. Rao Dblprxrameshrrao}
+Learning Quality of Experience | Giwan Choi {Giwan Choi Dblpjjxjcee}; Xiaoli Ma {Xiaoli Ma Dblpfixfgi}; Shalini Pothuru; Tongqing Qiu {Tongqing Qiu Dblpgixegi}; Jun (Jim) Xu {Jun (Jim) Xu Dblpibxgfef}
+A Comparative Study of Path Performance Metrics Predictors | Juan Pablo Narino Mendoza; Benoit Donnet {Benoit Donnet Dblpchxdcib}; Pierre Dupont {Pierre Dupont Dblpgdxcead}
+Efficient Network-wide Feasible Rate Estimation | Frederic Thouin {Frederic Thouin Dblpdaxejhe}; Mark Coates {Mark Coates Dblpcxmarkcoates}; Michael G. Rabbat {Michael G. Rabbat Dblpehxbhee}
+How Beneficial is Learning in Network Protocols? | Jiwoong Lee {Jiwoong Lee Dblphgxgcgf}; Jean C. Walrand {Jean C. Walrand Dblpwxjeancwalrand}
+Towards Fairness Improvement in Wireless Sensor Networks using a Simple Adaptive Learning Algorithm | Ehsan Valavi {Ehsan Valavi Dblpjcxifib}; Amin Shali {Amin Shali Dblpffxfjd}; Aresh Dadlani {Aresh Dadlani Dblpjgxcha}; Ahmad Khonsari {Ahmad Khonsari Dblpjgxeffb}
+@panel Panel Discussions | Ritu Chadha {Ritu Chadha Dblpbaxccab}; Chris Ramming {Chris Ramming Dblpiexdfja}; John C. Platt {John C. Platt Dblpchxbebi}

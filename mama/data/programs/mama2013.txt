@@ -1,0 +1,23 @@
+# MAMA 2013 (15th MAMA), held with SIGMETRICS 2013
+# source: https://www.sigmetrics.org/mama/2013/program.shtml; https://dblp.org/rec/journals/sigmetrics/BachmatE13.html; https://dblp.org/rec/journals/sigmetrics/LinZWT13.html; https://dblp.org/rec/journals/sigmetrics/GhaderiBW13.html; https://dblp.org/rec/journals/sigmetrics/AdanBBMW13.html; https://dblp.org/rec/journals/sigmetrics/FeinbergY13.html; https://dblp.org/rec/journals/sigmetrics/UrgaonkarKSW13.html; https://dblp.org/rec/journals/sigmetrics/LimJL13.html; https://dblp.org/rec/journals/sigmetrics/AntunesJP13.html; https://dblp.org/rec/journals/sigmetrics/Harrison13.html; https://dblp.org/rec/journals/sigmetrics/SpencerSX13.html; https://dblp.org/rec/journals/sigmetrics/PoloczekC13.html; https://dblp.org/rec/journals/sigmetrics/KangLP13.html; https://dblp.org/rec/journals/sigmetrics/DiekerS13.html; https://dblp.org/rec/journals/sigmetrics/LuSY13.html; https://dblp.org/rec/journals/sigmetrics/YeY13.html; https://dblp.org/rec/journals/sigmetrics/CoffmanM13.html; https://dblp.org/rec/journals/sigmetrics/GaoLSSB13a.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+Analysis of the GSTF disk scheduling algorithm | Eitan Bachmat {Eitan Bachmat Dblpbxeitanbachmat}; Ilan Elhanan {Ilan Elhanan Dblpbebxdgie}
+Joint optimization of overlapping phases in MapReduce | Minghong Lin {Minghong Lin Dblpcaxjag}; Li Zhang {Li Zhang Dblpijxfjjcyc}; Adam Wierman {Adam Wierman Dblpfgxeeeh}; Jian Tan {Jian Tan Dblpfbxcgchyb}
+Random access in wireless networks: how much aggressiveness can cause instability? | Javad Ghaderi {Javad Ghaderi Dblphaxbdgh}; Sem C. Borst {Sem C. Borst Dblpbxsemcborst}; Phil Whiting {Phil Whiting Dblpcbxgaih}
+Queues with skill based parallel servers and a FCFS infinite matching model | Ivo J. B. F. Adan {Ivo J. B. F. Adan Dblpcdxddia}; Marko A. A. Boon {Marko A. A. Boon Dblpfixhgac}; Ana Busic {Ana Busic Dblpfhxdfia}; Jean Mairesse {Jean Mairesse Dblpihxbbdc}; Gideon Weiss {Gideon Weiss Dblpbjxfehd}
+Dynamic price optimization for an M/M/k/N queue with several customer types | Eugene A. Feinberg {Eugene A. Feinberg Dblphhxhaag}; Fenghsu Yang {Fenghsu Yang Dblpeixcjjf}
+Pricing of service in clouds: optimal response and strategic interactions | Bhuvan Urgaonkar {Bhuvan Urgaonkar Dblpgbxgeda}; George Kesidis {George Kesidis Dblphjxffhb}; Uday V. Shanbhag {Uday V. Shanbhag Dblphgxibdb}; Cheng Wang {Cheng Wang Dblpfexcagcybe}
+Phase transition of multi-state diffusion process in networks | Sungsu Lim {Sungsu Lim Dblpdexbageb}; Kyomin Jung {Kyomin Jung Dblpeixdigh}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}
+Probing a M/G/1 queue with general input and service times | Nelson Antunes {Nelson Antunes Dblpeixbfha}; Gonçalo Jacinto {Gonçalo Jacinto Dblpddxfice}; António Pacheco {António Pacheco Dblpidxfegd}
+Sojourn time distributions in tandem batch-networks | Peter G. Harrison {Peter G. Harrison Dblphxpetergharrison}
+Queueing with future information | Joel Spencer {Joel Spencer Dblpsxjoelhspencer}; Madhu Sudan {Madhu Sudan Dblpsxmadhusudan}; Kuang Xu {Kuang Xu Dblpghxbbih}
+A martingale-envelope and applications | Felix Poloczek {Felix Poloczek Dblpbchxghej}; Florin Ciucu {Florin Ciucu Dblpgdxebfd}
+Fluid approximations of many-server queues with delayed feedback and heterogeneous service and patience times | Weining Kang {Weining Kang Dblpbebxdehc}; Hongyuan Lu {Hongyuan Lu Dblpbdjxedcg}; Guodong Pang {Guodong Pang Dblpfgxhgac}
+Diffusion approximations for large-scale buffered systems | A. B. Dieker {A. B. Dieker Dblpeaxbiaf}; Tonghoon Suk {Tonghoon Suk Dblpbegxhidg}
+Asymptotics of a class of resource planning problems | Yingdong Lu {Yingdong Lu Dblpcbxcbdd}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; David D. Yao {David D. Yao Dblpyxdaviddyao}
+Interchange of limits in heavy traffic analysis under a moment condition | Heng-Qing Ye {Heng-Qing Ye Dblpgjxdgbb}; David D. Yao {David D. Yao Dblpyxdaviddyao}
+A particle process underlying SSD storage structures | Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}; Petar Momcilovic {Petar Momcilovic Dblpjbxcacd}
+Rewards, costs and flexibility in dynamic resource allocation: a stochastic optimal control approach | Xuefeng Gao {Xuefeng Gao Dblpbjxbafga}; Yingdong Lu {Yingdong Lu Dblpcbxcbdd}; Mayank Sharma {Mayank Sharma Dblpiixcbf}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; J. W. Bosman {J. W. Bosman Dblpdcxijgi}

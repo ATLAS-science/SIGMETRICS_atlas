@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2007,session,Organizers,,,,student2007.txt
+1,2007,talk,Organizing committee,Vishal Misra (organizer),Organizers,,student2007.txt
+1,2007,session,Papers,,,,student2007.txt
+1,2007,paper,Light-weight application monitoring and tuning with embedded gossip,Wenbin Zhu; Patrick G. Bridges; Arthur B. Maccabe,Papers,,student2007.txt
+1,2007,paper,Interference-aware SINR-based routing: algorithms and evaluation,Riadh M. Kortebi; Yvon Gourhant; Nazim Agoulmine,Papers,,student2007.txt
+1,2007,paper,Optimal resource allocation for multicast flows in multihop wireless networks,Loc Bui; R. Srikant; Alexander L. Stolyar,Papers,,student2007.txt
+1,2007,paper,Performance impacts of autocorrelated flows in multi-tiered systems,Ningfang Mi,Papers,,student2007.txt
+1,2007,paper,Resource co-allocation using advance reservations with flexible time-windows,Neena R. Kaushik; Silvia M. Figueira; Stephen A. Chiappari,Papers,,student2007.txt
+1,2007,paper,Efficient resource allocation in bandwidth-sharing networks,Maaike Verloop; Rudesindo Núñez-Queija,Papers,,student2007.txt
+1,2007,paper,Tandem queue with server slow-down,Denis I. Miretskiy; Werner R. W. Scheinhardt; Michel Mandjes,Papers,,student2007.txt
+1,2007,paper,Stochastic models for web ranking,Yana Volkovich; Debora Donato; Nelly Litvak,Papers,,student2007.txt
+1,2007,paper,Hard drive power consumption uncovered,Anthony Hylick; Andrew C. Rice; Brian Jones; Ripduman Sohan,Papers,,student2007.txt
+1,2007,paper,Towards fairness and efficiency in storage systems,Ajay Gulati; Peter J. Varman; Arif Merchant; Mustafa Uysal,Papers,,student2007.txt
+1,2007,paper,End-to-end vs. hop-by-hop transport,Simon Heimlicher; Pavan Nuggehalli; Martin May,Papers,,student2007.txt
+1,2007,paper,A simulation platform: for testing and optimization of ENUM architecture,Sandoche Balakrichenan; Thomas Bugnazet; Monique Becker,Papers,,student2007.txt
+1,2007,paper,Scalable event-based performance measurement in high-end environments,Kathryn Mohror; Karen L. Karavanic,Papers,,student2007.txt
+1,2007,paper,Dynamic replica placement and traffic redirection in content delivery networks,Claudio Vicari; Chiara Petrioli; Francesco Lo Presti,Papers,,student2007.txt
+1,2007,paper,Predicting the performance of internet-like networks using scaled-down replicas,Fragkiskos Papadopoulos; Konstantinos Psounis,Papers,,student2007.txt
+1,2007,paper,PSON: predictable service overlay networks,Jawwad Shamsi; Monica Brockmeyer,Papers,,student2007.txt

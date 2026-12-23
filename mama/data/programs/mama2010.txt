@@ -1,0 +1,23 @@
+# MAMA 2010 (12th MAMA), held with SIGMETRICS 2010
+# source: https://www.sigmetrics.org/sigmetrics2010/mama_schedule.shtml; https://dblp.org/rec/journals/sigmetrics/GeorgeX10.html; https://dblp.org/rec/journals/sigmetrics/BusicGM10.html; https://dblp.org/rec/journals/sigmetrics/TizghadamL10.html; https://dblp.org/rec/journals/sigmetrics/LinWZ10.html; https://dblp.org/rec/journals/sigmetrics/SigmanW10.html; https://dblp.org/rec/journals/sigmetrics/YeY10.html; https://dblp.org/rec/journals/sigmetrics/RobertR10.html; https://dblp.org/rec/journals/sigmetrics/LiuW10.html; https://dblp.org/rec/journals/sigmetrics/GastG10.html; https://dblp.org/rec/journals/sigmetrics/RadovanovicZ10.html; https://dblp.org/rec/journals/sigmetrics/ChoBJ10.html; https://dblp.org/rec/journals/sigmetrics/VenBDJL10.html; https://dblp.org/rec/journals/sigmetrics/MarotG10.html; https://dblp.org/rec/journals/sigmetrics/LuS10.html; https://dblp.org/rec/journals/sigmetrics/GandhiHA10.html; https://dblp.org/rec/journals/sigmetrics/PalG10.html; https://dblp.org/rec/journals/sigmetrics/DubeZ10.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+Asymptotic analysis of closed queueing networks and its implications to achievable service levels | David K. George {David K. George Dblpbexihid}; Cathy H. Xia {Cathy H. Xia Dblpxxcathyhxia}
+Stability of the bipartite matching model | Ana Busic {Ana Busic Dblpfhxdfia}; Varun Gupta {Varun Gupta Dblpbjxebiaye}; Jean Mairesse {Jean Mairesse Dblpihxbbdc}
+On random walks in direction-aware network problems | Ali Tizghadam {Ali Tizghadam Dblpgixdfbg}; Alberto Leon-Garcia {Alberto Leon-Garcia Dblpfixedfi}
+The average response time in a heavy-traffic srpt queue | Minghong Lin {Minghong Lin Dblpcaxjag}; Adam Wierman {Adam Wierman Dblpfgxeeeh}; Bert Zwart {Bert Zwart Dblpdcxghgc}
+Heavy-traffic limits for nearly deterministic queues | Karl Sigman {Karl Sigman Dblpdjxffed}; Ward Whitt {Ward Whitt Dblpijxdjbb}
+Diffusion limit of a two-class network: stationary distributions and interchange of limits | Heng-Qing Ye {Heng-Qing Ye Dblpgjxdgbb}; David D. Yao {David D. Yao Dblpyxdaviddyao}
+A mean field approximation for the capacity of server-limited, gate-limited multi-server polling systems | Philippe Robert {Philippe Robert Dblpjhxhdg}; Jim Roberts {Jim Roberts Dblpiixfaai}
+A fluid approximation for large-scale service systems | Yunan Liu {Yunan Liu Dblpbjxihidyc}; Ward Whitt {Ward Whitt Dblpijxdjbb}
+Mean field limit of non-smooth systems and differential inclusions | Nicolas Gast {Nicolas Gast Dblpgexedgh}; Bruno Gaujal {Bruno Gaujal Dblpghxbbjh}
+Revenue maximization through "smart" inventory management in reservation-based online advertising | Ana Radovanovic {Ana Radovanovic Dblpgdxfcda}; Assaf Zeevi {Assaf Zeevi Dblpifxcaig}
+On the validity of the fixed point equation and decoupling assumption for analyzing the 802.11 mac protocol | Jeong-woo Cho {Jeong-woo Cho Dblpecxbjig}; Jean-Yves Le Boudec {Jean-Yves Le Boudec Dblplxjyleboudec}; Yuming Jiang {Yuming Jiang Dblpfcxbeg}
+Equalizing throughputs in random-access networks | Peter M. van de Ven {Peter M. van de Ven Dblpcaxibjj}; Sem C. Borst {Sem C. Borst Dblpbxsemcborst}; Dee Denteneer {Dee Denteneer Dblpjdxgi}; A. J. E. M. Janssen {A. J. E. M. Janssen Dblpjxaugustusjemjanssen}; J. S. H. van Leeuwaarden {J. S. H. van Leeuwaarden Dblpjxjohanvanleeuwaarden}
+Reducing collision probability on a shared medium using a variational method | Michel Marot {Michel Marot Dblpchxgaii}; Vincent Gauthier {Vincent Gauthier Dblpbaxfabi}
+On approximations for multiple multidimensional stochastic knapsacks | Yingdong Lu {Yingdong Lu Dblpcbxcbdd}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}
+Decomposition results for an m/m/k with staggered setup | Anshul Gandhi {Anshul Gandhi Dblpgcxcead}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}; Ivo J. B. F. Adan {Ivo J. B. F. Adan Dblpcdxddia}
+On the economics of information security: the problem of designing optimal cyber-insurance contracts | Ranjan Pal {Ranjan Pal Dblphixhja}; Leana Golubchik {Leana Golubchik Dblpgxleanagolubchik}
+Resiliency of distributed clock synchronization networks | Parijat Dube {Parijat Dube Dblphhxchh}; Li Zhang {Li Zhang Dblpijxfjjcyc}

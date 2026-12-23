@@ -1,0 +1,20 @@
+# Causal Inference 2026 (3rd Causal Inference), held with SIGMETRICS 2026
+# source: https://sites.google.com/view/causal-inference-workshop-26/home (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Devavrat Shah {Devavrat Shah Dblphdxdiib} [organizer]; Dennis Shen {Dennis Shen Dblpbhixjcii} [organizer]
+@session Programme | 
+@talk Rerandomization under Interference | Ziang Yuan {Ziang Yuan Dblpddhxbcca}
+@talk Surrogate-powered Causal Inference on Censored Survival Outcomes | Tereza Oprea
+@talk One Pipeline, Many Transformers: Pattern-Specific Imputation Specialists for Tabular Missing Data | Kyuseong Choi {Kyuseong Choi Dblpdjaxjeff}
+@talk Temporal Knockoffs: Trajectory-Level Control of False Discovery Rate in Longitudinal Data | Shreyam Mishra {Shreyam Mishra Dblpdjdxfgbc}
+@talk Causal Inference with Categorical Unobserved Confounder via Mixture Learning | Aytijhya Saha {Aytijhya Saha Dblpdfaxbead}
+@talk When-If Decision-Making Using Synthetic Survival Control | Jessy Xinyi Han {Jessy Xinyi Han Dblpcgexchba}
+@talk Spectral Estimation of Influence Functions via Kernel PCA | Yaroslav Mukhin {Yaroslav Mukhin Dblpbchxbbib}
+@talk Large-Scale, Longitudinal Study of Large Language Models During the 2024 US Election Season | Sarah H. Cen {Sarah H. Cen Dblpcbdxcjae}
+@talk Integrating Causal DAGS in Deep RL: Activating Minimal Markovian States with Multi-Order Exposure | Kyra Gan {Kyra Gan Dblpcfjxdccf}
+@talk Structured Offline RL via Reward Filtering and Orthogonal Q-Contrasts | Angela Zhou {Angela Zhou Dblpbjexcfed}
+@talk Measuring the Impact of Medication Non-adherence on When Adverse Outcomes Happen in Schizophrenia | George H. Chen {George H. Chen Dblpbcbxbidd}
+@talk Regression Adjustment in High-Dimensions: A Design-Based Finite-Sample View | Dogyoon Song {Dogyoon Song Dblpbjbxgghg}
+@talk Tilted sensitivity analysis in matched observational studies | Colin B. Fogarty

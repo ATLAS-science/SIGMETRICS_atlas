@@ -1,0 +1,10 @@
+# One row per edition of GreenMetrics. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2009	1	sigmetrics	June 15, 2009	Seattle, WA, USA	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_greenmetrics.shtml
+2	2010	2	sigmetrics	June 14, 2010	New York, NY, USA	https://www.sigmetrics.org/sigmetrics2010/greenmetrics_schedule.shtml
+3	2011	3	sigmetrics	June 7, 2011	San Jose, CA, USA	https://www.sigmetrics.org/sigmetrics2011/greenmetrics_schedule.shtml
+4	2012	4	sigmetrics	June 11, 2012	London, UK	https://www.sigmetrics.org/greenmetrics/2012/
+5	2013	5	sigmetrics	June 17, 2013	Pittsburgh, PA, USA	https://www.sigmetrics.org/greenmetrics/2013/
+6	2014	6	sigmetrics	June 16, 2014	Austin, TX, USA	https://www.sigmetrics.org/greenmetrics/2014/
+7	2016	0	sigmetrics	June 14, 2016	Antibes Juan-les-Pins, France	https://www.sigmetrics.org/greenmetrics/2016/
+8	2017	0	sigmetrics	June 5, 2017	Urbana-Champaign, IL, USA	https://www.sigmetrics.org/greenmetrics/index.shtml

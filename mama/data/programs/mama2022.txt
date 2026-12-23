@@ -1,0 +1,17 @@
+# MAMA 2022 (24th MAMA), held with SIGMETRICS 2022
+# source: https://www.sigmetrics.org/mama/2022/program.shtml; https://dblp.org/rec/journals/sigmetrics/ShiodaT22.html; https://dblp.org/rec/journals/sigmetrics/TavoriL22a.html; https://dblp.org/rec/journals/sigmetrics/KalvitZ22.html; https://dblp.org/rec/journals/sigmetrics/JiangZJ22.html; https://dblp.org/rec/journals/sigmetrics/YaoPG22.html; https://dblp.org/rec/journals/sigmetrics/Ye22.html; https://dblp.org/rec/journals/sigmetrics/AntonRV22.html; https://dblp.org/rec/journals/sigmetrics/TanYB22.html; https://dblp.org/rec/journals/sigmetrics/HorvathMT22.html; https://dblp.org/rec/journals/sigmetrics/DingF22.html; https://dblp.org/rec/journals/sigmetrics/KalantzisSUH22.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+Ergodicity of Time Reversal Process of Stochastic Consensus Formation and Its Application | Shigeo Shioda {Shigeo Shioda Dblpjixcehf}; Kenta Takehara {Kenta Takehara Dblpdfexbdab}
+Queueing-Network Based Applications Under Worst-case Attacks | Jhonatan Tavori {Jhonatan Tavori Dblpciaxaiib}; Hanoch Levy {Hanoch Levy Dblpcgxeddc}
+Dynamic Learning in Large Matching Markets | Anand Kalvit {Anand Kalvit Dblpccdxjfbe}; Assaf Zeevi {Assaf Zeevi Dblpifxcaig}
+DOLL: Distributed OnLine Learning Using Preemptible Cloud Instances | Harry H. Jiang {Harry H. Jiang Dblpdfgxjbij}; Xiaoxi Zhang {Xiaoxi Zhang Dblpgcxfddhyb}; Carlee Joe-Wong {Carlee Joe-Wong Dblpeaxjjdh}
+Sojourn Time Minimization of Successful Jobs | Yuan Yao {Yuan Yao Dblpcfxebca}; Marco Paolieri {Marco Paolieri Dblpahxbgf}; Leana Golubchik {Leana Golubchik Dblpgxleanagolubchik}
+Optimal Round-Robin Routing to Parallel Servers in Heavy Traffic | Heng-Qing Ye {Heng-Qing Ye Dblpgjxdgbb}
+Scheduling under redundancy | Elene Anton {Elene Anton Dblpcffxaefe}; Rhonda Righter {Rhonda Righter Dblpdhxeief}; Ina Maria Verloop {Ina Maria Verloop Dblpahxfidd}
+Online Selection with Convex Costs | Xiaoqi Tan {Xiaoqi Tan Dblpbdjxedgd}; Siyuan Yu {Siyuan Yu Dblpiexbbced}; Raouf Boutaba {Raouf Boutaba Dblpbxraoufboutaba}
+Optimized numerical inverse Laplace transformation | Illés Horváth {Illés Horváth Dblpfjxhafi}; András Mészáros {András Mészáros Dblpbcexgaid}; Miklós Telek {Miklós Telek Dblpfbxbgdg}
+CVaR Optimization for MDPs: Existence and Computation of Optimal Policies | Rui Ding {Rui Ding Dblpffxffgeyba}; Eugene A. Feinberg {Eugene A. Feinberg Dblphhxhaag}
+On Quantum Algorithms for Random Walks in the Nonnegative Quarter Plane | Vasileios Kalantzis {Vasileios Kalantzis Dblpbijxbcde}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Shashanka Ubaru {Shashanka Ubaru Dblpbgexhdah}; Lior Horesh {Lior Horesh Dblpbexbadie}

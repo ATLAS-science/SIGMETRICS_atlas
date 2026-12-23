@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,1982,session,Organizers,,,,softmetrics1982.txt
+1,1982,talk,Organizing committee,Herbert D. Schwetman (organizer),Organizers,,softmetrics1982.txt
+1,1982,session,Papers,,,,softmetrics1982.txt
+1,1982,paper,Performance Evaluation Through Job Scheduler Modeling,M. K. Rajaraman,Papers,,softmetrics1982.txt
+1,1982,paper,Toward a Parametric Approach for Modeling Local Area Network Performance,Peter S. Mager,Papers,,softmetrics1982.txt
+1,1982,paper,"Score '82 - A Summary (At IBM Systems Research Institute, 3/23-3/24/82)",John E. Gaffney Jr.,Papers,,softmetrics1982.txt
+1,1982,paper,"The New Field of ""Software Linguistics"": An Early-Bird View",Linda D. Misek-Falkoff,Papers,,softmetrics1982.txt
+1,1982,paper,Software Counting Rules: Will History Repeat Itself?,Mitchell G. Spiegel,Papers,,softmetrics1982.txt
+1,1982,paper,Effect of Declarations on Software Metrics: An Experiment in Software Science,Krishna M. Kavi; U. B. Jackson,Papers,,softmetrics1982.txt
+1,1982,paper,Machine Instruction Count Program,John E. Gaffney Jr.,Papers,,softmetrics1982.txt
+1,1982,paper,"A Unification of Halstead's Software Science Counting Rules for Programs and English Text, and a Claim Space Approach to Extensions",Linda D. Misek-Falkoff,Papers,,softmetrics1982.txt
+1,1982,paper,Distinguishing the Potential Operands in Fortran Programs,George E. Estes,Papers,,softmetrics1982.txt
+1,1982,paper,On the Effect of Different Counting Rules for Control Flow Operators on Software Science Metrics in Fortran,Samuel D. Conte; Vincent Y. Shen; K. Dickey,Papers,,softmetrics1982.txt
+1,1982,paper,A Priority Cutoff Flow Control Scheme for Integrated Voice-Data Multiplexers,J. George Shanthikumar; Pramod K. Varshney; K. Sriram,Papers,,softmetrics1982.txt
+1,1982,paper,"Data, Definition, Deduction: An Empirical View of Operational Analysis",Springer W. Cox,Papers,,softmetrics1982.txt
+1,1982,paper,The Queue-Length Distribution of the M/C_k/1 Queue,Harry G. Perros,Papers,,softmetrics1982.txt
+1,1982,paper,Bernoulli Methods for Predicting Communication Processor Performance,Gordon E. Anderson,Papers,,softmetrics1982.txt
+1,1982,paper,APL and Halstead's Theory: A Measuring Tool and Some Experiments,Timo Laurmaa; Markku Syrjänen,Papers,,softmetrics1982.txt
+1,1982,paper,Foundations and Experiments in Software Science,Nicholas Beser,Papers,,softmetrics1982.txt
+1,1982,paper,Product Assurance Program Analyzer (P.A.P.A.) A Tool for Program Complexity Evaluation,Karl Ernst Schnurer,Papers,,softmetrics1982.txt
+1,1982,paper,Complexity Measurement of Electronic Switching System (ESS) Software,David R. Gross; Mary A. King; Michael R. Murr; Michael R. Eddy,Papers,,softmetrics1982.txt
+1,1982,paper,A Counting Tool for RPG,Sandra D. Hartman,Papers,,softmetrics1982.txt
+1,1982,paper,An Application of Software Science to the Quantitative Measurement of Code Quality,Farid A. Naib,Papers,,softmetrics1982.txt

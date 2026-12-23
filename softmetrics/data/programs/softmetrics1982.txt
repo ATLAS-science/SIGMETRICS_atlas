@@ -1,0 +1,26 @@
+# Software Metrics 1982, held with SIGMETRICS 1982
+# source: https://doi.org/10.1145/800002; https://dblp.org/rec/journals/sigmetrics/Rajaraman82.html; https://dblp.org/rec/journals/sigmetrics/Mager82.html; https://dblp.org/rec/journals/sigmetrics/Gaffney82.html; https://dblp.org/rec/journals/sigmetrics/Misek-Falkoff82.html; https://dblp.org/rec/journals/sigmetrics/Spiegel82.html; https://dblp.org/rec/journals/sigmetrics/KaviJ82.html; https://dblp.org/rec/journals/sigmetrics/Gaffney82a.html; https://dblp.org/rec/journals/sigmetrics/Misek-Falkoff82a.html; https://dblp.org/rec/journals/sigmetrics/Estes82.html; https://dblp.org/rec/journals/sigmetrics/ConteSD82.html; https://dblp.org/rec/journals/sigmetrics/ShanthikumarVS82.html; https://dblp.org/rec/journals/sigmetrics/Cox82.html; https://dblp.org/rec/journals/sigmetrics/Perros82.html; https://dblp.org/rec/journals/sigmetrics/Anderson82.html; https://dblp.org/rec/journals/sigmetrics/LaurmaaS82.html; https://dblp.org/rec/journals/sigmetrics/Beser82.html; https://dblp.org/rec/journals/sigmetrics/Schnurer82.html; https://dblp.org/rec/journals/sigmetrics/GrossKME82.html; https://dblp.org/rec/journals/sigmetrics/Hartman82.html; https://dblp.org/rec/journals/sigmetrics/Naib82.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Herbert D. Schwetman {Herbert D. Schwetman Dblpbfxfej} [organizer]
+@session Papers | 
+Performance Evaluation Through Job Scheduler Modeling | M. K. Rajaraman {M. K. Rajaraman Dblpfhxghdf}
+Toward a Parametric Approach for Modeling Local Area Network Performance | Peter S. Mager {Peter S. Mager Dblpfbxefcj}
+Score '82 - A Summary (At IBM Systems Research Institute, 3/23-3/24/82) | John E. Gaffney Jr. {John E. Gaffney Jr. Dblpecxegfg}
+The New Field of "Software Linguistics": An Early-Bird View | Linda D. Misek-Falkoff {Linda D. Misek-Falkoff Dblpgdxdida}
+Software Counting Rules: Will History Repeat Itself? | Mitchell G. Spiegel {Mitchell G. Spiegel Dblpgaxbgae}
+Effect of Declarations on Software Metrics: An Experiment in Software Science | Krishna M. Kavi {Krishna M. Kavi Dblpkxkrishnamkavi}; U. B. Jackson {U. B. Jackson Dblpfaxgdhj}
+Machine Instruction Count Program | John E. Gaffney Jr. {John E. Gaffney Jr. Dblpecxegfg}
+A Unification of Halstead's Software Science Counting Rules for Programs and English Text, and a Claim Space Approach to Extensions | Linda D. Misek-Falkoff {Linda D. Misek-Falkoff Dblpgdxdida}
+Distinguishing the Potential Operands in Fortran Programs | George E. Estes {George E. Estes Dblpihxhgb}
+On the Effect of Different Counting Rules for Control Flow Operators on Software Science Metrics in Fortran | Samuel D. Conte {Samuel D. Conte Dblphjxchd}; Vincent Y. Shen {Vincent Y. Shen Dblpsxvincentyunshen}; K. Dickey {K. Dickey Dblpfixdfdi}
+A Priority Cutoff Flow Control Scheme for Integrated Voice-Data Multiplexers | J. George Shanthikumar {J. George Shanthikumar Dblpsxjgeorgeshanthikumar}; Pramod K. Varshney {Pramod K. Varshney Dblpvxpkvarshney}; K. Sriram {K. Sriram Dblphaxfiga}
+Data, Definition, Deduction: An Empirical View of Operational Analysis | Springer W. Cox {Springer W. Cox Dblphdxfacd}
+The Queue-Length Distribution of the M/C_k/1 Queue | Harry G. Perros {Harry G. Perros Dblppxharrygperros}
+Bernoulli Methods for Predicting Communication Processor Performance | Gordon E. Anderson {Gordon E. Anderson Dblphexdcib}
+APL and Halstead's Theory: A Measuring Tool and Some Experiments | Timo Laurmaa {Timo Laurmaa Dblpdfxggdh}; Markku Syrjänen {Markku Syrjänen Dblpebxcbej}
+Foundations and Experiments in Software Science | Nicholas Beser {Nicholas Beser Dblpigxecjc}
+Product Assurance Program Analyzer (P.A.P.A.) A Tool for Program Complexity Evaluation | Karl Ernst Schnurer {Karl Ernst Schnurer Dblpchxechi}
+Complexity Measurement of Electronic Switching System (ESS) Software | David R. Gross {David R. Gross Dblpfcxbde}; Mary A. King {Mary A. King Dblpahxcbhd}; Michael R. Murr {Michael R. Murr Dblpaixceei}; Michael R. Eddy {Michael R. Eddy Dblpchxdbfg}
+A Counting Tool for RPG | Sandra D. Hartman {Sandra D. Hartman Dblpggxgfaj}
+An Application of Software Science to the Quantitative Measurement of Code Quality | Farid A. Naib {Farid A. Naib Dblpdcxbjcb}

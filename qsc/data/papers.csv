@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,session,Organizers,,,,qsc2023.txt
+1,2023,talk,Organizing committee,David Elkouss (organizer); John C. S. Lui (organizer); Leandros Tassiulas (organizer),Organizers,,qsc2023.txt
+1,2023,session,Papers,,,,qsc2023.txt
+1,2023,paper,Noise estimation in an entanglement distillation protocol,Ananda G. Maity; Joshua C. A. Casapao; Naphan Benchasattabuse; Michal Hajdusek; Rodney Van Meter; David Elkouss,Papers,,qsc2023.txt
+1,2023,paper,Entanglement Management through Swapping over Quantum Internets,Yiming Zeng; Jiarui Zhang; Zhenhua Liu; Yuanyuan Yang,Papers,,qsc2023.txt
+1,2023,paper,Quantum Best Arm Identification,Xuchuang Wang; Yu-Zhen Janice Chen; Matheus Guedes de Andrade; Mohammad Hajiesmaili; John C. S. Lui; Don Towsley,Papers,,qsc2023.txt
+1,2023,paper,Learning-based Optimal Quantum Switch Scheduling,Jiatai Huang; Longbo Huang,Papers,,qsc2023.txt
+1,2023,paper,Quantum Switch Scheduling for Information Qubits,Panagiotis Promponas; Víctor Valls; Leandros Tassiulas,Papers,,qsc2023.txt
+1,2023,paper,GHZ distillation protocols in the presence of decoherence,Sébastian de Bone; David Elkouss,Papers,,qsc2023.txt
