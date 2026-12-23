@@ -1,0 +1,8 @@
+# One row per programme item of AI Crossroads. Read by tools/import_items.py.
+year	kind	title	people	source
+2025	session	Organizers		https://ai-crossroads.github.io/
+2025	talk	Organizing committee	Jian Li [organizer]#33/5448-8;Hao Wang [organizer]#w/HaoWang-22;Devesh Tiwari [organizer]#76/9083;Jiawei Zhou [organizer]#126/4991-12	https://ai-crossroads.github.io/
+2025	session	Programme		https://ai-crossroads.github.io/
+2025	keynote	AI-Coupled HPC Workflow Applications: A New Paradigm for Extreme-Scale Scientific Applications	Shantenu Jha#52/4407	https://ai-crossroads.github.io/
+2025	keynote	Leveraging Machine Learning for Boosting Performance of Power Systems Optimization Problems	Lei Wu#	https://ai-crossroads.github.io/
+2025	keynote	AI, Energy, and Public Health	Shaolei Ren#60/4548	https://ai-crossroads.github.io/

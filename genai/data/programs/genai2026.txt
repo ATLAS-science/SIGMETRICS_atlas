@@ -1,0 +1,15 @@
+# GenAI 2026 (1st GenAI), held with SIGMETRICS 2026
+# source: https://sigmetrics-2026-genai.github.io/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Yuxin Chen {Yuxin Chen Dblpbbxfbcdyc} [organizer]; Laixi Shi {Laixi Shi Dblpcbbxhjgf} [organizer]; Yingying Li [organizer]
+@session Programme | 
+@invited Theory for Discrete Diffusions: Parallel Decoding and Variable-Length Generation | Sitan Chen {Sitan Chen Dblpbebxhgha}
+@invited Harnessing Low-Dimensionality for Generalizable and Trustworthy Generative AI | Qing Qu {Qing Qu Dblpbchxgiheyb}
+@invited Breaking the Sampling Barrier in Discrete Diffusion: Sharp Theory and Accelerated Sampling | Yingbin Liang {Yingbin Liang Dblpfbxddc}
+@invited Noise Schedule Design for Diffusion Models: An Optimal Control Perspective | R. Srikant {R. Srikant Dblpsxrsrikant}
+@invited Stochastic Zeroth-Order Policy Optimization for RLHF | Lei Ying {Lei Ying Dblpchxeibi}
+@invited How Geometry Shapes Optimization in Deep Generative Models | René Vidal {René Vidal Dblpvxrenevidal}
+@invited Constrained and Controllable Diffusion Models for Solving Scientific Inverse Problems | Liyue Shen {Liyue Shen Dblpbfjxcadg}
+@invited Dynamical System Perspectives of LLMs | Guannan Qu {Guannan Qu Dblpajxbfc}

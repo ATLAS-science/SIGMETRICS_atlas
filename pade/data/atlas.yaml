@@ -1,0 +1,23 @@
+# Settings of the PADE atlas. It has no repository of its own: it lives in the folder pade/ of the SIGMETRICS atlas,
+# and its page is docs/pade/ (build: ATLAS_SUB=pade).
+id: pade
+short: "PADE"
+name: "Workshop on Privacy and Anonymity for the Digital Economy"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SIGMETRICS_atlas
+site: https://atlas-science.github.io/SIGMETRICS_atlas/pade/
+intro: >-
+  Every circle is a person who took part in PADE, the Workshop on Privacy and Anonymity for the Digital Economy:
+  a workshop on privacy: how to buy, read and talk on the internet without telling everybody who you are.
+  It met with SIGMETRICS 2012.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from the bulletin Performance Evaluation Review as listed by dblp (https://dblp.org/db/journals/sigmetrics/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the organizers and the talks without a paper.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

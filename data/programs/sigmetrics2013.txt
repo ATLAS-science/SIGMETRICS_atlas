@@ -1,15 +1,11 @@
 # SIGMETRICS 2013
 # source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # programme: https://www.sigmetrics.org/sigmetrics2013/schedule.html (read 2026-12-23)
-#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 59 papers of the proceedings placed in their sessions, 5 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 59 papers of the proceedings placed in their sessions, 1 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 @session Keynotes and award talks | 
 @keynote Designing large-scale nudge engines | Balaji Prabhakar {Balaji Prabhakar Dblpeixbhfa}
 @keynote Challenges in cloud scale data centers | David A. Maltz {David A. Maltz Dblpgfxbefj}
 @keynote Big Data Analytics | Rayid Ghani {Rayid Ghani Dblpbjxggih}
-@keynote Leveraging Renewable Energy in Datacenters: Present and Future | Ricardo Bianchini {Ricardo Bianchini Dblpifxchcc}
-@keynote Engineering IT-Enabled Sustainable Electricity Services: The Tale of Two Low-Cost Green Azores Islands | Marija Ilić {Marija D. Ilic Dblpcixbjja}
-@keynote Demand Side Energy Management in Smart Buildings | Prashant Shenoy {Prashant J. Shenoy Dblpsxprashantjshenoy}
-@keynote Towards the Design and Operation of Net-Zero Energy Data Centers | Yuan Chen {Yuan Chen Dblpffxgjfiyb}
 @session WiFi and Cellular Networks | Carey Williamson {Carey L. Williamson Dblpgfxcjgg}
 Practical conflict graphs for dynamic spectrum distribution | Xia Zhou {Xia Zhou Dblpcexbjhf}; Zengbin Zhang {Zengbin Zhang Dblpgaxidji}; Gang Wang {Gang Wang Dblphbxecjcybb}; Xiaoxiao Yu {Xiaoxiao Yu Dblpcdxbaagb}; Ben Y. Zhao {Ben Y. Zhao Dblpzxbenyzhao}; Haitao Zheng {Haitao Zheng Dblpedxecgb}
 A first look at cellular network performance during crowded events | Muhammad Zubair Shafiq {Muhammad Zubair Shafiq Dblpidxjfci}; Lusheng Ji {Lusheng Ji Dblpgdxffab}; Alex X. Liu {Alex X. Liu Dblplxalexxliu}; Jeffrey Pang {Jeffrey Pang Dblpbhxchaf}; Shobha Venkataraman {Shobha Venkataraman Dblpadxcgac}; Jia Wang {Jia Wang Dblpfixgcjjyb}

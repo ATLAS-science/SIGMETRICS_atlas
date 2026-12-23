@@ -1,0 +1,11 @@
+# CarbonMetrics 2026 (2nd CarbonMetrics), held with SIGMETRICS 2026
+# source: https://noman-bashir.github.io/CarbonMetrics/index.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Noman Bashir {Noman Bashir Dblpbegxhibj} [organizer]; Prateek Sharma {Prateek Sharma Dblpiixijadyb} [organizer]; Adam Lechowicz {Adam Lechowicz Dblpdahxfbjj} [organizer]; Diptyaroop Maji {Diptyaroop Maji Dblpdbjxfafe} [organizer]; Walid Hanafy {Walid Hanafy Dblpcdixgefi} [organizer]; David Irwin {David Irwin Dblpcixhgayb} [organizer]; Prashant Shenoy {Prashant Shenoy Dblpsxprashantjshenoy} [organizer]
+@session Programme | 
+Carbon Footprint Context Cards: A Metadata Framework for Software Carbon Accounting | Prateek Sharma {Prateek Sharma Dblpiixijadyb}; Changyuan Lin {Changyuan Lin Dblpceexjeah}; Abel Souza {Abel Souza Dblpcbfxcdje}; Mohammad Shahrad {Mohammad Shahrad Dblpbggxdbgf}
+CARINA: Carbon-Aware Execution of Recurrent Industrial Analytics | Muhammad Umar Farooq {Muhammad Umar Farooq Dblphaxdcih}
+Evolving Electricity Markets to Consider Carbon-Aware Computing Loads | Line Roald {Line Roald Dblpbgbxjide}; Wenqian Jiang {Wenqian Jiang Dblpbfexcbbh}
+Health-Aware Optimal Power Flow | Elizabeth Rogers; Umar Mohammad {Umar Mohammad Dblpcjexdhhe}; Ian Atroshchenko; Christopher Yeh {Christopher Yeh Dblpcbaxceia}; Nicolas Christianson {Nicolas Christianson Dblpdccxigei}; Shaolei Ren {Shaolei Ren Dblpgaxefei}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+@panel Measurements and Metrics for Sustainable Computing | Prateek Sharma {Prateek Sharma Dblpiixijadyb}; David Irwin {David Irwin Dblpcixhgayb}; Line Roald {Line Roald Dblpbgbxjide}; Vladimir Dvorkin {Vladimir Dvorkin Dblpcdexcaie}; Noman Bashir {Noman Bashir Dblpbegxhibj}

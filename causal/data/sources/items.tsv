@@ -1,0 +1,45 @@
+# One row per programme item of Causal Inference. Read by tools/import_items.py.
+year	kind	title	people	source
+2023	session	Organizers		https://sites.google.com/view/causal-inference-for-engineers/home
+2023	talk	Organizing committee	Alberto Abadie [organizer]#350/1852;Anish Agarwal [organizer]#161/9973;Devavrat Shah [organizer]#73/3881	https://sites.google.com/view/causal-inference-for-engineers/home
+2023	session	Programme		https://sites.google.com/view/causal-inference-for-engineers/home
+2023	talk	Why do Engineers Need Causal Inference?	Devavrat Shah#73/3881	https://sites.google.com/view/causal-inference-for-engineers/home
+2023	talk	Sequential Decision-Making with Observational Data and/or De-biased ML	Vasilis Syrgkanis#32/8820;Raaz Dwivedi#180/9006	https://sites.google.com/view/causal-inference-for-engineers/home
+2023	talk	Causal Inference on Networks & Applications to Modern Platforms	Christina Lee Yu#246/4764;Hannah Li#202/2543	https://sites.google.com/view/causal-inference-for-engineers/home
+2023	talk	Panel Data, Synthetic Controls, Matrix/Tensor Completion	Alberto Abadie#350/1852;Anish Agarwal#161/9973	https://sites.google.com/view/causal-inference-for-engineers/home
+2025	session	Organizers		https://sites.google.com/view/causal-inference-workshop/home
+2025	talk	Organizing committee	Devavrat Shah [organizer]#73/3881;Dennis Shen [organizer]#178/9288;Christina Lee Yu [organizer]#246/4764	https://sites.google.com/view/causal-inference-workshop/home
+2025	session	Programme		https://sites.google.com/view/causal-inference-workshop/home
+2025	invited	Considerations in Designing Experiments under Network Interference	Christina Lee Yu#246/4764	https://sites.google.com/view/causal-inference-workshop/home
+2025	invited	Bootstrapping and Differentially Private Experimentation at Tech companies	Jean Pouget-Abadie#147/4905	https://sites.google.com/view/causal-inference-workshop/home
+2025	invited	Learning Surrogate Indices from Historical A/Bs: Adversarial ML for Debiased Inference on Functionals of Ill-Posed Inverses	Nathan Kallus#142/2900	https://sites.google.com/view/causal-inference-workshop/home
+2025	invited	AI Agents for Root Cause Analysis	Raaz Dwivedi#180/9006	https://sites.google.com/view/causal-inference-workshop/home
+2025	invited	Randomized Controlled Trials of Service Interventions: The Impact of Capacity Constraints	Hannah Li#202/2543	https://sites.google.com/view/causal-inference-workshop/home
+2025	invited	Understanding Price Elasticity with Causal Inference using Observational Data: A Case Study	Abdullah Alomar#202/0155	https://sites.google.com/view/causal-inference-workshop/home
+2025	invited	The Ordinary Least Squares Interpolator for Econometrics	Dennis Shen#178/9288	https://sites.google.com/view/causal-inference-workshop/home
+2025	poster	Synthetic Blip Effects: Generalizing Synthetic Controls for the Dynamic Treatment Regime	Dwaipayan Saha#19/4941	https://sites.google.com/view/causal-inference-workshop/home
+2025	poster	Distributional Matrix Completion via Nearest Neighbors in the Wasserstein Space	Jacob Feitelberg#328/3091	https://sites.google.com/view/causal-inference-workshop/home
+2025	poster	K-SVD with Gradient Descent	Yassir Jedra#238/0358	https://sites.google.com/view/causal-inference-workshop/home
+2025	poster	Exploiting Exogenous Structure for Sample-Efficient Reinforcement Learning	Jia Wan#13/6504	https://sites.google.com/view/causal-inference-workshop/home
+2025	poster	Experimentation under Unknown Network Interference	Sadegh Shirani#392/4295	https://sites.google.com/view/causal-inference-workshop/home
+2025	poster	Optimal Design under Interference, Homophily, and Robustness Tradeoffs	Vydhourie Thiyageswaran#294/1528	https://sites.google.com/view/causal-inference-workshop/home
+2025	poster	Clustered Switchback Experiments	Su Jia#138/9058	https://sites.google.com/view/causal-inference-workshop/home
+2025	poster	Off-Policy Causal Estimation under Network Interference	Sahil Loomba#170/4887	https://sites.google.com/view/causal-inference-workshop/home
+2025	poster	Fairness is More Than Algorithms: Racial Disparities in Recidivism	Jessy Xinyi Han#264/2710	https://sites.google.com/view/causal-inference-workshop/home
+2025	poster	Match Made with Matrix Completion: Efficient Offline and Online Learning in Matching Markets	Kan Xu#83/9907	https://sites.google.com/view/causal-inference-workshop/home
+2026	session	Organizers		https://sites.google.com/view/causal-inference-workshop-26/home
+2026	talk	Organizing committee	Devavrat Shah [organizer]#73/3881;Dennis Shen [organizer]#178/9288	https://sites.google.com/view/causal-inference-workshop-26/home
+2026	session	Programme		https://sites.google.com/view/causal-inference-workshop-26/home
+2026	talk	Rerandomization under Interference	Ziang Yuan#337/1220	https://sites.google.com/view/causal-inference-workshop-26/home
+2026	talk	Surrogate-powered Causal Inference on Censored Survival Outcomes	Tereza Oprea#	https://sites.google.com/view/causal-inference-workshop-26/home
+2026	talk	One Pipeline, Many Transformers: Pattern-Specific Imputation Specialists for Tabular Missing Data	Kyuseong Choi#390/9455	https://sites.google.com/view/causal-inference-workshop-26/home
+2026	talk	Temporal Knockoffs: Trajectory-Level Control of False Discovery Rate in Longitudinal Data	Shreyam Mishra#393/5612	https://sites.google.com/view/causal-inference-workshop-26/home
+2026	talk	Causal Inference with Categorical Unobserved Confounder via Mixture Learning	Aytijhya Saha#350/1403	https://sites.google.com/view/causal-inference-workshop-26/home
+2026	talk	When-If Decision-Making Using Synthetic Survival Control	Jessy Xinyi Han#264/2710	https://sites.google.com/view/causal-inference-workshop-26/home
+2026	talk	Spectral Estimation of Influence Functions via Kernel PCA	Yaroslav Mukhin#127/1181	https://sites.google.com/view/causal-inference-workshop-26/home
+2026	talk	Large-Scale, Longitudinal Study of Large Language Models During the 2024 US Election Season	Sarah H. Cen#213/2904	https://sites.google.com/view/causal-inference-workshop-26/home
+2026	talk	Integrating Causal DAGS in Deep RL: Activating Minimal Markovian States with Multi-Order Exposure	Kyra Gan#259/3225	https://sites.google.com/view/causal-inference-workshop-26/home
+2026	talk	Structured Offline RL via Reward Filtering and Orthogonal Q-Contrasts	Angela Zhou#194/2543	https://sites.google.com/view/causal-inference-workshop-26/home
+2026	talk	Measuring the Impact of Medication Non-adherence on When Adverse Outcomes Happen in Schizophrenia	George H. Chen#121/1833	https://sites.google.com/view/causal-inference-workshop-26/home
+2026	talk	Regression Adjustment in High-Dimensions: A Design-Based Finite-Sample View	Dogyoon Song#191/6676	https://sites.google.com/view/causal-inference-workshop-26/home
+2026	talk	Tilted sensitivity analysis in matched observational studies	Colin B. Fogarty#	https://sites.google.com/view/causal-inference-workshop-26/home

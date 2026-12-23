@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,qmetrics2026.txt
+1,2026,talk,Organizing committee,Harsha Honnappa (organizer); Thirupathaiah Vasantam (organizer); Guanyang Wang (organizer); Neil Walton (organizer),Organizers,,qmetrics2026.txt
+1,2026,session,Programme,,,,qmetrics2026.txt
+1,2026,keynote,Quantum Computers based on Atomic Qubits,Christopher Monroe,Programme,,qmetrics2026.txt
+1,2026,keynote,On the Entanglement of Performance Evaluation and Quantum Computing,Mark S. Squillante,Programme,,qmetrics2026.txt
+1,2026,talk,Quantum Estimation of Tail Probabilities in Stochastic Networks,R. Srikant,Programme,,qmetrics2026.txt
+1,2026,talk,A Framework for Distributed Resource Allocation in Quantum Networks,Nitish K. Panigrahy,Programme,,qmetrics2026.txt
+1,2026,talk,Sequential vs. Simultaneous Entanglement Swapping: The Connection-less Penalty in Memory-Constrained Quantum Networks,Kaushik P. Seshadreesan,Programme,,qmetrics2026.txt

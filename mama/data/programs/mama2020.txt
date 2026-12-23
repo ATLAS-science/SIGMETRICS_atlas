@@ -1,0 +1,18 @@
+# MAMA 2020 (22nd MAMA), held with SIGMETRICS 2020
+# source: https://www.sigmetrics.org/mama/2020/program.shtml; https://dblp.org/rec/journals/sigmetrics/LuC20.html; https://dblp.org/rec/journals/sigmetrics/BhattacharjeeS20.html; https://dblp.org/rec/journals/sigmetrics/LevyT20.html; https://dblp.org/rec/journals/sigmetrics/BachmatE20.html; https://dblp.org/rec/journals/sigmetrics/DatarAF20.html; https://dblp.org/rec/journals/sigmetrics/FrickerMB20.html; https://dblp.org/rec/journals/sigmetrics/HaverkortFB20.html; https://dblp.org/rec/journals/sigmetrics/MenascheSH20.html; https://dblp.org/rec/journals/sigmetrics/KesidisK20.html; https://dblp.org/rec/journals/sigmetrics/JaleelWDG20.html; https://dblp.org/rec/journals/sigmetrics/ScullyGH20.html; https://dblp.org/rec/journals/sigmetrics/LuSS20.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+Using Graph Convolutional Networks to Compute Approximations of Dominant Eigenvectors | Ping-En Lu {Ping-En Lu Dblpcahxcaad}; Cheng-Shang Chang {Cheng-Shang Chang Dblpfixcfge}
+Competitive Algorithms for Minimizing the Maximum Age-of-Information | Rajarshi Bhattacharjee {Rajarshi Bhattacharjee Dblpcffxfjef}; Abhishek Sinha {Abhishek Sinha Dblpehxjbhf}
+Worst Case Attacks on Distributed Resources Systems | Hanoch Levy {Hanoch Levy Dblpcgxeddc}; Jhonatan Tavori {Jhonatan Tavori Dblpciaxaiib}
+Performance analysis, Optimization and Optics | Eitan Bachmat {Eitan Bachmat Dblpbxeitanbachmat}; Sveinung Erland {Sveinung Erland Dblpchjxjjhf}
+Routing into parallel collision channels | Mandar Datar {Mandar Datar Dblpbebxafej}; Eitan Altman {Eitan Altman Dblpaxeitanaltman}; Ghilas Ferrat {Ghilas Ferrat Dblpciaxaejf}
+A mean field analysis of a stochastic model for reservation in car-sharing systems | Christine Fricker {Christine Fricker Dblpccxbdff}; Hanene Mohamed {Hanene Mohamed Dblpiaxcgc}; Cedric Bourdais {Cedric Bourdais Dblpciaxajbg}
+Machine Learning Data Center Workloads Using Generative Adversarial Networks | Boudewijn R. Haverkort {Boudewijn R. Haverkort Dblphxbrhaverkort}; Felix Finkbeiner {Felix Finkbeiner Dblpciaxajhh}; Pieter-Tjerk de Boer {Pieter-Tjerk de Boer Dblpbxpietertjerkdeboer}
+Caches and Timelines Operate Under Heavy Traffic | Daniel S. Menasché {Daniel Sadoc Menasché Dblpeexejbf}; Mark Shifrin {Mark Shifrin Dblpbaxgghb}; Eduardo M. Hargreaves {Eduardo M. Hargreaves Dblpchxjjfj}
+TB/GI/1 queues with arrival traffic envelopes | George Kesidis {George Kesidis Dblphjxffhb}; Takis Konstantopoulos {Takis Konstantopoulos Dblpdjxgcbi}
+A General | Jazeem Abdul Jaleel {Jazeem Abdul Jaleel Dblpcfbxjdeh}; Alexander Wickeham {Alexander Wickeham Dblpcgixfeaa}; Sherwin Doroudi {Sherwin Doroudi Dblpihxbbcag}; Kristen Gardner {Kristen Gardner Dblpbgdxfffj}
+Optimal Multiserver Scheduling with Unknown Job Sizes in Heavy Traffic | Ziv Scully {Ziv Scully Dblpbccxdaha}; Isaac Grosof {Isaac Grosof Dblpbghxfbaa}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}
+Optimal Delay-Cost Scheduling Control in Fluid Models of General nxn Input-Queued Switches | Yingdong Lu {Yingdong Lu Dblpcbxcbdd}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Tonghoon Suk {Tonghoon Suk Dblpbegxhidg}

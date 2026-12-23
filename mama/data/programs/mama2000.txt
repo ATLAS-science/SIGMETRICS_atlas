@@ -1,0 +1,21 @@
+# MAMA 2000 (2nd MAMA), held with SIGMETRICS 2000
+# source: https://www.cs.umd.edu/conference/sigmetrics2000/mama2000/program.html; https://dblp.org/rec/journals/sigmetrics/Harchol-Balter01.html; https://dblp.org/rec/journals/sigmetrics/GolubchikL01.html; https://dblp.org/rec/journals/sigmetrics/CoffmanJ01.html; https://dblp.org/rec/journals/sigmetrics/WolfY01.html; https://dblp.org/rec/journals/sigmetrics/SilvaLD01.html; https://dblp.org/rec/journals/sigmetrics/BuT01.html; https://dblp.org/rec/journals/sigmetrics/ChangCS01.html; https://dblp.org/rec/journals/sigmetrics/KuangM01.html; https://dblp.org/rec/journals/sigmetrics/Bachmat01a.html; https://dblp.org/rec/journals/sigmetrics/HogstedtKRRW01.html; https://dblp.org/rec/journals/sigmetrics/FernandesP01.html; https://dblp.org/rec/journals/sigmetrics/CapraDFI01.html; https://dblp.org/rec/journals/sigmetrics/Haas01.html; https://dblp.org/rec/journals/sigmetrics/Gamarnik01a.html; https://dblp.org/rec/journals/sigmetrics/SquillanteWZ01.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+Job placement with unknown duration and no preemption | Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}
+Open problems for threshold-based systems | Leana Golubchik {Leana Golubchik Dblpgxleanagolubchik}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}
+Threshold policies for single-resource reservation systems | Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}; Predrag R. Jelenkovic {Predrag R. Jelenkovic Dblpfcxbfeh}
+Load balancing for clustered web farms | Joel L. Wolf {Joel L. Wolf Dblpdcxddid}; Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}
+Transient analysis applied to traffic modeling | Edmundo de Souza e Silva {Edmundo de Souza e Silva Dblpjgxfbdh}; Rosa M. M. Leão {Rosa M. M. Leão Dblplxrosammleao}; Morganna C. Diniz {Morganna C. Diniz Dblpbgxchji}
+A fixed point approximation of TCP behavior in a network | Tian Bu {Tian Bu Dblpgexccec}; Donald F. Towsley {Don Towsley Dblptxdonaldftowsley}
+Large deviation analysis for multiplexing independent regulated inputs | Cheng-Shang Chang {Cheng-Shang Chang Dblpfixcfge}; Yuh-Ming Chiu {Yuh-Ming Chiu Dblpchxeegc}; Wheyming Tina Song {Wheyming Tina Song Dblpifxedfj}
+Convex stability and asymptotic convex ordering for non-stationary arrival processes | Lei Kuang {Lei Kuang Dblphgxgdjh}; Armand M. Makowski {Armand M. Makowski Dblpibxegha}
+Recent results in mathematical modeling and performance evaluation of disks and disk array | Eitan Bachmat {Eitan Bachmat Dblpbxeitanbachmat}
+Graph cutting algorithms for distributed applications partitioning | Karin Högstedt {Karin Högstedt Dblpbhxgbhc}; Doug Kimelman {Doug Kimelman Dblpjcxgfbe}; V. T. Rajan {V. T. Rajan Dblpeexdjga}; Tova Roth {Tova Roth Dblpeexfcfb}; Mark N. Wegman {Mark N. Wegman Dblpjjxjf}
+Triangular solution of linear systems in tensor product format | Paulo Fernandes {Paulo Fernandes Dblpfxpaulofernandes}; Brigitte Plateau {Brigitte Plateau Dblpcbxefff}
+On the use of partial symmetries for lumping Markov chains | Lorenzo Capra {Lorenzo Capra Dblphfxbbab}; Claude Dutheillet {Claude Dutheillet Dblpccxcgga}; Giuliana Franceschinis {Giuliana Franceschinis Dblpfxgfranceschinis}; Jean-Michel Ilié {Jean-Michel Ilié Dblpixjmilie}
+Estimation of delays in non-regenerative discrete-event stochastic systems | Peter J. Haas {Peter J. Haas Dblphxpeterjhaas}
+On deciding stability of constrained random walks and queueing systems | David Gamarnik {David Gamarnik Dblphexeaha}
+Analysis of queues under correlated arrivals with applications to web server performance | Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Baffelly Woo {Baffelly Woo Dblpaaxfdic}; Li Zhang {Li Zhang Dblpijxfjjcyc}

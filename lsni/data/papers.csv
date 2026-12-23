@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2005,session,Organizers,,,,lsni2005.txt
+1,2005,talk,Organizing committee,Konstantina Papagiannaki (organizer); Yin Zhang (organizer),Organizers,,lsni2005.txt
+1,2005,session,Papers,,,,lsni2005.txt
+1,2005,paper,Analysis of network congestion inference techniques,Y. Chandramouli; Arnold L. Neidhardt,Papers,,lsni2005.txt
+1,2005,paper,Monitoring link delays with one measurement host,Hal Burch; Chris Chase,Papers,,lsni2005.txt
+1,2005,paper,Observations on Cisco sampled NetFlow,Baek-Young Choi; Supratik Bhattacharyya,Papers,,lsni2005.txt
+1,2005,paper,Traffic matrix tracking using Kalman filters,Augustin Soule; Kavé Salamatian; Antonio Nucci; Nina Taft,Papers,,lsni2005.txt
+1,2005,paper,Round-trip time inference via passive monitoring,Ryan Lance; Ian Frommer,Papers,,lsni2005.txt
+1,2005,paper,Local area network analysis using end-to-end delay tomography,Earl Lawrence; George Michailidis; Vijay N. Nair,Papers,,lsni2005.txt

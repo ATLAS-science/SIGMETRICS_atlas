@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,session,Organizers,,,,learnnet2009.txt
+1,2009,talk,Organizing committee,Chuanyi Ji (organizer); Anwar Walid (organizer),Organizers,,learnnet2009.txt
+1,2009,session,Programme,,,,learnnet2009.txt
+1,2009,keynote,Keynote,Karen Zita Haigh,Programme,,learnnet2009.txt
+1,2009,keynote,Keynote,John C. Platt,Programme,,learnnet2009.txt
+1,2009,keynote,Keynote,Erol Gelenbe,Programme,,learnnet2009.txt
+1,2009,paper,Learning in Cross-Layer Wireless Network Optimization,Elena Meshkova; Janne Riihijärvi; Petri Mähönen,Programme,,learnnet2009.txt
+1,2009,paper,A Learning Framework for Autonomic Control of Wi-Fi Hotspots,Bheemarjuna Reddy Tamma; B. S. Manoj; Ramesh R. Rao,Programme,,learnnet2009.txt
+1,2009,paper,Learning Quality of Experience,Giwan Choi; Xiaoli Ma; Shalini Pothuru; Tongqing Qiu; Jun (Jim) Xu,Programme,,learnnet2009.txt
+1,2009,paper,A Comparative Study of Path Performance Metrics Predictors,Juan Pablo Narino Mendoza; Benoit Donnet; Pierre Dupont,Programme,,learnnet2009.txt
+1,2009,paper,Efficient Network-wide Feasible Rate Estimation,Frederic Thouin; Mark Coates; Michael G. Rabbat,Programme,,learnnet2009.txt
+1,2009,paper,How Beneficial is Learning in Network Protocols?,Jiwoong Lee; Jean C. Walrand,Programme,,learnnet2009.txt
+1,2009,paper,Towards Fairness Improvement in Wireless Sensor Networks using a Simple Adaptive Learning Algorithm,Ehsan Valavi; Amin Shali; Aresh Dadlani; Ahmad Khonsari,Programme,,learnnet2009.txt
+1,2009,panel,Panel Discussions,Ritu Chadha; Chris Ramming; John C. Platt,Programme,,learnnet2009.txt

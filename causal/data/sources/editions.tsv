@@ -1,0 +1,5 @@
+# One row per edition of Causal Inference. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2023	1	sigmetrics	June 19, 2023	Orlando, FL, USA	https://sites.google.com/view/causal-inference-for-engineers/home
+2	2025	2	sigmetrics	June 13, 2025	Stony Brook, NY, USA	https://sites.google.com/view/causal-inference-workshop/home
+3	2026	3	sigmetrics	June 12, 2026	Ann Arbor, MI, USA	https://sites.google.com/view/causal-inference-workshop-26/home

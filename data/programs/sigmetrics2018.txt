@@ -1,7 +1,17 @@
 # SIGMETRICS 2018
 # source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # programme: https://www.sigmetrics.org/sigmetrics2018/schedule.html (read 2026-12-23)
-#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 57 papers of the proceedings placed in their sessions, 4 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 57 papers of the proceedings placed in their sessions, 4 talks only in the programme, 10 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@poster BoPF: Mitigating the Burstiness-Fairness Tradeoff in Multi-Resource Clusters | Tan N. Le {Tan N. Le Dblphhxjjca}; Xiao Sun {Xiao Sun Dblpdaxcacye}; Mosharaf Chowdhury {Mosharaf Chowdhury Dblpecxbfbi}; Zhenhua Liu {Zhenhua Liu Dblpacxbicfyc}
+@poster Failure Localization in Power Systems via Tree Partitions | Linqi Guo {Linqi Guo Dblpbjbxhhih}; Chen Liang {Chen Liang Dblpdfxdccb}; Alessandro Zocca {Alessandro Zocca Dblpbbjxfbai}; Steven H. Low {Steven H. Low Dblplxstevenhlow}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+@poster A Novel View of the Drift: Method for Heavy Traffic Limits of Queueing Systems | Daniela Hurtado-Lange {Daniela Hurtado-Lange Dblpcdgxchai}; Siva Theja Maguluri {Siva Theja Maguluri Dblpeaxbbaef}
+@poster On the Economic Value of Vehicular Caching | Yichen Ruan {Yichen Ruan Dblpcdgxceii}; Carlee Joe-Wong {Carlee Joe-Wong Dblpeaxjjdh}
+@poster Convex Prophet Inequalities | Junjie Qin {Junjie Qin Dblpacxbefe}; Ram Rajagopal {Ram Rajagopal Dblpgjxdfff}; Shai Vardi {Shai Vardi Dblpcjxjfah}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+@poster AlloX: Allocation across Computing Resources for Hybrid CPU/GPU clusters | Tan N. Le {Tan N. Le Dblphhxjjca}; Xiao Sun {Xiao Sun Dblpdaxcacye}; Mosharaf Chowdhury {Mosharaf Chowdhury Dblpecxbfbi}; Zhenhua Liu {Zhenhua Liu Dblpacxbicfyc}
+@poster Observe Before Play: Multi-armed Bandit with Pre-Observations | Jinhang Zuo {Jinhang Zuo Dblpbhjxibhj}; Xiaoxi Zhang {Xiaoxi Zhang Dblpgcxfddhyb}; Carlee Joe-Wong {Carlee Joe-Wong Dblpeaxjjdh}
+@poster Maximizing Page-Level Cache Hit Ratios in LargeWeb Services | Justin Wang {Justin Wang Dblpbfaxgjfe}; Benjamin Berg {Benjamin Berg Dblpcadxigeh}; Daniel S. Berger {Daniel S. Berger Dblpbecxcgda}; Siddhartha Sen {Siddhartha Sen Dblpfixjgi}
+@poster A First Look at Thermal Attacks in Multi-Tenant Data Centers | Zhihui Shao {Zhihui Shao Dblpcdgxcfgh}; Mohammad A. Islam {Mohammad A. Islam Dblpeixdjae}; Shaolei Ren {Shaolei Ren Dblpgaxefei}
+@poster An Efficient Network Monitor for SDN Networks | Shan-Hsiang Shen {Shan-Hsiang Shen Dblpjgxbabfi}
 @session Keynotes and award talks | 
 @keynote New Metrics and Models for a Post-ISA Era: Managing Complexity and Scaling Performance in Heterogeneous Parallelism and Internet-of-Things | Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}
 @keynote Inherent Trade-Offs in Algorithmic Fairness | Jon M. Kleinberg {Jon M. Kleinberg Dblpkxjonmkleinberg}

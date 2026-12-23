@@ -1,0 +1,23 @@
+# Settings of the CINS atlas. It has no repository of its own: it lives in the folder cins/ of the SIGMETRICS atlas,
+# and its page is docs/cins/ (build: ATLAS_SUB=cins).
+id: cins
+short: "CINS"
+name: "International Workshop on Critical Infrastructure Network Security"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SIGMETRICS_atlas
+site: https://atlas-science.github.io/SIGMETRICS_atlas/cins/
+intro: >-
+  Every circle is a person who took part in CINS, the International Workshop on Critical Infrastructure Network Security:
+  a workshop on the safety of the networks that everybody needs: electricity, water, roads and telephones.
+  It met with SIGMETRICS in 2017, 2018, 2019 and 2021.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from the bulletin Performance Evaluation Review as listed by dblp (https://dblp.org/db/journals/sigmetrics/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of 2019 and 2021.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

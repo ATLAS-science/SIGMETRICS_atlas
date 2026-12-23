@@ -1,0 +1,23 @@
+# Settings of the PAWS atlas. It has no repository of its own: it lives in the folder paws/ of the SIGMETRICS atlas,
+# and its page is docs/paws/ (build: ATLAS_SUB=paws).
+id: paws
+short: "PAWS"
+name: "Workshop on Performance and Architecture of Web Servers"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SIGMETRICS_atlas
+site: https://atlas-science.github.io/SIGMETRICS_atlas/paws/
+intro: >-
+  Every circle is a person who took part in PAWS, the Workshop on Performance and Architecture of Web Servers:
+  a workshop on web servers: the computers that send web pages to people, and how to make them answer faster.
+  It met with SIGMETRICS in 2000 and 2001.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from the bulletin Performance Evaluation Review as listed by dblp (https://dblp.org/db/journals/sigmetrics/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the talks without a paper, and further members of the organizing committee.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

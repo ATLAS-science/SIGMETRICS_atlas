@@ -1,0 +1,22 @@
+# MAMA 2015 (17th MAMA), held with SIGMETRICS 2015
+# source: https://www.sigmetrics.org/mama/2015/program.shtml; https://dblp.org/rec/journals/sigmetrics/WuSW15.html; https://dblp.org/rec/journals/sigmetrics/ChenRRW15.html; https://dblp.org/rec/journals/sigmetrics/ZhangHCL15.html; https://dblp.org/rec/journals/sigmetrics/RenAWY15.html; https://dblp.org/rec/journals/sigmetrics/WangC15.html; https://dblp.org/rec/journals/sigmetrics/KesidisSUL15.html; https://dblp.org/rec/journals/sigmetrics/FioriniL15.html; https://dblp.org/rec/journals/sigmetrics/JoshiSW15.html; https://dblp.org/rec/journals/sigmetrics/BergerHCS15.html; https://dblp.org/rec/journals/sigmetrics/TanZW15.html; https://dblp.org/rec/journals/sigmetrics/YangMR15.html; https://dblp.org/rec/journals/sigmetrics/SpencerS15.html; https://dblp.org/rec/journals/sigmetrics/Gast15.html; https://dblp.org/rec/journals/sigmetrics/MaguluriS15.html; https://dblp.org/rec/journals/sigmetrics/BuyicM15.html; https://dblp.org/rec/journals/sigmetrics/LuSWZ15.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+Analysis of the Energy-Response Time Tradeoff for Delayed Mobile Cloud Offloading | Huaming Wu {Huaming Wu Dblpaaxeffi}; Yi Sun {Yi Sun Dblpgfxchaj}; Katinka Wolter {Katinka Wolter Dblpbaxfafa}
+Greening Multi-Tenant Data Center Demand Response | Niangjun Chen {Niangjun Chen Dblpbbhxjdfj}; Xiaoqi Ren {Xiaoqi Ren Dblpbegxibah}; Shaolei Ren {Shaolei Ren Dblpgaxefei}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+Proactive Serving Decreases User Delay Exponentially | Shaoquan Zhang {Shaoquan Zhang Dblpibxidji}; Longbo Huang {Longbo Huang Dblphjxhahh}; Minghua Chen {Minghua Chen Dblpbcxedjfyb}; Xin Liu {Xin Liu Dblphgxbicayc}
+Speculation-aware Cluster Scheduling | Xiaoqi Ren {Xiaoqi Ren Dblpbegxibah}; Ganesh Ananthanarayanan {Ganesh Ananthanarayanan Dblpaixfdfb}; Adam Wierman {Adam Wierman Dblpfgxeeeh}; Minlan Yu {Minlan Yu Dblpijxgdef}
+Maximum Likelihood Estimation of Closed Queueing Network Demands from Queue Length Data | Weikun Wang {Weikun Wang Dblpbcbxeeei}; Giuliano Casale {Giuliano Casale Dblpbgxcdgf}
+Network calculus for parallel processing | George Kesidis {George Kesidis Dblphjxffhb}; Yuquan Shan {Yuquan Shan Dblpbfaxgdhf}; Bhuvan Urgaonkar {Bhuvan Urgaonkar Dblpgbxgeda}; Jörg Liebeherr {Jörg Liebeherr Dblplxjliebeherr}
+Exact Analysis of Some Split-Merge Queues | Pierre M. Fiorini {Pierre M. Fiorini Dblpfxpmfiorini}; Lester Lipsky {Lester Lipsky Dblpdgxegfe}
+Queues with Redundancy: Latency-Cost Analysis | Gauri Joshi {Gauri Joshi Dblpbbjxdihc}; Emina Soljanin {Emina Soljanin Dblpaaxgcbj}; Gregory W. Wornell {Gregory W. Wornell Dblpjexfjgj}
+Maximizing Cache Hit Ratios by Variance Reduction | Daniel S. Berger {Daniel S. Berger Dblpbecxcgda}; Sebastian A. Henningsen {Sebastian A. Henningsen Dblpbeixbjgb}; Florin Ciucu {Florin Ciucu Dblpgdxebfd}; Jens B. Schmitt {Jens B. Schmitt Dblpsxjensbschmitt}
+Miss behavior for caching with lease | Jian Tan {Jian Tan Dblpfbxcgchyb}; Li Zhang {Li Zhang Dblpijxfjjcyc}; Yandong Wang {Yandong Wang Dblpfexgjcgyb}
+On the Optimality of Greedy Garbage Collection for SSDs | Yudong Yang {Yudong Yang Dblpdixfecf}; Vishal Misra {Vishal Misra Dblpcjxghce}; Dan Rubenstein {Dan Rubenstein Dblprxdanrubenstein}
+On the Impossibility of Localizing Multiple Rumor Sources in a Line Graph | Sam Spencer {Sam Spencer Dblpbgixdfcc}; R. Srikant {R. Srikant Dblpsxrsrikant}
+The Power of Two Choices on Graphs: the Pair-Approximation is Accurate? | Nicolas Gast {Nicolas Gast Dblpgexedgh}
+Heavy-Traffic Behavior of the MaxWeight Algorithm in a Switch with Uniform Traffic | Siva Theja Maguluri {Siva Theja Maguluri Dblpeaxbbaef}; R. Srikant {R. Srikant Dblpsxrsrikant}
+Approximate optimality with bounded regret in dynamic matching models | Ana Busic {Ana Busic Dblpfhxdfia}; Sean P. Meyn {Sean P. Meyn Dblpcfxgfbg}
+On the Control of Epidemic-Like Stochastic Processes with Time-Varying Behavior? | Yingdong Lu {Yingdong Lu Dblpcbxcbdd}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Chai Wah Wu {Chai Wah Wu Dblpeaxbfbd}; Bo Zhang {Bo Zhang Dblpdgxccfj}

@@ -1,0 +1,15 @@
+# Self-Driving Networks 2023 (1st Self-Driving Networks), held with SIGMETRICS 2023
+# source: https://doi.org/10.1145/3626570.3626601; https://dblp.org/rec/journals/sigmetrics/Misa23.html; https://dblp.org/rec/journals/sigmetrics/Narayana23.html; https://dblp.org/rec/journals/sigmetrics/BravermanL23.html; https://dblp.org/rec/journals/sigmetrics/Rotman23.html; https://dblp.org/rec/journals/sigmetrics/Kiran23.html; https://dblp.org/rec/journals/sigmetrics/PatelJN23.html; https://dblp.org/rec/journals/sigmetrics/ChengZJ23.html; https://dblp.org/rec/journals/sigmetrics/WillingerGJBFG23.html; https://dblp.org/rec/journals/sigmetrics/WillingerGBG23.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Arpit Gupta {Arpit Gupta Dblpbccxjbeb} [organizer]; Ramakrishnan Durairajan {Ramakrishnan Durairajan Dblpbdexgdef} [organizer]; Walter Willinger {Walter Willinger Dblpwxwalterwillinger} [organizer]
+@session Papers | 
+Designing Traffic Monitoring Systems for Self-Driving Networks | Chris Misa {Chris Misa Dblpcefxfgai}
+Making Decisions at Data Plane Speeds | Srinivas Narayana {Srinivas Narayana Dblpadxbcef}
+Toward Fast Query Serving in Key-Value Store Migration with Approximate Telemetry | Alexander Braverman {Alexander Braverman Dblpcbixhefg}; Zaoxing Liu {Zaoxing Liu Dblpbggxgcff}
+Tackling Deployability Challenges in ML-Powered Networks | Noga H. Rotman {Noga H. Rotman Dblpccixgjai}
+Engineering Autonomous Self-Driving Networks | Mariam Kiran {Mariam Kiran Dblpigxfhi}
+Towards Future-Based Explanations for Deep RL Network Controllers | Sagar Patel {Sagar Patel Dblpiixheah}; Sangeetha Abdu Jyothi {Sangeetha Abdu Jyothi Dblpbecxcegb}; Nina Narodytska {Nina Narodytska Dblpihxddgg}
+Enabling Perception-Driven Optimization in Networking | Yihua Cheng {Yihua Cheng Dblpccgxebhb}; Xu Zhang {Xu Zhang Dblpjixfgga}; Junchen Jiang {Junchen Jiang Dblpejxidji}
+A NetAI Manifesto (Part I): Less Explorimentation, More Science | Walter Willinger {Walter Willinger Dblpwxwalterwillinger}; Arpit Gupta {Arpit Gupta Dblpbccxjbeb}; Arthur Selle Jacobs {Arthur Selle Jacobs Dblpbeexjfcj}; Roman Beltiukov {Roman Beltiukov Dblpchexidci}; Ronaldo A. Ferreira {Ronaldo A. Ferreira Dblpgdxdjjj}; Lisandro Z. Granville {Lisandro Z. Granville Dblpfcxeehf}
+A NetAI Manifesto (Part II): Less Hubris, more Humility | Walter Willinger {Walter Willinger Dblpwxwalterwillinger}; Arpit Gupta {Arpit Gupta Dblpbccxjbeb}; Roman Beltiukov {Roman Beltiukov Dblpchexidci}; Wenbo Guo {Wenbo Guo Dblpbeexbcdiyc}

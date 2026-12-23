@@ -1,0 +1,21 @@
+# LATA 2025 (3rd LATA), held with SIGMETRICS 2025
+# source: https://learning-augmented-algorithms.github.io/2025/program/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Adam Lechowicz {Adam Lechowicz Dblpdahxfbjj} [organizer]; Xutong Liu {Xutong Liu Dblphaxddhcyc} [organizer]; Pengfei Li {Pengfei Li Dblpbaxbhejyi} [organizer]; Bo Sun {Bo Sun Dblpdfxijcye} [organizer]; Shahin Kamali {Shahin Kamali Dblpfjxfhh} [organizer]; Nicolas Christianson {Nicolas Christianson Dblpdccxigei} [organizer]
+@session Programme | 
+@talk Mechanism Design with Predictions | Eric Balkanski {Eric Balkanski Dblpbdcxbjjh}
+@talk Online Virtual Machine Allocation with Predictions | Konstantina Mellou {Konstantina Mellou Dblpchixhijj}
+@talk Scheduling with Uncertain Holding Costs and its Application to Content Moderation | Thodoris Lykouris {Thodoris Lykouris Dblpbfaxhcfa}
+@talk Active, Noise-Tolerant, and Strategic Online Classification | Hedyeh Beyhaghi {Hedyeh Beyhaghi Dblpbcfxebgc}
+@talk Algorithms with (Distributional) Predictions | Sergei Vassilvitskii {Sergei Vassilvitskii Dblpdbxgife}
+@talk Infused Advice in Randomized Algorithms | Julien Dallot {Julien Dallot Dblpdghxfgbh}
+@poster Learning-Augmented Algorithms for the Bahncard Problem | Hailiang Zhao {Hailiang Zhao Dblpbjxfdi}; Xueyan Tang {Xueyan Tang Dblpcdxcega}; Peng Chen {Peng Chen Dblpchxhabhyfb}; Shuiguang Deng {Shuiguang Deng Dblpdxshuiguangdeng}
+@poster Value-Oblivious Secretaries with Advice | Hasti Nourmohammadi; Ying Cao {Ying Cao Dblpbdxfhbgyh}; Bo Sun {Bo Sun Dblpdfxijcye}; Xiaoqi Tan {Xiaoqi Tan Dblpbdjxedgd}
+@poster Dual-Learning-Augmented Algorithm for Edge-Weighted Online Bipartite Matching | Jianyi Yang {Jianyi Yang Dblpbcexbdbfyb}
+@poster Heterogeneous Multi-Agent Bandits with Parsimonious Hints | Amirmahdi Mirfakhar {Amirmahdi Mirfakhar Dblpdahxfcei}; Xuchuang Wang {Xuchuang Wang Dblpdbjxfbcd}; Jinhang Zuo {Jinhang Zuo Dblpbhjxibhj}; Yair Zick {Yair Zick Dblpjaxjjce}; Mohammad Hajiesmaili {Mohammad Hajiesmaili Dblpejxhjbb}
+@poster Cost-Driven Data Caching with Predictions | Tianyu Zuo {Tianyu Zuo Dblpbfixegej}; Xueyan Tang {Xueyan Tang Dblpcdxcega}; Bu-Sung Lee {Bu-Sung Lee Dblplxbusunglee}
+@poster Distributionally Robust Learning for Smoothed Online Optimization via Generative Ambiguity Modeling | Calvin Glisson {Calvin Glisson Dblpdjexjidj}; Pengfei Li {Pengfei Li Dblpbaxbhejyi}; Qiuxiao Chen {Qiuxiao Chen Dblpfhxghah}; Jianyi Yang {Jianyi Yang Dblpbcexbdbfyb}
+@poster From Prediction to Performance: Consistency and Robustness in Online Knapsack | Helia Karisani {Helia Karisani Dblpcfbxijig}; Mohammadreza Daneshvaramoli {Mohammadreza Daneshvaramoli Dblpcejxhhfg}; Adam Lechowicz {Adam Lechowicz Dblpdahxfbjj}; Bo Sun {Bo Sun Dblpdfxijcye}; Cameron Musco {Cameron Musco Dblpbejxcdch}; Mohammad Hajiesmaili {Mohammad Hajiesmaili Dblpejxhjbb}
+@poster Online Mechanism Design with Predictions | Eric Balkanski {Eric Balkanski Dblpbdcxbjjh}; Vasilis Gkatzelis {Vasilis Gkatzelis Dblphcxhgaj}; Xizhi Tan {Xizhi Tan Dblpchfxdfgg}; Cherlin Zhu {Cherlin Zhu Dblpcicxaiag}

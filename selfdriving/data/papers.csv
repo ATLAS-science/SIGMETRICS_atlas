@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,session,Organizers,,,,selfdriving2023.txt
+1,2023,talk,Organizing committee,Arpit Gupta (organizer); Ramakrishnan Durairajan (organizer); Walter Willinger (organizer),Organizers,,selfdriving2023.txt
+1,2023,session,Papers,,,,selfdriving2023.txt
+1,2023,paper,Designing Traffic Monitoring Systems for Self-Driving Networks,Chris Misa,Papers,,selfdriving2023.txt
+1,2023,paper,Making Decisions at Data Plane Speeds,Srinivas Narayana,Papers,,selfdriving2023.txt
+1,2023,paper,Toward Fast Query Serving in Key-Value Store Migration with Approximate Telemetry,Alexander Braverman; Zaoxing Liu,Papers,,selfdriving2023.txt
+1,2023,paper,Tackling Deployability Challenges in ML-Powered Networks,Noga H. Rotman,Papers,,selfdriving2023.txt
+1,2023,paper,Engineering Autonomous Self-Driving Networks,Mariam Kiran,Papers,,selfdriving2023.txt
+1,2023,paper,Towards Future-Based Explanations for Deep RL Network Controllers,Sagar Patel; Sangeetha Abdu Jyothi; Nina Narodytska,Papers,,selfdriving2023.txt
+1,2023,paper,Enabling Perception-Driven Optimization in Networking,Yihua Cheng; Xu Zhang; Junchen Jiang,Papers,,selfdriving2023.txt
+1,2023,paper,"A NetAI Manifesto (Part I): Less Explorimentation, More Science",Walter Willinger; Arpit Gupta; Arthur Selle Jacobs; Roman Beltiukov; Ronaldo A. Ferreira; Lisandro Z. Granville,Papers,,selfdriving2023.txt
+1,2023,paper,"A NetAI Manifesto (Part II): Less Hubris, more Humility",Walter Willinger; Arpit Gupta; Roman Beltiukov; Wenbo Guo,Papers,,selfdriving2023.txt

@@ -1,0 +1,12 @@
+# CINS 2018 (2nd CINS), held with SIGMETRICS 2018
+# source: https://doi.org/10.1145/3305218.3305237; https://dblp.org/rec/journals/sigmetrics/SoltanYZ18.html; https://dblp.org/rec/journals/sigmetrics/HuangZ18.html; https://dblp.org/rec/journals/sigmetrics/GuoLZLW18.html; https://dblp.org/rec/journals/sigmetrics/OostenbrinkKHH18.html; https://dblp.org/rec/journals/sigmetrics/KhamfroushIR18.html; https://dblp.org/rec/journals/sigmetrics/Kelic18.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | My T. Thai {My T. Thai Dblpgdxehbb} [organizer]; Arunabha Sen {Arunabha Sen Dblpsxarunabhasen} [organizer]; Arun Das {Arun Das Dblpbcdxgeabyc} [organizer]
+@session Papers | 
+REACT to Cyber-Physical Attacks on Power grids (Extended Abstract) | Saleh Soltan {Saleh Soltan Dblpbdaxjibd}; Mihalis Yannakakis {Mihalis Yannakakis Dblpyxmihalisyannakakis}; Gil Zussman {Gil Zussman Dblpbixgjba}
+Adaptive Strategic Cyber Defense for Advanced Persistent Threats in Critical Infrastructure Networks | Linan Huang {Linan Huang Dblpbhcxchhb}; Quanyan Zhu {Quanyan Zhu Dblpadxgcah}
+Failure Localization in Power Systems via Tree Partitions | Linqi Guo {Linqi Guo Dblpbjbxhhih}; Chen Liang {Chen Liang Dblpdfxdccb}; Alessandro Zocca {Alessandro Zocca Dblpbbjxfbai}; Steven H. Low {Steven H. Low Dblplxstevenhlow}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+Evaluating Local Disaster Recovery Strategies | Jorik Oostenbrink {Jorik Oostenbrink Dblpbjexcfhj}; Fernando A. Kuipers {Fernando A. Kuipers Dblpffxcfbc}; Poul E. Heegaard {Poul E. Heegaard Dblpbaxddah}; Bjarne E. Helvik {Bjarne E. Helvik Dblpaaxbggd}
+Vulnerability of Interdependent Infrastructures Under Random Attacks | Hana Khamfroush {Hana Khamfroush Dblpbdhxgbgb}; Samuel Lofumbwa Iloo {Samuel Lofumbwa Iloo Dblpcdgxcege}; Mahshid Rahnamay-Naeini {Mahshid Rahnamay-Naeini Dblpgfxjfcb}
+Cyber Risk in Critical Infrastructure | Andjelka Kelic {Andjelka Kelic Dblpchxdgga}

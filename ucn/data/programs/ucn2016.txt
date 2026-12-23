@@ -1,0 +1,6 @@
+# UCN 2016 (1st UCN), held with SIGMETRICS 2016
+# source: https://www.sigmetrics.org/sigmetrics2016/workshops.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Johan Montagnat {Johan Montagnat Dblpgexffjf} [organizer]; Walid Dabbous {Walid Dabbous Dblpggxfadh} [organizer]

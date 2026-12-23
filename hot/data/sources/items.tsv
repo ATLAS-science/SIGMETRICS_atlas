@@ -1,0 +1,36 @@
+# One row per programme item of HotMetrics. Read by tools/import_items.py.
+year	kind	title	people	source
+2008	session	Papers		https://dl.acm.org/toc/sigmetrics/2008/36/2
+2008	paper	Image management in a virtualized data center	Tingxi Tan#99/1147;Rob Simmonds#31/2342;Bradley Arlt#13/8783;Martin F. Arlitt#76/6339;Bruce Walker#72/3001	https://dblp.org/rec/journals/sigmetrics/TanSAAW08.html
+2008	paper	Co-designing the failure analysis and monitoring of large-scale systems	Abhishek Chandra#97/3628;Rohini Prinja#10/8783;Sourabh Jain#86/6858;Zhi-Li Zhang#07/5905	https://dblp.org/rec/journals/sigmetrics/ChandraPJZ08.html
+2008	paper	Automatic request categorization in internet services	Abhishek B. Sharma#137/8732;Ranjita Bhagwan#94/5385;Monojit Choudhury#29/5841;Leana Golubchik#g/LeanaGolubchik;Ramesh Govindan#g/RameshGovindan;Geoffrey M. Voelker#v/GeoffreyMVoelker	https://dblp.org/rec/journals/sigmetrics/SharmaBCGGV08.html
+2008	paper	Fine-grained energy profiling for power-aware application design	Aman Kansal#73/6487;Feng Zhao#z/FengZhao	https://dblp.org/rec/journals/sigmetrics/KansalZ08.html
+2008	paper	Long range mutual information	Nahur Fonseca#22/3247;Mark Crovella#c/MarkCrovella;Kavé Salamatian#06/1703	https://dblp.org/rec/journals/sigmetrics/FonsecaCS08.html
+2008	paper	How to parameterize models with bursty workloads	Giuliano Casale#16/2365;Ningfang Mi#03/4718;Ludmila Cherkasova#88/4130;Evgenia Smirni#s/EvgeniaSmirni	https://dblp.org/rec/journals/sigmetrics/CasaleMCS08.html
+2008	paper	DRAM is plenty fast for wirespeed statistics counting	Bill Lin#l/BillLin;Jun (Jim) Xu#81/6545	https://dblp.org/rec/journals/sigmetrics/LinX08.html
+2008	paper	Towards realistic file-system benchmarks with CodeMRI	Nitin Agrawal#a/NitinAgrawal;Andrea C. Arpaci-Dusseau#a/AndreaCArpaciDusseau;Remzi H. Arpaci-Dusseau#a/RemziHArpaciDusseau	https://dblp.org/rec/journals/sigmetrics/AgrawalAA08.html
+2008	paper	Synchronized network emulation: matching prototypes with complex simulations	Elias Weingärtner#73/7447;Florian Schmidt#61/4643-2;Tobias Heer#94/1260;Klaus Wehrle#w/KlausWehrle	https://dblp.org/rec/journals/sigmetrics/WeingartnerSHW08.html
+2008	paper	What are our standards for validation of measurement-based networking research?	Balachander Krishnamurthy#89/7016;Walter Willinger#w/WalterWillinger	https://dblp.org/rec/journals/sigmetrics/KrishnamurthyW08.html
+2009	session	Papers		https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_hotmetrics.shtml
+2009	paper	Challenges in distributed energy adaptive computing	Krishna Kant#25/2574-1	https://dblp.org/rec/journals/sigmetrics/Kant09.html
+2009	paper	Ganesha: blackBox diagnosis of MapReduce systems	Xinghao Pan#50/2281;Jiaqi Tan#80/323-1;Soila Kavulya#20/2046;Rajeev Gandhi#10/3954;Priya Narasimhan#n/PriyaNarasimhan	https://dblp.org/rec/journals/sigmetrics/PanTKGN09.html
+2009	paper	NetReplay: a new network primitive	Ashok Anand#96/3486;Aditya Akella#a/AdityaAkella	https://dblp.org/rec/journals/sigmetrics/AnandA09.html
+2009	paper	The quest for bandwidth estimation techniques for large-scale distributed systems	Daniele Croce#16/4033;Marco Mellia#18/6316;Emilio Leonardi#19/4748	https://dblp.org/rec/journals/sigmetrics/CroceML09.html
+2009	paper	Do you know your IQ?: a research agenda for information quality in systems	Kimberly Keeton#k/KimberlyKeeton;Pankaj Mehra#91/1566;John Wilkes#w/JohnWilkes	https://dblp.org/rec/journals/sigmetrics/KeetonMW09.html
+2009	paper	Automatically generating bursty benchmarks for multitier systems	Giuliano Casale#16/2365;Amir S. Kalbasi#37/6607;Diwakar Krishnamurthy#36/3062;Jerry Rolia#r/JerryRolia	https://dblp.org/rec/journals/sigmetrics/CasaleKKR09.html
+2009	paper	Applying control theory in the real world: experience with building a controller for the .NET thread pool	Joseph L. Hellerstein#32/2459;Vance Morrison#33/8783;Eric Eilebrecht#18/8783	https://dblp.org/rec/journals/sigmetrics/HellersteinME09.html
+2009	paper	Feasibility regions: exploiting tradeoffs between power and performance in disk drives	Alma Riska#88/4059;Ningfang Mi#03/4718;Evgenia Smirni#s/EvgeniaSmirni;Giuliano Casale#16/2365	https://dblp.org/rec/journals/sigmetrics/RiskaMSC09.html
+2009	paper	Research on online social networks: time to face the real challenges	Walter Willinger#w/WalterWillinger;Reza Rejaie#84/5465;Mojtaba Torkjazi#37/7543;Masoud Valafar#25/7544;Mauro Maggioni#71/478	https://dblp.org/rec/journals/sigmetrics/WillingerRTVM09.html
+2009	paper	Modeling virtual machine performance: challenges and approaches	Omesh Tickoo#82/2173;Ravi R. Iyer#i/RaviRIyer;Ramesh Illikkal#93/399;Don Newell#57/2813	https://dblp.org/rec/journals/sigmetrics/TickooIIN09.html
+2010	session	Organizers		https://www.sigmetrics.org/sigmetrics2010/workshops.shtml
+2010	talk	Organizing committee	Evgenia Smirni [organizer]#s/EvgeniaSmirni;Adam Wierman [organizer]#56/4447	https://www.sigmetrics.org/sigmetrics2010/workshops.shtml
+2010	session	Papers		https://www.sigmetrics.org/sigmetrics2010/workshops.shtml
+2010	paper	Reliability analysis of deduplicated and erasure-coded storage	Xiaozhou Li#l/XiaozhouSteveLi;Mark Lillibridge#99/6098;Mustafa Uysal#79/2184	https://dblp.org/rec/journals/sigmetrics/LiLU10.html
+2010	paper	Towards architecture independent metrics for multicore performance analysis	Milind Kulkarni#47/1003;Vijay S. Pai#05/4510;Derek L. Schuff#85/5751	https://dblp.org/rec/journals/sigmetrics/KulkarniPS10.html
+2010	paper	LiveLab: measuring wireless networks and smartphone users in the field	Clayton Shepard#40/7354;Ahmad Rahmati#81/1724;Chad Tossell#19/8911;Lin Zhong#27/2552-1;Philip T. Kortum#39/1520	https://dblp.org/rec/journals/sigmetrics/ShepardRTZK10.html
+2010	paper	Using virtualization and live migration in a scalable mobile wireless testbed	Dongwoon Hahn#94/9071;Ginnah Lee#58/8072;Brenton D. Walker#79/2095;Matthew Beecher#09/1009;Padma Mundur#55/2399	https://dblp.org/rec/journals/sigmetrics/HahnLWBM10.html
+2010	paper	Targeted coupon distribution using social networks	Srinivas Shakkottai#03/353;Lei Ying#27/4818;Sankalp Sah#88/9071	https://dblp.org/rec/journals/sigmetrics/ShakkottaiYS10.html
+2010	paper	An architectural view of game theoretic control	Ragavendran Gopalakrishnan#g/RGopalakrishnan;Jason R. Marden#66/4627;Adam Wierman#56/4447	https://dblp.org/rec/journals/sigmetrics/GopalakrishnanMW10.html
+2010	paper	In-degree dynamics of large-scale P2P systems	Zhongmei Yao#16/6032;Daren B. H. Cline#08/9072;Dmitri Loguinov#l/DmitriLoguinov	https://dblp.org/rec/journals/sigmetrics/YaoCL10.html
+2010	paper	HostView: annotating end-host performance measurements with user feedback	Diana Joumblatt#06/4687;Renata Teixeira#64/4885;Jaideep Chandrashekar#13/806;Nina Taft#t/NinaTaft	https://dblp.org/rec/journals/sigmetrics/JoumblattTCT10.html
+2010	paper	From traffic matrix to routing matrix: PoP level traffic characteristics for a Tier-1 ISP	Vijay Kumar Adhikari#85/8463;Sourabh Jain#86/6858;Zhi-Li Zhang#07/5905	https://dblp.org/rec/journals/sigmetrics/AdhikariJZ10.html

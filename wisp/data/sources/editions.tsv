@@ -1,0 +1,3 @@
+# One row per edition of WISP. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	1998	1	sigmetrics	June 23, 1998	Madison, WI, USA	https://pages.cs.wisc.edu/~cao/WISP98-program.html

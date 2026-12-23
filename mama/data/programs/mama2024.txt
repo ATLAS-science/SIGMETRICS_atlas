@@ -1,0 +1,21 @@
+# MAMA 2024 (26th MAMA), held with SIGMETRICS 2024
+# source: https://www.sigmetrics.org/mama/2024/program.shtml; https://dblp.org/rec/journals/sigmetrics/ChristiansonSLW24.html; https://dblp.org/rec/journals/sigmetrics/FerragutCP24.html; https://dblp.org/rec/journals/sigmetrics/LiHS24.html; https://dblp.org/rec/journals/sigmetrics/HarlevYS24.html; https://dblp.org/rec/journals/sigmetrics/RamakrishnaS24.html; https://dblp.org/rec/journals/sigmetrics/CharletH24.html; https://dblp.org/rec/journals/sigmetrics/GrosofW24.html; https://dblp.org/rec/journals/sigmetrics/ChenGB24.html; https://dblp.org/rec/journals/sigmetrics/LiuLJ24.html; https://dblp.org/rec/journals/sigmetrics/PanL24.html; https://dblp.org/rec/journals/sigmetrics/SankagiriH24.html; https://dblp.org/rec/journals/sigmetrics/DaiGX24.html; https://dblp.org/rec/journals/sigmetrics/KalantzisSU24.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Programme | 
+@talk Online Conversion with Group Fairness Constraints | Hossein Nekouyan Jazi {Hossein Nekouyan Jazi Dblpdjaxaccf}; Faraz Zargari {Faraz Zargari Dblpdgexcich}; Bo Sun {Bo Sun Dblpdfxijcye}; Xiaoqi Tan {Xiaoqi Tan Dblpbdjxedgd}
+@session Papers | 
+Risk-Sensitive Online Algorithms | Nicolas Christianson {Nicolas Christianson Dblpdccxigei}; Bo Sun {Bo Sun Dblpdfxijcye}; Steven H. Low {Steven H. Low Dblplxstevenhlow}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+Timer-based pre-fetching for increasing hazard rates | Andrés Ferragut {Andrés Ferragut Dblpjbxfdeh}; Matías Carrasco {Matías Carrasco Dblpdfexjfec}; Fernando Paganini {Fernando Paganini Dblpecxgicb}
+Hybrid Priority Queue and its Applications | Zhouzi Li {Zhouzi Li Dblpdcfxeidj}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}; Alan Scheller-Wolf {Alan Scheller-Wolf Dblpebxbgji}
+A Gittins Policy for Optimizing Tail Latency | Amit Harlev {Amit Harlev Dblpdddxfefi}; George Yu {George Yu Dblpeixbbfca}; Ziv Scully {Ziv Scully Dblpbccxdaha}
+Transform Analysis of Preemption Overhead in the M/G/1 | Shefali Ramakrishna {Shefali Ramakrishna Dblpdfgxjhjc}; Ziv Scully {Ziv Scully Dblpbccxdaha}
+Tail Optimality of the Nudge-M Scheduling Algorithm | Nils Charlet {Nils Charlet Dblpdhcxbdgc}; Benny Van Houdt {Benny Van Houdt Dblphxbennyvanhoudt}
+Bounds on M/G/k Scheduling Under Moderate Load Improving on SRPT-k and Tightening Lower Bounds | Isaac Grosof {Isaac Grosof Dblpbghxfbaa}; Ziyuan Wang {Ziyuan Wang Dblpcbxdfed}
+Simple Policies for Multiresource Job Scheduling | Zhongrui Chen {Zhongrui Chen Dblpdfgxjhae}; Isaac Grosof {Isaac Grosof Dblpbghxfbaa}; Benjamin Berg {Benjamin Berg Dblpcadxigeh}
+Optimizing Stochastic Control through State TransitionSeparability and Resource-Utility Exchange | Larkin Liu {Larkin Liu Dblpcdgxfhdc}; Shiqi Liu {Shiqi Liu Dblpbdgxjedj}; Matej Jusup {Matej Jusup Dblpddjxihfi}
+Non-stationary Bandits with Heavy Tail | Weici Pan {Weici Pan Dblpdafxdgje}; Zhenhua Liu {Zhenhua Liu Dblpacxbicf}
+Pricing for Routing and Flow-Controlin Payment Channel Networks | Suryanarayana Sankagiri {Suryanarayana Sankagiri Dblpbifxdgec}; Bruce E. Hajek {Bruce E. Hajek Dblphxbruceehajek}
+Steady-State Convergence of the Continuous-Time JSQ System with General Distributions in Heavy Traffic | Jian Gang Dai {Jian Gang Dai Dblpecfxefcf}; Jin Guang {Jin Guang Dblphfxbabig}; Yaosheng Xu {Yaosheng Xu Dblpcfaxcdfc}
+On Quantum Algorithms for Efficient Solutions of General Classes of Structured Markov Processes | Vasileios Kalantzis {Vasileios Kalantzis Dblpbijxbcde}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Shashanka Ubaru {Shashanka Ubaru Dblpbgexhdah}

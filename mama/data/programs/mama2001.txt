@@ -1,0 +1,26 @@
+# MAMA 2001 (3rd MAMA), held with SIGMETRICS 2001
+# source: https://www.cs.umd.edu/conference/sigmetrics2001/mama2001/program.html; https://dblp.org/rec/journals/sigmetrics/BansalH01.html; https://dblp.org/rec/journals/sigmetrics/Bachmat01.html; https://dblp.org/rec/journals/sigmetrics/RiabovS01.html; https://dblp.org/rec/journals/sigmetrics/FourneauG01.html; https://dblp.org/rec/journals/sigmetrics/Shalmon01.html; https://dblp.org/rec/journals/sigmetrics/BainK01.html; https://dblp.org/rec/journals/sigmetrics/ChangLL01.html; https://dblp.org/rec/journals/sigmetrics/Kogan01.html; https://dblp.org/rec/journals/sigmetrics/BaryshnikovCJ01.html; https://dblp.org/rec/journals/sigmetrics/Gamarnik01.html; https://dblp.org/rec/journals/sigmetrics/LamC01.html; https://dblp.org/rec/journals/sigmetrics/Szlavik01.html; https://dblp.org/rec/journals/sigmetrics/BootsS01.html; https://dblp.org/rec/journals/sigmetrics/BorstMU01.html; https://dblp.org/rec/journals/sigmetrics/LiuSW01.html; https://dblp.org/rec/journals/sigmetrics/LuSZ01.html; https://dblp.org/rec/journals/sigmetrics/SquillanteXZ01.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Programme | 
+@talk Performance Optimization and Limitations for Complex Systems | Yu-Chi Ho {Yu-Chi Ho Dblpicxdgce}
+@talk The Struggle for Efficiency in a Random World: Reference Models, Part I | Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}
+@session Papers | 
+Analysis of M/G/1/SRPT under transient overload | Nikhil Bansal {Nikhil Bansal Dblpgjxfgab}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}
+Average case analysis for batched disk scheduling and increasing subsequences | Eitan Bachmat {Eitan Bachmat Dblpbxeitanbachmat}
+Scheduling periodic task graphs with communication delays | Anton Riabov {Anton Riabov Dblpiaxfcic}; Jay Sethuraman {Jay Sethuraman Dblpgjxhae}
+G-networks with resets | Jean-Michel Fourneau {Jean-Michel Fourneau Dblpdexcaa}; Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}
+Queueing analysis for polling and prioritized service of aggregated regenerative variable rate ON-OFF traffic sources | Michael Shalmon {Michael Shalmon Dblpcbxeige}
+Modelling the performance of distributed admission control for adaptive applications | Alan Bain {Alan Bain Dblpffxeajb}; Peter B. Key {Peter B. Key Dblpccxdefi}
+Load balanced Birkhoff-von Neumann switches with resequencing | Cheng-Shang Chang {Cheng-Shang Chang Dblpfixcfge}; Duan-Shin Lee {Duan-Shin Lee Dblpgdxeief}; Ching-Ming Lien {Ching-Ming Lien Dblpfjxheb}
+Asymptotic expansions for probability distributions in large loss and closed queueing networks | Yaakov Kogan {Yaakov Kogan Dblpbcxcfc}
+Kelly's LAN model revisited | Yuliy M. Baryshnikov {Yuliy M. Baryshnikov Dblpefxda}; Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}; Predrag R. Jelenkovic {Predrag R. Jelenkovic Dblpfcxbfeh}
+Stochastic online binpacking problem: exact conditions for bounded expected queue lengths under the best fit packing heuristic | David Gamarnik {David Gamarnik Dblphexeaha}
+Stability comparison in single-server-multiple-queue systems | Sum Lam {Sum Lam Dblpbgxgdcb}; Rocky K. C. Chang {Rocky K. C. Chang Dblpihxejig}
+GI/G/1 type processes: a non-inversive matrix analytical solution | Árpád Szlávik {Árpád Szlávik Dblpcbxfj}
+Simulating tail probabilities in GI/GI/1 queues and insurance risk processes with subexponential distributions (extended abstract) | Nam Kyoo Boots {Nam Kyoo Boots Dblpigxfhhe}; Perwez Shahabuddin {Perwez Shahabuddin Dblpiexdadf}
+Generalized processor sharing with heterogeneous traffic classes | Sem C. Borst {Sem C. Borst Dblpbxsemcborst}; Michel Mandjes {Michel Mandjes Dblpfbxfchf}; Miranda van Uitert {Miranda van Uitert Dblpgixdcij}
+On maximizing service-level-agreement profits | Zhen Liu {Zhen Liu Dblphhxdfyb}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Joel L. Wolf {Joel L. Wolf Dblpdcxddid}
+Performance analysis of assemble-to-order systems through strong approximations | Yingdong Lu {Yingdong Lu Dblpcbxcbdd}; Jing-Sheng Song {Jing-Sheng Song Dblpdexbhfd}; Weian Zheng {Weian Zheng Dblpbaxfgjd}
+Optimal scheduling in queueing network models of high-volume commercial web sites | Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Cathy H. Xia {Cathy H. Xia Dblpxxcathyhxia}; Li Zhang {Li Zhang Dblpijxfjjcyc}

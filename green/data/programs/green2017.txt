@@ -1,0 +1,17 @@
+# GreenMetrics 2017, held with SIGMETRICS 2017
+# source: https://www.sigmetrics.org/greenmetrics/index.shtml; https://dblp.org/rec/journals/sigmetrics/ComdenLZ17.html; https://dblp.org/rec/journals/sigmetrics/HajiesmailiCMC17.html; https://dblp.org/rec/journals/sigmetrics/LeLLSNC17.html; https://dblp.org/rec/journals/sigmetrics/WangY17.html; https://dblp.org/rec/journals/sigmetrics/Oi17.html; https://dblp.org/rec/journals/sigmetrics/WangC17.html; https://dblp.org/rec/journals/sigmetrics/ChenI17.html; https://dblp.org/rec/journals/sigmetrics/YouSPLC17.html; https://dblp.org/rec/journals/sigmetrics/DoanBB17.html; https://dblp.org/rec/journals/sigmetrics/IslamRW17.html; https://dblp.org/rec/journals/sigmetrics/PangGL17.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Niklas Carlsson {Niklas Carlsson Dblpebxffgb} [organizer]; Zhenhua Liu {Zhenhua Liu Dblpacxbicf} [organizer]; Thu D. Nguyen {Thu D. Nguyen Dblpnxthudnguyen} [organizer]; Catherine Rosenberg {Catherine Rosenberg Dblpidxcghd} [organizer]; Adam Wierman {Adam Wierman Dblpfgxeeeh} [organizer]
+@session Papers | 
+Distributed Algorithm Design for Probabilistic Demand Response | Joshua Comden {Joshua Comden Dblpbibxbefe}; Zhenhua Liu {Zhenhua Liu Dblpacxbicfyc}; Yue Zhao {Yue Zhao Dblpeixhgyh}
+Summary of Recent Results: Crowd-Sourced Storage-Assisted Demand Response in Microgrids | Mohammad Hassan Hajiesmaili {Mohammad Hassan Hajiesmaili Dblpejxhjbb}; Minghua Chen {Minghua Chen Dblpbcxedjfyb}; Enrique Mallada {Enrique Mallada Dblpjgxcjbe}; Chi-Kin Chau {Chi-Kin Chau Dblpbdaxfaea}
+Optimal Energy Procurement for Geo-distributed Data Centers in Multi-timescale Electricity Markets | Tan N. Le {Tan N. Le Dblphhxjjca}; Jie Liang {Jie Liang Dblpfbxcdj}; Zhenhua Liu {Zhenhua Liu Dblpacxbicfyc}; Ramesh K. Sitaraman {Ramesh K. Sitaraman Dblpsxrameshksitaraman}; Jayakrishnan Nair {Jayakrishnan Nair Dblpdcxeghh}; Bong Jun Choi {Bong Jun Choi Dblpbcxhiie}
+Phase Balancing in Power Distribution Network with Data Center | Wei Wang {Wei Wang Dblpdfxhajcyceb}; Nanpeng Yu {Nanpeng Yu Dblpbfgxeahc}
+A Case Study of Energy Efficiency on a Heterogeneous Multi-Processor | Hitoshi Oi {Hitoshi Oi Dblpdixbfjh}
+GPGPU Power Estimation with Core and Memory Frequency Scaling | Qiang Wang {Qiang Wang Dblpgexfgdaycc}; Xiaowen Chu {Xiaowen Chu Dblpcexcfdg}
+Black-box Solar Performance Modeling: Comparing Physical, Machine Learning, and Hybrid Approaches | Dong Chen {Dong Chen Dblpeexddhbyba}; David Irwin {David Irwin Dblpcixhgayb}
+Battery Swapping Assignment for Electric Vehicles: A Bipartite Matching Approach | Pengcheng You {Pengcheng You Dblpbfhxbbhf}; Youxian Sun {Youxian Sun Dblpeaxebga}; John Z. F. Pang {John Z. F. Pang Dblpbecxecai}; Steven H. Low {Steven H. Low Dblplxstevenhlow}; Minghua Chen {Minghua Chen Dblpbcxedjfyb}
+Distributed Lagrangian Method for Tie-Line Scheduling in Power Grids under Uncertainty | Thinh T. Doan {Thinh T. Doan Dblpbjdxdeab}; Subhonmesh Bose {Subhonmesh Bose Dblpbcaxgfed}; Carolyn L. Beck {Carolyn L. Beck Dblpigxbddh}
+A First Look at Power Attacks in Multi-Tenant Data Centers | Mohammad A. Islam {Mohammad A. Islam Dblpeixdjae}; Shaolei Ren {Shaolei Ren Dblpgaxefei}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+Load-side Frequency Regulation with Limited Control Coverage | John Z. F. Pang {John Z. F. Pang Dblpbecxecai}; Linqi Guo {Linqi Guo Dblpbjbxhhih}; Steven H. Low {Steven H. Low Dblplxstevenhlow}

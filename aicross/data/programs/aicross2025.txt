@@ -1,0 +1,10 @@
+# AI Crossroads 2025 (1st AI Crossroads), held with SIGMETRICS 2025
+# source: https://ai-crossroads.github.io/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Jian Li {Jian Li Dblpddxfeeiyi} [organizer]; Hao Wang {Hao Wang Dblpwxhaowangycc} [organizer]; Devesh Tiwari {Devesh Tiwari Dblphgxjaid} [organizer]; Jiawei Zhou {Jiawei Zhou Dblpbcgxejjbybc} [organizer]
+@session Programme | 
+@keynote AI-Coupled HPC Workflow Applications: A New Paradigm for Extreme-Scale Scientific Applications | Shantenu Jha {Shantenu Jha Dblpfcxeeah}
+@keynote Leveraging Machine Learning for Boosting Performance of Power Systems Optimization Problems | Lei Wu
+@keynote AI, Energy, and Public Health | Shaolei Ren {Shaolei Ren Dblpgaxefei}

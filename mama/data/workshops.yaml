@@ -1,0 +1,42 @@
+# All MAMA workshops. host = the bigger conference it was held together with: sigmetrics = SIGMETRICS (ACM International Conference on Measurement and Modeling of Computer Systems).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (no field: it met on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 1999, dates: "May 1-4, 1999", place: "Atlanta, GA, USA", web: "https://www.sigmetrics.org/mama/history.shtml", program: "mama1999.txt", checked: true, host: sigmetrics}   # 1st MAMA
+- {n: 2, year: 2000, dates: "June 17-18, 2000", place: "Santa Clara, CA, USA", web: "https://www.cs.umd.edu/conference/sigmetrics2000/mama2000/program.html", program: "mama2000.txt", checked: true, host: sigmetrics}   # 2nd MAMA
+- {n: 3, year: 2001, dates: "June 20-21, 2001", place: "Cambridge, MA, USA", web: "https://www.cs.umd.edu/conference/sigmetrics2001/mama2001/program.html", program: "mama2001.txt", checked: true, host: sigmetrics}   # 3rd MAMA
+- {n: 4, year: 2002, dates: "June 15-19, 2002", place: "Marina del Rey, CA, USA", web: "https://www.sigmetrics.org/mama/history.shtml", program: "mama2002.txt", checked: true, host: sigmetrics}   # 4th MAMA
+- {n: 5, year: 2003, dates: "June 10-14, 2003", place: "San Diego, CA, USA", web: "https://www.sigmetrics.org/mama/history.shtml", program: "mama2003.txt", checked: true, host: sigmetrics}   # 5th MAMA
+- {n: 6, year: 2004, dates: "June 12-16, 2004", place: "New York, NY, USA", web: "https://www.sigmetrics.org/mama/history.shtml", program: "mama2004.txt", checked: true, host: sigmetrics}   # 6th MAMA
+- {n: 7, year: 2005, dates: "June 6-10, 2005", place: "Banff, Canada", web: "https://www.sigmetrics.org/mama/history.shtml", program: "mama2005.txt", checked: true, host: sigmetrics}   # 7th MAMA
+- {n: 8, year: 2006, dates: "June 26-30, 2006", place: "Saint-Malo, France", web: "https://www.sigmetrics.org/mama/history.shtml", program: "mama2006.txt", checked: true, host: sigmetrics}   # 8th MAMA
+- {n: 9, year: 2007, dates: "June 12-16, 2007", place: "San Diego, CA, USA", web: "https://www.sigmetrics.org/mama/history.shtml", program: "mama2007.txt", checked: true, host: sigmetrics}   # 9th MAMA
+- {n: 10, year: 2008, dates: "June 2-6, 2008", place: "Annapolis, MD, USA", web: "https://www.sigmetrics.org/mama/history.shtml", program: "mama2008.txt", checked: true, host: sigmetrics}   # 10th MAMA
+- {n: 11, year: 2009, dates: "June 15, 2009", place: "Seattle, WA, USA", web: "https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_mama.shtml", program: "mama2009.txt", checked: true, host: sigmetrics}   # 11th MAMA
+- {n: 12, year: 2010, dates: "June 18, 2010", place: "New York, NY, USA", web: "https://www.sigmetrics.org/sigmetrics2010/mama_schedule.shtml", program: "mama2010.txt", checked: true, host: sigmetrics}   # 12th MAMA
+- {n: 13, year: 2011, dates: "June 8, 2011", place: "San Jose, CA, USA", web: "https://www.sigmetrics.org/sigmetrics2011/mama_schedule.shtml", program: "mama2011.txt", checked: true, host: sigmetrics}   # 13th MAMA
+- {n: 14, year: 2012, dates: "June 15, 2012", place: "London, UK", web: "https://www.sigmetrics.org/mama/2012/program.shtml", program: "mama2012.txt", checked: true, host: sigmetrics}   # 14th MAMA
+- {n: 15, year: 2013, dates: "June 17-21, 2013", place: "Pittsburgh, PA, USA", web: "https://www.sigmetrics.org/mama/2013/program.shtml", program: "mama2013.txt", checked: true, host: sigmetrics}   # 15th MAMA
+- {n: 16, year: 2014, dates: "June 20, 2014", place: "Austin, TX, USA", web: "https://www.sigmetrics.org/mama/2014/program.shtml", program: "mama2014.txt", checked: true, host: sigmetrics}   # 16th MAMA
+- {n: 17, year: 2015, dates: "June 15-19, 2015", place: "Portland, OR, USA", web: "https://www.sigmetrics.org/mama/2015/program.shtml", program: "mama2015.txt", checked: true, host: sigmetrics}   # 17th MAMA
+- {n: 18, year: 2016, dates: "June 14, 2016", place: "Antibes Juan-les-Pins, France", web: "https://www.sigmetrics.org/mama/2016/program.shtml", program: "mama2016.txt", checked: true, host: sigmetrics}   # 18th MAMA
+- {n: 19, year: 2017, dates: "June 5, 2017", place: "Urbana-Champaign, IL, USA", web: "https://www.sigmetrics.org/mama/2017/program.shtml", program: "mama2017.txt", checked: true, host: sigmetrics}   # 19th MAMA
+- {n: 20, year: 2018, dates: "June 18, 2018", place: "Irvine, CA, USA", web: "https://www.sigmetrics.org/mama/2018/program.shtml", program: "mama2018.txt", checked: true, host: sigmetrics}   # 20th MAMA
+- {n: 21, year: 2019, dates: "June 28, 2019", place: "Phoenix, AZ, USA", web: "https://www.sigmetrics.org/mama/2019/program.shtml", program: "mama2019.txt", checked: true, host: sigmetrics}   # 21st MAMA
+- {n: 22, year: 2020, dates: "June 8, 2020", place: "Boston, MA, USA, online", web: "https://www.sigmetrics.org/mama/2020/program.shtml", program: "mama2020.txt", checked: true, host: sigmetrics}   # 22nd MAMA
+- {n: 23, year: 2021, dates: "June 14, 2021", place: "Beijing, China, online", web: "https://www.sigmetrics.org/mama/2021/program.shtml", program: "mama2021.txt", checked: true, host: sigmetrics}   # 23rd MAMA
+- {n: 24, year: 2022, dates: "June 6, 2022", place: "Mumbai, India", web: "https://www.sigmetrics.org/mama/2022/program.shtml", program: "mama2022.txt", checked: true, host: sigmetrics}   # 24th MAMA
+- {n: 25, year: 2023, dates: "June 19, 2023", place: "Orlando, FL, USA", web: "https://www.sigmetrics.org/mama/2023/program.shtml", program: "mama2023.txt", checked: true, host: sigmetrics}   # 25th MAMA
+- {n: 26, year: 2024, dates: "June 14, 2024", place: "Venice, Italy", web: "https://www.sigmetrics.org/mama/2024/program.shtml", program: "mama2024.txt", checked: true, host: sigmetrics}   # 26th MAMA
+- {n: 27, year: 2025, dates: "June 13, 2025", place: "Stony Brook, NY, USA", web: "https://www.sigmetrics.org/mama/2025/program.shtml", program: "mama2025.txt", checked: true, host: sigmetrics}   # 27th MAMA
+- {n: 28, year: 2026, dates: "June 12, 2026", place: "Ann Arbor, MI, USA", web: "https://www.sigmetrics.org/mama/program.shtml", program: "mama2026.txt", checked: true, host: sigmetrics}   # 28th MAMA

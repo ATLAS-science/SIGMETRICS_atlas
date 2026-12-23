@@ -1,0 +1,11 @@
+# One row per programme item of QSC. Read by tools/import_items.py.
+year	kind	title	people	source
+2023	session	Organizers		https://doi.org/10.1145/3626570.3626593
+2023	talk	Organizing committee	David Elkouss [organizer]#90/6162;John C. S. Lui [organizer]#l/JohnCSLui;Leandros Tassiulas [organizer]#03/3843	https://doi.org/10.1145/3626570.3626593
+2023	session	Papers		https://doi.org/10.1145/3626570.3626593
+2023	paper	Noise estimation in an entanglement distillation protocol	Ananda G. Maity#210/2282;Joshua C. A. Casapao#371/0344;Naphan Benchasattabuse#309/8757;Michal Hajdusek#75/8260;Rodney Van Meter#42/1094;David Elkouss#90/6162	https://dblp.org/rec/journals/sigmetrics/MaityCBHME23.html
+2023	paper	Entanglement Management through Swapping over Quantum Internets	Yiming Zeng#10/1103-1;Jiarui Zhang#194/0368-1;Zhenhua Liu#02/1825-2;Yuanyuan Yang#10/2031-1	https://dblp.org/rec/journals/sigmetrics/ZengZLY23.html
+2023	paper	Quantum Best Arm Identification	Xuchuang Wang#319/5123;Yu-Zhen Janice Chen#227/7171;Matheus Guedes de Andrade#307/4617;Mohammad Hajiesmaili#49/7911;John C. S. Lui#l/JohnCSLui;Don Towsley#t/DonaldFTowsley	https://dblp.org/rec/journals/sigmetrics/WangCAHLT23.html
+2023	paper	Learning-based Optimal Quantum Switch Scheduling	Jiatai Huang#295/8475;Longbo Huang#79/7077	https://dblp.org/rec/journals/sigmetrics/HuangH23.html
+2023	paper	Quantum Switch Scheduling for Information Qubits	Panagiotis Promponas#251/5391;Víctor Valls#57/11470;Leandros Tassiulas#03/3843	https://dblp.org/rec/journals/sigmetrics/PromponasVT23.html
+2023	paper	GHZ distillation protocols in the presence of decoherence	Sébastian de Bone#327/7844;David Elkouss#90/6162	https://dblp.org/rec/journals/sigmetrics/BoneE23.html

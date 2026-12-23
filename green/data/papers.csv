@@ -1,0 +1,101 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,session,Programme,,,,green2009.txt
+1,2009,keynote,Selling the Value of Green Metrics,Charles Kalko,Programme,,green2009.txt
+1,2009,session,Papers,,,,green2009.txt
+1,2009,paper,Blackbox prediction of the impact of DVFS on end-to-end performance of multitier systems,Shuyi Chen; Kaustubh R. Joshi; Matti A. Hiltunen; Richard D. Schlichting; William H. Sanders,Papers,,green2009.txt
+1,2009,paper,Quantifying the sustainability impact of data center availability,Manish Marwah; Paulo Romero Martins Maciel; Amip Shah; Ratnesh K. Sharma; Tom Christian; Virgílio A. F. Almeida; Carlos Araújo; Erica Sousa; Gustavo Rau de Almeida Callou; Bruno Silva; Sergio Mario Lins Galdino; Jose Paulo Pires,Papers,,green2009.txt
+1,2009,paper,Energy efficient management of two cellular access networks,Marco Ajmone Marsan; Michela Meo,Papers,,green2009.txt
+1,2009,paper,Fair greening for DSL broadband access,Paschalis Tsiaflakis; Yung Yi; Mung Chiang; Marc Moonen,Papers,,green2009.txt
+1,2009,paper,Product environmental metrics for printers,Jason Ord; Ellen Chappell; Scott Canonico; Tim Strecker,Papers,,green2009.txt
+1,2009,paper,The sustainability hub: an information management tool for analysis and decision making,Steve Cayzer; Chris Preist,Papers,,green2009.txt
+2,2010,session,Organizers,,,,green2010.txt
+2,2010,talk,Organizing committee,Martin F. Arlitt (organizer); Niklas Carlsson (organizer); Jerome A. Rolia (organizer),Organizers,,green2010.txt
+2,2010,session,Papers,,,,green2010.txt
+2,2010,paper,VM power metering: feasibility and challenges,Bhavani Krishnan; Hrishikesh Amur; Ada Gavrilovska; Karsten Schwan,Papers,,green2010.txt
+2,2010,paper,A regression approach to infer electricity consumption of legacy telecom equipment,Steven Phillips; Sheryl L. Woodward; Mark D. Feuer; Peter D. Magill,Papers,,green2010.txt
+2,2010,paper,Environmental impact of IEEE 802.11 access points: a case study,Biplab Sikdar,Papers,,green2010.txt
+2,2010,paper,A novel DTN based energy neutral transfer scheme for energy harvested WSN Gateways,Tamma V. Prabhakar; S. N. Akshay Uttama Nambi; H. S. Jamadagni; Krishna Swaroop; R. Venkatesha Prasad; Ignas G. Niemegeers,Papers,,green2010.txt
+2,2010,paper,Achieving energy savings and QoS in internet access routers,Alfio Lombardo; Carla Panarello; Giovanni Schembra,Papers,,green2010.txt
+2,2010,paper,Apples-to-apples: a framework analysis for energy-efficiency in networks,Aruna Prem Bianzino; Anand Kishore Raju; Dario Rossi,Papers,,green2010.txt
+3,2011,session,Organizers,,,,green2011.txt
+3,2011,talk,Organizing committee,Martin F. Arlitt (organizer); Niklas Carlsson (organizer); Jerome A. Rolia (organizer),Organizers,,green2011.txt
+3,2011,session,Papers,,,,green2011.txt
+3,2011,paper,Geographical load balancing with renewables,Zhenhua Liu; Minghong Lin; Adam Wierman; Steven H. Low; Lachlan L. H. Andrew,Papers,,green2011.txt
+3,2011,paper,Tradeoffs in green cellular networks,Eitan Altman; Manjesh Kumar Hanawal; Rachid El Azouzi; Shlomo Shamai,Papers,,green2011.txt
+3,2011,paper,Powering down for energy efficient peer-to-peer file distribution,Andrew Sucevic; Lachlan L. H. Andrew; Thuy T. T. Nguyen,Papers,,green2011.txt
+3,2011,paper,ReRack: power simulation for data centers with renewable energy generation,Michael Brown; Jose Renau,Papers,,green2011.txt
+3,2011,paper,Copy rate synchronization with performance guarantees for work consolidation in storage clusters,Feng Yan; Xenia Mountrouidou; Alma Riska; Evgenia Smirni,Papers,,green2011.txt
+3,2011,paper,An analysis of power reduction in datacenters using heterogeneous chip multiprocessors,Vishal Gupta; Ripal Nathuji; Karsten Schwan,Papers,,green2011.txt
+3,2011,paper,Usage centric green performance indicators,Doron Chen; Ealan Henis; Ronen I. Kat; Dmitry Sotnikov; Cinzia Cappiello; Alexandre Mello Ferreira; Barbara Pernici; Monica Vitali; Tao Jiang; Jia Liu; Alexander Kipp,Papers,,green2011.txt
+4,2012,session,Organizers,,,,green2012.txt
+4,2012,talk,Organizing committee,Martin F. Arlitt (organizer); Niklas Carlsson (organizer); Nidhi Hegde (organizer); Adam Wierman (organizer),Organizers,,green2012.txt
+4,2012,session,Programme,,,,green2012.txt
+4,2012,keynote,Challenges in Multi-Modal Transport Planning,Jochen Mundinger,Programme,,green2012.txt
+4,2012,keynote,Stochastic Analysis of Real and Virtual Energy Storage in the Smart Grid,Jean-Yves Le Boudec,Programme,,green2012.txt
+4,2012,keynote,"Branch Flow Model: Relaxations, Convexification, Computation",Steven H. Low,Programme,,green2012.txt
+4,2012,keynote,Evaluation of the Impacts of Geographically-Correlated Failures on Power Grids,Gil Zussman,Programme,,green2012.txt
+4,2012,keynote,Real-Time Distributed Control of Electrical Vehicle Charging,Catherine Rosenberg,Programme,,green2012.txt
+4,2012,session,Papers,,,,green2012.txt
+4,2012,paper,Measuring energy consumption for short code paths using RAPL,Marcus Hähnel; Björn Döbel; Marcus Völp; Hermann Härtig,Papers,,green2012.txt
+4,2012,paper,Empirical evaluation of power saving policies for data centers,Michele Mazzucco; Isi Mitrani,Papers,,green2012.txt
+4,2012,paper,Evaluating the need for complexity in energy-aware management for cloud platforms,Pooja Ghumre; Junwei Li; Mukil Kesavan; Ada Gavrilovska; Karsten Schwan,Papers,,green2012.txt
+4,2012,paper,Optimal storage policies with wind forecast uncertainties,Nicolas Gast; Dan-Cristian Tomozei; Jean-Yves Le Boudec,Papers,,green2012.txt
+4,2012,paper,Sensitivity analysis of the power grid vulnerability to large-scale cascading failures,Andrey Bernstein; Daniel Bienstock; David Hay; Meric Uzunoglu; Gil Zussman,Papers,,green2012.txt
+4,2012,paper,RealTime distributed congestion control for electrical vehicle charging,Omid Ardakanian; Catherine Rosenberg; Srinivasan Keshav,Papers,,green2012.txt
+4,2012,paper,On the impact of storage in residential power distribution systems,Omid Ardakanian; Catherine Rosenberg; Srinivasan Keshav,Papers,,green2012.txt
+4,2012,paper,Electric grid balancing through lowcost workload migration,David Chiu; Christopher Stewart; Bart McManus,Papers,,green2012.txt
+4,2012,paper,Survivability analysis of power distribution in smart grids with active and reactive power modeling,Daniel S. Menasché; Rosa Maria Meri Leão; Edmundo de Souza e Silva; Alberto Avritzer; Sindhu Suresh; Kishor S. Trivedi; Raymond A. Marie; Lucia Happe; Anne Koziolek,Papers,,green2012.txt
+5,2013,session,Organizers,,,,green2013.txt
+5,2013,talk,Organizing committee,Martin F. Arlitt (organizer); Niklas Carlsson (organizer); Nidhi Hegde (organizer); Adam Wierman (organizer),Organizers,,green2013.txt
+5,2013,session,Programme,,,,green2013.txt
+5,2013,keynote,Leveraging Renewable Energy in Datacenters: Present and Future,Ricardo Bianchini,Programme,,green2013.txt
+5,2013,keynote,Engineering IT-Enabled Sustainable Electricity Services: The Tale of Two Low-Cost Green Azores Islands,Marija Ilić,Programme,,green2013.txt
+5,2013,keynote,Demand Side Energy Management in Smart Buildings,Prashant Shenoy,Programme,,green2013.txt
+5,2013,keynote,Towards the Design and Operation of Net-Zero Energy Data Centers,Yuan Chen,Programme,,green2013.txt
+5,2013,session,Papers,,,,green2013.txt
+5,2013,paper,Monotonic marginal pricing: demand response with price certainty,William G. Temple; Richard T. B. Ma,Papers,,green2013.txt
+5,2013,paper,Battery provisioning and scheduling for a hybrid battery-diesel generator system,Sahil Singla; Yashar Ghiassi-Farrokhfal; Srinivasan Keshav,Papers,,green2013.txt
+5,2013,paper,Real-time deferrable load control: handling the uncertainties of renewable generation,Lingwen Gan; Adam Wierman; Ufuk Topcu; Niangjun Chen; Steven H. Low,Papers,,green2013.txt
+5,2013,paper,Outage-capacity tradeoff for smart grid with renewables,Kai Yang; Anwar Walid,Papers,,green2013.txt
+5,2013,paper,Correcting vibration-induced performance degradation in enterprise servers,Christine S. Chan; Boxiang Pan; Kenny C. Gross; Kalyan Vaidyanathan; Tajana Simunic Rosing,Papers,,green2013.txt
+5,2013,paper,Exploring smart grid and data center interactions for electric power load balancing,Hao Wang; Jianwei Huang; Xiaojun Lin; Hamed Mohsenian Rad,Papers,,green2013.txt
+5,2013,paper,Harvesting heat in an urban greenhouse,Mikko Pervilä; Lassi Remes; Jussi Kangasharju,Papers,,green2013.txt
+5,2013,paper,Switch sizing for energy-efficient datacenter networks,Indra Widjaja; Anwar Walid; Yanbin Luo; Yang Xu; H. Jonathan Chao,Papers,,green2013.txt
+5,2013,paper,A hop-by-hop energy efficient distributed routing scheme,Chenying Hou; Fa Zhang; Antonio Fernández Anta; Lin Wang; Zhiyong Liu,Papers,,green2013.txt
+5,2013,paper,Joint virtual machine assignment and traffic engineering for green data center networks,Lin Wang; Fa Zhang; Athanasios V. Vasilakos; Chenying Hou; Zhiyong Liu,Papers,,green2013.txt
+6,2014,session,Organizers,,,,green2014.txt
+6,2014,talk,Organizing committee,Niklas Carlsson (organizer); Nidhi Hegde (organizer); Thu D. Nguyen (organizer); Adam Wierman (organizer),Organizers,,green2014.txt
+6,2014,session,Papers,,,,green2014.txt
+6,2014,paper,A MarketDriven Framework Towards Environmentally Sustainable Mobile Computing,Siny Joseph; Vinod Namboodiri; Vishnu Cherusola Dev,Papers,,green2014.txt
+6,2014,paper,Energy Consumption of Content Distribution from Nano Data Centers versus Centralized Data Centers,Fatemeh Jalali; Robert Ayre; Arun Vishwanath; Kerry Hinton; Tansu Alpcan; Rodney S. Tucker,Papers,,green2014.txt
+6,2014,paper,Evaluation of Core Hopping on POWER7,Shinobu Miwa; Charles Lefurgy,Papers,,green2014.txt
+6,2014,paper,Experimenting ResourceonDemand Strategies for Green WLANs,Fikru Getachew Debele; Nanfang Li; Michela Meo; Marco Ricca; Yi Zhang,Papers,,green2014.txt
+6,2014,paper,Minimizing Energy Consumption of FatTree Data Center Networks,Qing Yi; Suresh Singh,Papers,,green2014.txt
+6,2014,paper,A First Look at Colocation Demand Response,Shaolei Ren; Mohammad A. Islam,Papers,,green2014.txt
+6,2014,paper,Quantifying the Brown Side of Priority Schedulers: Lessons from Big Clusters,Derya Çavdar; Andrea Rosà; Lydia Y. Chen; Walter Binder; Fatih Alagöz,Papers,,green2014.txt
+7,2016,session,Organizers,,,,green2016.txt
+7,2016,talk,Organizing committee,Niklas Carlsson (organizer); Zhenhua Liu (organizer); Thu D. Nguyen (organizer); Catherine Rosenberg (organizer); Adam Wierman (organizer),Organizers,,green2016.txt
+7,2016,session,Papers,,,,green2016.txt
+7,2016,paper,Opportunities for Price Manipulation by Aggregators in Electricity Markets,Navid Azizan Ruhi; Niangjun Chen; Krishnamurthy Dvijotham; Adam Wierman,Papers,,green2016.txt
+7,2016,paper,Optimizing the Level of Commitment in Demand Response,Joshua Comden; Zhenhua Liu; Yue Zhao,Papers,,green2016.txt
+7,2016,paper,An Emergency Demand Response Mechanism for Cloud Computing,Ruiting Zhou; Zongpeng Li; Chuan Wu,Papers,,green2016.txt
+7,2016,paper,Geographical Load Balancing across Green Datacenters: A Mean Field Analysis,Giovanni Neglia; Matteo Sereno; Giuseppe Bianchi,Papers,,green2016.txt
+7,2016,paper,Emergence of Shared Behaviour in Distributed Scheduling Systems for Domestic Appliances,Alessandro Facchini; Cristina Rottondi; Giacomo Verticale,Papers,,green2016.txt
+7,2016,paper,AURORA: an Energy Efficient Public Lighting IoT System for Smart Cities,Claudio Rossi; Manuel Gaetani; Antonio Defina,Papers,,green2016.txt
+7,2016,paper,Radio Resource Management for Improving Energy Self-sufficiency of Green Mobile Networks,Mattia Dalmasso; Michela Meo; Daniela Renga,Papers,,green2016.txt
+7,2016,paper,Boosting Service Availability for Base Stations of Cellular Networks by Event-driven Battery Profiling,Xiaoyi Fan; Feng Wang; Jiangchuan Liu,Papers,,green2016.txt
+7,2016,paper,Toward Power-Efficient Backbone Routers,Jianyuan Lu; Liang Liu; Jun (Jim) Xu; Bin Liu,Papers,,green2016.txt
+8,2017,session,Organizers,,,,green2017.txt
+8,2017,talk,Organizing committee,Niklas Carlsson (organizer); Zhenhua Liu (organizer); Thu D. Nguyen (organizer); Catherine Rosenberg (organizer); Adam Wierman (organizer),Organizers,,green2017.txt
+8,2017,session,Papers,,,,green2017.txt
+8,2017,paper,Distributed Algorithm Design for Probabilistic Demand Response,Joshua Comden; Zhenhua Liu; Yue Zhao,Papers,,green2017.txt
+8,2017,paper,Summary of Recent Results: Crowd-Sourced Storage-Assisted Demand Response in Microgrids,Mohammad Hassan Hajiesmaili; Minghua Chen; Enrique Mallada; Chi-Kin Chau,Papers,,green2017.txt
+8,2017,paper,Optimal Energy Procurement for Geo-distributed Data Centers in Multi-timescale Electricity Markets,Tan N. Le; Jie Liang; Zhenhua Liu; Ramesh K. Sitaraman; Jayakrishnan Nair; Bong Jun Choi,Papers,,green2017.txt
+8,2017,paper,Phase Balancing in Power Distribution Network with Data Center,Wei Wang; Nanpeng Yu,Papers,,green2017.txt
+8,2017,paper,A Case Study of Energy Efficiency on a Heterogeneous Multi-Processor,Hitoshi Oi,Papers,,green2017.txt
+8,2017,paper,GPGPU Power Estimation with Core and Memory Frequency Scaling,Qiang Wang; Xiaowen Chu,Papers,,green2017.txt
+8,2017,paper,"Black-box Solar Performance Modeling: Comparing Physical, Machine Learning, and Hybrid Approaches",Dong Chen; David Irwin,Papers,,green2017.txt
+8,2017,paper,Battery Swapping Assignment for Electric Vehicles: A Bipartite Matching Approach,Pengcheng You; Youxian Sun; John Z. F. Pang; Steven H. Low; Minghua Chen,Papers,,green2017.txt
+8,2017,paper,Distributed Lagrangian Method for Tie-Line Scheduling in Power Grids under Uncertainty,Thinh T. Doan; Subhonmesh Bose; Carolyn L. Beck,Papers,,green2017.txt
+8,2017,paper,A First Look at Power Attacks in Multi-Tenant Data Centers,Mohammad A. Islam; Shaolei Ren; Adam Wierman,Papers,,green2017.txt
+8,2017,paper,Load-side Frequency Regulation with Limited Control Coverage,John Z. F. Pang; Linqi Guo; Steven H. Low,Papers,,green2017.txt

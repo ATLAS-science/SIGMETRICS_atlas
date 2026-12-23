@@ -1,0 +1,102 @@
+# One row per programme item of GreenMetrics. Read by tools/import_items.py.
+year	kind	title	people	source
+2009	session	Programme		https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_greenmetrics.shtml
+2009	keynote	Selling the Value of Green Metrics	Charles Kalko#	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_greenmetrics.shtml
+2009	session	Papers		https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_greenmetrics.shtml
+2009	paper	Blackbox prediction of the impact of DVFS on end-to-end performance of multitier systems	Shuyi Chen#21/4393;Kaustubh R. Joshi#33/2232;Matti A. Hiltunen#34/1306;Richard D. Schlichting#s/RichardDSchlichting;William H. Sanders#s/WilliamHSanders	https://dblp.org/rec/journals/sigmetrics/ChenJHSS10.html
+2009	paper	Quantifying the sustainability impact of data center availability	Manish Marwah#61/6132;Paulo Romero Martins Maciel#m/PRMartinsMaciel;Amip Shah#42/7583;Ratnesh K. Sharma#63/5466;Tom Christian#47/5151;Virgílio A. F. Almeida#a/VirgilioAlmeida;Carlos Araújo#23/5276;Erica Sousa#35/7052;Gustavo Rau de Almeida Callou#40/3382;Bruno Silva#92/7568;Sergio Mario Lins Galdino#73/2482;Jose Paulo Pires#89/8202	https://dblp.org/rec/journals/sigmetrics/MarwahMSSCAASCSGP10.html
+2009	paper	Energy efficient management of two cellular access networks	Marco Ajmone Marsan#m/MarcoAjmoneMarsan;Michela Meo#98/5305	https://dblp.org/rec/journals/sigmetrics/MarsanM10.html
+2009	paper	Fair greening for DSL broadband access	Paschalis Tsiaflakis#71/2561;Yung Yi#01/66;Mung Chiang#61/5309;Marc Moonen#41/6762	https://dblp.org/rec/journals/sigmetrics/TsiaflakisYCM10.html
+2009	paper	Product environmental metrics for printers	Jason Ord#41/8783;Ellen Chappell#37/8783;Scott Canonico#32/8783;Tim Strecker#21/8783	https://dblp.org/rec/journals/sigmetrics/OrdCCS10.html
+2009	paper	The sustainability hub: an information management tool for analysis and decision making	Steve Cayzer#05/5340;Chris Preist#30/6478	https://dblp.org/rec/journals/sigmetrics/CayzerP10.html
+2010	session	Organizers		https://www.sigmetrics.org/sigmetrics2010/greenmetrics_schedule.shtml
+2010	talk	Organizing committee	Martin F. Arlitt [organizer]#76/6339;Niklas Carlsson [organizer]#41/5561;Jerome A. Rolia [organizer]#r/JerryRolia	https://www.sigmetrics.org/sigmetrics2010/greenmetrics_schedule.shtml
+2010	session	Papers		https://www.sigmetrics.org/sigmetrics2010/greenmetrics_schedule.shtml
+2010	paper	VM power metering: feasibility and challenges	Bhavani Krishnan#33/9071;Hrishikesh Amur#04/8279;Ada Gavrilovska#76/3229;Karsten Schwan#s/KarstenSchwan	https://dblp.org/rec/journals/sigmetrics/KrishnanAGS10.html
+2010	paper	A regression approach to infer electricity consumption of legacy telecom equipment	Steven Phillips#28/1474;Sheryl L. Woodward#69/9071;Mark D. Feuer#55/1186;Peter D. Magill#94/5303	https://dblp.org/rec/journals/sigmetrics/PhillipsWFM10.html
+2010	paper	Environmental impact of IEEE 802.11 access points: a case study	Biplab Sikdar#s/BiplabSikdar	https://dblp.org/rec/journals/sigmetrics/Sikdar10.html
+2010	paper	A novel DTN based energy neutral transfer scheme for energy harvested WSN Gateways	Tamma V. Prabhakar#90/6732;S. N. Akshay Uttama Nambi#229/1449;H. S. Jamadagni#17/603;Krishna Swaroop#21/9072;R. Venkatesha Prasad#01/6745;Ignas G. Niemegeers#23/3922	https://dblp.org/rec/journals/sigmetrics/PrabhakarNJSPN10.html
+2010	paper	Achieving energy savings and QoS in internet access routers	Alfio Lombardo#50/500;Carla Panarello#49/5245;Giovanni Schembra#54/6248	https://dblp.org/rec/journals/sigmetrics/LombardoPS10.html
+2010	paper	Apples-to-apples: a framework analysis for energy-efficiency in networks	Aruna Prem Bianzino#87/8656;Anand Kishore Raju#44/7531;Dario Rossi#14/3340	https://dblp.org/rec/journals/sigmetrics/BianzinoRR10.html
+2011	session	Organizers		https://www.sigmetrics.org/sigmetrics2011/greenmetrics_schedule.shtml
+2011	talk	Organizing committee	Martin F. Arlitt [organizer]#76/6339;Niklas Carlsson [organizer]#41/5561;Jerome A. Rolia [organizer]#r/JerryRolia	https://www.sigmetrics.org/sigmetrics2011/greenmetrics_schedule.shtml
+2011	session	Papers		https://www.sigmetrics.org/sigmetrics2011/greenmetrics_schedule.shtml
+2011	paper	Geographical load balancing with renewables	Zhenhua Liu#02/1825-2;Minghong Lin#20/906;Adam Wierman#56/4447;Steven H. Low#l/StevenHLow;Lachlan L. H. Andrew#22/58	https://dblp.org/rec/journals/sigmetrics/LiuLWLA11.html
+2011	paper	Tradeoffs in green cellular networks	Eitan Altman#a/EitanAltman;Manjesh Kumar Hanawal#214/7112;Rachid El Azouzi#71/4360;Shlomo Shamai#s/ShlomoShamai	https://dblp.org/rec/journals/sigmetrics/AltmanHAS11.html
+2011	paper	Powering down for energy efficient peer-to-peer file distribution	Andrew Sucevic#31/11205;Lachlan L. H. Andrew#22/58;Thuy T. T. Nguyen#92/2493	https://dblp.org/rec/journals/sigmetrics/SucevicAN11.html
+2011	paper	ReRack: power simulation for data centers with renewable energy generation	Michael Brown#18/1120;Jose Renau#81/6097	https://dblp.org/rec/journals/sigmetrics/BrownR11.html
+2011	paper	Copy rate synchronization with performance guarantees for work consolidation in storage clusters	Feng Yan#62/3960-1;Xenia Mountrouidou#m/XMountrouidou;Alma Riska#88/4059;Evgenia Smirni#s/EvgeniaSmirni	https://dblp.org/rec/journals/sigmetrics/YanMRS11.html
+2011	paper	An analysis of power reduction in datacenters using heterogeneous chip multiprocessors	Vishal Gupta#66/6170-1;Ripal Nathuji#49/2281;Karsten Schwan#s/KarstenSchwan	https://dblp.org/rec/journals/sigmetrics/GuptaNS11.html
+2011	paper	Usage centric green performance indicators	Doron Chen#61/4244;Ealan Henis#02/1767;Ronen I. Kat#69/5045;Dmitry Sotnikov#65/852;Cinzia Cappiello#17/5993;Alexandre Mello Ferreira#46/5419;Barbara Pernici#p/BarbaraPernici;Monica Vitali#69/9854;Tao Jiang#j/TaoJiang-8;Jia Liu#49/1245;Alexander Kipp#95/4573	https://dblp.org/rec/journals/sigmetrics/ChenHKSCFPVJLK11.html
+2012	session	Organizers		https://www.sigmetrics.org/greenmetrics/2012/
+2012	talk	Organizing committee	Martin F. Arlitt [organizer]#76/6339;Niklas Carlsson [organizer]#41/5561;Nidhi Hegde [organizer]#15/6158;Adam Wierman [organizer]#56/4447	https://www.sigmetrics.org/greenmetrics/2012/
+2012	session	Programme		https://www.sigmetrics.org/greenmetrics/2012/
+2012	keynote	Challenges in Multi-Modal Transport Planning	Jochen Mundinger#94/941	https://www.sigmetrics.org/greenmetrics/2012/
+2012	keynote	Stochastic Analysis of Real and Virtual Energy Storage in the Smart Grid	Jean-Yves Le Boudec#l/JYLeBoudec	https://www.sigmetrics.org/greenmetrics/2012/
+2012	keynote	Branch Flow Model: Relaxations, Convexification, Computation	Steven H. Low#l/StevenHLow	https://www.sigmetrics.org/greenmetrics/2012/
+2012	keynote	Evaluation of the Impacts of Geographically-Correlated Failures on Power Grids	Gil Zussman#18/6910	https://www.sigmetrics.org/greenmetrics/2012/
+2012	keynote	Real-Time Distributed Control of Electrical Vehicle Charging	Catherine Rosenberg#83/2673	https://www.sigmetrics.org/greenmetrics/2012/
+2012	session	Papers		https://www.sigmetrics.org/greenmetrics/2012/
+2012	paper	Measuring energy consumption for short code paths using RAPL	Marcus Hähnel#125/8025;Björn Döbel#20/7937;Marcus Völp#52/6494;Hermann Härtig#h/HHartig	https://dblp.org/rec/journals/sigmetrics/HahnelDVH12.html
+2012	paper	Empirical evaluation of power saving policies for data centers	Michele Mazzucco#83/511;Isi Mitrani#92/126	https://dblp.org/rec/journals/sigmetrics/MazzuccoM12.html
+2012	paper	Evaluating the need for complexity in energy-aware management for cloud platforms	Pooja Ghumre#125/8002;Junwei Li#06/4732;Mukil Kesavan#43/5343;Ada Gavrilovska#76/3229;Karsten Schwan#s/KarstenSchwan	https://dblp.org/rec/journals/sigmetrics/GhumreLKGS12.html
+2012	paper	Optimal storage policies with wind forecast uncertainties	Nicolas Gast#64/4367;Dan-Cristian Tomozei#48/3510;Jean-Yves Le Boudec#l/JYLeBoudec	https://dblp.org/rec/journals/sigmetrics/GastTB12.html
+2012	paper	Sensitivity analysis of the power grid vulnerability to large-scale cascading failures	Andrey Bernstein#92/1056;Daniel Bienstock#91/4716;David Hay#97/2867;Meric Uzunoglu#116/2955;Gil Zussman#18/6910	https://dblp.org/rec/journals/sigmetrics/BernsteinBHUZ12.html
+2012	paper	RealTime distributed congestion control for electrical vehicle charging	Omid Ardakanian#59/7641;Catherine Rosenberg#83/2673;Srinivasan Keshav#59/739	https://dblp.org/rec/journals/sigmetrics/ArdakanianRK12.html
+2012	paper	On the impact of storage in residential power distribution systems	Omid Ardakanian#59/7641;Catherine Rosenberg#83/2673;Srinivasan Keshav#59/739	https://dblp.org/rec/journals/sigmetrics/ArdakanianRK12a.html
+2012	paper	Electric grid balancing through lowcost workload migration	David Chiu#64/411;Christopher Stewart#99/1798;Bart McManus#125/8023	https://dblp.org/rec/journals/sigmetrics/ChiuSM12.html
+2012	paper	Survivability analysis of power distribution in smart grids with active and reactive power modeling	Daniel S. Menasché#44/4915;Rosa Maria Meri Leão#l/RosaMMLeao;Edmundo de Souza e Silva#96/5137;Alberto Avritzer#99/5728;Sindhu Suresh#125/8011;Kishor S. Trivedi#t/KishorSTrivedi;Raymond A. Marie#69/2977;Lucia Happe#42/7630;Anne Koziolek#51/1757	https://dblp.org/rec/journals/sigmetrics/MenascheLSASTMHK12.html
+2013	session	Organizers		https://www.sigmetrics.org/greenmetrics/2013/
+2013	talk	Organizing committee	Martin F. Arlitt [organizer]#76/6339;Niklas Carlsson [organizer]#41/5561;Nidhi Hegde [organizer]#15/6158;Adam Wierman [organizer]#56/4447	https://www.sigmetrics.org/greenmetrics/2013/
+2013	session	Programme		https://www.sigmetrics.org/greenmetrics/2013/
+2013	keynote	Leveraging Renewable Energy in Datacenters: Present and Future	Ricardo Bianchini#85/2722	https://www.sigmetrics.org/greenmetrics/2013/
+2013	keynote	Engineering IT-Enabled Sustainable Electricity Services: The Tale of Two Low-Cost Green Azores Islands	Marija Ilić#28/1990	https://www.sigmetrics.org/greenmetrics/2013/
+2013	keynote	Demand Side Energy Management in Smart Buildings	Prashant Shenoy#s/PrashantJShenoy	https://www.sigmetrics.org/greenmetrics/2013/
+2013	keynote	Towards the Design and Operation of Net-Zero Energy Data Centers	Yuan Chen#55/6958-1	https://www.sigmetrics.org/greenmetrics/2013/
+2013	session	Papers		https://www.sigmetrics.org/greenmetrics/2013/
+2013	paper	Monotonic marginal pricing: demand response with price certainty	William G. Temple#139/4328;Richard T. B. Ma#70/3312	https://dblp.org/rec/journals/sigmetrics/TempleM13.html
+2013	paper	Battery provisioning and scheduling for a hybrid battery-diesel generator system	Sahil Singla#55/8911;Yashar Ghiassi-Farrokhfal#99/8329;Srinivasan Keshav#59/739	https://dblp.org/rec/journals/sigmetrics/SinglaGK13.html
+2013	paper	Real-time deferrable load control: handling the uncertainties of renewable generation	Lingwen Gan#06/11048;Adam Wierman#56/4447;Ufuk Topcu#12/6659;Niangjun Chen#117/9359;Steven H. Low#l/StevenHLow	https://dblp.org/rec/journals/sigmetrics/GanWTCL13.html
+2013	paper	Outage-capacity tradeoff for smart grid with renewables	Kai Yang#17/2247-1;Anwar Walid#75/6446	https://dblp.org/rec/journals/sigmetrics/YangW13.html
+2013	paper	Correcting vibration-induced performance degradation in enterprise servers	Christine S. Chan#117/3162;Boxiang Pan#141/3321;Kenny C. Gross#03/5558;Kalyan Vaidyanathan#93/4243;Tajana Simunic Rosing#s/TajanaSimunic	https://dblp.org/rec/journals/sigmetrics/ChanPGVR13.html
+2013	paper	Exploring smart grid and data center interactions for electric power load balancing	Hao Wang#w/HaoWang-16;Jianwei Huang#77/623-1;Xiaojun Lin#38/5957-1;Hamed Mohsenian Rad#68/2208	https://dblp.org/rec/journals/sigmetrics/WangHLR13.html
+2013	paper	Harvesting heat in an urban greenhouse	Mikko Pervilä#39/8397;Lassi Remes#141/3735;Jussi Kangasharju#11/1704	https://dblp.org/rec/journals/sigmetrics/PervilaRK13.html
+2013	paper	Switch sizing for energy-efficient datacenter networks	Indra Widjaja#78/2629;Anwar Walid#75/6446;Yanbin Luo#76/3475;Yang Xu#61/3906-10;H. Jonathan Chao#48/1215	https://dblp.org/rec/journals/sigmetrics/WidjajaWLXC13.html
+2013	paper	A hop-by-hop energy efficient distributed routing scheme	Chenying Hou#37/10480;Fa Zhang#10/1849-1;Antonio Fernández Anta#f/AntonioFernandezAnta;Lin Wang#17/6729-15;Zhiyong Liu#16/5205-2	https://dblp.org/rec/journals/sigmetrics/HouZAWL13.html
+2013	paper	Joint virtual machine assignment and traffic engineering for green data center networks	Lin Wang#17/6729-15;Fa Zhang#10/1849-1;Athanasios V. Vasilakos#40/4747;Chenying Hou#37/10480;Zhiyong Liu#16/5205-2	https://dblp.org/rec/journals/sigmetrics/WangZVHL13.html
+2014	session	Organizers		https://www.sigmetrics.org/greenmetrics/2014/
+2014	talk	Organizing committee	Niklas Carlsson [organizer]#41/5561;Nidhi Hegde [organizer]#15/6158;Thu D. Nguyen [organizer]#n/ThuDNguyen;Adam Wierman [organizer]#56/4447	https://www.sigmetrics.org/greenmetrics/2014/
+2014	session	Papers		https://www.sigmetrics.org/greenmetrics/2014/
+2014	paper	A MarketDriven Framework Towards Environmentally Sustainable Mobile Computing	Siny Joseph#153/3921;Vinod Namboodiri#48/6964;Vishnu Cherusola Dev#153/3941	https://dblp.org/rec/journals/sigmetrics/JosephND14.html
+2014	paper	Energy Consumption of Content Distribution from Nano Data Centers versus Centralized Data Centers	Fatemeh Jalali#43/9856;Robert Ayre#79/8325;Arun Vishwanath#51/2311;Kerry Hinton#58/5091;Tansu Alpcan#a/TansuAlpcan;Rodney S. Tucker#81/1640	https://dblp.org/rec/journals/sigmetrics/JalaliAVHAT14.html
+2014	paper	Evaluation of Core Hopping on POWER7	Shinobu Miwa#74/6159;Charles Lefurgy#37/6803	https://dblp.org/rec/journals/sigmetrics/MiwaL14.html
+2014	paper	Experimenting ResourceonDemand Strategies for Green WLANs	Fikru Getachew Debele#50/10585;Nanfang Li#38/8966;Michela Meo#98/5305;Marco Ricca#68/7909;Yi Zhang#64/6544	https://dblp.org/rec/journals/sigmetrics/DebeleLMRZ14.html
+2014	paper	Minimizing Energy Consumption of FatTree Data Center Networks	Qing Yi#64/3448;Suresh Singh#21/3471-1	https://dblp.org/rec/journals/sigmetrics/YiS14.html
+2014	paper	A First Look at Colocation Demand Response	Shaolei Ren#60/4548;Mohammad A. Islam#48/3904	https://dblp.org/rec/journals/sigmetrics/RenI14.html
+2014	paper	Quantifying the Brown Side of Priority Schedulers: Lessons from Big Clusters	Derya Çavdar#49/9873;Andrea Rosà#155/8652;Lydia Y. Chen#93/2896;Walter Binder#05/3695;Fatih Alagöz#47/3101	https://dblp.org/rec/journals/sigmetrics/CavdarRCBA14.html
+2016	session	Organizers		https://www.sigmetrics.org/greenmetrics/2016/
+2016	talk	Organizing committee	Niklas Carlsson [organizer]#41/5561;Zhenhua Liu [organizer]#02/1825;Thu D. Nguyen [organizer]#n/ThuDNguyen;Catherine Rosenberg [organizer]#83/2673;Adam Wierman [organizer]#56/4447	https://www.sigmetrics.org/greenmetrics/2016/
+2016	session	Papers		https://www.sigmetrics.org/greenmetrics/2016/
+2016	paper	Opportunities for Price Manipulation by Aggregators in Electricity Markets	Navid Azizan Ruhi#160/8974;Niangjun Chen#117/9359;Krishnamurthy Dvijotham#16/8758;Adam Wierman#56/4447	https://dblp.org/rec/journals/sigmetrics/RuhiCDW16.html
+2016	paper	Optimizing the Level of Commitment in Demand Response	Joshua Comden#181/1454;Zhenhua Liu#02/1825-2;Yue Zhao#48/76-7	https://dblp.org/rec/journals/sigmetrics/ComdenLZ16.html
+2016	paper	An Emergency Demand Response Mechanism for Cloud Computing	Ruiting Zhou#41/10471;Zongpeng Li#24/1320;Chuan Wu#34/3772-1	https://dblp.org/rec/journals/sigmetrics/ZhouLW16.html
+2016	paper	Geographical Load Balancing across Green Datacenters: A Mean Field Analysis	Giovanni Neglia#65/3868;Matteo Sereno#s/MatteoSereno;Giuseppe Bianchi#22/3090-1	https://dblp.org/rec/journals/sigmetrics/NegliaSB16.html
+2016	paper	Emergence of Shared Behaviour in Distributed Scheduling Systems for Domestic Appliances	Alessandro Facchini#29/6714;Cristina Rottondi#52/11344;Giacomo Verticale#34/1346	https://dblp.org/rec/journals/sigmetrics/FacchiniRV16.html
+2016	paper	AURORA: an Energy Efficient Public Lighting IoT System for Smart Cities	Claudio Rossi#50/52-3;Manuel Gaetani#187/5466;Antonio Defina#187/5465	https://dblp.org/rec/journals/sigmetrics/RossiGD16.html
+2016	paper	Radio Resource Management for Improving Energy Self-sufficiency of Green Mobile Networks	Mattia Dalmasso#187/5476;Michela Meo#98/5305;Daniela Renga#171/6908	https://dblp.org/rec/journals/sigmetrics/DalmassoMR16.html
+2016	paper	Boosting Service Availability for Base Stations of Cellular Networks by Event-driven Battery Profiling	Xiaoyi Fan#69/8331-1;Feng Wang#90/4225-1;Jiangchuan Liu#l/JiangchuanLiu	https://dblp.org/rec/journals/sigmetrics/FanWL16.html
+2016	paper	Toward Power-Efficient Backbone Routers	Jianyuan Lu#117/4499;Liang Liu#10/6178-13;Jun (Jim) Xu#81/6545;Bin Liu#35/837-1	https://dblp.org/rec/journals/sigmetrics/LuLX016.html
+2017	session	Organizers		https://www.sigmetrics.org/greenmetrics/index.shtml
+2017	talk	Organizing committee	Niklas Carlsson [organizer]#41/5561;Zhenhua Liu [organizer]#02/1825;Thu D. Nguyen [organizer]#n/ThuDNguyen;Catherine Rosenberg [organizer]#83/2673;Adam Wierman [organizer]#56/4447	https://www.sigmetrics.org/greenmetrics/index.shtml
+2017	session	Papers		https://www.sigmetrics.org/greenmetrics/index.shtml
+2017	paper	Distributed Algorithm Design for Probabilistic Demand Response	Joshua Comden#181/1454;Zhenhua Liu#02/1825-2;Yue Zhao#48/76-7	https://dblp.org/rec/journals/sigmetrics/ComdenLZ17.html
+2017	paper	Summary of Recent Results: Crowd-Sourced Storage-Assisted Demand Response in Microgrids	Mohammad Hassan Hajiesmaili#49/7911;Minghua Chen#12/4395-1;Enrique Mallada#96/2914;Chi-Kin Chau#130/5040	https://dblp.org/rec/journals/sigmetrics/HajiesmailiCMC17.html
+2017	paper	Optimal Energy Procurement for Geo-distributed Data Centers in Multi-timescale Electricity Markets	Tan N. Le#77/9920;Jie Liang#51/239;Zhenhua Liu#02/1825-2;Ramesh K. Sitaraman#s/RameshKSitaraman;Jayakrishnan Nair#32/4677;Bong Jun Choi#12/7884	https://dblp.org/rec/journals/sigmetrics/LeLLSNC17.html
+2017	paper	Phase Balancing in Power Distribution Network with Data Center	Wei Wang#35/7092-241;Nanpeng Yu#156/4072	https://dblp.org/rec/journals/sigmetrics/WangY17.html
+2017	paper	A Case Study of Energy Efficiency on a Heterogeneous Multi-Processor	Hitoshi Oi#38/1597	https://dblp.org/rec/journals/sigmetrics/Oi17.html
+2017	paper	GPGPU Power Estimation with Core and Memory Frequency Scaling	Qiang Wang#64/5630-22;Xiaowen Chu#24/2536	https://dblp.org/rec/journals/sigmetrics/WangC17.html
+2017	paper	Black-box Solar Performance Modeling: Comparing Physical, Machine Learning, and Hybrid Approaches	Dong Chen#44/3371-10;David Irwin#28/760-1	https://dblp.org/rec/journals/sigmetrics/ChenI17.html
+2017	paper	Battery Swapping Assignment for Electric Vehicles: A Bipartite Matching Approach	Pengcheng You#157/1175;Youxian Sun#40/4160;John Z. F. Pang#142/4208;Steven H. Low#l/StevenHLow;Minghua Chen#12/4395-1	https://dblp.org/rec/journals/sigmetrics/YouSPLC17.html
+2017	paper	Distributed Lagrangian Method for Tie-Line Scheduling in Power Grids under Uncertainty	Thinh T. Doan#193/3401;Subhonmesh Bose#120/6543;Carolyn L. Beck#86/1337	https://dblp.org/rec/journals/sigmetrics/DoanBB17.html
+2017	paper	A First Look at Power Attacks in Multi-Tenant Data Centers	Mohammad A. Islam#48/3904;Shaolei Ren#60/4548;Adam Wierman#56/4447	https://dblp.org/rec/journals/sigmetrics/IslamRW17.html
+2017	paper	Load-side Frequency Regulation with Limited Control Coverage	John Z. F. Pang#142/4208;Linqi Guo#191/7787;Steven H. Low#l/StevenHLow	https://dblp.org/rec/journals/sigmetrics/PangGL17.html

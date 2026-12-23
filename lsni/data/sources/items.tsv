@@ -1,0 +1,11 @@
+# One row per programme item of LSNI. Read by tools/import_items.py.
+year	kind	title	people	source
+2005	session	Organizers		https://doi.org/10.1145/1111572.1111576
+2005	talk	Organizing committee	Konstantina Papagiannaki [organizer]#70/3728;Yin Zhang [organizer]#91/3045	https://doi.org/10.1145/1111572.1111576
+2005	session	Papers		https://doi.org/10.1145/1111572.1111576
+2005	paper	Analysis of network congestion inference techniques	Y. Chandramouli#46/3851;Arnold L. Neidhardt#40/1687	https://dblp.org/rec/journals/sigmetrics/ChandramouliN05.html
+2005	paper	Monitoring link delays with one measurement host	Hal Burch#97/2635;Chris Chase#88/1177	https://dblp.org/rec/journals/sigmetrics/BurchC05.html
+2005	paper	Observations on Cisco sampled NetFlow	Baek-Young Choi#06/4941;Supratik Bhattacharyya#15/369	https://dblp.org/rec/journals/sigmetrics/ChoiB05.html
+2005	paper	Traffic matrix tracking using Kalman filters	Augustin Soule#08/619;Kavé Salamatian#06/1703;Antonio Nucci#83/4600;Nina Taft#t/NinaTaft	https://dblp.org/rec/journals/sigmetrics/SouleSNT05.html
+2005	paper	Round-trip time inference via passive monitoring	Ryan Lance#06/2209;Ian Frommer#72/1209	https://dblp.org/rec/journals/sigmetrics/LanceF05.html
+2005	paper	Local area network analysis using end-to-end delay tomography	Earl Lawrence#58/4055;George Michailidis#57/5145;Vijay N. Nair#63/6146	https://dblp.org/rec/journals/sigmetrics/LawrenceMN05.html

@@ -1,0 +1,12 @@
+# GreenMetrics 2009 (1st GreenMetrics), held with SIGMETRICS 2009
+# source: https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_greenmetrics.shtml; https://dblp.org/rec/journals/sigmetrics/ChenJHSS10.html; https://dblp.org/rec/journals/sigmetrics/MarwahMSSCAASCSGP10.html; https://dblp.org/rec/journals/sigmetrics/MarsanM10.html; https://dblp.org/rec/journals/sigmetrics/TsiaflakisYCM10.html; https://dblp.org/rec/journals/sigmetrics/OrdCCS10.html; https://dblp.org/rec/journals/sigmetrics/CayzerP10.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Programme | 
+@keynote Selling the Value of Green Metrics | Charles Kalko
+@session Papers | 
+Blackbox prediction of the impact of DVFS on end-to-end performance of multitier systems | Shuyi Chen {Shuyi Chen Dblpcbxedjd}; Kaustubh R. Joshi {Kaustubh R. Joshi Dblpddxccdc}; Matti A. Hiltunen {Matti A. Hiltunen Dblpdexbdag}; Richard D. Schlichting {Richard D. Schlichting Dblpsxricharddschlichting}; William H. Sanders {William H. Sanders Dblpsxwilliamhsanders}
+Quantifying the sustainability impact of data center availability | Manish Marwah {Manish Marwah Dblpgbxgbdc}; Paulo Romero Martins Maciel {Paulo Romero Martins Maciel Dblpmxprmartinsmaciel}; Amip Shah {Amip Shah Dblpecxhfid}; Ratnesh K. Sharma {Ratnesh K. Sharma Dblpgdxfegg}; Tom Christian {Tom Christian Dblpehxfbfb}; Virgílio A. F. Almeida {Virgílio A. F. Almeida Dblpaxvirgilioalmeida}; Carlos Araújo {Carlos Araújo Dblpcdxfchg}; Erica Sousa {Erica Sousa Dblpdfxhafc}; Gustavo Rau de Almeida Callou {Gustavo Rau de Almeida Callou Dblpeaxddic}; Bruno Silva {Bruno Silva Dblpjcxhfgi}; Sergio Mario Lins Galdino {Sergio Mario Lins Galdino Dblphdxceic}; Jose Paulo Pires {Jose Paulo Pires Dblpijxicac}
+Energy efficient management of two cellular access networks | Marco Ajmone Marsan {Marco Ajmone Marsan Dblpmxmarcoajmonemarsan}; Michela Meo {Michela Meo Dblpjixfdaf}
+Fair greening for DSL broadband access | Paschalis Tsiaflakis {Paschalis Tsiaflakis Dblphbxcfgb}; Yung Yi {Yung Yi Dblpabxgg}; Mung Chiang {Mung Chiang Dblpgbxfdaj}; Marc Moonen {Marc Moonen Dblpebxghgc}
+Product environmental metrics for printers | Jason Ord {Jason Ord Dblpebxihid}; Ellen Chappell {Ellen Chappell Dblpdhxihid}; Scott Canonico {Scott Canonico Dblpdcxihid}; Tim Strecker {Tim Strecker Dblpcbxihid}
+The sustainability hub: an information management tool for analysis and decision making | Steve Cayzer {Steve Cayzer Dblpafxfdea}; Chris Preist {Chris Preist Dblpdaxgehi}

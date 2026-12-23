@@ -1,0 +1,21 @@
+# MAMA 2018 (20th MAMA), held with SIGMETRICS 2018
+# source: https://www.sigmetrics.org/mama/2018/program.shtml; https://dblp.org/rec/journals/sigmetrics/XieL18.html; https://dblp.org/rec/journals/sigmetrics/YangMR18.html; https://dblp.org/rec/journals/sigmetrics/GrosofSH18.html; https://dblp.org/rec/journals/sigmetrics/NakahiraFW18.html; https://dblp.org/rec/journals/sigmetrics/LiuY18.html; https://dblp.org/rec/journals/sigmetrics/MukherjeeS18.html; https://dblp.org/rec/journals/sigmetrics/SunLCL18.html; https://dblp.org/rec/journals/sigmetrics/Ayesta18.html; https://dblp.org/rec/journals/sigmetrics/PanigrahyBTSCL18.html; https://dblp.org/rec/journals/sigmetrics/GastLM18.html; https://dblp.org/rec/journals/sigmetrics/ShneerS18.html; https://dblp.org/rec/journals/sigmetrics/SabnisST18.html; https://dblp.org/rec/journals/sigmetrics/QinRVW18.html; https://dblp.org/rec/journals/sigmetrics/Goel18.html; https://dblp.org/rec/journals/sigmetrics/GhoshSW18.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+A Markov Decision Process Approach to Analyze Discount & Reputation Trade-offs in E-commerce Systems | Hong Xie {Hong Xie Dblpdjxdgfhye}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}
+A Modeling Approach to Classifying Malicious Cloud Users via Shuffling | Yudong Yang {Yudong Yang Dblpdixfecf}; Vishal Misra {Vishal Misra Dblpcjxghce}; Dan Rubenstein {Dan Rubenstein Dblprxdanrubenstein}
+SRPT for Multiserver Systems | Isaac Grosof {Isaac Grosof Dblpbghxfbaa}; Ziv Scully {Ziv Scully Dblpbccxdaha}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}
+Minimal-variance distributed scheduling under strict demands and deadlines | Yorie Nakahira {Yorie Nakahira Dblpbdxbbedb}; Andrés Ferragut {Andrés Ferragut Dblpjbxfdeh}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+A Simple Steady-State Analysis of Load Balancing Algorithms in the Sub-Halfin-Whitt Regime | Xin Liu {Xin Liu Dblphgxbicayej}; Lei Ying {Lei Ying Dblpchxeibi}
+Join-Idle-Queue with Service Elasticity | Debankur Mukherjee {Debankur Mukherjee Dblpbidxbbfj}; Alexander L. Stolyar {Alexander L. Stolyar Dblpgfxecch}
+Fair Allocation of Heterogeneous and InterchangeableResources | Xiao Sun {Xiao Sun Dblpdaxcacye}; Tan N. Le {Tan N. Le Dblphhxjjca}; Mosharaf Chowdhury {Mosharaf Chowdhury Dblpecxbfbi}; Zhenhua Liu {Zhenhua Liu Dblpacxbicfyc}
+On redundancy-d with cancel-on-start a.k.a Join-shortest-work (d) | Urtzi Ayesta {Urtzi Ayesta Dblpabxcijd}
+A queueing-theoretic model for resource allocation in one-dimensional distributed analytics network? | Nitish K. Panigrahy {Nitish K. Panigrahy Dblpbfbxaaia}; Prithwish Basu {Prithwish Basu Dblpdbxfgbf}; Don Towsley {Don Towsley Dblptxdonaldftowsley}; Ananthram Swami {Ananthram Swami Dblpijxfahc}; Kevin S. Chan {Kevin S. Chan Dblpbcjxccgb}; Kin K. Leung {Kin K. Leung Dblpaexchah}
+A Refined Mean Field Approximation for Synchronous Population Processes | Nicolas Gast {Nicolas Gast Dblpgexedgh}; Diego Latella {Diego Latella Dblpjaxcfca}; Mieke Massink {Mieke Massink Dblphjxbhce}
+Stability of a standard decentralised medium access | Seva Shneer {Seva Shneer Dblpaaxihaf}; Alexander L. Stolyar {Alexander L. Stolyar Dblpgfxecch}
+OCCAM: An Optimization Based Approach to Network Inference | Anirudh Sabnis {Anirudh Sabnis Dblpbjexcdih}; Ramesh K. Sitaraman {Ramesh K. Sitaraman Dblpsxrameshksitaraman}; Donald F. Towsley {Don Towsley Dblptxdonaldftowsley}
+Convex Prophet Inequalities | Junjie Qin {Junjie Qin Dblpacxbefe}; Ram Rajagopal {Ram Rajagopal Dblpgjxdfff}; Shai Vardi {Shai Vardi Dblpcjxjfah}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+Smoothed Online Convex Optimization via Online Balanced Descent | Gautam Goel {Gautam Goel Dblpfgxfjea}
+On Min-Max Optimization Over Large Data Sets | Soumyadip Ghosh {Soumyadip Ghosh Dblpdgxdiib}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Ebisa D. Wollega {Ebisa D. Wollega Dblpbjdxhegi}

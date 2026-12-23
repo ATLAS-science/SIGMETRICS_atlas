@@ -1,0 +1,15 @@
+# GreenMetrics 2016, held with SIGMETRICS 2016
+# source: https://www.sigmetrics.org/greenmetrics/2016/; https://dblp.org/rec/journals/sigmetrics/RuhiCDW16.html; https://dblp.org/rec/journals/sigmetrics/ComdenLZ16.html; https://dblp.org/rec/journals/sigmetrics/ZhouLW16.html; https://dblp.org/rec/journals/sigmetrics/NegliaSB16.html; https://dblp.org/rec/journals/sigmetrics/FacchiniRV16.html; https://dblp.org/rec/journals/sigmetrics/RossiGD16.html; https://dblp.org/rec/journals/sigmetrics/DalmassoMR16.html; https://dblp.org/rec/journals/sigmetrics/FanWL16.html; https://dblp.org/rec/journals/sigmetrics/LuLX016.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Niklas Carlsson {Niklas Carlsson Dblpebxffgb} [organizer]; Zhenhua Liu {Zhenhua Liu Dblpacxbicf} [organizer]; Thu D. Nguyen {Thu D. Nguyen Dblpnxthudnguyen} [organizer]; Catherine Rosenberg {Catherine Rosenberg Dblpidxcghd} [organizer]; Adam Wierman {Adam Wierman Dblpfgxeeeh} [organizer]
+@session Papers | 
+Opportunities for Price Manipulation by Aggregators in Electricity Markets | Navid Azizan Ruhi {Navid Azizan Ruhi Dblpbgaxijhe}; Niangjun Chen {Niangjun Chen Dblpbbhxjdfj}; Krishnamurthy Dvijotham {Krishnamurthy Dvijotham Dblpbgxihfi}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+Optimizing the Level of Commitment in Demand Response | Joshua Comden {Joshua Comden Dblpbibxbefe}; Zhenhua Liu {Zhenhua Liu Dblpacxbicfyc}; Yue Zhao {Yue Zhao Dblpeixhgyh}
+An Emergency Demand Response Mechanism for Cloud Computing | Ruiting Zhou {Ruiting Zhou Dblpebxbaehb}; Zongpeng Li {Zongpeng Li Dblpcexbdca}; Chuan Wu {Chuan Wu Dblpdexdhhcyb}
+Geographical Load Balancing across Green Datacenters: A Mean Field Analysis | Giovanni Neglia {Giovanni Neglia Dblpgfxdigi}; Matteo Sereno {Matteo Sereno Dblpsxmatteosereno}; Giuseppe Bianchi {Giuseppe Bianchi Dblpccxdajayb}
+Emergence of Shared Behaviour in Distributed Scheduling Systems for Domestic Appliances | Alessandro Facchini {Alessandro Facchini Dblpcjxghbe}; Cristina Rottondi {Cristina Rottondi Dblpfcxbbdee}; Giacomo Verticale {Giacomo Verticale Dblpdexbdeg}
+AURORA: an Energy Efficient Public Lighting IoT System for Smart Cities | Claudio Rossi {Claudio Rossi Dblpfaxfcyd}; Manuel Gaetani {Manuel Gaetani Dblpbihxfegg}; Antonio Defina {Antonio Defina Dblpbihxfegf}
+Radio Resource Management for Improving Energy Self-sufficiency of Green Mobile Networks | Mattia Dalmasso {Mattia Dalmasso Dblpbihxfehg}; Michela Meo {Michela Meo Dblpjixfdaf}; Daniela Renga {Daniela Renga Dblpbhbxgjai}
+Boosting Service Availability for Base Stations of Cellular Networks by Event-driven Battery Profiling | Xiaoyi Fan {Xiaoyi Fan Dblpgjxiddbyb}; Feng Wang {Feng Wang Dblpjaxeccfyb}; Jiangchuan Liu {Jiangchuan Liu Dblplxjiangchuanliu}
+Toward Power-Efficient Backbone Routers | Jianyuan Lu {Jianyuan Lu Dblpbbhxeejj}; Liang Liu {Liang Liu Dblpbaxgbhiybd}; Jun (Jim) Xu {Jun (Jim) Xu Dblpibxgfef}; Bin Liu {Bin Liu Dblpdfxidhyb}

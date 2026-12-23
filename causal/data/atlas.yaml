@@ -1,0 +1,23 @@
+# Settings of the Causal Inference atlas. It has no repository of its own: it lives in the folder causal/ of the SIGMETRICS atlas,
+# and its page is docs/causal/ (build: ATLAS_SUB=causal).
+id: causal
+short: "Causal Inference"
+name: "Causal Inference Workshop"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SIGMETRICS_atlas
+site: https://atlas-science.github.io/SIGMETRICS_atlas/causal/
+intro: >-
+  Every circle is a person who took part in Causal Inference, the Causal Inference Workshop:
+  a workshop on cause and effect: how to tell from data that one thing really causes another, and does not only happen at the same time.
+  It met with SIGMETRICS in 2023 (as "Causal Inference for Engineers"), 2025 and 2026.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://sites.google.com/view/causal-inference-for-engineers/home, https://sites.google.com/view/causal-inference-workshop/home, https://sites.google.com/view/causal-inference-workshop-26/home).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

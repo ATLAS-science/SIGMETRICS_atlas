@@ -1,0 +1,23 @@
+# Settings of the Student Workshop atlas. It has no repository of its own: it lives in the folder student/ of the SIGMETRICS atlas,
+# and its page is docs/student/ (build: ATLAS_SUB=student).
+id: student
+short: "Student Workshop"
+name: "SIGMETRICS Student Workshop"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SIGMETRICS_atlas
+site: https://atlas-science.github.io/SIGMETRICS_atlas/student/
+intro: >-
+  Every circle is a person who took part in Student Workshop, the SIGMETRICS Student Workshop:
+  a workshop where students show their own first results on the speed of computers and networks.
+  It met with SIGMETRICS 2007 and had a programme committee of its own.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from the bulletin Performance Evaluation Review as listed by dblp (https://dblp.org/db/journals/sigmetrics/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

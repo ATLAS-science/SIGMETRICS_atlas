@@ -1,0 +1,22 @@
+# Student Workshop 2007, held with SIGMETRICS 2007
+# source: https://doi.org/10.1145/1328690.1328705; https://dblp.org/rec/journals/sigmetrics/ZhuBM07.html; https://dblp.org/rec/journals/sigmetrics/KortebiGA07.html; https://dblp.org/rec/journals/sigmetrics/BuiSS07.html; https://dblp.org/rec/journals/sigmetrics/Mi07.html; https://dblp.org/rec/journals/sigmetrics/KaushikFC07.html; https://dblp.org/rec/journals/sigmetrics/VerloopN07.html; https://dblp.org/rec/journals/sigmetrics/MiretskiySM07.html; https://dblp.org/rec/journals/sigmetrics/VolkovichDL07.html; https://dblp.org/rec/journals/sigmetrics/HylickRJS07.html; https://dblp.org/rec/journals/sigmetrics/GulatiVMU07.html; https://dblp.org/rec/journals/sigmetrics/HeimlicherNM07.html; https://dblp.org/rec/journals/sigmetrics/BalakrichenanBB07.html; https://dblp.org/rec/journals/sigmetrics/MohrorK07.html; https://dblp.org/rec/journals/sigmetrics/VicariPP07.html; https://dblp.org/rec/journals/sigmetrics/PapadopoulosP07.html; https://dblp.org/rec/journals/sigmetrics/ShamsiB07.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Vishal Misra {Vishal Misra Dblpcjxghce} [organizer]
+@session Papers | 
+Light-weight application monitoring and tuning with embedded gossip | Wenbin Zhu {Wenbin Zhu Dblphfxjaf}; Patrick G. Bridges {Patrick G. Bridges Dblpjhxdghh}; Arthur B. Maccabe {Arthur B. Maccabe Dblpmxarthurbmaccabe}
+Interference-aware SINR-based routing: algorithms and evaluation | Riadh M. Kortebi {Riadh M. Kortebi Dblpbaxdgda}; Yvon Gourhant {Yvon Gourhant Dblpecxcfgh}; Nazim Agoulmine {Nazim Agoulmine Dblpbexccgj}
+Optimal resource allocation for multicast flows in multihop wireless networks | Loc Bui {Loc Bui Dblphcxbfdh}; R. Srikant {R. Srikant Dblpsxrsrikant}; Alexander L. Stolyar {Alexander L. Stolyar Dblpgfxecch}
+Performance impacts of autocorrelated flows in multi-tiered systems | Ningfang Mi {Ningfang Mi Dblpadxehbi}
+Resource co-allocation using advance reservations with flexible time-windows | Neena R. Kaushik {Neena R. Kaushik Dblpkxneenarkaushik}; Silvia M. Figueira {Silvia M. Figueira Dblpdjxcgfg}; Stephen A. Chiappari {Stephen A. Chiappari Dblpefxgfbi}
+Efficient resource allocation in bandwidth-sharing networks | Maaike Verloop {Maaike Verloop Dblpahxfidd}; Rudesindo Núñez-Queija {Rudesindo Núñez-Queija Dblpqxrnunezqueija}
+Tandem queue with server slow-down | Denis I. Miretskiy {Denis I. Miretskiy Dblpacxcaif}; Werner R. W. Scheinhardt {Werner R. W. Scheinhardt Dblpgbxgcia}; Michel Mandjes {Michel Mandjes Dblpfbxfchf}
+Stochastic models for web ranking | Yana Volkovich {Yana Volkovich Dblpfexggba}; Debora Donato {Debora Donato Dblpdxdeboradonato}; Nelly Litvak {Nelly Litvak Dblpdaxcgaj}
+Hard drive power consumption uncovered | Anthony Hylick {Anthony Hylick Dblpjdxfge}; Andrew C. Rice {Andrew C. Rice Dblpicxidaf}; Brian Jones {Brian Jones Dblpbgxddef}; Ripduman Sohan {Ripduman Sohan Dblpabxbhbi}
+Towards fairness and efficiency in storage systems | Ajay Gulati {Ajay Gulati Dblpihxbgab}; Peter J. Varman {Peter J. Varman Dblphdxbfjh}; Arif Merchant {Arif Merchant Dblpeaxdcje}; Mustafa Uysal {Mustafa Uysal Dblphjxcbie}
+End-to-end vs. hop-by-hop transport | Simon Heimlicher {Simon Heimlicher Dblpjfxchff}; Pavan Nuggehalli {Pavan Nuggehalli Dblpbhxcii}; Martin May {Martin May Dblphfxfjc}
+A simulation platform: for testing and optimization of ENUM architecture | Sandoche Balakrichenan {Sandoche Balakrichenan Dblphhxjaj}; Thomas Bugnazet {Thomas Bugnazet Dblpadxcbaf}; Monique Becker {Monique Becker Dblpeaxgjge}
+Scalable event-based performance measurement in high-end environments | Kathryn Mohror {Kathryn Mohror Dblpafxhhc}; Karen L. Karavanic {Karen L. Karavanic Dblpfhxbjeb}
+Dynamic replica placement and traffic redirection in content delivery networks | Claudio Vicari {Claudio Vicari Dblpedxdcfa}; Chiara Petrioli {Chiara Petrioli Dblpfhxgdfe}; Francesco Lo Presti {Francesco Lo Presti Dblpjdxfbdb}
+Predicting the performance of internet-like networks using scaled-down replicas | Fragkiskos Papadopoulos {Fragkiskos Papadopoulos Dblpabxebch}; Konstantinos Psounis {Konstantinos Psounis Dblpgixdeda}
+PSON: predictable service overlay networks | Jawwad Shamsi {Jawwad Shamsi Dblpdhxfhcd}; Monica Brockmeyer {Monica Brockmeyer Dblpeaxgief}

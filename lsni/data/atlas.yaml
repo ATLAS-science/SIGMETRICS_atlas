@@ -1,0 +1,23 @@
+# Settings of the LSNI atlas. It has no repository of its own: it lives in the folder lsni/ of the SIGMETRICS atlas,
+# and its page is docs/lsni/ (build: ATLAS_SUB=lsni).
+id: lsni
+short: "LSNI"
+name: "Workshop on Large-Scale Network Inference"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SIGMETRICS_atlas
+site: https://atlas-science.github.io/SIGMETRICS_atlas/lsni/
+intro: >-
+  Every circle is a person who took part in LSNI, the Workshop on Large-Scale Network Inference:
+  a workshop on guessing what happens inside a big network from measurements at its edges, as a doctor learns about the heart from outside.
+  It met with SIGMETRICS 2005.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from the bulletin Performance Evaluation Review as listed by dblp (https://dblp.org/db/journals/sigmetrics/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the talks without a paper, and the exact day.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

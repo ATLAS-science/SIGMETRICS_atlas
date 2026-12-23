@@ -1,0 +1,7 @@
+# One row per programme item of PADE. Read by tools/import_items.py.
+year	kind	title	people	source
+2012	session	Papers		http://pade12.mytestbed.net/
+2012	paper	Two new economic models for privacy	Shah Mahmood#21/10545;Yvo Desmedt#d/YvoDesmedt	https://dblp.org/rec/journals/sigmetrics/MahmoodD13.html
+2012	paper	An architecture for ethical and privacy-sensitive social network experiments	Luke Hutton#130/5423;Tristan Henderson#44/6415	https://dblp.org/rec/journals/sigmetrics/HuttonH13.html
+2012	paper	On the linkability of complementary information from free versions of people databases	Minaxi Gupta#59/2038-1;Yuqing Melanie Wu#20/473;Swapnil S. Joshi#130/5422;Aparna Tiwari#130/5457;Ashish Nair#130/5427;Ezhilan Ilangovan#130/5415	https://dblp.org/rec/journals/sigmetrics/GuptaWJTNI13.html
+2012	paper	How (not) to build a transport layer for anonymity overlays	Florian Tschorsch#82/9385;Björn Scheuermann#15/503-1	https://dblp.org/rec/journals/sigmetrics/TschorschS13.html

@@ -1,0 +1,23 @@
+# Settings of the ExpCS atlas. It has no repository of its own: it lives in the folder expcs/ of the SIGMETRICS atlas,
+# and its page is docs/expcs/ (build: ATLAS_SUB=expcs).
+id: expcs
+short: "ExpCS"
+name: "Workshop on Experimental Computer Science"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SIGMETRICS_atlas
+site: https://atlas-science.github.io/SIGMETRICS_atlas/expcs/
+intro: >-
+  Every circle is a person who took part in ExpCS, the Workshop on Experimental Computer Science:
+  a workshop on good experiments in computer science: how to measure so that others can repeat the test and get the same answer.
+  It met at the Federated Computing Research Conference (FCRC) 2007 in San Diego, together with SIGMETRICS.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from dblp (https://dblp.org/db/conf/expcs/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the organizers.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

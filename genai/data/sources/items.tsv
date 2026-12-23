@@ -1,0 +1,13 @@
+# One row per programme item of GenAI. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://sigmetrics-2026-genai.github.io/
+2026	talk	Organizing committee	Yuxin Chen [organizer]#11/5123-2;Laixi Shi [organizer]#211/7965;Yingying Li [organizer]#	https://sigmetrics-2026-genai.github.io/
+2026	session	Programme		https://sigmetrics-2026-genai.github.io/
+2026	invited	Theory for Discrete Diffusions: Parallel Decoding and Variable-Length Generation	Sitan Chen#141/7670	https://sigmetrics-2026-genai.github.io/
+2026	invited	Harnessing Low-Dimensionality for Generalizable and Trustworthy Generative AI	Qing Qu#127/6874-1	https://sigmetrics-2026-genai.github.io/
+2026	invited	Breaking the Sampling Barrier in Discrete Diffusion: Sharp Theory and Accelerated Sampling	Yingbin Liang#51/332	https://sigmetrics-2026-genai.github.io/
+2026	invited	Noise Schedule Design for Diffusion Models: An Optimal Control Perspective	R. Srikant#s/RSrikant	https://sigmetrics-2026-genai.github.io/
+2026	invited	Stochastic Zeroth-Order Policy Optimization for RLHF	Lei Ying#27/4818	https://sigmetrics-2026-genai.github.io/
+2026	invited	How Geometry Shapes Optimization in Deep Generative Models	René Vidal#v/ReneVidal	https://sigmetrics-2026-genai.github.io/
+2026	invited	Constrained and Controllable Diffusion Models for Solving Scientific Inverse Problems	Liyue Shen#159/2036	https://sigmetrics-2026-genai.github.io/
+2026	invited	Dynamical System Perspectives of LLMs	Guannan Qu#09/152	https://sigmetrics-2026-genai.github.io/

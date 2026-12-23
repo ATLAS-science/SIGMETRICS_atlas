@@ -1,7 +1,16 @@
 # SIGMETRICS 2023
 # source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # programme: https://www.sigmetrics.org/sigmetrics2023/program.html (read 2026-12-23)
-#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 54 papers of the proceedings placed in their sessions, 2 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 54 papers of the proceedings placed in their sessions, 2 talks only in the programme, 9 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@poster Learning the Optimal Representation Dimension for Restricted Boltzmann Machines | Amanda Camacho Novaes de Oliveira {Amanda Camacho Novaes de Oliveira Dblpdhaxjfcj}
+@poster Graph Learning based Performance Analysis for Queueing Networks | Zifeng Niu {Zifeng Niu Dblpdahxdhfi}
+@poster The RESET Technique for Multiserver-Job Analysis | Isaac Grosof {Isaac Grosof Dblpbghxfbaa}
+@poster PEMA+: A Comprehensive Resource Manager for Microservices | Md Rajib Hossen {Md Rajib Hossen Dblpcjexgjfi}
+@poster Distributed Experimental Design Networks | Yuanyuan Li {Yuanyuan Li Dblpebxfcdc}
+@poster Zephyr: A Cost-Effective, Zero-Knowledge Light Client for Enhanced Blockchain Interoperability | Xiangan He {Xiangan He Dblpdhbxaceb}
+@poster An Energy-efficient Wireless Sensor Network Applied to Greenhouse Cultivation | Beatriz Pereira de Souza {Beatriz Pereira de Souza Dblpdhaxjchh}; Marcio Nunes De Miranda {Marcio Nunes De Miranda Dblpdbgxehie}; Luiz Maltar Castello Branco {Luiz Maltar Castello Branco Dblpcbixegef}
+@poster Best Practices for Exoskeleton Evaluation Using DeepLabCut | Nishat Ahmed {Nishat Ahmed Dblpdfaxjhdg}; Amaan Rahman {Amaan Rahman Dblpdefxbiec}; Lucia Rhode {Lucia Rhode Dblpdfaxjjcd}
+@poster An End-to-End Benchmarking Tool for Analyzing the Hardware-Software Implications of Multi-modal DNNs | Tianhao Huang {Tianhao Huang Dblpbjexdjai}; Xiaozhi Zhu {Xiaozhi Zhu Dblpchaxiebd}; Mo Niu {Mo Niu Dblpdgaxccbb}
 @session Keynotes and award talks | 
 @invited Fast Distributed Optimization with Asynchrony and Time Delays (Achievement Award talk) | Laurent Massoulié {Laurent Massoulié Dblpfixebda}
 @invited Large Stochastic Systems: Many to One and One to Many (Rising Star Award talk) | Weina Wang {Weina Wang Dblpiixccaa}

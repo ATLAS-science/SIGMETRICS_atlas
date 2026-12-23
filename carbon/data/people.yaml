@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:abel-souza-dblpcbfxcdje, dblp: "215/2394"}
+  - {id: name:adam-lechowicz-dblpdahxfbjj, dblp: "307/5199"}
+  - {id: name:adam-wierman-dblpfgxeeeh, dblp: "56/4447"}
+  - {id: name:ankur-sharma-dblpbdcxicejyb, dblp: "132/8249-1"}
+  - {id: name:changyuan-lin-dblpceexjeah, dblp: "244/9407"}
+  - {id: name:christopher-yeh-dblpcbaxceia, dblp: "210/2480"}
+  - {id: name:david-irwin-dblpcixhgayb, dblp: "28/760-1"}
+  - {id: name:debajyoti-halder-dblpcjcxhjcg, dblp: "292/7926"}
+  - {id: name:diptyaroop-maji-dblpdbjxfafe, dblp: "319/5054"}
+  - {id: name:leo-han-dblpeaixabha, dblp: "408/0170"}
+  - {id: name:line-roald-dblpbgbxjide, dblp: "161/9834"}
+  - {id: name:mohammad-shahrad-dblpbggxdbgf, dblp: "166/3165"}
+  - {id: name:muhammad-umar-farooq-dblphaxdcih, dblp: "70/3287"}
+  - {id: name:nicolas-christianson-dblpdccxigei, dblp: "322/8648"}
+  - {id: name:noman-bashir-dblpbegxhibj, dblp: "146/7819"}
+  - {id: name:philipp-wiesner-dblpcdhxbaef, dblp: "237/1045"}
+  - {id: name:prashant-shenoy-dblpsxprashantjshenoy, dblp: "s/PrashantJShenoy"}
+  - {id: name:prateek-sharma-dblpiixijadyb, dblp: "88/8903-1"}
+  - {id: name:shaolei-ren-dblpgaxefei, dblp: "60/4548"}
+  - {id: name:umar-mohammad-dblpcjexdhhe, dblp: "294/3774"}
+  - {id: name:vladimir-dvorkin-dblpcdexcaie, dblp: "234/2084"}
+  - {id: name:walid-hanafy-dblpcdixgefi, dblp: "238/6458"}
+  - {id: name:wenkai-guan-dblpcbgxicbd, dblp: "216/8213"}
+  - {id: name:wenqian-jiang-dblpbfexcbbh, dblp: "154/2117"}
+  - {id: name:yueying-li-dblpcfexafbd, dblp: "254/0513"}
+  - {id: name:yujin-huang-dblpcfaxfcca, dblp: "250/5220"}

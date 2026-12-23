@@ -1,0 +1,12 @@
+# QSC 2023 (1st QSC), held with SIGMETRICS 2023
+# source: https://doi.org/10.1145/3626570.3626593; https://dblp.org/rec/journals/sigmetrics/MaityCBHME23.html; https://dblp.org/rec/journals/sigmetrics/ZengZLY23.html; https://dblp.org/rec/journals/sigmetrics/WangCAHLT23.html; https://dblp.org/rec/journals/sigmetrics/HuangH23.html; https://dblp.org/rec/journals/sigmetrics/PromponasVT23.html; https://dblp.org/rec/journals/sigmetrics/BoneE23.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | David Elkouss {David Elkouss Dblpjaxgbgc} [organizer]; John C. S. Lui {John C. S. Lui Dblplxjohncslui} [organizer]; Leandros Tassiulas {Leandros Tassiulas Dblpadxdied} [organizer]
+@session Papers | 
+Noise estimation in an entanglement distillation protocol | Ananda G. Maity {Ananda G. Maity Dblpcbaxccic}; Joshua C. A. Casapao {Joshua C. A. Casapao Dblpdhbxadee}; Naphan Benchasattabuse {Naphan Benchasattabuse Dblpdajxihfh}; Michal Hajdusek {Michal Hajdusek Dblphfxicga}; Rodney Van Meter {Rodney Van Meter Dblpecxbaje}; David Elkouss {David Elkouss Dblpjaxgbgc}
+Entanglement Management through Swapping over Quantum Internets | Yiming Zeng {Yiming Zeng Dblpbaxbbadyb}; Jiarui Zhang {Jiarui Zhang Dblpbjexadgiyb}; Zhenhua Liu {Zhenhua Liu Dblpacxbicfyc}; Yuanyuan Yang {Yuanyuan Yang Dblpbaxcadbyb}
+Quantum Best Arm Identification | Xuchuang Wang {Xuchuang Wang Dblpdbjxfbcd}; Yu-Zhen Janice Chen {Yu-Zhen Janice Chen Dblpcchxhbhb}; Matheus Guedes de Andrade {Matheus Guedes de Andrade Dblpdahxegbh}; Mohammad Hajiesmaili {Mohammad Hajiesmaili Dblpejxhjbb}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}; Don Towsley {Don Towsley Dblptxdonaldftowsley}
+Learning-based Optimal Quantum Switch Scheduling | Jiatai Huang {Jiatai Huang Dblpcjfxiehf}; Longbo Huang {Longbo Huang Dblphjxhahh}
+Quantum Switch Scheduling for Information Qubits | Panagiotis Promponas {Panagiotis Promponas Dblpcfbxfdjb}; Víctor Valls {Víctor Valls Dblpfhxbbeha}; Leandros Tassiulas {Leandros Tassiulas Dblpadxdied}
+GHZ distillation protocols in the presence of decoherence | Sébastian de Bone {Sébastian de Bone Dblpdchxhiee}; David Elkouss {David Elkouss Dblpjaxgbgc}

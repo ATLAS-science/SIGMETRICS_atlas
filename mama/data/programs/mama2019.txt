@@ -1,0 +1,18 @@
+# MAMA 2019 (21st MAMA), held with SIGMETRICS 2019
+# source: https://www.sigmetrics.org/mama/2019/program.shtml; https://dblp.org/rec/journals/sigmetrics/AbuthahirRV19.html; https://dblp.org/rec/journals/sigmetrics/GoelW19.html; https://dblp.org/rec/journals/sigmetrics/TanLT19.html; https://dblp.org/rec/journals/sigmetrics/GardnerS19.html; https://dblp.org/rec/journals/sigmetrics/AntonAJV19.html; https://dblp.org/rec/journals/sigmetrics/BergVH19.html; https://dblp.org/rec/journals/sigmetrics/SuRVWH19.html; https://dblp.org/rec/journals/sigmetrics/ScullyHS19.html; https://dblp.org/rec/journals/sigmetrics/VardoyanGNT19.html; https://dblp.org/rec/journals/sigmetrics/CasaleHH19.html; https://dblp.org/rec/journals/sigmetrics/SomashekarDG19.html; https://dblp.org/rec/journals/sigmetrics/Hurtado-LangeM19.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+Do we need two forms of feedback in the Rate Control Protocol (RCP)? | Abuthahir {Abuthahir Dblpccixgidj}; Gaurav Raina {Gaurav Raina Dblpidxgifh}; Thomas Voice {Thomas Voice Dblpbgxgdf}
+An Online Algorithm for Smoothed Online Convex Optimization | Gautam Goel {Gautam Goel Dblpfgxfjea}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+Optimal Posted Prices for Online Resource Allocation with Supply Costs | Xiaoqi Tan {Xiaoqi Tan Dblpbdjxedgd}; Alberto Leon-Garcia {Alberto Leon-Garcia Dblpfixedfi}; Danny H. K. Tsang {Danny H. K. Tsang Dblphcxfcdb}
+Smart Dispatching in Heterogeneous Systems | Kristen Gardner {Kristen Gardner Dblpbgdxfffj}; Cole Stephens {Cole Stephens Dblpcffxaehd}
+Redundancy with Processor Sharing servers | Elene Anton {Elene Anton Dblpcffxaefe}; Urtzi Ayesta {Urtzi Ayesta Dblpabxcijd}; Matthieu Jonckheere {Matthieu Jonckheere Dblpbhxcech}; Ina Maria Verloop {Ina Maria Verloop Dblpahxfidd}
+heSRPT: Optimal Scheduling of Parallel Jobs with Known Sizes | Benjamin Berg {Benjamin Berg Dblpcadxigeh}; Rein Vesilo {Rein Vesilo Dblpdcxgjhf}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}
+Communication-Aware Scheduling of Precedence-Constrained Tasks | Yu Su {Yu Su Dblpdixbahaybd}; Xiaoqi Ren {Xiaoqi Ren Dblpbegxibah}; Shai Vardi {Shai Vardi Dblpcjxjfah}; Adam Wierman {Adam Wierman Dblpfgxeeeh}; Yuxiong He {Yuxiong He Dblpfaxbhe}
+Simple Near-Optimal Scheduling for the M/G/1 | Ziv Scully {Ziv Scully Dblpbccxdaha}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}; Alan Scheller-Wolf {Alan Scheller-Wolf Dblpebxbgji}
+On the Stochastic Analysis of a Quantum Entanglement Switch | Gayane Vardoyan {Gayane Vardoyan Dblpbeixgggd}; Saikat Guha {Saikat Guha Dblpecxfefjyb}; Philippe Nain {Philippe Nain Dblpjcxgaec}; Don Towsley {Don Towsley Dblptxdonaldftowsley}
+Novel Solutions for Closed Queueing Networks with Load-Dependent Stations | Giuliano Casale {Giuliano Casale Dblpbgxcdgf}; Peter G. Harrison {Peter G. Harrison Dblphxpetergharrison}; Ong Wai Hong {Ong Wai Hong Dblpcffxadef}
+Tighter Lyapunov Truncation for Multi-Dimensional Continuous Time Markov Chains with Known Moments | Gagan Somashekar {Gagan Somashekar Dblpcffxafbc}; Mohammad Delasay {Mohammad Delasay Dblpiaxbafcf}; Anshul Gandhi {Anshul Gandhi Dblpgcxcead}
+Heavy-traffic Analysis of the Generalized Switch under Multidimensional State Space Collapse | Daniela Hurtado-Lange {Daniela Hurtado-Lange Dblpcdgxchai}; Siva Theja Maguluri {Siva Theja Maguluri Dblpeaxbbaef}

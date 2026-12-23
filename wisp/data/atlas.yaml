@@ -1,0 +1,23 @@
+# Settings of the WISP atlas. It has no repository of its own: it lives in the folder wisp/ of the SIGMETRICS atlas,
+# and its page is docs/wisp/ (build: ATLAS_SUB=wisp).
+id: wisp
+short: "WISP"
+name: "Workshop on Internet Server Performance"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SIGMETRICS_atlas
+site: https://atlas-science.github.io/SIGMETRICS_atlas/wisp/
+intro: >-
+  Every circle is a person who took part in WISP, the Workshop on Internet Server Performance:
+  a workshop on the speed of internet servers: the computers that send web pages to people.
+  It met with SIGMETRICS in 1998 and 1999.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://pages.cs.wisc.edu/~cao/WISP98-program.html).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

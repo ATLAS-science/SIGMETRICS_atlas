@@ -1,0 +1,23 @@
+# Settings of the Systems Analytics (SAC) atlas. It has no repository of its own: it lives in the folder sac/ of the SIGMETRICS atlas,
+# and its page is docs/sac/ (build: ATLAS_SUB=sac).
+id: sac
+short: "Systems Analytics (SAC)"
+name: "International Workshop in Systems Analytics and Characterization"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SIGMETRICS_atlas
+site: https://atlas-science.github.io/SIGMETRICS_atlas/sac/
+intro: >-
+  Every circle is a person who took part in Systems Analytics (SAC), the International Workshop in Systems Analytics and Characterization:
+  a workshop on the study of real records of computer systems: what the machine really did, hour after hour.
+  It met with SIGMETRICS 2016.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://www.sigmetrics.org/sigmetrics2016/workshops.html).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programme; only the organizers are known.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

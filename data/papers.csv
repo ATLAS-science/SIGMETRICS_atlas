@@ -1546,10 +1546,6 @@ edition,year,kind,title,people,session,track,programme
 39,2013,keynote,Designing large-scale nudge engines,Balaji Prabhakar,Keynotes and award talks,,sigmetrics2013.txt
 39,2013,keynote,Challenges in cloud scale data centers,David A. Maltz,Keynotes and award talks,,sigmetrics2013.txt
 39,2013,keynote,Big Data Analytics,Rayid Ghani,Keynotes and award talks,,sigmetrics2013.txt
-39,2013,keynote,Leveraging Renewable Energy in Datacenters: Present and Future,Ricardo Bianchini,Keynotes and award talks,,sigmetrics2013.txt
-39,2013,keynote,Engineering IT-Enabled Sustainable Electricity Services: The Tale of Two Low-Cost Green Azores Islands,Marija Ilić,Keynotes and award talks,,sigmetrics2013.txt
-39,2013,keynote,Demand Side Energy Management in Smart Buildings,Prashant J. Shenoy,Keynotes and award talks,,sigmetrics2013.txt
-39,2013,keynote,Towards the Design and Operation of Net-Zero Energy Data Centers,Yuan Chen,Keynotes and award talks,,sigmetrics2013.txt
 39,2013,session,WiFi and Cellular Networks,Carey L. Williamson,,,sigmetrics2013.txt
 39,2013,paper,Practical conflict graphs for dynamic spectrum distribution,Xia Zhou; Zengbin Zhang; Gang Wang; Xiaoxiao Yu; Ben Y. Zhao; Haitao Zheng,WiFi and Cellular Networks,,sigmetrics2013.txt
 39,2013,paper,A first look at cellular network performance during crowded events,Muhammad Zubair Shafiq; Lusheng Ji; Alex X. Liu; Jeffrey Pang; Shobha Venkataraman; Jia Wang,WiFi and Cellular Networks,,sigmetrics2013.txt
@@ -1917,6 +1913,16 @@ edition,year,kind,title,people,session,track,programme
 43,2017,talk,Tutorial: Security Economics: From Game Theory to Field Measurements,Nicolas Christin,Tutorials,,sigmetrics2017.txt
 43,2017,talk,"Tutorial: Routing, Scheduling, and Networking in Data Centers",Rayadurgam Srikant; Weina Wang,Tutorials,,sigmetrics2017.txt
 43,2017,talk,"Routing Money, Not Packets: A Tutorial on Internet Economics",Richard T. B. Ma; Vishal Misra,Tutorials,,sigmetrics2017.txt
+44,2018,poster,BoPF: Mitigating the Burstiness-Fairness Tradeoff in Multi-Resource Clusters,Tan N. Le; Xiao Sun; Mosharaf Chowdhury; Zhenhua Liu,,,sigmetrics2018.txt
+44,2018,poster,Failure Localization in Power Systems via Tree Partitions,Linqi Guo; Chen Liang; Alessandro Zocca; Steven H. Low; Adam Wierman,,,sigmetrics2018.txt
+44,2018,poster,A Novel View of the Drift: Method for Heavy Traffic Limits of Queueing Systems,Daniela Hurtado-Lange; Siva Theja Maguluri,,,sigmetrics2018.txt
+44,2018,poster,On the Economic Value of Vehicular Caching,Yichen Ruan; Carlee Joe-Wong,,,sigmetrics2018.txt
+44,2018,poster,Convex Prophet Inequalities,Junjie Qin; Ram Rajagopal; Shai Vardi; Adam Wierman,,,sigmetrics2018.txt
+44,2018,poster,AlloX: Allocation across Computing Resources for Hybrid CPU/GPU clusters,Tan N. Le; Xiao Sun; Mosharaf Chowdhury; Zhenhua Liu,,,sigmetrics2018.txt
+44,2018,poster,Observe Before Play: Multi-armed Bandit with Pre-Observations,Jinhang Zuo; Xiaoxi Zhang; Carlee Joe-Wong,,,sigmetrics2018.txt
+44,2018,poster,Maximizing Page-Level Cache Hit Ratios in LargeWeb Services,Justin Wang; Benjamin Berg; Daniel S. Berger; Siddhartha Sen,,,sigmetrics2018.txt
+44,2018,poster,A First Look at Thermal Attacks in Multi-Tenant Data Centers,Zhihui Shao; Mohammad A. Islam; Shaolei Ren,,,sigmetrics2018.txt
+44,2018,poster,An Efficient Network Monitor for SDN Networks,Shan-Hsiang Shen,,,sigmetrics2018.txt
 44,2018,session,Keynotes and award talks,,,,sigmetrics2018.txt
 44,2018,keynote,New Metrics and Models for a Post-ISA Era: Managing Complexity and Scaling Performance in Heterogeneous Parallelism and Internet-of-Things,Margaret Martonosi,Keynotes and award talks,,sigmetrics2018.txt
 44,2018,keynote,Inherent Trade-Offs in Algorithmic Fairness,Jon M. Kleinberg,Keynotes and award talks,,sigmetrics2018.txt
@@ -2127,6 +2133,10 @@ edition,year,kind,title,people,session,track,programme
 46,2020,paper,Dynamic Pricing and Matching for Two-Sided Queues,Sushil Mahavir Varma; Pornpawee Bumpensanti; Siva Theja Maguluri; He Wang,Theory - Various Topics,,sigmetrics2020.txt
 46,2020,paper,Unimodal Bandits with Continuous Arms: Order-optimal Regret without Smoothness,Richard Combes; Alexandre Proutière; Alexandre Fauquette,Theory - Various Topics,,sigmetrics2020.txt
 46,2020,paper,Optimal Bidding Strategies for Online Ad Auctions with Overlapping Targeting Criteria,Erik Tillberg; Peter Marbach; Ravi R. Mazumdar,Theory - Various Topics,,sigmetrics2020.txt
+47,2021,poster,SplitPlace: Intelligent Placement of Split Neural Nets in Mobile Edge Environments,Shreshth Tuli,,,sigmetrics2021.txt
+47,2021,poster,Sharp Zero-Queueing Bounds for Multi-Server Jobs,Yige Hong,,,sigmetrics2021.txt
+47,2021,poster,Auto-SDA: Automated Video-based Social Distancing Analyzer,Mahshid Ghasemi,,,sigmetrics2021.txt
+47,2021,poster,Exact Response Time Analysis of Preemptive Priority Scheduling with Switching Overhead,Edwin Peng,,,sigmetrics2021.txt
 47,2021,session,Keynotes and award talks,,,,sigmetrics2021.txt
 47,2021,keynote,Opening the Black Box of Deep Learning: Some Lessons and Take-aways,Sanjeev Arora,Keynotes and award talks,,sigmetrics2021.txt
 47,2021,keynote,AI for System - Infusing AI into Cloud Computing Systems,Hsiao-Wuen Hon,Keynotes and award talks,,sigmetrics2021.txt
@@ -2189,6 +2199,27 @@ edition,year,kind,title,people,session,track,programme
 47,2021,talk,Tutorial: Security and Privacy for Distributed Optimization & Distributed Machine Learning,Nitin H. Vaidya,Tutorials,,sigmetrics2021.txt
 47,2021,talk,Tutorial: Coupling Techniques for Complex Control Problems,Ziv Scully; Siddhartha Banerjee,Tutorials,,sigmetrics2021.txt
 47,2021,talk,"Tutorial: Lyapunov Drift Methods for Stochastic Recursions: Optimization, Reinforcement Learning and Resource Allocation",Siva Theja Maguluri; Zaiwei Chen,Tutorials,,sigmetrics2021.txt
+48,2022,poster,A product-form network for systems with job stealing policies,Andrea Marin; Sabina Rossi; Diletta Olliaro,,,sigmetrics2022.txt
+48,2022,poster,Application of Data Collected by Endpoint Detection and Response Systems for Implementation of a Network Security System based on Zero Trust Principles and the EigenTrust Algorithm,Nitesh Kumar; Gaurav S. Kasbekar; D. Manjunath,,,sigmetrics2022.txt
+48,2022,poster,Asymptotic Analysis of Probabilistic Scheduling for Erasure-Coded Heterogeneous Systems,Rooji Jinan; Gaurav Gautam; Parimal Parag; Vaneet Aggarwal,,,sigmetrics2022.txt
+48,2022,poster,Augmenting Epidemic Models with Graph Neural Networks,Wonjun Hwang; Yoora Kim; Kyunghan Lee,,,sigmetrics2022.txt
+48,2022,poster,Efficient Data Transfer Mechanism for DLMS/COSEM Enabled Smart Energy Metering Platform,Sudeshna Biswas; Himanshu; Sushmita Ghosh; Payali Das; Kaushik Saha; Swades De,,,sigmetrics2022.txt
+48,2022,poster,Leveraging the Community Structure of a Social Network for Maximizing the Spread of Influence,Abhishek K. Umrawal; Vaneet Aggarwal,,,sigmetrics2022.txt
+48,2022,poster,Correlated Combinatorial Bandits for Online Resource Allocation,Samarth Gupta; Jinhang Zuo; Carlee Joe-Wong; Gauri Joshi; Osman Yagan,,,sigmetrics2022.txt
+48,2022,poster,Efficient Federated Learning with Self-Regulating Clients,Zahidur Talukder; Mohammad A. Islam,,,sigmetrics2022.txt
+48,2022,poster,Heavy Traffic Queue Length Distribution without Resource Pooling in an Input-Queued Switch,Prakirt Raj Jhunjhunwala; Siva Theja Maguluri,,,sigmetrics2022.txt
+48,2022,poster,Learning to Dynamically Select Cost Optimal Schedulers in Cloud Computing Environments,Shreshth Tuli; Giuliano Casale; Nicholas R. Jennings,,,sigmetrics2022.txt
+48,2022,poster,Minimizing Age of Information under Arbitrary Arrival Model with Arbitrary Packet Size,Kumar Saurav; Rahul Vaze,,,sigmetrics2022.txt
+48,2022,poster,On the Regret of Online Edge Service Hosting,Rudrabhotla Sri Prakash; Nikhil Karamchandani; Sharayu Moharir,,,sigmetrics2022.txt
+48,2022,poster,Online Multi-Agent Decentralized Byzantine-robust Gradient Estimation,Alexandre Reiffers-Masson; Isabel Amigo,,,sigmetrics2022.txt
+48,2022,poster,Overcoming the Long Horizon Barrier for Sample-Efficient Reinforcement Learning with Latent Low-Rank Structure,Tyler Sam; Yudong Chen; Christina Lee Yu,,,sigmetrics2022.txt
+48,2022,poster,Peer to Peer Distributed Solar Energy Trading,Qi Li; Dong Chen,,,sigmetrics2022.txt
+48,2022,poster,Performance Analysis of Modified SRPT in Multiple-Processor Multitask Scheduling,Wenxin Li,,,sigmetrics2022.txt
+48,2022,poster,Practical Efficient Microservice Autoscaling,Md Rajib Hossen; Mohammad A. Islam,,,sigmetrics2022.txt
+48,2022,poster,RoSense,Yinan Zhu; Chunhui Duan; Xuan Ding,,,sigmetrics2022.txt
+48,2022,poster,"Shift, scale and restart smaller models to estimate larger ones: Agent based simulators in epidemiology",Daksh Mittal; Sandeep Juneja; Shubhada Agrawal,,,sigmetrics2022.txt
+48,2022,poster,Tackling Heterogeneous Traffic in Multi-access Systems via Erasure Coded Servers,Tuhinangshu Choudhury; Weina Wang; Gauri Joshi,,,sigmetrics2022.txt
+48,2022,poster,Towards Deep Learning Augmented Robust D-Band Millimeter-Wave Picocell Deployment,Hem Regmi; Sanjib Sur,,,sigmetrics2022.txt
 48,2022,session,Keynotes and award talks,,,,sigmetrics2022.txt
 48,2022,keynote,AI for Social Impact: Results from Deployments for Public Health and Conservation,Milind Tambe,Keynotes and award talks,,sigmetrics2022.txt
 48,2022,keynote,Inspiring Data Science Research through Collaboration with University Operations,Nick G. Duffield,Keynotes and award talks,,sigmetrics2022.txt
@@ -2273,6 +2304,15 @@ edition,year,kind,title,people,session,track,programme
 48,2022,talk,Tutorial: Mean field interacting particle systems: Limit laws and large deviations,Rajesh Sundaresan; Sarath Yasodharan,Tutorials,,sigmetrics2022.txt
 48,2022,talk,Tutorial: Optimization and learning with Markovian data,Dheeraj Nagaraj; Praneeth Netrapalli,Tutorials,,sigmetrics2022.txt
 48,2022,talk,Tutorial: Internet Data Streaming and Sketches,Shigang Chen,Tutorials,,sigmetrics2022.txt
+49,2023,poster,Learning the Optimal Representation Dimension for Restricted Boltzmann Machines,Amanda Camacho Novaes de Oliveira,,,sigmetrics2023.txt
+49,2023,poster,Graph Learning based Performance Analysis for Queueing Networks,Zifeng Niu,,,sigmetrics2023.txt
+49,2023,poster,The RESET Technique for Multiserver-Job Analysis,Isaac Grosof,,,sigmetrics2023.txt
+49,2023,poster,PEMA+: A Comprehensive Resource Manager for Microservices,Md Rajib Hossen,,,sigmetrics2023.txt
+49,2023,poster,Distributed Experimental Design Networks,Yuanyuan Li,,,sigmetrics2023.txt
+49,2023,poster,"Zephyr: A Cost-Effective, Zero-Knowledge Light Client for Enhanced Blockchain Interoperability",Xiangan He,,,sigmetrics2023.txt
+49,2023,poster,An Energy-efficient Wireless Sensor Network Applied to Greenhouse Cultivation,Beatriz Pereira de Souza; Marcio Nunes De Miranda; Luiz Maltar Castello Branco,,,sigmetrics2023.txt
+49,2023,poster,Best Practices for Exoskeleton Evaluation Using DeepLabCut,Nishat Ahmed; Amaan Rahman; Lucia Rhode,,,sigmetrics2023.txt
+49,2023,poster,An End-to-End Benchmarking Tool for Analyzing the Hardware-Software Implications of Multi-modal DNNs,Tianhao Huang; Xiaozhi Zhu; Mo Niu,,,sigmetrics2023.txt
 49,2023,session,Keynotes and award talks,,,,sigmetrics2023.txt
 49,2023,invited,Fast Distributed Optimization with Asynchrony and Time Delays (Achievement Award talk),Laurent Massoulié,Keynotes and award talks,,sigmetrics2023.txt
 49,2023,invited,Large Stochastic Systems: Many to One and One to Many (Rising Star Award talk),Weina Wang,Keynotes and award talks,,sigmetrics2023.txt
@@ -2348,6 +2388,17 @@ edition,year,kind,title,people,session,track,programme
 49,2023,paper,"A First Look at Wi-Fi 6 in Action: Throughput, Latency, Energy Efficiency, and Security",Ruofeng Liu; Nakjung Choi,Wireless Networks,,sigmetrics2023.txt
 49,2023,paper,CoBF: Coordinated Beamforming in Dense mmWave Networks,Ding Zhang; Panneer Selvam Santhalingam; Parth H. Pathak; Zizhan Zheng,Wireless Networks,,sigmetrics2023.txt
 49,2023,paper,Leveraging the Properties of mmWave Signals for 3D Finger Motion Tracking for Interactive IoT Applications,Yilin Liu; Shijia Zhang; Mahanth Gowda; Srihari Nelakuditi,Wireless Networks,,sigmetrics2023.txt
+50,2024,poster,Aristos: Pipelining One-sided Communication in Distributed Mixture of Experts,Osayamen Jonathan Aimuyo,,,sigmetrics2024.txt
+50,2024,poster,Toward Privacy-Preserving Training of Generative AI Models for Network Traffic Classification,Ciro Guida,,,sigmetrics2024.txt
+50,2024,poster,Differentiating between Hierarchical and Flat Communities,Daichi Kuroda,,,sigmetrics2024.txt
+50,2024,poster,The Many Facets of Variance Reduction in Federated Learning,Angelo Rodio,,,sigmetrics2024.txt
+50,2024,poster,Transform Analysis of Preemption Overhead in the M/G/1,Shefali Ramakrishna,,,sigmetrics2024.txt
+50,2024,poster,Taming Client Availability in Federated Learning in the Presence of Arbitrary and Unknown Dynamics,Ming Xiang,,,sigmetrics2024.txt
+50,2024,poster,Time-Continuous Modeling of Zipfian Workload Locality,Yiyang Wang,,,sigmetrics2024.txt
+50,2024,poster,How can we theoretically measure the performance of density-based clustering algorithms?,Louis Hauseux,,,sigmetrics2024.txt
+50,2024,poster,Whittle Index-Based Q-Learning for Contextual Restless Bandits: A Case Study in Email Marketing,Ibtihal El Mimouni,,,sigmetrics2024.txt
+50,2024,poster,Turning Quantum Noise on its Head: Using the Noise for Diffusion Models to Generate Images,Jason Han; Tirthak Patel,,,sigmetrics2024.txt
+50,2024,poster,"MLFD: The Implementation and Performance Evaluation of an LSTM-based, SmartNIC-Offloadable Failure Detector",Yuncheng Yao,,,sigmetrics2024.txt
 50,2024,session,Keynotes and award talks,,,,sigmetrics2024.txt
 50,2024,keynote,Keynote,Michele Zorzi,Keynotes and award talks,,sigmetrics2024.txt
 50,2024,keynote,Keynote,John Wilkes,Keynotes and award talks,,sigmetrics2024.txt
@@ -2425,7 +2476,7 @@ edition,year,kind,title,people,session,track,programme
 50,2024,session,Tutorials,,,,sigmetrics2024.txt
 50,2024,talk,Tutorial: Network clustering: 50 years and still going! Information-theoretic criteria and efficient algorithms for a problem that thrives,Maximilien Dreveton; Daniel R. Figueiredo,Tutorials,,sigmetrics2024.txt
 50,2024,talk,Tutorial: Fundamental Limits and Efficient Algorithms for Random Graph Matching,Jiaming Xu,Tutorials,,sigmetrics2024.txt
-50,2024,talk,Tutorial: Transform Method for Stochastic Processing and Matching Networks,Prakirt Jhunjhunwala; Sushil Mahavir Varma,Tutorials,,sigmetrics2024.txt
+50,2024,talk,Tutorial: Transform Method for Stochastic Processing and Matching Networks,Prakirt Raj Jhunjhunwala; Sushil Mahavir Varma,Tutorials,,sigmetrics2024.txt
 50,2024,talk,Tutorial: An introduction to pyMarmote and pyMarmoteMDP for Markovian modeling,Alain Jean-Marie; Emmanuel Hyon,Tutorials,,sigmetrics2024.txt
 50,2024,talk,Tutorial: Analyzing Queues with Markovian Arrivals and Markovian Service,Isaac Grosof,Tutorials,,sigmetrics2024.txt
 50,2024,talk,Tutorial: Games in Product Form,Michel de Lara,Tutorials,,sigmetrics2024.txt

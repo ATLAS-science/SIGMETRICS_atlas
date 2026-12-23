@@ -1,0 +1,19 @@
+# MAMA 2026 (28th MAMA), held with SIGMETRICS 2026
+# source: https://www.sigmetrics.org/mama/program.shtml (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Programme | 
+@talk A Hybrid Classical/Quantum Algorithm to Estimate Network Violation Probabilities | Kahlil Dozier {Kahlil Dozier Dblpdggxddji}; Justin Beltran {Justin Beltran Dblpdjaxbfce}; H. Matousek; Dan Rubenstein {Dan Rubenstein Dblprxdanrubenstein}
+@talk Deep Learning Method for Stationary Distribution of RBM | Jian Gang Dai {Jian Gang Dai Dblphjxejhd}; Zhanhao Zhang {Zhanhao Zhang Dblpcjaxeiic}
+@talk Gaussian Partially Observable Inventory Control | Eugene A. Feinberg {Eugene A. Feinberg Dblphhxhaag}; Jefferson Huang {Jefferson Huang Dblpbchxjcda}; Pavlo O. Kasyanov {Pavlo O. Kasyanov Dblpgaxijae}; T. O'Neill
+@talk Optimality Extension for Discounted Finite Markov Decision Processes | Eugene A. Feinberg {Eugene A. Feinberg Dblphhxhaag}; Gaojin He {Gaojin He Dblpbhexedij}
+@talk On the Convergence of Iterative Methods in Stochastic Computational Environments | Vasileios Kalantzis {Vasileios Kalantzis Dblpbijxbcde}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Chai Wah Wu {Chai Wah Wu Dblpeaxbfbd}
+@talk On the Stability of Large MJQM With Correlated Arrivals | Diletta Olliaro {Diletta Olliaro Dblpdfexabfc}; György Dán {György Dán Dblpbcxcddg}; Adityo Anggraito {Adityo Anggraito Dblpdagxjcfd}; Andrea Marin {Andrea Marin Dblphdxgfbc}; Marco Ajmone Marsan {Marco Ajmone Marsan Dblpmxmarcoajmonemarsan}
+@talk Product Forms in Closed Order Independent Queues | Ziyuan Wang {Ziyuan Wang Dblpcbxdfed}; Isaac Grosof {Isaac Grosof Dblpbghxfbaa}
+@talk Single-Server Size-Aware Scheduling with Abandonments | Ilan Adler {Ilan Adler Dblpbexebja}; Douglas G. Down {Douglas G. Down Dblpiaxbifb}; Rhonda Righter {Rhonda Righter Dblpdhxeief}
+@talk Non-preemptive Datacenter Scheduling via Scaling Cycles | Zhongrui Chen {Zhongrui Chen Dblpdfgxjhae}; H. Yao; Isaac Grosof {Isaac Grosof Dblpbghxfbaa}; Benjamin Berg {Benjamin Berg Dblpcadxigeh}
+@talk Zero-Waiting Load Balancing with Heterogeneous Servers in Heavy Traffic | Xin Liu {Xin Liu Dblphgxbicayej}; Lei Ying {Lei Ying Dblpchxeibi}
+@talk The Power of Clouds: The Power Metric for Cloud Auto-Scaling Under Attack | Jhonatan Tavori {Jhonatan Tavori Dblpciaxaiib}; Gil Zussman {Gil Zussman Dblpbixgjba}; Leonard Kleinrock {Leonard Kleinrock Dblpkxlkleinrock}
+@talk Optimization and Analysis of Resource Allocation in Quantum-Centric Supercomputing Environments | Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Asser N. Tantawi {Asser N. Tantawi Dblpfhxcbbg}; Ming-Hung Chen {Ming-Hung Chen Dblpggxejbc}

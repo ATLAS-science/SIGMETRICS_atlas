@@ -1,0 +1,30 @@
+# One row per edition of MAMA. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	1999	1	sigmetrics	May 1-4, 1999	Atlanta, GA, USA	https://www.sigmetrics.org/mama/history.shtml
+2	2000	2	sigmetrics	June 17-18, 2000	Santa Clara, CA, USA	https://www.cs.umd.edu/conference/sigmetrics2000/mama2000/program.html
+3	2001	3	sigmetrics	June 20-21, 2001	Cambridge, MA, USA	https://www.cs.umd.edu/conference/sigmetrics2001/mama2001/program.html
+4	2002	4	sigmetrics	June 15-19, 2002	Marina del Rey, CA, USA	https://www.sigmetrics.org/mama/history.shtml
+5	2003	5	sigmetrics	June 10-14, 2003	San Diego, CA, USA	https://www.sigmetrics.org/mama/history.shtml
+6	2004	6	sigmetrics	June 12-16, 2004	New York, NY, USA	https://www.sigmetrics.org/mama/history.shtml
+7	2005	7	sigmetrics	June 6-10, 2005	Banff, Canada	https://www.sigmetrics.org/mama/history.shtml
+8	2006	8	sigmetrics	June 26-30, 2006	Saint-Malo, France	https://www.sigmetrics.org/mama/history.shtml
+9	2007	9	sigmetrics	June 12-16, 2007	San Diego, CA, USA	https://www.sigmetrics.org/mama/history.shtml
+10	2008	10	sigmetrics	June 2-6, 2008	Annapolis, MD, USA	https://www.sigmetrics.org/mama/history.shtml
+11	2009	11	sigmetrics	June 15, 2009	Seattle, WA, USA	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_mama.shtml
+12	2010	12	sigmetrics	June 18, 2010	New York, NY, USA	https://www.sigmetrics.org/sigmetrics2010/mama_schedule.shtml
+13	2011	13	sigmetrics	June 8, 2011	San Jose, CA, USA	https://www.sigmetrics.org/sigmetrics2011/mama_schedule.shtml
+14	2012	14	sigmetrics	June 15, 2012	London, UK	https://www.sigmetrics.org/mama/2012/program.shtml
+15	2013	15	sigmetrics	June 17-21, 2013	Pittsburgh, PA, USA	https://www.sigmetrics.org/mama/2013/program.shtml
+16	2014	16	sigmetrics	June 20, 2014	Austin, TX, USA	https://www.sigmetrics.org/mama/2014/program.shtml
+17	2015	17	sigmetrics	June 15-19, 2015	Portland, OR, USA	https://www.sigmetrics.org/mama/2015/program.shtml
+18	2016	18	sigmetrics	June 14, 2016	Antibes Juan-les-Pins, France	https://www.sigmetrics.org/mama/2016/program.shtml
+19	2017	19	sigmetrics	June 5, 2017	Urbana-Champaign, IL, USA	https://www.sigmetrics.org/mama/2017/program.shtml
+20	2018	20	sigmetrics	June 18, 2018	Irvine, CA, USA	https://www.sigmetrics.org/mama/2018/program.shtml
+21	2019	21	sigmetrics	June 28, 2019	Phoenix, AZ, USA	https://www.sigmetrics.org/mama/2019/program.shtml
+22	2020	22	sigmetrics	June 8, 2020	Boston, MA, USA, online	https://www.sigmetrics.org/mama/2020/program.shtml
+23	2021	23	sigmetrics	June 14, 2021	Beijing, China, online	https://www.sigmetrics.org/mama/2021/program.shtml
+24	2022	24	sigmetrics	June 6, 2022	Mumbai, India	https://www.sigmetrics.org/mama/2022/program.shtml
+25	2023	25	sigmetrics	June 19, 2023	Orlando, FL, USA	https://www.sigmetrics.org/mama/2023/program.shtml
+26	2024	26	sigmetrics	June 14, 2024	Venice, Italy	https://www.sigmetrics.org/mama/2024/program.shtml
+27	2025	27	sigmetrics	June 13, 2025	Stony Brook, NY, USA	https://www.sigmetrics.org/mama/2025/program.shtml
+28	2026	28	sigmetrics	June 12, 2026	Ann Arbor, MI, USA	https://www.sigmetrics.org/mama/program.shtml

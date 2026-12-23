@@ -1,0 +1,4 @@
+# One row per programme item of UCN. Read by tools/import_items.py.
+year	kind	title	people	source
+2016	session	Organizers		https://www.sigmetrics.org/sigmetrics2016/workshops.html
+2016	talk	Organizing committee	Johan Montagnat [organizer]#64/5595;Walid Dabbous [organizer]#66/5037	https://www.sigmetrics.org/sigmetrics2016/workshops.html

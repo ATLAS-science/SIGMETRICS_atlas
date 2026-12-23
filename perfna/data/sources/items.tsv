@@ -1,0 +1,6 @@
+# One row per programme item of PerfNA. Read by tools/import_items.py.
+year	kind	title	people	source
+2022	session	Organizers		https://doi.org/10.1145/3561074.3561091
+2022	talk	Organizing committee	Pravein Govindan Kannan [organizer]#76/9841;Priyanka Naik [organizer]#123/4443;Praveen Tammana [organizer]#174/9515;Mythili Vutukuru [organizer]#51/6299	https://doi.org/10.1145/3561074.3561091
+2022	session	Papers		https://doi.org/10.1145/3561074.3561091
+2022	paper	GranularNF: Granular Decomposition of Stateful NFV at 100 Gbps Line Speed and Beyond	Ziyan Wu#69/7288-2;Tianming Cui#354/0130;Arvind Narayanan#08/3080;Yang Zhang#06/6785-74;Kangjie Lu#67/10639;Antonia Zhai#68/1545;Zhi-Li Zhang#07/5905	https://dblp.org/rec/journals/sigmetrics/WuCNZLZZ22.html

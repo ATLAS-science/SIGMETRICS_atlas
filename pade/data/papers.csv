@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,session,Papers,,,,pade2012.txt
+1,2012,paper,Two new economic models for privacy,Shah Mahmood; Yvo Desmedt,Papers,,pade2012.txt
+1,2012,paper,An architecture for ethical and privacy-sensitive social network experiments,Luke Hutton; Tristan Henderson,Papers,,pade2012.txt
+1,2012,paper,On the linkability of complementary information from free versions of people databases,Minaxi Gupta; Yuqing Melanie Wu; Swapnil S. Joshi; Aparna Tiwari; Ashish Nair; Ezhilan Ilangovan,Papers,,pade2012.txt
+1,2012,paper,How (not) to build a transport layer for anonymity overlays,Florian Tschorsch; Björn Scheuermann,Papers,,pade2012.txt

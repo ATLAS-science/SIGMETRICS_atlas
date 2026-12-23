@@ -1,0 +1,16 @@
+# One row per programme item of Learning for Networking. Read by tools/import_items.py.
+year	kind	title	people	source
+2009	session	Organizers		https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_lnworkshop.shtml
+2009	talk	Organizing committee	Chuanyi Ji [organizer]#23/165;Anwar Walid [organizer]#75/6446	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_lnworkshop.shtml
+2009	session	Programme		https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_lnworkshop.shtml
+2009	keynote	Keynote	Karen Zita Haigh#h/KarenZitaHaigh	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_lnworkshop.shtml
+2009	keynote	Keynote	John C. Platt#27/1418	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_lnworkshop.shtml
+2009	keynote	Keynote	Erol Gelenbe#g/ErolGelenbe	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_lnworkshop.shtml
+2009	paper	Learning in Cross-Layer Wireless Network Optimization	Elena Meshkova#46/4168;Janne Riihijärvi#97/1612;Petri Mähönen#m/PetriMahonen	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_lnworkshop.shtml
+2009	paper	A Learning Framework for Autonomic Control of Wi-Fi Hotspots	Bheemarjuna Reddy Tamma#26/4025;B. S. Manoj#47/5130;Ramesh R. Rao#r/RameshRRao	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_lnworkshop.shtml
+2009	paper	Learning Quality of Experience	Giwan Choi#99/9244;Xiaoli Ma#58/568;Shalini Pothuru#;Tongqing Qiu#68/468;Jun (Jim) Xu#81/6545	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_lnworkshop.shtml
+2009	paper	A Comparative Study of Path Performance Metrics Predictors	Juan Pablo Narino Mendoza#;Benoit Donnet#27/3281;Pierre Dupont#63/2403	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_lnworkshop.shtml
+2009	paper	Efficient Network-wide Feasible Rate Estimation	Frederic Thouin#30/4974;Mark Coates#c/MarkCoates;Michael G. Rabbat#47/1744	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_lnworkshop.shtml
+2009	paper	How Beneficial is Learning in Network Protocols?	Jiwoong Lee#76/6265;Jean C. Walrand#w/JeanCWalrand	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_lnworkshop.shtml
+2009	paper	Towards Fairness Improvement in Wireless Sensor Networks using a Simple Adaptive Learning Algorithm	Ehsan Valavi#92/8581;Amin Shali#55/593;Aresh Dadlani#96/270;Ahmad Khonsari#96/4551	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_lnworkshop.shtml
+2009	panel	Panel Discussions	Ritu Chadha#10/2201;Chris Ramming#84/3590;John C. Platt#27/1418	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_lnworkshop.shtml

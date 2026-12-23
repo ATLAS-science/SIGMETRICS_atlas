@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,session,Organizers,,,,carbon2025.txt
+1,2025,talk,Organizing committee,Noman Bashir (organizer); Adam Lechowicz (organizer); Walid Hanafy (organizer); Mohammad Shahrad (organizer); David Irwin (organizer); Prashant Shenoy (organizer),Organizers,,carbon2025.txt
+1,2025,session,Programme,,,,carbon2025.txt
+1,2025,talk,Toward Optimal Carbon-Aware Scheduling of Server Replacement,Ankur Sharma,Programme,,carbon2025.txt
+1,2025,talk,Green GPU: Integrating Carbon Metrics into GPU Manufacturing with Minimal Disruption,Wenkai Guan,Programme,,carbon2025.txt
+1,2025,talk,Metrics for Data Center Embodied Carbon,Leo Han,Programme,,carbon2025.txt
+1,2025,talk,The Case for Accurate Lifetime Accounting in Carbon Metrics,Yujin Huang,Programme,,carbon2025.txt
+1,2025,talk,Fair Carbon Disaggregation and Scoped Attribution for Cloud Applications,Prateek Sharma,Programme,,carbon2025.txt
+1,2025,talk,"Fair, Practical, and Efficient Carbon Attribution for LLM Serving",Yueying Li,Programme,,carbon2025.txt
+1,2025,talk,How Carbon Metrics Impact Device Selection,Debajyoti Halder,Programme,,carbon2025.txt
+1,2025,talk,Moving Beyond Marginal Carbon Intensity: A Poor Metric for Both Carbon Accounting and Grid Flexibility,Philipp Wiesner,Programme,,carbon2025.txt
+1,2025,panel,Measurements and Metrics for Sustainable Computing,David Irwin; Prateek Sharma; Noman Bashir,Programme,,carbon2025.txt
+2,2026,session,Organizers,,,,carbon2026.txt
+2,2026,talk,Organizing committee,Noman Bashir (organizer); Prateek Sharma (organizer); Adam Lechowicz (organizer); Diptyaroop Maji (organizer); Walid Hanafy (organizer); David Irwin (organizer); Prashant Shenoy (organizer),Organizers,,carbon2026.txt
+2,2026,session,Programme,,,,carbon2026.txt
+2,2026,paper,Carbon Footprint Context Cards: A Metadata Framework for Software Carbon Accounting,Prateek Sharma; Changyuan Lin; Abel Souza; Mohammad Shahrad,Programme,,carbon2026.txt
+2,2026,paper,CARINA: Carbon-Aware Execution of Recurrent Industrial Analytics,Muhammad Umar Farooq,Programme,,carbon2026.txt
+2,2026,paper,Evolving Electricity Markets to Consider Carbon-Aware Computing Loads,Line Roald; Wenqian Jiang,Programme,,carbon2026.txt
+2,2026,paper,Health-Aware Optimal Power Flow,Elizabeth Rogers; Umar Mohammad; Ian Atroshchenko; Christopher Yeh; Nicolas Christianson; Shaolei Ren; Adam Wierman,Programme,,carbon2026.txt
+2,2026,panel,Measurements and Metrics for Sustainable Computing,Prateek Sharma; David Irwin; Line Roald; Vladimir Dvorkin; Noman Bashir,Programme,,carbon2026.txt

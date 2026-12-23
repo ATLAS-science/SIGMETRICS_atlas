@@ -1,0 +1,23 @@
+# Settings of the SC&RL atlas. It has no repository of its own: it lives in the folder scrl/ of the SIGMETRICS atlas,
+# and its page is docs/scrl/ (build: ATLAS_SUB=scrl).
+id: scrl
+short: "SC&RL"
+name: "Workshop on Frontiers in Stochastic Control and Reinforcement Learning"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SIGMETRICS_atlas
+site: https://atlas-science.github.io/SIGMETRICS_atlas/scrl/
+intro: >-
+  Every circle is a person who took part in SC&RL, the Workshop on Frontiers in Stochastic Control and Reinforcement Learning:
+  a workshop on control under chance: how a machine chooses its next step when it cannot know exactly what will happen.
+  It met with SIGMETRICS in 2025 and 2026.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://sites.google.com/view/scrl/home, https://sites.google.com/view/scrl2026/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

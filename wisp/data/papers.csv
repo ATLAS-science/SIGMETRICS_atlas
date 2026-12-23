@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,track,programme
+1,1998,session,Organizers,,,,wisp1998.txt
+1,1998,talk,Organizing committee,Pei Cao (organizer); Sekhar R. Sarukkai (organizer),Organizers,,wisp1998.txt
+1,1998,session,Programme,,,,wisp1998.txt
+1,1998,keynote,From Javabean to Database -- Building Multi-Tier Systems from Object Web Servers,Geoffrey Fox,Programme,,wisp1998.txt
+1,1998,paper,Predicting the QoS of an Electronic Commerce Server: Those Mean Percentiles,Diwakar Krishnamurthy; Jerome Rolia,Programme,,wisp1998.txt
+1,1998,paper,SWEB++: Partitioning and scheduling for adaptive client-server computing on WWW,Daniel Andresen; Tao Yang,Programme,,wisp1998.txt
+1,1998,paper,Java in next-generation database systems,Praveen Seshadri,Programme,,wisp1998.txt
+1,1998,paper,Improving Secure Web Server Performance by Caching SSL Session Keys,Arthur Goldberg; Robert Buff; Andrew Schmitt,Programme,,wisp1998.txt
+1,1998,paper,httperf -- A tool for measuring web server performance,David Mosberger; Tai Jin,Programme,,wisp1998.txt
+1,1998,paper,Better operating system features for faster network servers,Gaurav Banga; Peter Druschel; Jeffrey C. Mogul,Programme,,wisp1998.txt
+1,1998,paper,Multicast delivery of web pages OR how to make web servers pushy,Mostafa H. Ammar; Zongming Fei; Kevin C. Almeroth; Russ Clark,Programme,,wisp1998.txt
+1,1998,paper,Providing differentiated levels of service in web content hosting,Jussara Almeida; Mihaela Dabu; Anand Manikutty; Pei Cao,Programme,,wisp1998.txt
+1,1998,paper,Research update: Allocation of server resources in HTTP servers,Raju Pandey; J. Fritz Barnes; Ronald A. Olsson,Programme,,wisp1998.txt
+1,1998,paper,Internet service performance failure detection,Amy Ward; Peter Glynn; Kathy Richardson,Programme,,wisp1998.txt
+1,1998,paper,Web proxy caching: the devil is in the details,Ramon Caceres; Fred Douglis; Anja Feldmann; Gideon Glass; Michael Rabinovich,Programme,,wisp1998.txt
+1,1998,paper,A new and efficient caching policy for the world wide web,Nicolas Niclausse; Zhen Liu; Philippe Nain,Programme,,wisp1998.txt
+1,1998,paper,A taste of crispy squid,Syam Gadde; Jeff Chase; Michael Rabinovich,Programme,,wisp1998.txt
+1,1998,paper,Selection algorithms for replicated web servers,Mehmet Sayal; Peter Scheuermann; Radek Vingralek,Programme,,wisp1998.txt
+1,1998,paper,Research update: Performance monitoring for dynamic server selection,Ellen Zegura; Mostafa H. Ammar; Zongming Fei; Samrat Bhattacharjee,Programme,,wisp1998.txt
+1,1998,paper,Research update: WebWave: Globally load balanced fully distributed caching of hot published documents,Abdelsalam Heddaya; Sulaiman Mirdad,Programme,,wisp1998.txt

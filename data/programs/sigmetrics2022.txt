@@ -1,8 +1,29 @@
 # SIGMETRICS 2022
 # source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # programme: https://www.sigmetrics.org/sigmetrics2022/program.html (read 2026-12-23)
-#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 59 papers of the proceedings placed in their sessions, 8 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 59 papers of the proceedings placed in their sessions, 8 talks only in the programme, 21 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 #   The programme page shows no papers for Optimization I and Wireless and Mobile Networks: the eight remaining papers were put there by their topics.
+@poster A product-form network for systems with job stealing policies | Andrea Marin {Andrea Marin Dblphdxgfbc}; Sabina Rossi {Sabina Rossi Dblprxsrossi}; Diletta Olliaro {Diletta Olliaro Dblpdfexabfc}
+@poster Application of Data Collected by Endpoint Detection and Response Systems for Implementation of a Network Security System based on Zero Trust Principles and the EigenTrust Algorithm | Nitesh Kumar {Nitesh Kumar Dblpgaxicid}; Gaurav S. Kasbekar {Gaurav S. Kasbekar Dblpgbxhbib}; D. Manjunath {D. Manjunath Dblphbxfahd}
+@poster Asymptotic Analysis of Probabilistic Scheduling for Erasure-Coded Heterogeneous Systems | Rooji Jinan {Rooji Jinan Dblpcgbxcijh}; Gaurav Gautam {Gaurav Gautam Dblpchexhgfa}; Parimal Parag {Parimal Parag Dblpedxicgd}; Vaneet Aggarwal {Vaneet Aggarwal Dblpjbxgfga}
+@poster Augmenting Epidemic Models with Graph Neural Networks | Wonjun Hwang {Wonjun Hwang Dblpcdxhji}; Yoora Kim {Yoora Kim Dblpajxhfdd}; Kyunghan Lee {Kyunghan Lee Dblpejxgfdc}
+@poster Efficient Data Transfer Mechanism for DLMS/COSEM Enabled Smart Energy Metering Platform | Sudeshna Biswas {Sudeshna Biswas Dblpdfexbchc}; Himanshu {Himanshu Dblpcfaxhfeh}; Sushmita Ghosh {Sushmita Ghosh Dblpcgaxhdeh}; Payali Das {Payali Das Dblpcgaxhfgi}; Kaushik Saha {Kaushik Saha Dblphcxhdah}; Swades De {Swades De Dblphfxdgea}
+@poster Leveraging the Community Structure of a Social Network for Maximizing the Spread of Influence | Abhishek K. Umrawal {Abhishek K. Umrawal Dblpchaxjiff}; Vaneet Aggarwal {Vaneet Aggarwal Dblpjbxgfga}
+@poster Correlated Combinatorial Bandits for Online Resource Allocation | Samarth Gupta {Samarth Gupta Dblpeixbaagj}; Jinhang Zuo {Jinhang Zuo Dblpbhjxibhj}; Carlee Joe-Wong {Carlee Joe-Wong Dblpeaxjjdh}; Gauri Joshi {Gauri Joshi Dblpbbjxdihc}; Osman Yagan {Osman Yagan Dblpadxidjf}
+@poster Efficient Federated Learning with Self-Regulating Clients | Zahidur Talukder {Zahidur Talukder Dblpchaxahii}; Mohammad A. Islam {Mohammad A. Islam Dblpeixdjae}
+@poster Heavy Traffic Queue Length Distribution without Resource Pooling in an Input-Queued Switch | Prakirt Raj Jhunjhunwala {Prakirt Raj Jhunjhunwala Dblpcedxabij}; Siva Theja Maguluri {Siva Theja Maguluri Dblpeaxbbaef}
+@poster Learning to Dynamically Select Cost Optimal Schedulers in Cloud Computing Environments | Shreshth Tuli {Shreshth Tuli Dblpcdaxhjhj}; Giuliano Casale {Giuliano Casale Dblpbgxcdgf}; Nicholas R. Jennings {Nicholas R. Jennings Dblpjxnicholasrjennings}
+@poster Minimizing Age of Information under Arbitrary Arrival Model with Arbitrary Packet Size | Kumar Saurav {Kumar Saurav Dblpebxhhbj}; Rahul Vaze {Rahul Vaze Dblpiaxfaei}
+@poster On the Regret of Online Edge Service Hosting | Rudrabhotla Sri Prakash {Rudrabhotla Sri Prakash Dblpcchxiahb}; Nikhil Karamchandani {Nikhil Karamchandani Dblpchxeii}; Sharayu Moharir {Sharayu Moharir Dblpbdaxjiij}
+@poster Online Multi-Agent Decentralized Byzantine-robust Gradient Estimation | Alexandre Reiffers-Masson {Alexandre Reiffers-Masson Dblpbdjxahcc}; Isabel Amigo {Isabel Amigo Dblpjfxhfec}
+@poster Overcoming the Long Horizon Barrier for Sample-Efficient Reinforcement Learning with Latent Low-Rank Structure | Tyler Sam {Tyler Sam Dblpcfgxbhcd}; Yudong Chen {Yudong Chen Dblpbfxbjhfyb}; Christina Lee Yu {Christina Lee Yu Dblpcegxehge}
+@poster Peer to Peer Distributed Solar Energy Trading | Qi Li {Qi Li Dblpbibxcgii}; Dong Chen {Dong Chen Dblpeexddhb}
+@poster Performance Analysis of Modified SRPT in Multiple-Processor Multitask Scheduling | Wenxin Li {Wenxin Li Dblpccxcaba}
+@poster Practical Efficient Microservice Autoscaling | Md Rajib Hossen {Md Rajib Hossen Dblpcjexgjfi}; Mohammad A. Islam {Mohammad A. Islam Dblpeixdjae}
+@poster RoSense | Yinan Zhu {Yinan Zhu Dblpccjxjidg}; Chunhui Duan {Chunhui Duan Dblpbiexdehf}; Xuan Ding {Xuan Ding Dblpeixjhbd}
+@poster Shift, scale and restart smaller models to estimate larger ones: Agent based simulators in epidemiology | Daksh Mittal {Daksh Mittal Dblpddjxgcee}; Sandeep Juneja {Sandeep Juneja Dblpjixfdjj}; Shubhada Agrawal {Shubhada Agrawal Dblpcehxjgfd}
+@poster Tackling Heterogeneous Traffic in Multi-access Systems via Erasure Coded Servers | Tuhinangshu Choudhury {Tuhinangshu Choudhury Dblpcecxgdji}; Weina Wang {Weina Wang Dblpiixccaa}; Gauri Joshi {Gauri Joshi Dblpbbjxdihc}
+@poster Towards Deep Learning Augmented Robust D-Band Millimeter-Wave Picocell Deployment | Hem Regmi {Hem Regmi Dblpcigxbjga}; Sanjib Sur {Sanjib Sur Dblpbegxabaf}
 @session Keynotes and award talks | 
 @keynote AI for Social Impact: Results from Deployments for Public Health and Conservation | Milind Tambe {Milind Tambe Dblpghxcggh}
 @keynote Inspiring Data Science Research through Collaboration with University Operations | Nick Duffield {Nick G. Duffield Dblpdxnickgduffield}

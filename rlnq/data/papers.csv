@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,session,Organizers,,,,rlnq2021.txt
+1,2021,talk,Organizing committee,Nicolas Gast (organizer); Neil Walton (organizer),Organizers,,rlnq2021.txt
+1,2021,session,Papers,,,,rlnq2021.txt
+1,2021,paper,Reinforcement Learning for Datacenter Congestion Control,Chen Tessler; Yuval Shpigelman; Gal Dalal; Amit Mandelbaum; Doron Haritan Kazakov; Benjamin Fuhrer; Gal Chechik; Shie Mannor,Papers,,rlnq2021.txt
+1,2021,paper,QWI: Q-learning with Whittle Index,Francisco Robledo; Vivek S. Borkar; Urtzi Ayesta; Konstantin Avrachenkov,Papers,,rlnq2021.txt
+1,2021,paper,Asymptotic Optimality for Decentralised Bandits,Conor Newton; Ayalvadi Ganesh; Henry W. J. Reeve,Papers,,rlnq2021.txt
+1,2021,paper,A Constrained Bandit Approach for Online Dispatching,Xin Liu; Bin Li; Pengyi Shi; Lei Ying,Papers,,rlnq2021.txt
+1,2021,paper,ORSuite: Benchmarking Suite for Sequential Operations Models,Christopher Archer; Siddhartha Banerjee; Mayleen Cortez; Carrie Rucker; Sean R. Sinclair; Max Solberg; Qiaomin Xie; Christina Lee Yu,Papers,,rlnq2021.txt

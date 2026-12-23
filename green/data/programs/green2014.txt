@@ -1,0 +1,13 @@
+# GreenMetrics 2014 (6th GreenMetrics), held with SIGMETRICS 2014
+# source: https://www.sigmetrics.org/greenmetrics/2014/; https://dblp.org/rec/journals/sigmetrics/JosephND14.html; https://dblp.org/rec/journals/sigmetrics/JalaliAVHAT14.html; https://dblp.org/rec/journals/sigmetrics/MiwaL14.html; https://dblp.org/rec/journals/sigmetrics/DebeleLMRZ14.html; https://dblp.org/rec/journals/sigmetrics/YiS14.html; https://dblp.org/rec/journals/sigmetrics/RenI14.html; https://dblp.org/rec/journals/sigmetrics/CavdarRCBA14.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Niklas Carlsson {Niklas Carlsson Dblpebxffgb} [organizer]; Nidhi Hegde {Nidhi Hegde Dblpbfxgbfi} [organizer]; Thu D. Nguyen {Thu D. Nguyen Dblpnxthudnguyen} [organizer]; Adam Wierman {Adam Wierman Dblpfgxeeeh} [organizer]
+@session Papers | 
+A MarketDriven Framework Towards Environmentally Sustainable Mobile Computing | Siny Joseph {Siny Joseph Dblpbfdxdjcb}; Vinod Namboodiri {Vinod Namboodiri Dblpeixgjge}; Vishnu Cherusola Dev {Vishnu Cherusola Dev Dblpbfdxdjeb}
+Energy Consumption of Content Distribution from Nano Data Centers versus Centralized Data Centers | Fatemeh Jalali {Fatemeh Jalali Dblpedxjifg}; Robert Ayre {Robert Ayre Dblphjxidcf}; Arun Vishwanath {Arun Vishwanath Dblpfbxcdbb}; Kerry Hinton {Kerry Hinton Dblpfixfajb}; Tansu Alpcan {Tansu Alpcan Dblpaxtansualpcan}; Rodney S. Tucker {Rodney S. Tucker Dblpibxbgea}
+Evaluation of Core Hopping on POWER7 | Shinobu Miwa {Shinobu Miwa Dblphexgbfj}; Charles Lefurgy {Charles Lefurgy Dblpdhxgiad}
+Experimenting ResourceonDemand Strategies for Green WLANs | Fikru Getachew Debele {Fikru Getachew Debele Dblpfaxbafif}; Nanfang Li {Nanfang Li Dblpdixijgg}; Michela Meo {Michela Meo Dblpjixfdaf}; Marco Ricca {Marco Ricca Dblpgixhjaj}; Yi Zhang {Yi Zhang Dblpgexgfee}
+Minimizing Energy Consumption of FatTree Data Center Networks | Qing Yi {Qing Yi Dblpgexdeei}; Suresh Singh {Suresh Singh Dblpcbxdehbyb}
+A First Look at Colocation Demand Response | Shaolei Ren {Shaolei Ren Dblpgaxefei}; Mohammad A. Islam {Mohammad A. Islam Dblpeixdjae}
+Quantifying the Brown Side of Priority Schedulers: Lessons from Big Clusters | Derya Çavdar {Derya Çavdar Dblpejxjihd}; Andrea Rosà {Andrea Rosà Dblpbffxigfc}; Lydia Y. Chen {Lydia Y. Chen Dblpjdxcijg}; Walter Binder {Walter Binder Dblpafxdgjf}; Fatih Alagöz {Fatih Alagöz Dblpehxdbab}

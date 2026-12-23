@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,genai2026.txt
+1,2026,talk,Organizing committee,Yuxin Chen (organizer); Laixi Shi (organizer); Yingying Li (organizer),Organizers,,genai2026.txt
+1,2026,session,Programme,,,,genai2026.txt
+1,2026,invited,Theory for Discrete Diffusions: Parallel Decoding and Variable-Length Generation,Sitan Chen,Programme,,genai2026.txt
+1,2026,invited,Harnessing Low-Dimensionality for Generalizable and Trustworthy Generative AI,Qing Qu,Programme,,genai2026.txt
+1,2026,invited,Breaking the Sampling Barrier in Discrete Diffusion: Sharp Theory and Accelerated Sampling,Yingbin Liang,Programme,,genai2026.txt
+1,2026,invited,Noise Schedule Design for Diffusion Models: An Optimal Control Perspective,R. Srikant,Programme,,genai2026.txt
+1,2026,invited,Stochastic Zeroth-Order Policy Optimization for RLHF,Lei Ying,Programme,,genai2026.txt
+1,2026,invited,How Geometry Shapes Optimization in Deep Generative Models,René Vidal,Programme,,genai2026.txt
+1,2026,invited,Constrained and Controllable Diffusion Models for Solving Scientific Inverse Problems,Liyue Shen,Programme,,genai2026.txt
+1,2026,invited,Dynamical System Perspectives of LLMs,Guannan Qu,Programme,,genai2026.txt

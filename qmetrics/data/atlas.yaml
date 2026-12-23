@@ -1,0 +1,23 @@
+# Settings of the QMETRICS atlas. It has no repository of its own: it lives in the folder qmetrics/ of the SIGMETRICS atlas,
+# and its page is docs/qmetrics/ (build: ATLAS_SUB=qmetrics).
+id: qmetrics
+short: "QMETRICS"
+name: "Quantum Metrics and Performance Evaluation Workshop"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/SIGMETRICS_atlas
+site: https://atlas-science.github.io/SIGMETRICS_atlas/qmetrics/
+intro: >-
+  Every circle is a person who took part in QMETRICS, the Quantum Metrics and Performance Evaluation Workshop:
+  a workshop on measuring quantum computers: how good and how fast they really are.
+  It met with SIGMETRICS 2026.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://neilwalton.github.io/QMETRICS/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,22 @@
+# MAMA 2017 (19th MAMA), held with SIGMETRICS 2017
+# source: https://www.sigmetrics.org/mama/2017/program.shtml; https://dblp.org/rec/journals/sigmetrics/YangYY17.html; https://dblp.org/rec/journals/sigmetrics/FeinbergH17.html; https://dblp.org/rec/journals/sigmetrics/Joshi17.html; https://dblp.org/rec/journals/sigmetrics/AktasPS17.html; https://dblp.org/rec/journals/sigmetrics/LinPBW17.html; https://dblp.org/rec/journals/sigmetrics/MaxeyCAR17.html; https://dblp.org/rec/journals/sigmetrics/PanigrahyLT17.html; https://dblp.org/rec/journals/sigmetrics/JiangNT17.html; https://dblp.org/rec/journals/sigmetrics/GoelCW17.html; https://dblp.org/rec/journals/sigmetrics/LondonCVW17.html; https://dblp.org/rec/journals/sigmetrics/AveklourisNVZ17.html; https://dblp.org/rec/journals/sigmetrics/ScullyBHS17.html; https://dblp.org/rec/journals/sigmetrics/BaryshnikovM17.html; https://dblp.org/rec/journals/sigmetrics/GangulyRRS17.html; https://dblp.org/rec/journals/sigmetrics/FossS17.html; https://dblp.org/rec/journals/sigmetrics/LuSW17.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mark S. Squillante {Mark S. Squillante Dblpghxdigf} [organizer]
+@session Papers | 
+On the Optimality of Reflection Control, with Production-Inventory Applications | Jiankui Yang {Jiankui Yang Dblpbdxdbbg}; David D. Yao {David D. Yao Dblpyxdaviddyao}; Heng-Qing Ye {Heng-Qing Ye Dblpgjxdgbb}
+Strongly Polynomial Algorithms for Transient and Average-Cost MDPs | Eugene A. Feinberg {Eugene A. Feinberg Dblphhxhaag}; Jefferson Huang {Jefferson Huang Dblpbchxjcda}
+Boosting Service Capacity via Adaptive Task Replication | Gauri Joshi {Gauri Joshi Dblpbbjxdihc}
+Effective Straggler Mitigation: Which Clones Should Attack and When? | Mehmet Fatih Aktas {Mehmet Fatih Aktas Dblpbgbxgfie}; Pei Peng {Pei Peng Dblpcahxhfbe}; Emina Soljanin {Emina Soljanin Dblpaaxgcbj}
+Networked Cournot Competition in Platform Markets: Access Control and Efficiency Loss | Weixuan Lin {Weixuan Lin Dblpbdhxigig}; John Z. F. Pang {John Z. F. Pang Dblpbecxecai}; Eilyan Bitar {Eilyan Bitar Dblpehxjbih}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+When is Anarchy Beneficial? | Tyler Maxey {Tyler Maxey Dblpcahxigjg}; Hakjin Chung {Hakjin Chung Dblpcahxihji}; Hyun-Soo Ahn {Hyun-Soo Ahn Dblpcfxdhd}; Rhonda Righter {Rhonda Righter Dblpdhxeief}
+Hit Rate vs. Hit Probability Based Cache Utility Maximization | Nitish K. Panigrahy {Nitish K. Panigrahy Dblpbfbxaaia}; Jian Li {Jian Li Dblpddxfeeiyi}; Don Towsley {Don Towsley Dblptxdonaldftowsley}
+LRU Cache under Stationary Requests | Bo Jiang {Bo Jiang Dblpdexcaafyd}; Philippe Nain {Philippe Nain Dblpjcxgaec}; Don Towsley {Don Towsley Dblptxdonaldftowsley}
+Thinking Fast and Slow: Optimization Decomposition Across Timescales | Gautam Goel {Gautam Goel Dblpfgxfjea}; Niangjun Chen {Niangjun Chen Dblpbbhxjdfj}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+Distributed Optimization via Local Computation Algorithms | Palma London {Palma London Dblpbchxhebi}; Niangjun Chen {Niangjun Chen Dblpbbhxjdfj}; Shai Vardi {Shai Vardi Dblpcjxjfah}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+Electric vehicle charging: a queueing approach | Angelos Aveklouris {Angelos Aveklouris Dblpcahxiibd}; Yorie Nakahira {Yorie Nakahira Dblpbdxbbedb}; Maria Vlasiou {Maria Vlasiou Dblpfixecdg}; Bert Zwart {Bert Zwart Dblpdcxghgc}
+Optimally Scheduling Jobs with Multiple Tasks | Ziv Scully {Ziv Scully Dblpbccxdaha}; Guy E. Blelloch {Guy E. Blelloch Dblpbxgeblelloch}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}; Alan Scheller-Wolf {Alan Scheller-Wolf Dblpebxbgji}
+Large Deviations for Increasing Subsequences of Permutations and a Concurrency Application | Yuliy M. Baryshnikov {Yuliy M. Baryshnikov Dblpefxda}; Abram Magner {Abram Magner Dblpbebxccec}
+A Large-Scale Network with Moving Servers | Arnab Ganguly {Arnab Ganguly Dblpbbgxegbgyc}; Kavita Ramanan {Kavita Ramanan Dblpjixbhif}; Philippe Robert {Philippe Robert Dblpjhxhdg}; Wen Sun {Wen Sun Dblpgjxbaba}
+Join-Idle-Queue system with general service times: Large-scale limit of stationary distributions | Sergey Foss {Sergey Foss Dblpdcxihaf}; Alexander L. Stolyar {Alexander L. Stolyar Dblpgfxecch}
+Nearly Completely Decomposable Epidemic-Like Stochastic Processes with Time-Varying Behavior | Yingdong Lu {Yingdong Lu Dblpcbxcbdd}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Chai Wah Wu {Chai Wah Wu Dblpeaxbfbd}

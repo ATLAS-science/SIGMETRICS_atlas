@@ -1,0 +1,18 @@
+# SC&RL 2025 (1st SC&RL), held with SIGMETRICS 2025
+# source: https://sites.google.com/view/scrl/home (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Gauri Joshi {Gauri Joshi Dblpbbjxdihc} [organizer]; Mehrdad Moharrami {Mehrdad Moharrami Dblpbefxffcc} [organizer]; Srinivas Shakkottai {Srinivas Shakkottai Dblpadxdfd} [organizer]
+@session Programme | 
+@invited A New Lyapunov Approach for Fully Heterogeneous Weakly-Coupled MDPs | Weina Wang {Weina Wang Dblpiixccaa}
+@invited Recurrent Natural Policy Gradient for POMDPs | Atilla Eryilmaz {Atilla Eryilmaz Dblpfgxfhfb}
+@invited Cooperative Multi-Agent Constrained POMDPs: Strong Duality and Primal-Dual Reinforcement Learning with Approximate Information States | Vijay Subramanian {Vijay Subramanian Dblpebcxjccf}
+@invited Oracle-Efficient Reinforcement Learning for Max Value Ensembles | Jessica Sorrell {Jessica Sorrell Dblpcccxdchb}
+@invited A General-Purpose Theorem for High-Probability Convergence Bounds of Stochastic Approximation with Polyak Averaging | Sajad Khodadadian {Sajad Khodadadian Dblpcbdxhggj}
+@invited Online Learning in Risk Sensitive Constrained MDP | Mehrdad Moharrami {Mehrdad Moharrami Dblpbefxffcc}
+@invited Reasoning and Acting with LLM: An RL Framework | Zhaoran Wang {Zhaoran Wang Dblpbbhxchfgyb}
+@invited Direct Online Preference Learning for Restless Bandits | Jian Li {Jian Li Dblpddxfeeiyi}
+@invited Asymptotic Optimality in Restless Bandit: The Model Predictive Control Approach | Nicolas Gast {Nicolas Gast Dblpgexedgh}
+@invited Sampling-based Methods for Non-convex Optimization: From Theory to Robotics | Guannan Qu {Guannan Qu Dblpajxbfc}
+@invited A New Design Tool for Bayesian Optimization Algorithms: The Gittins Index | Ziv Scully {Ziv Scully Dblpbccxdaha}

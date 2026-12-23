@@ -1,0 +1,4 @@
+# One row per edition of CINS. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2017	1	sigmetrics	June 5, 2017	Urbana-Champaign, IL, USA	https://www.sigmetrics.org/sigmetrics2017/workshops.html
+2	2018	2	sigmetrics	June 18, 2018	Irvine, CA, USA	https://doi.org/10.1145/3305218.3305237

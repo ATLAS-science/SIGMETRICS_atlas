@@ -1,0 +1,4 @@
+# One row per edition of PAWS. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2000	0	sigmetrics	June 17-21, 2000	Santa Clara, CA, USA	https://doi.org/10.1145/362883.581257
+2	2001	0	sigmetrics	June 16-17, 2001	Cambridge, MA, USA	https://www.cs.umd.edu/conference/sigmetrics2001/workshops.html
