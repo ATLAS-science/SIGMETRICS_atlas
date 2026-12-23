@@ -1,0 +1,579 @@
+{
+ "year": 2024,
+ "source": "https://www.sigmetrics.org/sigmetrics2024/program.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote",
+     "authors": [
+      "Michele Zorzi {Michele Zorzi Dblpbexcjjb}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Keynote",
+     "authors": [
+      "John Wilkes {John Wilkes Dblpwxjohnwilkes}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Keynote",
+     "authors": [
+      "Marco Ajmone Marsan {Marco Ajmone Marsan Dblpmxmarcoajmonemarsan}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Model and simulation system for cluster computing",
+     "authors": [
+      "José Yallouz {Jose Yallouz Dblpbddxdijb} [moderator]",
+      "Alexander Isaev",
+      "John Kim {John Kim Dblpdjxgjefyb}",
+      "Hang Liu {Hang Liu Dblpedxggjayb}",
+      "John Wilkes {John Wilkes Dblpwxjohnwilkes}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Advancing Telecommunications: Leveraging Performance Evaluation for New Challenges",
+     "authors": [
+      "Michela Meo {Michela Meo Dblpjixfdaf} [moderator]",
+      "Domenico Angotti",
+      "Alberto Conte {Alberto Conte Dblpfaxcjjj}",
+      "Andra Lutu {Andra Lutu Dblpdbxbageg}",
+      "Renata Teixeira {Renata Teixeira Dblpgexeiif}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Queueing",
+   "chairs": [
+    "Martin Zubeldia {Martin Zubeldia Dblpbcjxbage}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximations to Study the Impact of the Service Discipline in Systems with Redundancy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-dimensional State Space Collapse in Non-complete Resource Pooling Scenarios",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Strongly Tail-Optimal Scheduling in the Light-Tailed M/G/1",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Heavy-Traffic Optimal Size- and State-Aware Dispatching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Measurements",
+   "chairs": [
+    "Shaolei Ren {Shaolei Ren Dblpgaxefei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Deep Dive into NTP Pool's Popularity and Mapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MetaVRadar: Measuring Metaverse Virtual Reality Network Activity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SCADA World: An Exploration of the Diversity in Power Grid Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Democratizing LEO Satellite Network Measurement",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Bloom Filters",
+   "chairs": [
+    "Ziv Scully {Ziv Scully Dblpbccxdaha}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Analysis of False Negative Rates for Recycling Bloom Filters (Yes, They Happen!)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Invertible Bloom Lookup Tables with Listing Guarantees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lightweight Acquisition and Ranging of Flows in the Data Plane",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architecture",
+   "chairs": [
+    "Anshul Gandhi {Anshul Gandhi Dblpgcxcead}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "TAO: Re-Thinking DL-based Microarchitecture Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Agents of Autonomy: A Systematic Study of Robotics on Modern Hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated Backend Allocation for Multi-Model, On-Device AI Inference",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimal Control",
+   "chairs": [
+    "Mohammad Hajiesmaili {Mohammad Hajiesmaili Dblpejxhjbb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning the Optimal Control for Evolving Systems with Converging Dynamics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sampling for Remote Estimation of the Wiener Process over an Unreliable Channel",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-Optimal Packet Scheduling in Multihop Networks with End-to-End Deadline Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prelimit Coupling and Steady-State Convergence of Constant-stepsize Nonsmooth Contractive SA",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Software Performance",
+   "chairs": [
+    "Ting He {Ting He Dblpfcxifeyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Machine Learning Systems are Bloated and Vulnerable",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Thorough Characterization and Analysis of Large Transformer Model Training At-Scale",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Kernel vs. User-Level Networking: Don't Throw Out the Stack with the Interrupts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HEAL: Performance Troubleshooting Deep inside Data Center Hosts",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Sustainable Computing",
+   "chairs": [
+    "Bo Ji {Bo Ji Dblpghxiefeyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online Conversion with Switching Costs: Robust and Learning-Augmented Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Online Pause and Resume Problem: Optimal Algorithms and An Application to Carbon-Aware Load Shifting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CarbonScaler: Leveraging Cloud Workload Elasticity for Optimizing Carbon-Efficiency",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Security Attacks",
+   "chairs": [
+    "Euijin Choo {Euijin Choo Dblpjixhaac}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimized Cross-Path Attacks via Adversarial Reconnaissance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Who's Got My Back? Measuring the Adoption of an Internet-wide BGP RTBH Service",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Large Scale Study and Classification of VirusTotal Reports on Phishing and Malware URLs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Online Optimization",
+   "chairs": [
+    "Adam Wierman {Adam Wierman Dblpfgxeeeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online Allocation with Replenishable Budgets: Worst Case and Beyond",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fair Resource Allocation in Virtualized O-RAN Platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BONES: Near-Optimal Neural-Enhanced Video Streaming",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Management",
+   "chairs": [
+    "Lishan Yang {Lishan Yang Dblpbicxgigiyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scalability Limitations of Processing-in-Memory using Real System Evaluations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GuaNary: Efficient Buffer Overflow Detection In Virtualized Clouds Using Intel EPT-based Sub-Page Write Protection Support",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A High-bandwidth High-capacity Hybrid 3D Memory for GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Strategies and Pricing",
+   "chairs": [
+    "Christina Yu {Christina Lee Yu Dblpcegxehge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Strategyproof Decision-Making in Panel Data Settings and Beyond",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "When Should Prices Stay Fixed? On the Chances and Limitations of Spot Pricing in Larger Markets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Continuous Query-based Data Trading",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Storage",
+   "chairs": [
+    "Songqing Chen {Songqing Chen Dblpehxdchg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Shrinking VOD Traffic via Rényi-Entropic Optimal Transport",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Closer Look into IPFS: Accessibility, Content, and Performance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "StarShip: Mitigating I/O Bottlenecks in Serverless Computing for Scientific Workflows",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networks",
+   "chairs": [
+    "Giulia Fanti {Giulia Fanti Dblpbebxjjba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Network Fairness Ambivalence: When Does Social Network Capital Mitigate or Amplify Unfairness?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Change Point Detection with Adaptive Measurement Schedules for Network Performance Verification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NetDiffusion: Network Data Augmentation Through Protocol-Constrained Traffic Generation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Security of Distributed Systems",
+   "chairs": [
+    "Tianyue Chu {Tianyue Chu Dblpccjxaeie}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Miracle or Mirage? A Measurement Study of NFT Rug Pulls",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Understanding and Characterizing the Arbitrage Bot Scam In the Wild",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FedQV: Leveraging Quadratic Voting in Federated Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Load Balancing",
+   "chairs": [
+    "Christina Yu {Christina Lee Yu Dblpcegxehge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Near-Optimal Stochastic Bin-Packing in Large Service Systems with Time-Varying Item Sizes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Speed Scaling in Large-Scale Service Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Server Saturation in Skewed Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Infrastructure",
+   "chairs": [
+    "Daniel Figueiredo {Daniel R. Figueiredo Dblpegxeehd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Nautilus: A Framework for Cross-Layer Cartography of Submarine Cables and IP Links",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Xaminer: An Internet Cross-Layer Resilience Analysis Tool",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Hop Away from Everywhere: A View of the Intercontinental Long-haul Infrastructure",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Network clustering: 50 years and still going! Information-theoretic criteria and efficient algorithms for a problem that thrives",
+     "authors": [
+      "Maximilien Dreveton {Maximilien Dreveton Dblpceexgeig}",
+      "Daniel R. Figueiredo {Daniel R. Figueiredo Dblpegxeehd}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Fundamental Limits and Efficient Algorithms for Random Graph Matching",
+     "authors": [
+      "Jiaming Xu {Jiaming Xu Dblpdhxifecyc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Transform Method for Stochastic Processing and Matching Networks",
+     "authors": [
+      "Prakirt Jhunjhunwala {Prakirt Raj Jhunjhunwala Dblpcedxabij}",
+      "Sushil Mahavir Varma {Sushil Mahavir Varma Dblpcfgxfcid}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: An introduction to pyMarmote and pyMarmoteMDP for Markovian modeling",
+     "authors": [
+      "Alain Jean-Marie {Alain Jean-Marie Dblpiexehie}",
+      "Emmanuel Hyon {Emmanuel Hyon Dblpjjxbbga}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Analyzing Queues with Markovian Arrivals and Markovian Service",
+     "authors": [
+      "Isaac Grosof {Isaac Grosof Dblpbghxfbaa}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Games in Product Form",
+     "authors": [
+      "Michel de Lara {Michel De Lara Dblpcfxhcgb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Optimistic Learning for Resource Management in Communication Systems",
+     "authors": [
+      "George Iosifidis {George Iosifidis Dblpiaxhehf}",
+      "Naram Mhaisen {Naram Mhaisen Dblpcgfxhiej}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Unveiling privacy and data protection issues from the use of social media and online advertising platforms",
+     "authors": [
+      "Ángel Merino {Ángel Merino Dblpdfjxagbb}",
+      "Francisco Caravaca {Francisco Caravaca Dblpddfxaehi}",
+      "Ángel Cuevas {Ángel Cuevas Dblphgxeijd}",
+      "Rubén Cuevas {Rubén Cuevas Dblphjxfgde}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: A Comprehensive Overview of Network Tomography: Inverse Methods for Network State Monitoring from End-to-End Measurements",
+     "authors": [
+      "Ting He {Ting He Dblpfcxifeyb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Causal Inference in Complex Systems with Network Interference and Temporal Dynamics",
+     "authors": [
+      "Christina Lee Yu {Christina Lee Yu Dblpcegxehge}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbexcjjb": "14/2991",
+  "Dblpwxjohnwilkes": "w/JohnWilkes",
+  "Dblpmxmarcoajmonemarsan": "m/MarcoAjmoneMarsan",
+  "Dblpbddxdijb": "133/3891",
+  "Dblpdjxgjefyb": "39/6945-1",
+  "Dblpedxggjayb": "43/6690-1",
+  "Dblpjixfdaf": "98/5305",
+  "Dblpfaxcjjj": "50/2999",
+  "Dblpdbxbageg": "31/10646",
+  "Dblpgexeiif": "64/4885",
+  "Dblpbcjxbage": "129/1064",
+  "Dblpgaxefei": "60/4548",
+  "Dblpbccxdaha": "122/3070",
+  "Dblpgcxcead": "62/2403",
+  "Dblpejxhjbb": "49/7911",
+  "Dblpfcxifeyb": "52/854-1",
+  "Dblpghxiefeyb": "67/8454-1",
+  "Dblpjixhaac": "98/7002",
+  "Dblpfgxeeeh": "56/4447",
+  "Dblpbicxgigiyb": "182/6868-1",
+  "Dblpcegxehge": "246/4764",
+  "Dblpehxdchg": "47/3276",
+  "Dblpbebxjjba": "141/9910",
+  "Dblpccjxaeie": "229/0484",
+  "Dblpegxeehd": "46/4473",
+  "Dblpceexgeig": "244/6486",
+  "Dblpdhxifecyc": "37/8542-2",
+  "Dblpcedxabij": "243/0189",
+  "Dblpcfgxfcid": "256/5283",
+  "Dblpiexehie": "84/4784",
+  "Dblpjjxbbga": "99/1160",
+  "Dblpbghxfbaa": "167/5100",
+  "Dblpcfxhcgb": "25/7261",
+  "Dblpiaxhehf": "80/7475",
+  "Dblpcgfxhiej": "265/7849",
+  "Dblpdfjxagbb": "359/0611",
+  "Dblpddfxaehi": "335/0478",
+  "Dblphgxeijd": "76/4893",
+  "Dblphjxfgde": "79/5634"
+ }
+}

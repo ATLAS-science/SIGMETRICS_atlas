@@ -1,0 +1,88 @@
+{
+ "year": 2007,
+ "source": "https://doi.org/10.1145/1254882",
+ "read": "2026-12-23",
+ "note": "The sessions and their chairs come from the session records of the ACM proceedings; which paper belongs to which session is not known.",
+ "sessions": [
+  {
+   "title": "Storage",
+   "chairs": [
+    "John R. Douceur {John R. Douceur Dblpihxbcdb}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Network measurement",
+   "chairs": [
+    "Suman Banerjee {Suman Banerjee Dblpdefxfeffyb}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Systems/architecture",
+   "chairs": [
+    "Arif Merchant {Arif Merchant Dblpeaxdcje}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Time varying workloads",
+   "chairs": [
+    "Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Networking",
+   "chairs": [
+    "Y. C. Tay {Y. C. Tay Dblptxyctay}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Theory",
+   "chairs": [
+    "Mark S. Squillante {Mark S. Squillante Dblpghxdigf}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Scheduling",
+   "chairs": [
+    "Adam Wierman {Adam Wierman Dblpfgxeeeh}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Systems",
+   "chairs": [
+    "Jun Xu {Jun (Jim) Xu Dblpibxgfef}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Future research directions",
+   "chairs": [
+    "Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Future directions in performance evaluation research",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpihxbcdb": "87/1231",
+  "Dblpdefxfeffyb": "345/5455-1",
+  "Dblpeaxdcje": "40/3294",
+  "Dblpabxdjgh": "01/3967",
+  "Dblptxyctay": "t/YCTay",
+  "Dblpghxdigf": "67/3865",
+  "Dblpfgxeeeh": "56/4447",
+  "Dblpibxgfef": "81/6545",
+  "Dblpsxevgeniasmirni": "s/EvgeniaSmirni"
+ }
+}

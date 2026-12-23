@@ -1,0 +1,35 @@
+# SIGMETRICS 1992
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+MemSpy: Analyzing Memory System Bottlenecks in Programs | Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}; Anoop Gupta {Anoop Gupta Dblpgxanoopgupta}; Thomas E. Anderson {Thomas E. Anderson Dblpaxthomaseanderson}
+Fast Instruction Cache Performance Evaluation Using Compile-Time Analysis | David B. Whalley {David B. Whalley Dblpidxgjcc}
+An Analysis of Dynamic Page Replacement on a NUMA Multiprocessor | Richard P. LaRowe Jr. {Richard P. LaRowe Jr. Dblpfdxcfdb}; Mark A. Holliday {Mark A. Holliday Dblphxmarkaholliday}; Carla Schlatter Ellis {Carla Schlatter Ellis Dblpexcsellis}
+Analysis of the Generalized Clock Buffer Replacement Scheme for Database Transaction Processing | Victor F. Nicola {Victor F. Nicola Dblpfixfjdd}; Asit Dan {Asit Dan Dblpfixbcba}; Daniel M. Dias {Daniel M. Dias Dblpedxgedc}
+Collection of Customers: a Correlated M/G/1 Queue | Sem C. Borst {Sem C. Borst Dblpbxsemcborst}; Onno J. Boxma {Onno J. Boxma Dblpjjxfhff}; M. B. Combé {M. B. Combé Dblpbcxggjh}
+Subexponential Tail Distribution in LaPalice Queues | Philippe Jacquet {Philippe Jacquet Dblpjxphilippejacquet}
+A Reservation Based Cyclic Server Queue With Limited Service | Duan-Shin Lee {Duan-Shin Lee Dblpgdxeief}; Bhaskar Sengupta {Bhaskar Sengupta Dblpicxgfgi}
+Analysis of File I/O Traces in Commercial Computing Environments | K. K. Ramakrishnan {K. K. Ramakrishnan Dblprxkkramakrishnan}; Prabuddha Biswas {Prabuddha Biswas Dblphixdiic}; Ramakrishna Karedla {Ramakrishna Karedla Dblpfcxcfe}
+Cluster-Based File Replication in Large-Scale Distributed Systems | Harjinder S. Sandhu {Harjinder S. Sandhu Dblpjixddih}; Songnian Zhou {Songnian Zhou Dblpzxsnzhou}
+Performance Analysis of Dynamic Finite Versioning for Concurrency Transaction and Query Processing | Arif Merchant {Arif Merchant Dblpeaxdcje}; Kun-Lung Wu {Kun-Lung Wu Dblpifxdfgg}; Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}; Ming-Syan Chen {Ming-Syan Chen Dblpcxmingsyanchen}
+Performance of Locking Policies with Limited Wait Depth | Alexander Thomasian {Alexander Thomasian Dblptxalexanderthomasian}
+On Computing Per-session Performance Bounds in High-Speed Multi-hop Computer Networks | James F. Kurose {James F. Kurose Dblpkxjamesfkurose}
+Algorithmic Approach to Bounding the Mean Response Time of a Minimum Expected Delay Routing System | John C. S. Lui {John C. S. Lui Dblplxjohncslui}; Richard R. Muntz {Richard R. Muntz Dblpmxrichardrmuntz}
+State Space Exploration in Markov Models | Edmundo de Souza e Silva {Edmundo de Souza e Silva Dblpjgxfbdh}; Pedro Mejía Ochoa {Pedro Mejía Ochoa Dblpjjxbiea}
+Factors in the Performance of the AN1 Computer Network | Susan S. Owicki {Susan S. Owicki Dblpagxdbgb}; Anna R. Karlin {Anna R. Karlin Dblpkxannarkarlin}
+Performance Comparison of Routing Protocols using MaRS: Distance-Vector versus Link-State | A. Udaya Shankar {A. Udaya Shankar Dblpsxaudayashankar}; Cengiz Alaettinoglu {Cengiz Alaettinoglu Dblpcixiac}; Ibrahim Matta {Ibrahim Matta Dblpmxibrahimmatta}; Klaudia Dussa-Zieger {Klaudia Dussa-Zieger Dblpicxfffg}
+Closed-Loop Control with Delayed Information | Eitan Altman {Eitan Altman Dblpaxeitanaltman}; Philippe Nain {Philippe Nain Dblpjcxgaec}
+Analytical Models of Combining Banyan Networks | Arif Merchant {Arif Merchant Dblpeaxdcje}
+Performance Analysis of "Time Warp" with Limited Memory | Ian F. Akyildiz {Ian F. Akyildiz Dblpaxiaakyildiz}; Liang Chen {Liang Chen Dblpabxfdje}; Samir Ranjan Das {Samir Ranjan Das Dblpjaxebhe}; Richard Fujimoto {Richard Fujimoto Dblpfxrichardmfujimoto}; Richard F. Serfozo {Richard F. Serfozo Dblpjexfcja}
+Scheduling Parallelizable Tasks: Putting it All on the Shelf | John Turek {John Turek Dblphixbihf}; Joel L. Wolf {Joel L. Wolf Dblpdcxddid}; Krishna R. Pattipati {Krishna R. Pattipati Dblpdhxdibf}; Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}
+@poster Derivatives of Likelihood Ratios and Smoothed Perturbation Analysis for the Routing Problem | Pierre Brémaud {Pierre Brémaud Dblpgjxffeh}; Wei-Bo Gong {Wei-Bo Gong Dblpgcxbega}
+@poster Studying the Performance Properties of Concurrent Programs by Simulation Experiments on Synthetic Programs | Rosemary Candlin {Rosemary Candlin Dblpddxdah}; Peter Fisk {Peter Fisk Dblphjxedc}; Joseph Phillips {Joseph Phillips Dblpfgxeech}; Neil Skilling {Neil Skilling Dblpbjxbahb}
+@poster Characterizing and Interpreting Periodic Behavior in Computer Systems | Robert F. Berry {Robert F. Berry Dblphexbiih}; Joseph L. Hellerstein {Joseph L. Hellerstein Dblpdcxcefj}
+@poster High Performance Cache Management for Sequential Data Access | Erhard Rahm {Erhard Rahm Dblprxerahm}; Donald F. Ferguson {Donald F. Ferguson Dblpeaxdgbi}
+@poster Multiprocessor Systems with General Breakdowns and Repairs | Ram Chakka {Ram Chakka Dblpbixecgb}; Isi Mitrani {Isi Mitrani Dblpjcxbcg}
+@poster PROTEUS: A High-Performance Parallel-Architecture Simulator | Eric A. Brewer {Eric A. Brewer Dblpbxericabrewer}; Chrysanthos Dellarocas {Chrysanthos Dellarocas Dblpjdxbiei}; Adrian Colbrook {Adrian Colbrook Dblpibxfjge}; William E. Weihl {William E. Weihl Dblpbgxgcdh}
+@poster Performance Analysis of Communications in Static Interconnection Networks | Dikran S. Meliksetian {Dikran S. Meliksetian Dblpfhxehgc}; C. Y. Roger Chen {C. Y. Roger Chen Dblpidxdgcj}
+@poster Characterization of Database Access Skew in a Transaction Processing Environment | Asit Dan {Asit Dan Dblpfixbcba}; Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}; Jen-Yao Chung {Jen-Yao Chung Dblpbdxgei}
+@poster Xprof: Profiling the Execution of X Window Programs | Aloke Gupta {Aloke Gupta Dblpfcxcdeb}; Wen-mei W. Hwu {Wen-mei W. Hwu Dblpadxegda}
+@poster Elevator-Type Polling Systems | Ruth Shoham {Ruth Shoham Dblpbgxddei}; Uri Yechiali {Uri Yechiali Dblpehxgagi}
+@poster Parallel Simulation of Stochastic Petri Nets Using Recurrence Equations | François Baccelli {François Baccelli Dblpbxfrancoisbaccelli}; Miguel Canales {Miguel Canales Dblpjbxfbcd}
+@poster Modelling and Performances Analysis of a Parallel Theorem Prover | Manfred R. Jobmann {Manfred R. Jobmann Dblpjexgiha}; Johann Schumann {Johann Schumann Dblpsxjohannschumann}

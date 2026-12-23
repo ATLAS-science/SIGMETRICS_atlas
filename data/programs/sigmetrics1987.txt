@@ -1,0 +1,31 @@
+# SIGMETRICS 1987
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A View of Database System Performance Measures | Jim Gray {Jim Gray Dblpgxjimgray}
+A Performance Comparison of Multi-Micro and Mainframe Database Architectures | Philip Heidelberger {Philip Heidelberger Dblphxphilipheidelberger}; M. Seetha Lakshmi {M. Seetha Lakshmi Dblpjaxecjh}
+Packet Routing Algorithms for Integrated Switching Networks | Daniel A. Reed {Daniel A. Reed Dblpihxcbab}; Chong-kwon Kim {Chong-kwon Kim Dblpkxchongkwonkim}
+Performance of the Expressnet with Voice/Data Traffic | Timothy A. Gonsalves {Timothy A. Gonsalves Dblpbcxghae}; Fouad A. Tobagi {Fouad A. Tobagi Dblptxfouadatobagi}
+Analysis of the Resequencing Delay for M/M/m Systems | Subhash C. Agrawal {Subhash C. Agrawal Dblpedxbggi}; Ravi Ramaswamy {Ravi Ramaswamy Dblpebxfcc}
+Parallel Discrete Event Simulation: A Shared Memory Approach | Daniel A. Reed {Daniel A. Reed Dblpihxcbab}; Allen D. Malony {Allen D. Malony Dblpdfxehgb}; Bradley D. McCredie {Bradley D. McCredie Dblpcfxdaii}
+A Close Look at Vector Performance of Register-to-Register Vector Computers and a New Model | Ingrid Y. Bucher {Ingrid Y. Bucher Dblpjixfgid}; Margaret L. Simmons {Margaret L. Simmons Dblpihxdgbd}
+Memory Access Patterns of Parallel Scientific Programs | Frederica Darema {Frederica Darema Dblpgfxfcbd}; Gregory F. Pfister {Gregory F. Pfister Dblpfjxebai}; Kimming So {Kimming So Dblphhxgdcc}
+Disk Scheduling in System V | Robert Geist {Robert Geist Dblpgxrobertgeist}; Robert G. Reynolds {Robert G. Reynolds Dblpdexehbc}; Eve Pittard {Eve Pittard Dblpjbxdhfd}
+Multi-Disk Management Algorithms | Miron Livny {Miron Livny Dblplxmironlivny}; Setrag Khoshafian {Setrag Khoshafian Dblpbexggdf}; Haran Boral {Haran Boral Dblphfxcfgc}
+A Unified Operational Treatment of RPS Reconnect Delays | Jeffrey P. Buzen {Jeffrey P. Buzen Dblpfexbibb}; Annie W. Shum {Annie W. Shum Dblpcaxcjbj}
+Performance Analysis of Parallel Processing Systems | Randolph D. Nelson {Randolph D. Nelson Dblpeexdgih}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}; Asser N. Tantawi {Asser N. Tantawi Dblpfhxcbbg}
+Reduced Distance Routing in Single-Stage Shuffle-Exchange Interconnection Networks | Xiao-Nan Tan {Xiao-Nan Tan Dblpecxbbbh}; Kenneth C. Sevcik {Kenneth C. Sevcik Dblpsxkennethcsevcik}
+Queueing Delays in Buffered Multistage Interconnection Networks | Christos Bouras {Christos Bouras Dblpbxchristosbouras}; John D. Garofalakis {John D. Garofalakis Dblpbjxdbdf}; Paul G. Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}; Vassilis Triantafillou {Vassilis Triantafillou Dblpdaxddj}
+Performance Through Memory | Hector Garcia-Molina {Hector Garcia-Molina Dblpgxhgarciamolina}; Arvin Park {Arvin Park Dblpfjxgdhi}; Lawrence R. Rogers {Lawrence R. Rogers Dblpifxeicg}
+Predicting Performance of Concurrency Control Designs | Michael J. Jipping {Michael J. Jipping Dblpagxgedh}; Ray Ford {Ray Ford Dblpibxccdb}
+Performance Analysis of a Fault Detection Scheme in Multiprocessor Systems | Anton T. Dahbura {Anton T. Dahbura Dblpaixdgd}; Krishan K. Sabnani {Krishan K. Sabnani Dblphjxhbi}; William J. Hery {William J. Hery Dblpgfxggbh}
+A Statistical Approach to Computer Performance Modeling | Michael A. Salsburg {Michael A. Salsburg Dblphgxgefj}
+Monit: A Performance Monitoring Tool for Parallel and Pseudo-Parallel Programs | Teemu Kerola {Teemu Kerola Dblpgixbdfd}; Herbert D. Schwetman {Herbert D. Schwetman Dblpbfxfej}
+Modeling the Software Architecture of a Prototype Parallel Machine | Marco Ajmone Marsan {Marco Ajmone Marsan Dblpmxmarcoajmonemarsan}; Gianfranco Balbo {Gianfranco Balbo Dblphaxegbh}; Giovanni Chiola {Giovanni Chiola Dblpcxgiovannichiola}; Gianni Conte {Gianni Conte Dblpeaxifi}
+A Workload Characterization Pipeline for Models of Parallel Systems | William Alexander {William Alexander Dblphbxfhi}; Tom W. Keller {Tom W. Keller Dblpaexcjb}; Ellen E. Boughter {Ellen E. Boughter Dblpcexfeeg}
+Transformation Between Different Levels of Workload Characterization for Capacity Planning | Ingrid M. Graf {Ingrid M. Graf Dblphjxcgfj}
+Performance Analysis of File Replication Schemes in Distributed Systems | Zuwang Ruan {Zuwang Ruan Dblpffxgcfe}; Walter F. Tichy {Walter F. Tichy Dblptxwalterftichy}
+Network Measurement of the VMTP Request-Response Protocol in the V Distributed System | David R. Cheriton {David R. Cheriton Dblpcxdrcheriton}; Carey L. Williamson {Carey L. Williamson Dblpgfxcjgg}
+Performance Evaluation of LAN Sorting Algorithms | Mohamed Salehmohamed {Mohamed Salehmohamed Dblpegxdchj}; Wo-Shun Luk {Wo-Shun Luk Dblplxwoshunluk}; Joseph G. Peters {Joseph G. Peters Dblppxjosephgpeters}
+Delay Analysis of a Window Tree Conflict Resolution Algorithm in a Local Area Network Environment | George C. Polyzos {George C. Polyzos Dblppxgcpolyzos}; Mart L. Molle {Mart L. Molle Dblpmxmartmolle}
+Some Conjectures on the Behavior of Acknowledgment-Based Transmission Control of Random Access Communication Channels | Scott Shenker {Scott Shenker Dblpdexffjd}
+The Effect of Channel-Exit Protocols on the Performance of Finite Population Random-Access Systems | Peter Mathys {Peter Mathys Dblpfdxbjaa}; Boi Faltings {Boi Faltings Dblpfxboifaltings}

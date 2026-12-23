@@ -1,0 +1,61 @@
+# SIGMETRICS 1993
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+@talk Parallel Simulation | Rassul Ayani {Rassul Ayani Dblpadxfhcd}
+A New Approach to I/O Performance Evaluation - Self-Scaling I/O Benchmarks, Predicted I/O Performance | Peter M. Chen {Peter M. Chen Dblpcxpetermchen}; David A. Patterson {David A. Patterson Dblppxdapatterson}
+Trace Driven Analysis of Write Caching Policies for Disks | Prabuddha Biswas {Prabuddha Biswas Dblphixdiic}; K. K. Ramakrishnan {K. K. Ramakrishnan Dblprxkkramakrishnan}; Don Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+@talk Properties and Analysis of Queueing Network Models with Finite Capacities | Simonetta Balsamo {Simonetta Balsamo Dblpicxgddc}
+Efficient Simulation of Caches under Optimal Replacement with Applications to Miss Characterization | Rabin A. Sugumar {Rabin A. Sugumar Dblpdcxcefb}; Santosh G. Abraham {Santosh G. Abraham Dblpabxgaeg}
+Cache Inclusion and Processor Sampling in Multiprocessor Simulations | Jacqueline Chame {Jacqueline Chame Dblpeexeebi}; Michel Dubois {Michel Dubois Dblpiaxbidgyb}
+The Wisconsin Wind Tunnel: Virtual Prototyping of Parallel Computers | Steven K. Reinhardt {Steven K. Reinhardt Dblprxstevenkreinhardt}; Mark D. Hill {Mark D. Hill Dblphxmarkdhill}; James R. Larus {James R. Larus Dblplxjamesrlarus}; Alvin R. Lebeck {Alvin R. Lebeck Dblplxarlebeck}; James C. Lewis {James C. Lewis Dblpghxfeah}; David A. Wood {David A. Wood Dblpwxdavidawood}
+@talk Performance Analysis and Optimization with the Power-Series Algorithm | J. P. C. Blanc {J. P. C. Blanc Dblpefxcjfj}
+The Influence of Random Delays on Parallel Execution Times | Vikram S. Adve {Vikram S. Adve Dblphixeedi}; Mary K. Vernon {Mary K. Vernon Dblpvxmarykvernon}
+The KSR1: Experimentation and Modeling of Poststore | Emilia Rosti {Emilia Rosti Dblpbexjgj}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}; Thomas D. Wagner {Thomas D. Wagner Dblpaexfddd}; Amy W. Apon {Amy W. Apon Dblpaxamywapon}; Lawrence W. Dowdy {Lawrence W. Dowdy Dblpdxlwdowdy}
+@talk Metropolitan Area Networks (MANs): Protocols, Modeling and Performance Evaluation | Marco Conti {Marco Conti Dblpbhxeicj}; Enrico Gregori {Enrico Gregori Dblpbcxbifj}; Luciano Lenzini {Luciano Lenzini Dblplxlucianolenzini}
+The Process-Flow Model: Examining I/O Performance from the System's Point of View | Gregory R. Ganger {Gregory R. Ganger Dblpgxgregoryrganger}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+An Analytic Performance Model of Disk Arrays | Edward K. Lee {Edward K. Lee Dblpdcxgiheyb}; Randy H. Katz {Randy H. Katz Dblpkxrandyhkatz}
+MEASURE+ - A Measurement-Based Dependability Analysis Package | Dong Tang {Dong Tang Dblpbhxghhi}; Ravishankar K. Iyer {Ravishankar K. Iyer Dblpixravishankarkiyer}
+@talk Multiprocessor and Distributed System Design: The Integration of Functional Specification and Performance Analysis Using Stochastic Process Algebras | Norbert Götz {Norbert Götz Dblpbcxegbf}; Ulrich Herzog {Ulrich Herzog Dblpdaxbbjg}; Michael Rettelbach {Michael Rettelbach Dblpiaxfcga}
+On the Sensitivity of Transient Solutions of Markov Models | A. V. Ramesh {A. V. Ramesh Dblphjxcfbe}; Kishor S. Trivedi {Kishor S. Trivedi Dblptxkishorstrivedi}
+Parallel Simulation of Markovian Queueing Networks Using Adaptive Uniformization | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Philip Heidelberger {Philip Heidelberger Dblphxphilipheidelberger}
+The Accuracy of Trace-Driven Simulations of Multiprocessors | Stephen R. Goldschmidt {Stephen R. Goldschmidt Dblpgexgbci}; John L. Hennessy {John L. Hennessy Dblphxjohnlhennessy}
+@talk Response Time Distributions in Queueing Network Models | Peter G. Harrison {Peter G. Harrison Dblphxpetergharrison}
+Processor Scheduling on Multiprogrammed, Distributed Memory Parallel Computers | Sanjeev Setia {Sanjeev Setia Dblpbaxcghg}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}; Satish K. Tripathi {Satish K. Tripathi Dblptxsatishktripathi}
+@talk Fast Simulation of Rare Events in Queueing and Reliability Models | Philip Heidelberger {Philip Heidelberger Dblphxphilipheidelberger}
+Performance Comparison of Thrashing Control Policies for Concurrent Mergesorts with Parallel Prefetching | Kun-Lung Wu {Kun-Lung Wu Dblpifxdfgg}; Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}; James Z. Teng {James Z. Teng Dblpjjxdbaa}
+A Markov-Modulated Bernoulli Process Approximation for the Analysis of Banyan Networks | Dikran S. Meliksetian {Dikran S. Meliksetian Dblpfhxehgc}; C. Y. Roger Chen {C. Y. Roger Chen Dblpidxdgcj}
+Modeling and Validation of the Real-Time Mach Scheduler | Hiroshi Arakawa {Hiroshi Arakawa Dblpdhxdajc}; Daniel I. Katcher {Daniel I. Katcher Dblpagxffe}; Jay K. Strosnider {Jay K. Strosnider Dblpeexcad}; Hideyuki Tokuda {Hideyuki Tokuda Dblpebxghj}
+@talk An Introduction to Modeling Dynamic Behavior with Time Series Analysis | Joseph L. Hellerstein {Joseph L. Hellerstein Dblpdcxcefj}
+ROBUST: A Hardware Solution to Real-Time Overload | Sanjoy K. Baruah {Sanjoy K. Baruah Dblpbxskbaruah}; Jayant R. Haritsa {Jayant R. Haritsa Dblphxjayantrharitsa}
+Efficient On-Line Processor Scheduling for a Class of IRIS (Increasing Reward with Increasing Service.) Real-Time Tasks | Jayanta K. Dey {Jayanta K. Dey Dblpdxjayantakdey}; James F. Kurose {James F. Kurose Dblpkxjamesfkurose}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}; C. M. Krishna {C. M. Krishna Dblpkxcmanikrishna}; Mahesh Girkar {Mahesh Girkar Dblpfixbdag}
+@talk Issues in Trace-Driven Simulation | David R. Kaeli {David R. Kaeli Dblpkxdavidrkaeli}
+Analysis of Superposition of Streams into a Cache Buffer | Robert J. T. Morris {Robert J. T. Morris Dblpeaxceia}
+Analyzing Multiprocessor Cache Behavior Through Data Reference Modeling | Jory Tsai {Jory Tsai Dblpbdxdjeb}; Anant Agarwal {Anant Agarwal Dblpaxaagarwal}
+@talk Maximum Entropy Analysis of Queueing Network Models | Demetres D. Kouvatsos {Demetres D. Kouvatsos Dblpifxdhig}
+Effectiveness of Trace Sampling for Performance Debugging Tools | Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}; Anoop Gupta {Anoop Gupta Dblpgxanoopgupta}; Thomas E. Anderson {Thomas E. Anderson Dblpaxthomaseanderson}
+@poster Hybrid Technique for Simulating High Bandwidth Delay Computer Networks | Jong Suk Ahn {Jong Suk Ahn Dblpecxggfb}; Peter B. Danzig {Peter B. Danzig Dblpdxpeterbdanzig}; Deborah Estrin {Deborah Estrin Dblpexdeborahestrin}; Brenda Timmerman {Brenda Timmerman Dblpccxdbda}
+@poster An Analysis of the Information Content of Address and Data Reference Streams | Jeffrey C. Becker {Jeffrey C. Becker Dblpiixfdhe}; Arvin Park {Arvin Park Dblpfjxgdhi}
+@poster An Evaluation of Alternative Virtual Replication Strategies for Continuous Retrieval of Multimedia Data | Shahram Ghandeharizadeh {Shahram Ghandeharizadeh Dblpgxsghandeharizadeh}; Luis Ramos {Luis Ramos Dblpgexcfad}
+@poster A Summary of TCP/IP Networking Software Performance for the DECstation 5000 | Jonathan S. Kay {Jonathan S. Kay Dblpchxgbhc}; Joseph Pasquale {Joseph Pasquale Dblppxjpasquale}
+@poster Asynchronous Analysis of Parallel Dynamic Programming | Gary Lewandowski {Gary Lewandowski Dblpdexchie}; Anne Condon {Anne Condon Dblpcxannecondon}; Eric Bach {Eric Bach Dblpbxericbach}
+@poster Evaluation of Load Sharing in HARTS while Considering Message Routing and Broadcasting | Kang G. Shin {Kang G. Shin Dblpsxkanggshin}; Chao-Ju Hou {Jennifer C. Hou Dblphxjenniferchou}
+@poster Benefits of Cache-Affinity Scheduling in Shared-Memory Multiprocessors: A Summary | Josep Torrellas {Josep Torrellas Dblptxjoseptorrellas}; Andrew Tucker {Andrew Tucker Dblphdxbjca}; Anoop Gupta {Anoop Gupta Dblpgxanoopgupta}
+@poster A Composite Modelling Approach to Software Performance Measurement | Vidar Vetland {Vidar Vetland Dblpefxbafa}; Peter H. Hughes {Peter H. Hughes Dblphxpeterhhughes}; Arne Sølvberg {Arne Sølvberg Dblpsxasolvberg}
+@poster Approximate Mean Value Analysis of Interconnection Networks with Deflection Routing | David B. Wagner {David B. Wagner Dblpdgxdaic}
+@poster Optimizing File Transfer Response Time Using the Loss-Load Curve Congestion Control Mechanism | Carey L. Williamson {Carey L. Williamson Dblpgfxcjgg}
+@talk Performance Modeling Using DSPNexpress | Christoph Lindemann {Christoph Lindemann Dblplxchristophlindemann}
+@talk Relaxation for Massively Parallel Discrete Event Simulation | Boris D. Lubachevsky {Boris D. Lubachevsky Dblpfjxfbfg}
+@talk The BMAP/G/1 QUEUE: A Tutorial | David M. Lucantoni {David M. Lucantoni Dblpiexecb}
+@talk An Overview of Tes Processes and Modeling Methodology | Benjamin Melamed {Benjamin Melamed Dblpajxcige}
+@talk Performance Engineering of Client-Server Systems | C. Murray Woodside {C. Murray Woodside Dblpwxcmurraywoodside}
+@talk Queueing Networks with Finite Capacities | Raif O. Onvural {Raif O. Onvural Dblpghxedc}
+@talk Real Time Systems: A Tutorial | Fabio Panzieri {Fabio Panzieri Dblpghxgecc}; Renzo Davoli {Renzo Davoli Dblpcexeba}
+@talk Performance Instrumentation Techniques for Parallel Systems | Daniel A. Reed {Daniel A. Reed Dblpihxcbab}
+@talk A Survey of Bottleneck Analysis in Closed Networks of Queues | Paul J. Schweitzer {Paul J. Schweitzer Dblpjjxbddh}; Giuseppe Serazzi {Giuseppe Serazzi Dblpdbxcihi}; Marco Broglia {Marco Broglia Dblpdjxbeje}
+@talk Software Performance Engineering | Connie U. Smith {Connie U. Smith Dblpicxgeef}
+@talk Performance Measurement Using System Monitors | Erwin M. Thurner {Erwin M. Thurner Dblpbbxgdhd}
+@talk Providing Quality of Service Packet Switched Networks | Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+@talk Dependability and Performability Analysis | Kishor S. Trivedi {Kishor S. Trivedi Dblptxkishorstrivedi}; Gianfranco Ciardo {Gianfranco Ciardo Dblpcxgianfrancociardo}; Manish Malhotra {Manish Malhotra Dblpbhxggfg}; Robin A. Sahner {Robin A. Sahner Dblpacxbdee}
+@talk Architectures and Algorithms for Digital Multimedia On-Demand Servers | P. Venkat Rangan {P. Venkat Rangan Dblprxpvrangan}
+@talk Analysis and Control of Poling Systems | Uri Yechiali {Uri Yechiali Dblpehxgagi}
+@talk Modeling and Analysis of Transaction Processing Systems | Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}

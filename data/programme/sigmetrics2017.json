@@ -1,0 +1,407 @@
+{
+ "year": 2017,
+ "source": "https://www.sigmetrics.org/sigmetrics2017/schedule.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Online Optimization for Markets and the Cloud: Theory and Practice",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "On Gradient-Based Optimization: Accelerated, Distributed, Asynchronous and Stochastic",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Delay Scalings and Mean-Field Limits in Networked Systems",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Matrix Factorization at the Frontier of Non-convex Optimizations: Abstract for SIGMETRICS 2017 Rising Star Award Talk",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Load Balancing Among Switches and Caches",
+   "chairs": [
+    "Philippe Robert {Philippe Robert Dblpjhxhdg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Low-Complexity Approach to Distributed Cooperative Caching with Geographic Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Service Elasticity in Large-Scale Distributed Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Queue-Proportional Sampling: A Better Approach to Crossbar Scheduling for Input-Queued Switches",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Algorithms for Massive Processing Applications",
+   "chairs": [
+    "Y. C. Tay {Y. C. Tay Dblptxyctay}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hieroglyph: Locally-Sufficient Graph Processing via Compute-Sync-Merge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Simple Yet Effective Balanced Edge Partition Model for Parallel Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Overcommitment in Cloud Services Bin packing with Chance Constraints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Assessing Vulnerability of Large Networks",
+   "chairs": [
+    "Adam Wierman {Adam Wierman Dblpfgxeeeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Investigation of the 2016 Linux TCP Stack Vulnerability at Scale",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing and Modeling Patching Practices of Industrial Control Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Security Game with Non-additive Utilities and Multiple Attacker Resources",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Analysis of Very Large Systems",
+   "chairs": [
+    "Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Stein's Method for Mean-Field Approximations in Light and Heavy Traffic Regimes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Expected Values Estimated via Mean-Field Approximation are 1/N-Accurate: Extended Abstract",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis of a Stochastic Model of Replication in Large Distributed Storage Systems: A Mean-Field Approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Towards Efficient and Durable Storage",
+   "chairs": [
+    "Bhuvan Urgaonkar {Bhuvan Urgaonkar Dblpgbxgeda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Understanding Reduced-Voltage Operation in Modern DRAM Devices: Experimental Characterization, Analysis, and Mechanisms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Data Longevity for Enhancing the Lifetime of Flash-based Storage Class Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design-Induced Latency Variation in Modern DRAM Chips: Characterization, Analysis, and Latency Reduction Mechanisms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "New Design for Large Network Applications",
+   "chairs": [
+    "Anshul Gandhi {Anshul Gandhi Dblpgcxcead}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hadoop on Named Data Networking: Experience and Results",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Burstable Instances in the Public Cloud: Why, When and How?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dandelion: Redesigning the Bitcoin Network for Anonymity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resource Allocation & Economics",
+   "chairs": [
+    "Lei Ying {Lei Ying Dblpchxeibi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Portfolio-driven Resource Management for Transient Cloud Servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Posted Prices for Online Cloud Resource Allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Optimal Two-Sided Pricing of Congested Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analyzing and Controlling Network Interaction",
+   "chairs": [
+    "Nicolas Gast {Nicolas Gast Dblpgexedgh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Outward Influence and Cascade Size Estimation in Billion-scale Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating Performance Inference over Closed Systems by Asymptotic Methods",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quality and Cost of Deterministic Network Calculus: Design and Evaluation of an Accurate and Fast Analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Accurate and Efficient Performance Measurement",
+   "chairs": [
+    "Giuliano Casale {Giuliano Casale Dblpbgxcdgf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Case Study in Power Substation Network Dynamics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Persistent Spread Measurement for Big Network Data Based on Register Intersection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deconstructing the Energy Consumption of the Mobile Page Load",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Posters",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Fluid-Model-Based Car Routing for Modern Ridesharing Systems",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "On the Capacity Requirement for Arbitrary End-to-End Deadline and Reliability Guarantees in Multi-hop Networks",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Why \"Some\" Like It Hot Too: Thermal Attack on Data Centers",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Incentivizing Reliable Demand Response with Customers' Uncertainties and Capacity Planning",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "A Study on Performance and Power Efficiency of Dense Non-Volatile Caches in Multi-Core Systems",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Pseudo-Separation for Assessment of Structural Vulnerability of a Network",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Optimizing Speculative Execution of Deadline-Sensitive Jobs in Cloud",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "A Spot Capacity Market to Increase Power Infrastructure Utilization in Multi-Tenant Data Centers",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Hour-Ahead Offering Strategies in Electricity Market for Power Producers with Storage and Intermittent Supply",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Scheduling Coflows in Datacenter Networks: Improved Bound for Total Weighted Completion Time",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Characterizing 3D Floating Gate NAND Flash",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "ECF: An MPTCP Path Scheduler to Manage Heterogeneous Paths",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Simplex Queues for Hot-Data Download",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "An Empirical Analysis of Facebook's Free Basics",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Multipath TCP on a VANET: A Performance Study",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "A Fast, Small, and Dynamic Forwarding Information Base",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "HFTraC: High-Frequency Traffic Control",
+     "authors": [],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Adaptive TTL-Based Caching for Content Delivery",
+     "authors": [],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Stein's Method for Steady-State Approximations: Error Bounds and Engineering Solutions",
+     "authors": [
+      "Jim Dai {Jian Gang Dai Dblphjxejhd}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Security Economics: From Game Theory to Field Measurements",
+     "authors": [
+      "Nicolas Christin {Nicolas Christin Dblpcxnicolaschristin}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Routing, Scheduling, and Networking in Data Centers",
+     "authors": [
+      "R. Srikant {R. Srikant Dblpsxrsrikant}",
+      "Weina Wang {Weina Wang Dblpiixccaa}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Routing Money, Not Packets: A Tutorial on Internet Economics",
+     "authors": [],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpjhxhdg": "97/736",
+  "Dblptxyctay": "t/YCTay",
+  "Dblpfgxeeeh": "56/4447",
+  "Dblpabxdjgh": "01/3967",
+  "Dblpgbxgeda": "61/6430",
+  "Dblpgcxcead": "62/2403",
+  "Dblpchxeibi": "27/4818",
+  "Dblpgexedgh": "64/4367",
+  "Dblpbgxcdgf": "16/2365",
+  "Dblphjxejhd": "79/4973",
+  "Dblpcxnicolaschristin": "c/NicolasChristin",
+  "Dblpsxrsrikant": "s/RSrikant",
+  "Dblpiixccaa": "88/2200"
+ }
+}

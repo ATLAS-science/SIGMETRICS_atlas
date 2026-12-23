@@ -1,0 +1,29 @@
+# SIGMETRICS 1981
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Designing systems for performance | James C. Browne {James C. Browne Dblpbdxbacc}
+A Method for Adaptive Performance Improvement of Operating Systems | David S. Reiner {David S. Reiner Dblpbdxbjah}; Tad B. Pinkerton {Tad B. Pinkerton Dblpadxcbic}
+On the VAX/VMS Time-Critical Process Scheduling | Yung-Terng Wang {Yung-Terng Wang Dblpfaxeijc}
+Evaluation of Concurrent Physical Data Base Reorganization Through Simulation Modeling | Lars Söderlund {Lars Söderlund Dblphfxehdj}
+@talk Analytic Modelling of Disk I/O Subsystems: A Tutorial | Edward D. Lazowska {Edward D. Lazowska Dblplxedlazowska}; John Zahorjan {John Zahorjan Dblpzxjzahorjan}
+A Model of Univac 1100/ 42 Swapping | Lawrence W. Dowdy {Lawrence W. Dowdy Dblpdxlwdowdy}; Hans J. Breitenlohner {Hans J. Breitenlohner Dblpeexbjid}
+Segmented FIFO Page Replacement | Rollins Turner {Rollins Turner Dblpfgxcfbd}; Henry M. Levy {Henry M. Levy Dblplxhenrymlevy}
+A Generative Model of Working Set Dynamics | Domenico Ferrari {Domenico Ferrari Dblpjixcfia}
+Balanced Job Bound Analysis of Queueing Networks | John Zahorjan {John Zahorjan Dblpzxjzahorjan}; Kenneth C. Sevcik {Kenneth C. Sevcik Dblpsxkennethcsevcik}; Derek L. Eager {Derek L. Eager Dblpfaxfdbe}; Bruce Galler {Bruce Galler Dblpiexdhad}
+SCAT: A Heuristic Algorithm for Queueing Network Models of Computing Systems | Doug Neuse {Doug Neuse Dblpjfxegca}; K. Mani Chandy {K. Mani Chandy Dblpcxkmanichandy}
+The Solution of Separable Queueing Network Models Using Mean Value Analysis | John Zahorjan {John Zahorjan Dblpzxjzahorjan}; Eugene Wong {Eugene Wong Dblpjfxcige}
+Aggregation of Station in Queueing Network Models of Multiprogrammed Computers | Alexander Thomasian {Alexander Thomasian Dblptxalexanderthomasian}; Behzad Nadji {Behzad Nadji Dblpifxbchh}
+An Iterative Method for the Exact Solution of Coxian Queueing Networks | S. L. Dodd {S. L. Dodd Dblpbbxeiid}; David F. McAllister {David F. McAllister Dblphbxchbb}; William J. Stewart {William J. Stewart Dblpiixeijd}
+@talk Computer System Models: An Introduction | Herbert D. Schwetman {Herbert D. Schwetman Dblpbfxfej}
+Performance Evaluation: Experimental Computer Science at its Best | Peter J. Denning {Peter J. Denning Dblpdxpjdenning}
+Structure and Application of a Measurement Tool-Sampler/3000 | Abbas Rafii {Abbas Rafii Dblpabxgfhj}
+An Event Trace Monitor for the VAX 11/780 | Stephen Tolopka {Stephen Tolopka Dblpeexfhib}
+A Log File Design for Analyzing Secondary Storage Occupancy | H. Pat Artis {H. Pat Artis Dblpegxebgc}
+The Effects of Solid State Paging Devices in a Large Time-Sharing System | John Sanguinetti {John Sanguinetti Dblpgaxgdjd}
+Virtual Machine-Based Simulation of Distributed Computing and Network Computing | Richard T. Wang {Richard T. Wang Dblpaaxfae}; James C. Browne {James C. Browne Dblpbdxbacc}
+A Combined Evaluation of Performance and Reliability for Degradable Systems | Ragnar Huslende {Ragnar Huslende Dblpjdxgief}
+The Method of Surrogate Delays: Simultaneous Resource Possession in Analytic Models of Computer Systems | Patricia A. Jacobson {Patricia A. Jacobson Dblpicxebef}; Edward D. Lazowska {Edward D. Lazowska Dblplxedlazowska}
+Approximate Analytic Models of Arbiters | Patricia A. Jacobson {Patricia A. Jacobson Dblpicxebef}
+Performance of Cache-Based Multiprocessors | Faye A. Briggs {Faye A. Briggs Dblpijxdbbj}; Michel Dubois {Michel Dubois Dblpiaxbidgyb}
+A Queueing Network Approach to the Module Allocation Problem in Distributed Systems | Raymond M. Bryant {Raymond M. Bryant Dblpefxedej}; Jonathan R. Agre {Jonathan R. Agre Dblpibxdjjf}
+Analytical Models for an Ethernet-Like Local Area Network Link | Madhav V. Marathe {Madhav V. Marathe Dblpfcxjjb}; Sujit Kumar {Sujit Kumar Dblpbjxcccc}

@@ -1,0 +1,20 @@
+# SIGMETRICS 1973
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Page size in demand-paging systems | Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}; Paolo Tiberio {Paolo Tiberio Dblptxpaolotiberio}; J. C. A. Boekhorst {J. C. A. Boekhorst Dblpejxfhgh}
+Performance of an I/O channel with multiple paging drums | Samuel H. Fuller {Samuel H. Fuller Dblpbbxejcc}
+An analytic model of the HASP execution task monitor | Jon C. Strauss {Jon C. Strauss Dblpbexegjh}
+Resource demanded paging and dispatching to optimize resource utilization in an operating system | T. Clark Pewitt {T. Clark Pewitt Dblpeaxbfce}; Stanley Y. W. Su {Stanley Y. W. Su Dblpsxstanleyywsu}
+A performance analysis of multiple channel controllers | Alan Jay Smith {Alan Jay Smith Dblpsxalanjaysmith}
+Throughput analysis of multiprogrammed virtual-memory computer systems | Akira Sekino {Akira Sekino Dblpagxgbge}
+Application of the diffusion approximation to queuing networks | Hisashi Kobayashi {Hisashi Kobayashi Dblpjexiej}
+A virtual evaluation tool for a system having a virtualizeable processor | M. J. Bennett {M. J. Bennett Dblpdbgxeage}
+Using business concepts to evaluate large multi-level business systems: some applied techniques | Stephen R. Ruth {Stephen R. Ruth Dblpeexgigb}
+A measure for the quantity of computation | R. T. Rozwadowski {R. T. Rozwadowski Dblpdbgxedig}; Kenneth W. Kolence {Kenneth W. Kolence Dblpjjxehab}
+An answer to a user's plea? | David E. Morgan {David E. Morgan Dblpbjxdfai}; J. A. Campbell {J. A. Campbell Dblpdjxhach}
+Synthetically generated performance test loads for operating systems | Brian W. Kernighan {Brian W. Kernighan Dblpkxbwkernighan}; P. A. Hamilton {P. A. Hamilton Dblpgexchbf}
+Evaluating computing system changes by means of regression models | Gerald Waldbaum {Gerald Waldbaum Dblpegxeig}
+Measuring and modelling man-computer interaction | Marshall D. Abrams {Marshall D. Abrams Dblpjjxchbc}; George E. Lindamood {George E. Lindamood Dblpegxbdcb}; Thomas N. Pyke Jr. {Thomas N. Pyke Jr. Dblphgxeaf}
+A sensor-based programmed monitor system | Gary J. Silverman {Gary J. Silverman Dblpeixbjge}; R. N. Sauer {R. N. Sauer Dblpdbgxebgi}
+AMS: A software monitor for performance evaluation and system control | Madeline J. Bauer {Madeline J. Bauer Dblpdaaxiajh}; John W. McCredie {John W. McCredie Dblpbhdxejch}
+A computer architecture for system performance monitoring | Edmund L. Burke {Edmund L. Burke Dblpbhexiegg}

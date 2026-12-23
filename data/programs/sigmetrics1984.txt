@@ -1,0 +1,25 @@
+# SIGMETRICS 1984
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Recent Progress in the Performance Evaluation of Fundamental Allocation Algorithms | Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}
+On the Foundations of Artificial Workload Design | Domenico Ferrari {Domenico Ferrari Dblpjixcfia}
+Parameter Interdependencies of File Placement Models in a Unix System | Alfredo de J. Perez-Davila {Alfredo de J. Perez-Davila Dblpjcxdbji}; Lawrence W. Dowdy {Lawrence W. Dowdy Dblpdxlwdowdy}
+A Measure of Program Locality and Its Application | Richard B. Bunt {Richard B. Bunt Dblpcfxdaid}; Jennifer M. Murphy {Jennifer M. Murphy Dblpggxgjfi}; Shikharesh Majumdar {Shikharesh Majumdar Dblphjxefhh}
+Improved Lineariser Methods for Queueing Networks with Queue Dependent Centres | Anthony E. Krzesinski {Anthony E. Krzesinski Dblpjcxcgie}; J. Greyling {J. Greyling Dblpcjxffha}
+Incorporating Load Dependent Servers in Approximate Mean Value Analysis | John Zahorjan {John Zahorjan Dblpzxjzahorjan}; Edward D. Lazowska {Edward D. Lazowska Dblplxedlazowska}
+Response Time Preservation: A General Technique for Developing Approximate Algorithms for Queueing Networks | Subhash C. Agrawal {Subhash C. Agrawal Dblpedxbggi}; Jeffrey P. Buzen {Jeffrey P. Buzen Dblpfexbibb}; Annie W. Shum {Annie W. Shum Dblpcaxcjbj}
+Evaluation of Parallel Execution of Program Tree Structures | Ph. Mussi {Ph. Mussi Dblphbxbbgf}; Philippe Nain {Philippe Nain Dblpjcxgaec}
+Program Optimization for a Pipelined Machine: A Case Study | John Sanguinetti {John Sanguinetti Dblpgaxgdjd}
+Performance of a DECnet Based Disk Block Server | Rollins Turner {Rollins Turner Dblpfgxcfbd}; Jeffrey Schriesheim {Jeffrey Schriesheim Dblpjcxeaea}; Indrajit Mitra {Indrajit Mitra Dblpbhxffj}
+Throughput-Delay Characteristics and Stability Considerations of the Access Channel in a Mobile Telephone System | Bengt Stavenow {Bengt Stavenow Dblpehxeceg}
+Processor Queueing Disciplines in Distributed Systems | Elizabeth Williams {Elizabeth Williams Dblpfhxbcbb}
+Convolutional Bound Hierarchies | Lindsey E. Stephens {Lindsey E. Stephens Dblpgdxcgga}; Lawrence W. Dowdy {Lawrence W. Dowdy Dblpdxlwdowdy}
+A New 'Building Block' for Performance Evaluation of Queueing Networks with Finite Buffers | Rajan Suri {Rajan Suri Dblpaaxgaaf}; Gregory W. Diehl {Gregory W. Diehl Dblpjdxbcce}
+A Simple Analysis of Exclusive and Shared Lock Contention in a Database System | Stephen S. Lavenberg {Stephen S. Lavenberg Dblpgfxddhb}
+A Modeling Methodology for Sizing a Computer Based System in a Netted Environment | S. T. Becker {S. T. Becker Dblpfjxcaid}; Kiran M. Rege {Kiran M. Rege Dblpegxddjf}; Bhaskar Sengupta {Bhaskar Sengupta Dblpicxgfgi}
+An Experimental Investigation of Scheduling Strategies for UNIX | Darwyn R. Peachey {Darwyn R. Peachey Dblpfbxbha}; Richard B. Bunt {Richard B. Bunt Dblpcfxdaid}; Carey L. Williamson {Carey L. Williamson Dblpgfxcjgg}; Tim Brecht {Tim Brecht Dblpbxtimbrecht}
+Performance Evaluation of Isolated and Interconnected Token-Bus Local Area Networks | Daniel A. Menascé {Daniel A. Menascé Dblpmxdamenasce}; Leonardo Lellis P. Leite {Leonardo Lellis P. Leite Dblpjjxddib}
+A Unified Approach to Scan Time Analysis of Token Rings and Polling Networks | Subhash C. Agrawal {Subhash C. Agrawal Dblpedxbggi}; Jeffrey P. Buzen {Jeffrey P. Buzen Dblpfexbibb}; Ashok K. Thareja {Ashok K. Thareja Dblpigxcfgc}
+Efficient Approximation for Models of Multiprogramming with Shared Domains | Alexandre Brandwajn {Alexandre Brandwajn Dblpbcxcfjb}; William M. McCormack {William M. McCormack Dblpeaxbhbi}
+The Response Times of Priority Classes Under Preemptive Resume in M/G/m Queues | Andre B. Bondi {Andre B. Bondi Dblphaxcjj}; Jeffrey P. Buzen {Jeffrey P. Buzen Dblpfexbibb}
+Analysis of Queueing Network Models with Population Size Constraints and Delayed Blocked Customers | Alexander Thomasian {Alexander Thomasian Dblptxalexanderthomasian}; Paul F. Bay {Paul F. Bay Dblpddxffei}

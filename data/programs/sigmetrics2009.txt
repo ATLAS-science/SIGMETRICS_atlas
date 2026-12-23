@@ -1,0 +1,76 @@
+# SIGMETRICS 2009
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://www.sigmetrics.org/conferences/sigmetrics/2009/program.shtml (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 48 papers of the proceedings placed in their sessions, 11 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   The posters were printed in Performance Evaluation Review 37(2).
+@session Keynotes and award talks | 
+@keynote Windows Performance | Michael Fortin
+@keynote Where Does the Power Go in High-Scale Data Centers? | James Hamilton {James R. Hamilton Dblphxjamesrhamilton}
+@invited Resource Pooling, Proportional Fairness and Product Form (Achievement Award talk) | Frank Kelly {Frank P. Kelly Dblpeexcbcj}
+@session Security | Jia Wang {Jia Wang Dblpfixgcjjyb}
+Efficient control of epidemics over random networks | Marc Lelarge {Marc Lelarge Dblpcbxegc}
+Botnet spam campaigns can be long lasting: evidence, implications, and analysis | Abhinav Pathak {Abhinav Pathak Dblpicxcdid}; Feng Qian {Feng Qian Dblpfexehgyb}; Y. Charlie Hu {Y. Charlie Hu Dblpjdxij}; Zhuoqing Morley Mao {Zhuoqing Morley Mao Dblpjbxfie}; Supranamaya Ranjan {Supranamaya Ranjan Dblphbxbdbg}
+Inferring undesirable behavior from P2P traffic analysis | Ruben Torres {Ruben Torres Dblpddxceh}; Mohammad Y. Hajjat {Mohammad Y. Hajjat Dblpgcxhagb}; Sanjay G. Rao {Sanjay G. Rao Dblprxsanjaygrao}; Marco Mellia {Marco Mellia Dblpbixgdbg}; Maurizio M. Munafò {Maurizio M. Munafò Dblpgfxegef}
+@session Traffic Analysis | Carey Williamson {Carey L. Williamson Dblpgfxcjgg}
+Redundancy in network traffic: findings and implications | Ashok Anand {Ashok Anand Dblpjgxdeig}; Chitra Muthukrishnan {Chitra Muthukrishnan Dblpfixhagc}; Aditya Akella {Aditya Akella Dblpaxadityaakella}; Ramachandran Ramjee {Ramachandran Ramjee Dblpjhxbbh}
+Unveiling core network-wide communication patterns through application traffic activity graph decomposition | Yu Jin {Yu Jin Dblpagxgbheyb}; Esam Sharafuddin {Esam Sharafuddin Dblpdhxddbc}; Zhi-Li Zhang {Zhi-Li Zhang Dblpahxfjaf}
+On the treeness of internet latency and bandwidth | Venugopalan Ramasubramanian {Venugopalan Ramasubramanian Dblpifxecfa}; Dahlia Malkhi {Dahlia Malkhi Dblpmxdahliamalkhi}; Fabian Kuhn {Fabian Kuhn Dblpcgxfecg}; Mahesh Balakrishnan {Mahesh Balakrishnan Dblpbxmbalakrishnan}; Archit Gupta {Archit Gupta Dblpacxcagb}; Aditya Akella {Aditya Akella Dblpaxadityaakella}
+@session Computing and Switching | Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}
+Topological transformation approaches to optimizing TCAM-based packet classification systems | Chad R. Meiners {Chad R. Meiners Dblpebxbbcg}; Alex X. Liu {Alex X. Liu Dblplxalexxliu}; Eric Torng {Eric Torng Dblptxerictorng}
+Reference-driven performance anomaly identification | Kai Shen {Kai Shen Dblpiaxbecc}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}; Chuanpeng Li {Chuanpeng Li Dblpcixdahg}; Xin Li {Xin Li Dblpajxbdgf}
+Node weighted scheduling | Gagan Raj Gupta {Gagan Raj Gupta Dblpcaxigayb}; Sujay Sanghavi {Sujay Sanghavi Dblpgjxejbb}; Ness B. Shroff {Ness B. Shroff Dblpghxbjjb}
+@session Wireless Networks | Adam Wierman {Adam Wierman Dblpfgxeeeh}
+The age of gossip: spatial mean field regime | Augustin Chaintreau {Augustin Chaintreau Dblpejxffdc}; Jean-Yves Le Boudec {Jean-Yves Le Boudec Dblplxjyleboudec}; Nikodin Ristanovic {Nikodin Ristanovic Dblpdhxhagc}
+Scheduling in multi-channel wireless networks: rate function optimality in the small-buffer regime | Shreeshankar Bodas {Shreeshankar Bodas Dblpdjxbcee}; Sanjay Shakkottai {Sanjay Shakkottai Dblpgbxefjg}; Lei Ying {Lei Ying Dblpchxeibi}; R. Srikant {R. Srikant Dblpsxrsrikant}
+Network adiabatic theorem: an efficient randomized protocol for contention resolution | Shreevatsa Rajagopalan {Shreevatsa Rajagopalan Dblpebxcfie}; Devavrat Shah {Devavrat Shah Dblphdxdiib}; Jinwoo Shin {Jinwoo Shin Dblpdbxhagc}
+@session Power Management | Rudesindo Nunez Queija {R. Núñez Queija Dblpqxrnunezqueija}
+Dynamic data compression in multi-hop wireless networks | Abhishek B. Sharma {Abhishek B. Sharma Dblpbdhxihdc}; Leana Golubchik {Leana Golubchik Dblpgxleanagolubchik}; Ramesh Govindan {Ramesh Govindan Dblpgxrameshgovindan}; Michael J. Neely {Michael J. Neely Dblpnxmichaeljneely}
+Optimal power allocation in server farms | Anshul Gandhi {Anshul Gandhi Dblpgcxcead}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}; Rajarshi Das {Rajarshi Das Dblpbfxccag}; Charles Lefurgy {Charles Lefurgy Dblpdhxgiad}
+Evaluating the impact of job scheduling and power management on processor lifetime for chip multiprocessors | Ayse K. Coskun {Ayse K. Coskun Dblphjxdjef}; Richard D. Strong {Richard D. Strong Dblpbcxhagd}; Dean M. Tullsen {Dean M. Tullsen Dblptxdeanmtullsen}; Tajana Simunic Rosing {Tajana Simunic Rosing Dblpsxtajanasimunic}
+@session Memory and Storage | Arif Merchant {Arif Merchant Dblpeaxdcje}
+Understanding intrinsic characteristics and system implications of flash memory based solid state drives | Feng Chen {Feng Chen Dblpcbxdaehyf}; David A. Koufaty {David A. Koufaty Dblpeexbfbh}; Xiaodong Zhang {Xiaodong Zhang Dblpdhxedfgyb}
+DRAM errors in the wild: a large-scale field study | Bianca Schroeder {Bianca Schroeder Dblpsxbiancaschroeder}; Eduardo Pinheiro {Eduardo Pinheiro Dblpgfxgccb}; Wolf-Dietrich Weber {Wolf-Dietrich Weber Dblpcbxcfdi}
+Restrained utilization of idleness for transparent scheduling of background tasks | Ningfang Mi {Ningfang Mi Dblpadxehbi}; Alma Riska {Alma Riska Dblpiixeafj}; Xin Li {Xin Li Dblpajxbdgf}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}; Erik Riedel {Erik Riedel Dblprxerikriedel}
+@session Traffic Engineering | Jun Xu {Jun (Jim) Xu Dblpibxgfef}
+Neighbor-specific BGP: more flexible routing policies while improving global stability | Yi Wang {Yi Wang Dblpbhxccb}; Michael Schapira {Michael Schapira Dblpbfxfgde}; Jennifer Rexford {Jennifer Rexford Dblprxjenniferrexford}
+Delay tolerant bulk data transfers on the internet | Nikolaos Laoutaris {Nikolaos Laoutaris Dblpaexfdcg}; Georgios Smaragdakis {Georgios Smaragdakis Dblpiixgdff}; Pablo Rodriguez {Pablo Rodriguez Dblprxpablorodriguez}; Ravi Sundaram {Ravi Sundaram Dblpsxravisundaram}
+Cooperative content distribution and traffic engineering in an ISP network | Wenjie Jiang {Wenjie Jiang Dblpadxddjj}; Rui Zhang-Shen {Rui Zhang-Shen Dblpggxcafa}; Jennifer Rexford {Jennifer Rexford Dblprxjenniferrexford}; Mung Chiang {Mung Chiang Dblpgbxfdaj}
+@session Measurement | Y. C. Tay {Y. C. Tay Dblptxyctay}
+Leveraging discarded samples for tighter estimation of multiple-set aggregates | Edith Cohen {Edith Cohen Dblpeaxbadj}; Haim Kaplan {Haim Kaplan Dblpeixdjfa}
+Maximum likelihood estimation of the flow size distribution tail index from sampled packet data | Patrick Loiseau {Patrick Loiseau Dblpbaxhagc}; Paulo Gonçalves {Paulo Gonçalves Dblpjjxcabhyb}; Stéphane Girard {Stéphane Girard Dblpgfxehad}; Florence Forbes {Florence Forbes Dblpihxhi}; Pascale Vicat-Blanc Primet {Pascale Vicat-Blanc Primet Dblppxpvbprimet}
+Modeling channel popularity dynamics in a large IPTV system | Tongqing Qiu {Tongqing Qiu Dblpgixegi}; Zihui Ge {Zihui Ge Dblphgxfhhi}; Seungjoon Lee {Seungjoon Lee Dblpbfxegjh}; Jia Wang {Jia Wang Dblpfixgcjjyb}; Qi Zhao {Qi Zhao Dblpafxejayg}; Jun (Jim) Xu {Jun (Jim) Xu Dblpibxgfef}
+@session Server Performance | Leana Golubchik {Leana Golubchik Dblpgxleanagolubchik}
+Surprising results on task assignment in server farms with high-variability workloads | Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}; Alan Scheller-Wolf {Alan Scheller-Wolf Dblpebxbgji}; Andrew R. Young {Andrew R. Young Dblphexdbhe}
+MapReduce optimization using regulated dynamic prioritization | Thomas Sandholm {Thomas Sandholm Dblpbixbgib}; Kevin Lai {Kevin Lai Dblpidxhbd}
+Self-adaptive admission control policies for resource-sharing systems | Varun Gupta {Varun Gupta Dblpbjxebiaye}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}
+@session Posters | Marc Lelarge {Marc Lelarge Dblpcbxegc}
+@poster Time accurate integration of software prototypes with event-based network simulations | Elias Weingärtner {Elias Weingärtner Dblphdxheeh}; Florian Schmidt {Florian Schmidt Dblpgbxegedyc}; Tobias Heer {Tobias Heer Dblpjexbcga}; Klaus Wehrle {Klaus Wehrle Dblpwxklauswehrle}
+@poster Experience transfer for the configuration tuning in large scale computing systems | Haifeng Chen {Haifeng Chen Dblpaixfh}; Wenxuan Zhang {Wenxuan Zhang Dblpifxbbhh}; Guofei Jiang {Guofei Jiang Dblpehxeecc}
+@poster A randomized interleaved DRAM architecture for the maintenance of exact statistics counters | Bill Lin {Bill Lin Dblplxbilllin}; Jun (Jim) Xu {Jun (Jim) Xu Dblpibxgfef}; Nan Hua {Nan Hua Dblpcixfice}; Hao Wang {Hao Wang Dblpwxhaowangyg}; Haiquan (Chuck) Zhao {Haiquan (Chuck) Zhao Dblphcxcbfe}
+@poster On modeling product advertisement in social networks | Bridge Qiao Zhao {Bridge Qiao Zhao Dblpadxedcc}; Y. K. Li {Y. K. Li Dblpbgxihid}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}; Dah-Ming Chiu {Dah-Ming Chiu Dblpcexegad}
+@poster An empirical study of flooding in mesh networks | Thomas Zahn {Thomas Zahn Dblpiaxbdjc}; Greg O'Shea {Greg O'Shea Dblpicxffef}; Antony I. T. Rowstron {Antony I. T. Rowstron Dblprxaitrowstron}
+@poster Content delivery networks: how big is big enough? | Sipat Triukose {Sipat Triukose Dblphexcgjf}; Zhihua Wen {Zhihua Wen Dblphgxcgjj}; Michael Rabinovich {Michael Rabinovich Dblprxmrabinovich}
+@poster Simple and fast micro-architecture simulation: a trisection cantor fractal approach | Zhibin Yu {Zhibin Yu Dblphaxibhayb}; Hai Jin {Hai Jin Dblpjixebfg}
+@poster Routing games with elastic traffic | Peter B. Key {Peter B. Key Dblpccxdefi}; Alexandre Proutière {Alexandre Proutière Dblppxalexandreproutiere}
+@poster EmNet: satisfying the individual user through empathic home networks: summary | John R. Lange {John R. Lange Dblpgfxdhea}; J. Scott Miller {J. Scott Miller Dblpidxddbh}; Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}
+@poster Evaluation of disk-level workloads at different time scales | Alma Riska {Alma Riska Dblpiixeafj}; Erik Riedel {Erik Riedel Dblprxerikriedel}
+@poster MultiTrack: a delay and cost aware P2P overlay architecture | Vinith Reddy {Vinith Reddy Dblphjxhcfd}; Younghoon Kim {Younghoon Kim Dblpgbxdaej}; Srinivas Shakkottai {Srinivas Shakkottai Dblpadxdfd}; A. L. Narasimha Reddy {A. L. Narasimha Reddy Dblprxalnarasimhareddy}
+@poster Self-organizing algorithms for cache cooperation in content distribution networks | Sem C. Borst {Sem C. Borst Dblpbxsemcborst}; Varun Gupta {Varun Gupta Dblpbjxebiaye}; Anwar Walid {Anwar Walid Dblphfxgeeg}
+@poster Stealthy poisoning attacks on PCA-based anomaly detectors | Benjamin I. P. Rubinstein {Benjamin I. P. Rubinstein Dblpjaxbajc}; Blaine Nelson {Blaine Nelson Dblpiaxgaci}; Ling Huang {Ling Huang Dblpjaxdhjjyb}; Anthony D. Joseph {Anthony D. Joseph Dblpdaxcdbh}; Shing-hon Lau {Shing-hon Lau Dblphixgai}; Satish Rao {Satish Rao Dblprxsrao}; Nina Taft {Nina Taft Dblptxninataft}; J. D. Tygar {J. D. Tygar Dblptxjdtygar}
+@poster State-dependent response times via fluid limits in shortest remaining processing time queues | Douglas G. Down {Douglas G. Down Dblpiaxbifb}; H. Christian Gromoll {H. Christian Gromoll Dblpeixfdic}; Amber L. Puha {Amber L. Puha Dblpffxhcff}
+@poster SlackSim: a platform for parallel simulations of CMPs on CMPs | Jianwei Chen {Jianwei Chen Dblpgbxeajf}; Murali Annavaram {Murali Annavaram Dblpacxfibc}; Michel Dubois {Michel Dubois Dblpiaxbidgyb}
+@poster Efficient and adaptive proportional share I/O scheduling | Ajay Gulati {Ajay Gulati Dblpihxbgab}; Arif Merchant {Arif Merchant Dblpeaxdcje}; Mustafa Uysal {Mustafa Uysal Dblphjxcbie}; Pradeep Padala {Pradeep Padala Dblpcdxgfci}; Peter J. Varman {Peter J. Varman Dblphdxbfjh}
+@poster A distributed data streaming algorithm for network-wide traffic anomaly detection | Yang Liu {Yang Liu Dblpfbxdhbaybc}; Linfeng Zhang {Linfeng Zhang Dblpjdxeiiyd}; Yong Guan {Yong Guan Dblpaexgag}
+@poster Towards multihop available bandwidth estimation | François Baccelli {François Baccelli Dblpbxfrancoisbaccelli}; Bruno Kauffmann {Bruno Kauffmann Dblpccxdccc}; Darryl Veitch {Darryl Veitch Dblpafxccg}
+@poster What a mesh: understanding the design tradeoffs for streaming multicast | Animesh Nandi {Animesh Nandi Dblpehxgbch}; Bobby Bhattacharjee {Bobby Bhattacharjee Dblpbxbobbybhattacharjee}; Peter Druschel {Peter Druschel Dblpdxpdruschel}
+@poster Modeling content availability in peer-to-peer swarming systems | Daniel Sadoc Menasché {Daniel Sadoc Menasché Dblpeexejbf}; Antônio Augusto de Aragão Rocha {Antônio Augusto de Aragão Rocha Dblpcajxcecc}; Bin Li {Bin Li Dblpijxghge}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}; Arun Venkataramani {Arun Venkataramani Dblpvxarunvenkataramani}
+@poster Virtual platform architectures for resource metering in datacenters | Ravi R. Iyer {Ravi R. Iyer Dblpixraviriyer}; Ramesh Illikkal {Ramesh Illikkal Dblpjdxdjj}; Li Zhao {Li Zhao Dblpjhxehaiyc}; Don Newell {Don Newell Dblpfhxcibd}; Jaideep Moses {Jaideep Moses Dblpdixhaah}
+@session Tutorials | 
+@talk Tutorial: Online Social Networks | Krishna Gummadi {Krishna P. Gummadi Dblpgxpkrishnagummadi}
+@talk Tutorial: Internet Measurements: Fault Detection, Identification, and Topology Discovery | Renata Cruz Teixeira {Renata Teixeira Dblpgexeiif}
+@talk Tutorial: OpenFlow Introduction: What It Is, What You Can Do With It, and How To Get It (Part 1); OpenFlow Interactive Tutorial (Part 2) | Guido Appenzeller {Guido Appenzeller Dblpbcxie}; Brandon Heller {Brandon Heller Dblpejxbibb}
+@talk Tutorial: What Goes Into a Data Center? | Dave Maltz {David A. Maltz Dblpgfxbefj}; Albert Greenberg {Albert G. Greenberg Dblpgxalbertggreenberg}
+@talk Tutorial: PNUTS: Yahoo's Cloud Platform for Structured Data | Brian Cooper {Brian F. Cooper Dblpbcxihf}
+@talk Tutorial: Map Reduce Programming Model | Jelena Pjesivac-Grbovic {Jelena Pjesivac-Grbovic Dblpfexhfa}; Jerry Zhao {Jerry Zhao Dblpaixfbic}
+@talk Tutorial: Amazon's Cloud Computing Efforts | Jeffrey Barr
+@talk Tutorial: Developing and Scaling Web Applications on Google App Engine | Chris Beckmann

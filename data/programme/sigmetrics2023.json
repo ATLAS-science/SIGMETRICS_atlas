@@ -1,0 +1,460 @@
+{
+ "year": 2023,
+ "source": "https://www.sigmetrics.org/sigmetrics2023/program.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Fast Distributed Optimization with Asynchrony and Time Delays (Achievement Award talk)",
+     "authors": [
+      "Laurent Massoulié {Laurent Massoulié Dblpfixebda}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Large Stochastic Systems: Many to One and One to Many (Rising Star Award talk)",
+     "authors": [
+      "Weina Wang {Weina Wang Dblpiixccaa}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cloud and Datacenter 1 (Disaggregation and Emerging Infrastructure)",
+   "chairs": [
+    "Anshul Gandhi {Anshul Gandhi Dblpgcxcead}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Memtrade: Marketplace for Disaggregated Memory Clouds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mars: Near-Optimal Throughput with Shallow Buffers in Reconfigurable Datacenter Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Architectural Support for Efficient Data Movement in Fully Disaggregated Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Duo: A High-Throughput Reconfigurable Datacenter Network Using Local Routing and Control",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Online Optimization 1",
+   "chairs": [
+    "Lili Su {Lili Su Dblpihxccb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online Fair Allocation of Perishable Resources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Bin Packing with Predictions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Online Knapsack Problem with Departures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cloud & Datacenter 2 (Efficient IO)",
+   "chairs": [
+    "Shaolei Ren {Shaolei Ren Dblpgaxefei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards Accelerating Data Intensive Application's Shuffle Process Using SmartNICs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DiffForward: On Balancing Forwarding Traffic for Modern Cloud Block Services via Differentiated Forwarding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SplitRPC: A {Control + Data} Path Splitting RPC Stack for ML Inference Serving",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Stochastic Scheduling",
+   "chairs": [
+    "Celine Comte {Céline Comte Dblpbhjxcbhd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Power-of-d Choices Load Balancing in the Sub-Halfin Whitt Regime",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Stochastic and Asymptotic Improvement of First-Come First-Served and Nudge Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Scheduling in the Multiserver-job Model under Heavy Traffic",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cloud & Datacenter 3 (Performance and Resource Management)",
+   "chairs": [
+    "Daniel Ratton Figueiredo {Daniel R. Figueiredo Dblpegxeehd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Go-to-Controller is Better: Efficient and Optimal LPM Caching with Splicing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Noise in the Clouds: Influence of Network Performance Variability on Application Scalability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Smash: Flexible, Fast, and Resource-efficient Placement and Lookup of Distributed Storage",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Online Optimization 2",
+   "chairs": [
+    "Mohammad Hajiesmaili {Mohammad Hajiesmaili Dblpejxhjbb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "(Private) Kernelized Bandits with Distributed Biased Feedback",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Resource Allocation under Horizon Uncertainty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Streaming Algorithms for Constrained Submodular Maximization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "ML for Systems",
+   "chairs": [
+    "Adwait Jog {Adwait Jog Dblpgexbbegh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PEACH: Proactive and Environment Aware Channel State Information Prediction with Depth Images",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FuncPipe: A Pipelined Serverless Framework for Fast and Cost-efficient Training of Deep Learning Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing the Performance of Accelerated Jetson Edge Devices for Training Deep Learning Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Malcolm: Multi-agent Learning for Cooperative Load Management at Rack Scale",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Online Optimization 3",
+   "chairs": [
+    "Danilo Ardagna {Danilo Ardagna Dblpbdxbjjb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Robust Multi-Agent Bandits Over Undirected Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimistic No-regret Algorithms for Discrete Caching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Smoothed Online Optimization with Unreliable Predictions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Adversarial Stabilization of Unknown Networked Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Game theory, Pricing & Mean-field Analysis",
+   "chairs": [
+    "Benny Van Houdt {Benny Van Houdt Dblphxbennyvanhoudt}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Gacha Game Analysis and Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mean-field Analysis for Load Balancing on Spatial Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bias and Refinement of Multiscale Mean Field Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling Long-term Fairness in Dynamic Resource Allocation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Measurement 1",
+   "chairs": [
+    "Florin Ciucu {Florin Ciucu Dblpgdxebfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Comparative Analysis of Ookla Speedtest and Measurement Labs Network Diagnostic Test (NDT7)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Each at its Own Pace: Third-Party Dependency and Centralization Around the World",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Detecting and Measuring Aggressive Location Harvesting in Mobile Apps via Data-flow Path Embedding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fiat Lux: Illuminating IPv6 Apportionment with Different Datasets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reinforcement Learning",
+   "chairs": [
+    "Qiaomin Xie {Qiaomin Xie Dblpdhxbacgj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bias and Extrapolation in Markovian Linear Stochastic Approximation with Constant Stepsizes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Global Convergence of Localized Policy Iteration in Networked Multi-Agent Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Overcoming the Long Horizon Barrier for Sample-Efficient Reinforcement Learning with Latent Low-Rank Structure",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Measurement 2",
+   "chairs": [
+    "Eytan Modiano {Eytan H. Modiano Dblpmxeytanmodiano}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Network Monitoring on Multi-Pipe Switches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-time Spread Burst Detection in Data Streaming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "JS Capsules: A Framework for Capturing Fine-grained JavaScript Memory Measurements for the Mobile Web",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Emerging Architectures",
+   "chairs": [
+    "Tian Guo {Tian Guo Dblpffxdfcdyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SLITS: Sparsity-Lightened Intelligent Thread Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asynchronous Automata Processing on GPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Detecting and Measuring Security Risks of Hosting-Based Dangling Domains",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Queueing Theory",
+   "chairs": [
+    "Weina Wang {Weina Wang Dblpiixccaa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The M/M/k with Deterministic Setup Times",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Joint Learning and Control in Stochastic Queueing Networks with Unknown Utilities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constant Regret Primal-Dual Policy for Multi-way Dynamic Matching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Student Research Competition: Undergraduate Posters",
+   "chairs": [
+    "Y. C. Tay {Y. C. Tay Dblptxyctay}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Student Research Competition: Graduate Posters",
+   "chairs": [
+    "Sara Alouf {Sara Alouf Dblpaxsaraalouf}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Security & Privacy",
+   "chairs": [
+    "Lishan Yang {Lishan Yang Dblpbicxgigiyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Batching of Tasks by Users of Pseudonymous Forums: Anonymity Compromise and Protection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing Cryptocurrency-themed Malicious Browser Extensions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Strategic Latency Reduction in Blockchain Peer-to-Peer Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Wireless Networks",
+   "chairs": [
+    "Daniel Ratton Figueiredo {Daniel R. Figueiredo Dblpegxeehd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Switching in the Rain: Predictive Wireless x-haul Network Reconfiguration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A First Look at Wi-Fi 6 in Action: Throughput, Latency, Energy Efficiency, and Security",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CoBF: Coordinated Beamforming in Dense mmWave Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Leveraging the Properties of mmWave Signals for 3D Finger Motion Tracking for Interactive IoT Applications",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpfixebda": "58/4130",
+  "Dblpiixccaa": "88/2200",
+  "Dblpgcxcead": "62/2403",
+  "Dblpihxccb": "87/221",
+  "Dblpgaxefei": "60/4548",
+  "Dblpbhjxcbhd": "179/2173",
+  "Dblpegxeehd": "46/4473",
+  "Dblpejxhjbb": "49/7911",
+  "Dblpgexbbegh": "64/11467",
+  "Dblpbdxbjjb": "13/1991",
+  "Dblphxbennyvanhoudt": "h/BennyVanHoudt",
+  "Dblpgdxebfd": "63/4153",
+  "Dblpdhxbacgj": "37/10269",
+  "Dblpmxeytanmodiano": "m/EytanModiano",
+  "Dblpffxdfcdyb": "55/3523-1",
+  "Dblptxyctay": "t/YCTay",
+  "Dblpaxsaraalouf": "a/SaraAlouf",
+  "Dblpbicxgigiyb": "182/6868-1"
+ }
+}

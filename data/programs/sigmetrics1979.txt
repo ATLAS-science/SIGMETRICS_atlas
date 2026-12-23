@@ -1,0 +1,26 @@
+# SIGMETRICS 1979
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Tailor: A simple model that works | Russ Blake {Russ Blake Dblpfbxbehi}
+An analysis of central processor-input-output processor contention | William D. Strecker {William D. Strecker Dblpidxhjd}
+Performance simulation as a tool in central processing unit design | Cheryl A. Wiecek {Cheryl A. Wiecek Dblpcbxcejd}; Simon C. Steely Jr. {Simon C. Steely Jr. Dblpfixcbji}
+Simulation of a distributed system for performance modelling | David A. Bennett {David A. Bennett Dblpjhxbgha}; Christopher A. Landauer {Christopher A. Landauer Dblpdcxbef}
+The benchmarking, tuning and analytic modeling of VAX/VMS | Edward D. Lazowska {Edward D. Lazowska Dblplxedlazowska}
+Analytic modelling of "working set like" replacement algorithms | William T. Marshall {William T. Marshall Dblpjfxfagf}; C. Thomas Nute {C. Thomas Nute Dblphhxfhbi}
+Effects of buffered memory requests in multiprocessor systems | Faye A. Briggs {Faye A. Briggs Dblpijxdbbj}
+Effects of channel blocking on the performance of shared disk pack in a multi-computer system | Abbas Raffi {Abbas Raffi Dblpbjjxicdg}
+An exact solution method for the general class of closed separable queueing networks | John Zahorjan {John Zahorjan Dblpzxjzahorjan}
+Survey of analytic queueing network models of computer systems | Martin G. Kienzle {Martin G. Kienzle Dblpejxbbfb}; Kenneth C. Sevcik {Kenneth C. Sevcik Dblpsxkennethcsevcik}
+A simulation environment for performing dataflow research | Steve P. Landry {Steve P. Landry Dblpgixeddi}; Bruce D. Shriver {Bruce D. Shriver Dblpdaxbcag}
+Simulated execution of dataflow programs on processors having finite resources | David D. Langan {David D. Langan Dblpgdxffg}; Bruce D. Shriver {Bruce D. Shriver Dblpdaxbcag}
+An operating system implementation and simulation language (OASIS) | Brian W. Unger {Brian W. Unger Dblpuxbrianunger}; James R. Parker {James R. Parker Dblppxjimrparker}
+A technique for integrating simulation and system design | John Sanguinetti {John Sanguinetti Dblpgaxgdjd}
+Evaluation methods in SARA - the graph model simulator | Rami R. Razouk {Rami R. Razouk Dblpiixbdgb}; Mary K. Vernon {Mary K. Vernon Dblpvxmarykvernon}; Gerald Estrin {Gerald Estrin Dblpecxgggi}
+Modeling and simulating data flow computations at machine language level | Stone H. Yu {Stone H. Yu Dblpbjjxibej}; Tadao Murata {Tadao Murata Dblpmxtadaomurata}
+Models for specification and anaysis of parallel computing systems | Robert M. Mattheyses {Robert M. Mattheyses Dblpaexfidc}; Susan E. Conry {Susan E. Conry Dblpajxcba}
+Performance evaluation of communicating processes | Ilya Gertner {Ilya Gertner Dblpgfxgdjj}
+Benchmarking interactive systems: Producing the software | Christopher R. Spooner {Christopher R. Spooner Dblpijxdbbf}
+Criteria for computer performance analysis | Jozo J. Dujmovic {Jozo J. Dujmovic Dblpedxbagc}
+Small business system performance analysis | James O. Dyal {James O. Dyal Dblpbgdxgbdc}; William DeWald Jr. {William DeWald Jr. Dblpbjjxibcc}
+System characterization of a Retail Business System | Robert W. Huff {Robert W. Huff Dblpbjjxibea}
+Field performance aids for IBM GSD systems | Gary J. Stroebel {Gary J. Stroebel Dblpafxbdgd}

@@ -1,0 +1,51 @@
+# SIGMETRICS 1988
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+The Rice Parallel Processing Testbed | Richard Covington {Richard Covington Dblpaexgeaa}; Sridhar Madala {Sridhar Madala Dblpiaxbaa}; V. Mehta {V. Mehta Dblpcexgbei}; J. Robert Jump {J. Robert Jump Dblpahxfbic}; James B. Sinclair {James B. Sinclair Dblpiexjga}
+Efficient Distributed Event-Driven Simulations of Multiple-Loop Networks | Boris D. Lubachevsky {Boris D. Lubachevsky Dblpfjxfbfg}
+Performance Evaluation for Multiprocessors Programmed Using Monitors | Bradley J. Lucier {Bradley J. Lucier Dblplxbradleyjlucier}
+Queueing Analysis of Finite Buffer Token Networks | Aura Ganz {Aura Ganz Dblpbhxccda}; Imrich Chlamtac {Imrich Chlamtac Dblpcximrichchlamtac}
+Performance Modelling of a HSLAN Slotted Ring Protocol | Mirjana Zafirovic-Vukotic {Mirjana Zafirovic-Vukotic Dblpibxgbcc}; Ignas G. Niemegeers {Ignas G. Niemegeers Dblpcdxdjcc}
+A Case Study of DECnet Applications and Protocol Performance | Dah-Ming Chiu {Dah-Ming Chiu Dblpcexegad}; Ram Sudama {Ram Sudama Dblpidxbeae}
+Asymptotic Analysis of Large Heterogeneous Queueing Systems | Scott Shenker {Scott Shenker Dblpdexffjd}; Abel Weinrib {Abel Weinrib Dblpjaxega}
+The Limited Performance Benefits of Migrating Active Processes For Load Sharing | Derek L. Eager {Derek L. Eager Dblpfaxfdbe}; Edward D. Lazowska {Edward D. Lazowska Dblplxedlazowska}; John Zahorjan {John Zahorjan Dblpzxjzahorjan}
+From Local to Global: An Analysis of Nearest Neighbor Balancing on Hypercubes | Jiawei Hong {Jiawei Hong Dblpjdxdeie}; Xiaonan Tan {Xiaonan Tan Dblphexbifi}; Marina C. Chen {Marina C. Chen Dblpcxmarinacchen}
+Application Level Modeling of Parallel Machines | Krishna Kant {Krishna Kant Dblpcfxcfheyb}
+Analytic Derivation of Processor Potential Utilization in Straight Line, Ring, Square Mesh, and Hypercube Networks | Richard G. Börn {Richard G. Börn Dblpdhxfidd}; James R. Kenevan {James R. Kenevan Dblpkxjamesrkenevan}
+Scheduling in Multiprogrammed Parallel Systems | Shikharesh Majumdar {Shikharesh Majumdar Dblphjxefhh}; Derek L. Eager {Derek L. Eager Dblpfaxfdbe}; Richard B. Bunt {Richard B. Bunt Dblpcfxdaid}
+On Hot-Spot; Contention in Interconnection Networks | Naresh M. Patel {Naresh M. Patel Dblpbbxgbi}; Peter G. Harrison {Peter G. Harrison Dblphxpetergharrison}
+Performance Analysis of Multipath Mulistage Interconnection Networks | Suresh C. Kothari {Suresh C. Kothari Dblpkxsureshckothari}; Anita Jhunjhunwala {Anita Jhunjhunwala Dblpcgxecjj}; A. Mukherjee
+Modelling and Performance Evaluation of Multiprocessor Based Packet Switches | José L. Melús {José L. Melús Dblpajxbda}; E. Sanvicente {E. Sanvicente Dblphbxjhc}; J. Magriñá {J. Magriñá Dblpehxbajj}
+A Manufacturing Capacity Planning Experiment Through Functional Workload Decomposition | T. Paul Lee {T. Paul Lee Dblpcfxedfa}
+FAST: A Large Scale Expert System For Application and System Software Performance Tuning | Adam E. Irgon {Adam E. Irgon Dblpigxfcaj}; Anthony H. Dragoni Jr. {Anthony H. Dragoni Jr. Dblpigxcahj}; Thomas O. Huleatt {Thomas O. Huleatt Dblpdixbbfe}
+Comparison of Dataflow Control Techniques In Distributed Data-Intensive Systems | William Alexander {William Alexander Dblphbxfhi}; George P. Copeland {George P. Copeland Dblpdhxdhab}
+A Mean-Value Performance Analysis of a New Multiprocessor Architecture | Scott T. Leutenegger {Scott T. Leutenegger Dblplxstleutenegger}; Mary K. Vernon {Mary K. Vernon Dblpvxmarykvernon}
+Sensitivity Analysis of Reliability and Performability Measures for Multiprocessor Systems | James T. Blake {James T. Blake Dblphhxbdjh}; Andrew L. Reibman {Andrew L. Reibman Dblpccxghaj}; Kishor S. Trivedi {Kishor S. Trivedi Dblptxkishorstrivedi}
+Design of Partially Replicated Distributed Database Systems: An Integrated Methodology | Ravi Mukkamala {Ravi Mukkamala Dblpmxravimukkamala}; Steven C. Bruell {Steven C. Bruell Dblpjgxfhea}; Roger K. Shultz {Roger K. Shultz Dblpbgxfiia}
+Monitoring and Performance Measuring Distributed Systems During Operation | Dieter Wybranietz {Dieter Wybranietz Dblphhxeega}; Dieter Haban {Dieter Haban Dblpgexbjff}
+The Use of Microcode Instrumentation for Development, Debugging and Tuning of Operating System Kernels | Stephen W. Melvin {Stephen W. Melvin Dblpcfxeejb}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Memory-Reference Characteristics of Multiprocessor Applications under MACH | Anant Agarwal {Anant Agarwal Dblpaxaagarwal}; Anoop Gupta {Anoop Gupta Dblpgxanoopgupta}
+Characterising Program Behaviour with Phases and Transitions | Jennifer M. Murphy {Jennifer M. Murphy Dblpggxgjfi}; Richard B. Bunt {Richard B. Bunt Dblpcfxdaid}
+Adaptive Storage Control For Page Frame Supply in Large Scale Computer Systems | Yasufumi Yoshizawa {Yasufumi Yoshizawa Dblpiixbicc}; Toshiaki Arai {Toshiaki Arai Dblpbcxgdih}; Takashige Kubo {Takashige Kubo Dblpaexeehf}; Toshiharu Shinozaki {Toshiharu Shinozaki Dblphbxghhi}
+On The Properties of Approximate Mean Value Analysis Algorithms for Queueing Networks | Krishna R. Pattipati {Krishna R. Pattipati Dblpdhxdibf}; Michael M. Kostreva {Michael M. Kostreva Dblpiixfcjd}; John L. Teele {John L. Teele Dblphhxeigf}
+Optimal Allocation of Multiple Class Resources in Computer Systems | Asser N. Tantawi {Asser N. Tantawi Dblpfhxcbbg}; Jack K. Wolf {Jack K. Wolf Dblphjxhb}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+PAM - A Noniterative Approximate Solution Method for Closed Multichain Queueing Networks | Ching-Tarng Hsieh {Ching-Tarng Hsieh Dblpdixfiha}; Simon S. Lam {Simon S. Lam Dblplxsimonslam}
+@poster A PROLOG-Based Expert System for Tuning MVX/XA | Bernard Domanski {Bernard Domanski Dblpijxejeh}
+@poster Performance Analysis of Heterogeneous Multiprocessors | Thomas J. Mowbray {Thomas J. Mowbray Dblpedxebgf}
+@poster Load Balancing in VAX Clusters | Prabuddha Biswas {Prabuddha Biswas Dblphixdiic}
+@poster Algorithms for File Replication in a Distributed System | Anna Hác {Anna Hác Dblphxannahac}; Xiaowei Jin {Xiaowei Jin Dblpddxbjef}; Jo-Han Soo {Jo-Han Soo Dblpeexeidi}
+@poster An Aggregated Stochastic Petri Net for the FPS/264 Model | M. Becker {M. Becker Dblpifxdigh}; C. Dekoninck {C. Dekoninck Dblpajxdbad}; J. P. Prost {J. P. Prost Dblpjhxgeab}; B. Verrier {B. Verrier Dblpcjxbcha}
+@poster A Lisp System for Evaluating Garbage Collector Performance | Jack David Katzberg {Jack David Katzberg Dblpafxefbd}
+@poster On the Generation of Connected General-Topology Networks with Control Over Diameter | Paul F. Tsuchiya {Paul F. Tsuchiya Dblpffxdbed}
+@poster Some Considerations in Using VSCAN Disk Scheduling With Optimal Page Arrangements | C.-C. Wang {C.-C. Wang Dblpggxcahe}; Bob P. Weems {Bob P. Weems Dblpgcxgiic}
+@poster Design of a Measurement Instrument for Distributed Systems | Marc Abrams {Marc Abrams Dblpjfxfbfc}
+@poster Approximate Analysis of Task Graphs for Parallel Processing Systems | Dipak Ghosal {Dipak Ghosal Dblpffxeech}; Laxmi N. Bhuyan {Laxmi N. Bhuyan Dblpbxlaxminbhuyan}; Uday Choudhury {Uday Choudhury Dblpebxgicj}
+@poster I-Xpert A Performance Analysis Expert System | Delynn Kelly {Delynn Kelly Dblpdixcjg}; Jim Busse {Jim Busse Dblpghxdffh}; John Greene {John Greene Dblpfjxbiic}; David Sudbeck {David Sudbeck Dblpjexbbfh}
+@poster A New Interpretation of Instabilities in Computer Performance Models | Neil J. Gunther {Neil J. Gunther Dblpiixdidj}
+@poster Hardware Usage Measurements for a Scientific Workload | Rebecca Koskela {Rebecca Koskela Dblpgaxfjic}
+@poster Approximate Queueing Models for the Load Balancing Problem | John D. Garofalakis {John D. Garofalakis Dblpbjxdbdf}; Paul G. Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}
+@poster PARCBench: A Benchmark Methodology for Multiprocessors | Neil J. Gunther {Neil J. Gunther Dblpiixdidj}; Jeffrey S. Weinstein {Jeffrey S. Weinstein Dblpbexddgc}
+@poster On the Distribution of Flow Times of Marking States in Stochastic Petri Nets | Josef Giglmayr {Josef Giglmayr Dblpbjxfdfj}
+@poster A Generalized Queueing Network Model of a Local Area Network for Performance Evaluation of File Management Techniques with File Locking | Alfredo de J. Perez-Davila {Alfredo de J. Perez-Davila Dblpjcxdbji}
+@poster Immediate vs Deferred Blocking Policies in Symmetrical Networks | Vittoria De Nitto Persone {Vittoria De Nitto Persone Dblpcaxdfdi}
+@poster Interpreting RMF/XA Data for I/O Performance Issues | Mouw-Ching Tjiok {Mouw-Ching Tjiok Dblpfdxhadf}

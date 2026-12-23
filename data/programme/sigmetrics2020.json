@@ -1,0 +1,379 @@
+{
+ "year": 2020,
+ "source": "https://www.sigmetrics.org/sigmetrics2020/program.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Load balancing with and without adversaries (Achievement Award talk)",
+     "authors": [
+      "Leandros Tassiulas {Leandros Tassiulas Dblpadxdied}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Information-centric thinking in stochastic modeling and decision-making (Rising Star Award talk)",
+     "authors": [
+      "Kuang Xu {Kuang Xu Dblpghxbbih}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Online Optimization",
+   "chairs": [
+    "Weina Wang {Weina Wang Dblpiixccaa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Uniform Loss Algorithms for Online Stochastic Decision-Making With Applications to Bin Packing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Primal-Dual Mirror Descent under Stochastic Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Weighted Fairness with Minimal Disruptions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Linear Optimization with Inventory Management Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Optimization with Predictions and Non-convex Losses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mechanism Design for Online Resource Allocation: A Unified Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predict and Match: Prophet Inequalities with Uncertain Supply",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fundamental Limits on the Regret of Online Network-Caching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning",
+   "chairs": [
+    "Devavrat Shah {Devavrat Shah Dblphdxdiib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive Discretization for Episodic Reinforcement Learning in Metric Spaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Staleness Control for Edge Data Analytics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fundamental Limits of Approximate Gradient Coding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Forecasting with Alternative Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Dimensional Analysis for Root Cause Investigation in a Large-Scale Service Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inferring Streaming Video Quality from Encrypted Traffic: Practical Models and Deployment Experience",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Social Learning in Multi Agent Multi Armed Bandits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-Asymptotic Analysis of Monte Carlo Tree Search",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling",
+   "chairs": [
+    "Nicolas Gast {Nicolas Gast Dblpgexedgh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Heavy-traffic Analysis of the Generalized Switch under Multidimensional State Space Collapse",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing Policies with Optimal Response Time Tails under Heavy-Tailed Job Sizes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simple Near-Optimal Scheduling for the M/G/1",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Delay-Optimal Policies in Partial Fork-Join Systems with Redundancy and Random Slowdowns",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mean Field Analysis of Join-Below-Threshold Load Balancing for Resource Sharing Servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Achieving Efficient Routing in Reconfigurable DCNs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networking",
+   "chairs": [
+    "Carlee Joe-Wong {Carlee Joe-Wong Dblpeaxjjdh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fundamental Limits of Volume-based Network DoS Attacks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Complexity of Traffic Traces and Implications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Analysis of a Multipartite Entanglement Distribution Switch",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Time Synchronization Issues in Time-Sensitive Networks with Regulators and Nonideal Clocks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lancet: Better network resilience by designing for pruned failure sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "vrfinder: Finding Outbound Addresses in Traceroute",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ludo Hashing: Compact, Fast, and Dynamic Key-value Lookups for Practical Network Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Measurement",
+   "chairs": [
+    "Zubair Shafiq {Muhammad Zubair Shafiq Dblpidxjfci}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Great Internet TCP Congestion Control Census",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "I Know What You Did Last Summer: Network Monitoring using Interval Queries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generalized Sketch Families for Network Traffic Measurement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Latency Imbalance Among Internet Load-Balanced Paths: A Cloud-Centric View",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Bottleneck Structure of Congestion-Controlled Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing Transnational Internet Performance and the Great Bottleneck of China",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Privacy & Blockchain",
+   "chairs": [
+    "Michael Sirivianos {Michael Sirivianos Dblpjcxfegd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Stability and Scalability of Blockchain Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Measuring Membership Privacy on Aggregate Location Time-Series",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Who Filters the Filters: Understanding the Growth, Usefulness and Efficiency of Crowdsourced Ad Blocking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Under the Concealing Surface: Detecting and Understanding Live Webcams in the Wild",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Your Noise, My Signal: Exploiting Switching Noise for Stealthy Data Exfiltration from Desktop Computers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Privacy-Utility Tradeoffs in Routing Cryptocurrency over Payment Channel Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding (Mis)Behavior on the EOSIO Blockchain",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Systems - Various Topics",
+   "chairs": [
+    "Arif Merchant {Arif Merchant Dblpeaxdcje}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal Data Placement for Heterogeneous Cache, Memory, and Storage Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Set the Configuration for the Heart of the OS: On the Practicality of Operating System Kernel Debloating",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "User-level Threading: Have Your Cake and Eat It Too",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DSM: A Case for Hardware-Assisted Merging of DRAM Rows with Same Content",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Centaur: A Novel Architecture for Reliable, Low-Wear, High-Density 3D NAND Storage",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Theory - Various Topics",
+   "chairs": [
+    "Vijay Subramanian {Vijay G. Subramanian Dblpdgxdjhc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Rateless Codes for Near-Perfect Load Balancing in Distributed Matrix-Vector Multiplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Logarithmic Communication for Distributed Optimization in Multi-Agent Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Partial Recovery of Erdős-Rényi Graph Alignment via k-Core Alignment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fiedler Vector Approximation via Interacting Random Walks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Third-Party Data Providers Ruin Simple Mechanisms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Pricing and Matching for Two-Sided Queues",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unimodal Bandits with Continuous Arms: Order-optimal Regret without Smoothness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Bidding Strategies for Online Ad Auctions with Overlapping Targeting Criteria",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpadxdied": "03/3843",
+  "Dblpghxbbih": "67/1187",
+  "Dblpiixccaa": "88/2200",
+  "Dblphdxdiib": "73/3881",
+  "Dblpgexedgh": "64/4367",
+  "Dblpeaxjjdh": "40/9937",
+  "Dblpidxjfci": "83/9528",
+  "Dblpjcxfegd": "92/5463",
+  "Dblpeaxdcje": "40/3294",
+  "Dblpdgxdjhc": "36/3972"
+ }
+}

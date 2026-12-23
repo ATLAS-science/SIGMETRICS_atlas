@@ -1,0 +1,35 @@
+# SIGMETRICS 1976
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Some experiments in directory organization - a simulation study | Allen Reiter {Allen Reiter Dblpbcxchjh}
+File allocation in distributed systems | K. Mani Chandy {K. Mani Chandy Dblpcxkmanichandy}; J. E. Hewes {J. E. Hewes Dblpjjxeaaa}
+On the self contained modelling of DB/DC systems | Peter D. Welch {Peter D. Welch Dblpbixcfje}
+Probabilistic models of inverted file information retrieval systems | Jane W.-S. Liu {Jane W.-S. Liu Dblplxjanewsliu}; James Michael Milner {James Michael Milner Dblpdfgxaehb}
+Multitype multiprogramming: Probability models and numerical procedures | Donald P. Gaver {Donald P. Gaver Dblpdexdfed}; George Humfeld {George Humfeld Dblpagxbech}
+Validation of a computer performance model of the exponential queuing network family | Thomas Giammo {Thomas Giammo Dblpgbxchji}
+An analytic performance model of a multiprogrammed batch-timeshared computer | John E. Neilson {John E. Neilson Dblpffxedcb}
+Performance evaluation of IAS on the PDP-11/70 | Rollins Turner {Rollins Turner Dblpfgxcfbd}; Hank Levy {Henry M. Levy Dblplxhenrymlevy}
+Measurements of major locality phases in symbolic reference strings | Alan P. Batson {Alan P. Batson Dblpiixbigf}; A. Wayne Madison {A. Wayne Madison Dblpgjxgccj}
+Hardware monitoring of real-time aerospace computer systems | D. R. Partridge {D. R. Partridge Dblpgixfaah}; R. E. Card {R. E. Card Dblpdfxcjaa}
+Multi-queue scheduling of two tasks | Jeffrey R. Spirn {Jeffrey R. Spirn Dblpabxdjhj}
+On the convolution algorithm for separable queuing networks | Martin Reiser {Martin Reiser Dblpcgxcfgh}; Hisashi Kobayashi {Hisashi Kobayashi Dblpjexiej}
+Probabilistic models of computer systems | Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}; Guy Pujolle {Guy Pujolle Dblpddxfjc}
+The role of emulation in performance measurement and evaluation | Liba Svobodova {Liba Svobodova Dblphgxffgg}; Roy Mattson {Roy Mattson Dblpejxeagb}
+A hardware monitor study of a CDC KRONOS system | David S. Lindsay {David S. Lindsay Dblpggxfadf}
+A functional instruction mix and some related topics | James H. Hughes {James H. Hughes Dblpgbxddga}
+The Test Support Program (TSP) a real-time interactive simulation system | Edward G. Ries {Edward G. Ries Dblpgfxggjj}; Donald J. Harmon {Donald J. Harmon Dblpajxeghf}
+Graph models of computer systems: Application to performance evaluation of an operating system | James Wayne Anderson {James Wayne Anderson Dblpjgxdhhb}; James C. Browne {James C. Browne Dblpbdxbacc}
+Using Covariance Analysis as an aid to interpret the results of a performance measurement | Carlos González {Carlos González Dblpajxce}
+A system model for computer performance evaluation | David J. Kuck {David J. Kuck Dblpfjxbigh}; B. Kumar {B. Kumar Dblpdixfegc}
+Fundamental laws of computer system performance | Jeffrey P. Buzen {Jeffrey P. Buzen Dblpfexbibb}
+Principles of optimality for multiprogramming | Jacques Leroudier {Jacques Leroudier Dblpdixbgfg}; Dominique Potier {Dominique Potier Dblpdaxbbja}
+An L=S criterion for optimal multiprogramming | Peter J. Denning {Peter J. Denning Dblpdxpjdenning}; Kevin C. Kahn {Kevin C. Kahn Dblpefxehjf}
+A study of queueing networks with deterministic service and applications to computer networks | Jacques Labetoulle {Jacques Labetoulle Dblpcdxbbce}; Guy Pujolle {Guy Pujolle Dblpddxfjc}
+Protocol considerations for software controlled access methods in distributed data bases | Samy A. Mahmoud {Samy A. Mahmoud Dblpejxffhb}; J. Spruce Riordon {J. Spruce Riordon Dblpjaxcbih}
+Performance evaluation of a batch processing computer network under different processing strategies | John Cady {John Cady Dblpfdxghea}; Ronald M. Sorli {Ronald M. Sorli Dblpdhxgbjc}; Barry S. Thornton {Barry S. Thornton Dblpbaxegie}
+An heuristic model for analysis of memory use under static partition allocation strategies | Trân Quôc Tê {Trân Quôc Tê Dblpecxdgcf}
+An endogenous priority model for load control in combined batch - interactive computer systems | Carl E. Landwehr {Carl E. Landwehr Dblpaexeeac}
+An experimental approach to system tuning | Yonathan Bard {Yonathan Bard Dblpeixeddd}
+A generalized bound on LPT sequencing | Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}; Ravi Sethi {Ravi Sethi Dblpdexdacg}
+Allocation and compaction - a mathematical model for memory management | Dennis W. Ting {Dennis W. Ting Dblpgexebdj}
+Validation of a queueing model with classes of customers | C. A. Rose {C. A. Rose Dblphexcefc}

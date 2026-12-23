@@ -1,0 +1,70 @@
+# SIGMETRICS 2001
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://www.cs.umd.edu/conference/sigmetrics2001/program.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 46 papers of the proceedings placed in their sessions, 7 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes and award talks | 
+@keynote The Challenges of Delivering Content on the Internet | Tom Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}
+@session Network Routing and Forwarding | John Lui {John C. S. Lui Dblplxjohncslui}
+Performance modeling for fast IP lookups | Girija J. Narlikar {Girija J. Narlikar Dblpnxgirijajnarlikar}; Francis Zane {Francis Zane Dblphaxbebj}
+Scheduling computations on a software-based router | Xiaohu Qie {Xiaohu Qie Dblpgcxbich}; Andy C. Bavier {Andy C. Bavier Dblpjixcieg}; Larry L. Peterson {Larry L. Peterson Dblppxllpeterson}; Scott Karlin {Scott Karlin Dblpbcxcbji}
+Dynamic multi-path routing: asymptotic approximation and simulations | Xun Su {Xun Su Dblpjjxfhbf}; Gustavo de Veciana {Gustavo de Veciana Dblpvxgustavodeveciana}
+@session System Performance | Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}
+Predictability requirements of a soft modem | Michael B. Jones {Michael B. Jones Dblpjxmichaelbjones}; Stefan Saroiu {Stefan Saroiu Dblpbhxdhic}
+Improving dynamic voltage scaling algorithms with PACE | Jacob R. Lorch {Jacob R. Lorch Dblpcfxdcci}; Alan Jay Smith {Alan Jay Smith Dblpsxalanjaysmith}
+Analysis and implementation of software rejuvenation in cluster systems | Kalyanaraman Vaidyanathan {Kalyanaraman Vaidyanathan Dblphdxdje}; Richard E. Harper {Richard E. Harper Dblpfbxcbdd}; Steven W. Hunter {Steven W. Hunter Dblpgaxcejg}; Kishor S. Trivedi {Kishor S. Trivedi Dblptxkishorstrivedi}
+A time-stamping algorithm for efficient performance estimation of superscalar processors | Gabriel H. Loh {Gabriel H. Loh Dblpadxchic}
+@session Network Performance and Modeling | Edmundo de Souza e Silva {Edmundo de Souza e Silva Dblpjgxfbdh}
+Impact of fairness on Internet performance | Thomas Bonald {Thomas Bonald Dblpdbdxhece}; Laurent Massoulié {Laurent Massoulié Dblpfixebda}
+Hidden Markov modeling for network communication channels | Kavé Salamatian {Kavé Salamatian Dblpagxbhad}; Sandrine Vaton {Sandrine Vaton Dblpggxjec}
+On the nonstationarity of Internet traffic | Jin Cao {Jin Cao Dblpeaxecj}; William S. Cleveland {William S. Cleveland Dblphexffdc}; Dong Lin {Dong Lin Dblpfexcai}; Don X. Sun {Don X. Sun Dblpijxffci}
+@session Mobile and Wireless Networks | Sneha Kasera {Sneha Kumar Kasera Dblpjfxbgb}
+Performance comparison of cellular and multi-hop wireless networks: a quantitative study | Hung-Yun Hsieh {Hung-Yun Hsieh Dblpghxcfi}; Raghupathy Sivakumar {Raghupathy Sivakumar Dblpdgxfabd}
+Blocking in large mobile cellular networks with bursty traffic | Nidhi Hegde {Nidhi Hegde Dblpbfxgbfi}; Khosrow Sohraby {Khosrow Sohraby Dblphfxedf}
+Capacity evaluation of frequency hopping based ad-hoc systems | Apurva Kumar {Apurva Kumar Dblpddxcafb}; Rajeev Gupta {Rajeev Gupta Dblphaxcfda}
+@session Network Protocols and Performance Modeling | Zhi-Li Zhang {Zhi-Li Zhang Dblpahxfjaf}
+A new predictive flow control scheme for efficient network utilization and QoS | Dongyu Qiu {Dongyu Qiu Dblpgjxedii}; Ness B. Shroff {Ness B. Shroff Dblpghxbjjb}
+Model-based estimation of buffer overflow probabilities from measurements | Ioannis Ch. Paschalidis {Ioannis Ch. Paschalidis Dblpeexcaga}; Spyridon Vassilaras {Spyridon Vassilaras Dblpiixeeei}
+On optimal traffic grooming in WDM rings | Rudra Dutta {Rudra Dutta Dblpehxjff}; George N. Rouskas {George N. Rouskas Dblpejxbaif}
+@session Network Modeling | Vishal Misra {Vishal Misra Dblpcjxghce}
+Some properties of variable length packet shapers | Jean-Yves Le Boudec {Jean-Yves Le Boudec Dblplxjyleboudec}
+On the performance of multiplexing independent regulated inputs | Cheng-Shang Chang {Cheng-Shang Chang Dblpfixcfge}; Yuh-Ming Chiu {Yuh-Ming Chiu Dblpchxeegc}; Wheyming Tina Song {Wheyming Tina Song Dblpifxedfj}
+@session Memory Systems | Murray Woodside {C. Murray Woodside Dblpwxcmurraywoodside}
+Characterizing the memory behavior of Java workloads: a structured view and opportunities for optimizations | Yefim Shuf {Yefim Shuf Dblpefxgcie}; Mauricio J. Serrano {Mauricio J. Serrano Dblpcbxbgae}; Manish Gupta {Manish Gupta Dblpgxmanishguptac}; Jaswinder Pal Singh {Jaswinder Pal Singh Dblpsxjaswinderpalsingh}
+A study of memory system performance of multimedia applications | Sohum Sohoni {Sohum Sohoni Dblpcfxbjif}; Rui Min {Rui Min Dblphhxgihh}; Zhiyong Xu {Zhiyong Xu Dblpfexdbhb}; Yiming Hu {Yiming Hu Dblpgixfbgj}
+@session TCP | John Byers {John W. Byers Dblpbxjohnwbyers}
+Fixed point approximations for TCP behavior in an AQM network | Tian Bu {Tian Bu Dblpgexccec}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+Understanding TCP vegas: a duality model | Steven H. Low {Steven H. Low Dblplxstevenhlow}; Larry L. Peterson {Larry L. Peterson Dblppxllpeterson}; Limin Wang {Limin Wang Dblpgixggbayba}
+@session Web | Michele Colajanni {Michele Colajanni Dblpcxmichelecolajanni}
+Controlling the robots of Web search engines | Jerome Talim {Jerome Talim Dblpjjxfiag}; Zhen Liu {Zhen Liu Dblphhxdfyb}; Philippe Nain {Philippe Nain Dblpjcxgaec}; Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}
+What TCP/IP protocol headers can tell us about the web | F. Donelson Smith {F. Donelson Smith Dblpsxfdonelsonsmith}; Félix Hernández-Campos {Félix Hernández-Campos Dblpfjxgcjb}; Kevin Jeffay {Kevin Jeffay Dblpjxkevinjeffay}; David E. Ott {David E. Ott Dblpedxbaef}
+The effects of wide-area conditions on WWW server performance | Erich M. Nahum {Erich M. Nahum Dblpagxcaff}; Marcel-Catalin Rosu {Marcel-Catalin Rosu Dblprxmarcelcatalinrosu}; Srinivasan Seshan {Srinivasan Seshan Dblpsxsrinivasanseshan}; Jussara M. Almeida {Jussara M. Almeida Dblpdexfeia}
+@session Performance Analysis Techniques & Automation | Mark Squillante {Mark S. Squillante Dblpghxdigf}
+A M/M/q queue in a semi-Markovian environment | Philippe Nain {Philippe Nain Dblpjcxgaec}; R. Núñez Queija {R. Núñez Queija Dblpqxrnunezqueija}
+Analysis of SRPT scheduling: investigating unfairness | Nikhil Bansal {Nikhil Bansal Dblpgjxfgab}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}
+Interval parameters for capturing uncertainties in an EJB performance model | Johannes Lüthi {Johannes Lüthi Dblpigxbccc}; Catalina M. Lladó {Catalina M. Lladó Dblpbjxcgde}
+Automation support for software performance engineering | Hesham El-Sayed {Hesham El-Sayed Dblpebxbbcb}; Donald Cameron {Donald Cameron Dblphgxbdgj}; C. Murray Woodside {C. Murray Woodside Dblpwxcmurraywoodside}
+@session Posters | 
+@poster Periodic broadcast and patching services: implementation, measurement, and analysis in an Internet streaming video testbed | Michael K. Bradshaw {Michael K. Bradshaw Dblpijxcfbc}; Bing Wang {Bing Wang Dblpagxbjajyb}; Subhabrata Sen {Subhabrata Sen Dblphbxdhgb}; Lixin Gao {Lixin Gao Dblpgjxdeiayb}; James F. Kurose {James F. Kurose Dblpkxjamesfkurose}; Prashant J. Shenoy {Prashant J. Shenoy Dblpsxprashantjshenoy}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+@poster Towards scalable and reliable group key management | Yang Richard Yang {Yang Richard Yang Dblpyxyangrichardyang}; Xiaozhou (Steve) Li {Xiaozhou (Steve) Li Dblplxxiaozhousteveli}; Simon S. Lam {Simon S. Lam Dblplxsimonslam}; Xincheng Zhang {Xincheng Zhang Dblpedxejdc}
+@poster Restoration path concatenation: fast recovery of MPLS paths | Anat Bremler-Barr {Anat Bremler-Barr Dblpbxabremlerbarr}; Yehuda Afek {Yehuda Afek Dblpaxyafek}; Haim Kaplan {Haim Kaplan Dblpeixdjfa}; Edith Cohen {Edith Cohen Dblpeaxbadj}; Michael Merritt {Michael Merritt Dblphjxeecb}
+@poster On modeling networks of wireless microsensors | Andreas Savvides {Andreas Savvides Dblpdfxbabg}; Sung I. Park {Sung I. Park Dblpejxfcfd}; Mani B. Srivastava {Mani B. Srivastava Dblpsxmanibsrivastava}
+@poster Evaluating the performance of non-blocking synchronization on shared-memory multiprocessors | Philippas Tsigas {Philippas Tsigas Dblptxphilippastsigas}; Yi Zhang {Yi Zhang Dblpgexgfeeye}
+@poster Obtaining high performance for storage outsourcing | Wee Teck Ng {Wee Teck Ng Dblpnxweeteckng}; Bruce Hillyer {Bruce Hillyer Dblphxbrucehillyer}
+@poster Determining the geographic location of Internet hosts | Venkata N. Padmanabhan {Venkata N. Padmanabhan Dblppxvenkatanpadmanabhan}; Lakshminarayanan Subramanian {Lakshminarayanan Subramanian Dblpifxfeab}
+@poster Load chracterization and anomaly detection for voice over IP traffic | Michel Mandjes {Michel Mandjes Dblpfbxfchf}; Iraj Saniee {Iraj Saniee Dblpefxbha}; Alexander L. Stolyar {Alexander L. Stolyar Dblpgfxecch}
+@poster The structural cause of file size distributions | Allen B. Downey {Allen B. Downey Dblpgcxghdf}
+@poster Using approximate majorization to characterize protocol fairness | Rishi Bhargava {Rishi Bhargava Dblpahxeafb}; Ashish Goel {Ashish Goel Dblpgxashishgoel}; Adam Meyerson {Adam Meyerson Dblpmxameyerson}
+@poster On providing useful information for analyzing and tuning applications | John M. Mellor-Crummey {John M. Mellor-Crummey Dblpmxjmmellorcrummey}; Robert J. Fowler {Robert J. Fowler Dblpicxdcea}; David B. Whalley {David B. Whalley Dblpidxgjcc}
+@poster Alternative techniques for the efficient acquisition of haptic data | Cyrus Shahabi {Cyrus Shahabi Dblpsxcyrusshahabi}; Mohammad R. Kolahdouzan {Mohammad R. Kolahdouzan Dblphcxfiej}; Greg Barish {Greg Barish Dblpeixgchb}; Roger Zimmermann {Roger Zimmermann Dblphjxbeja}; Shu-Yuen Didi Yao {Shu-Yuen Didi Yao Dblpadxbaha}; Kun Fu {Kun Fu Dblpigxcgefyc}; Lingling Zhang {Lingling Zhang Dblpbibxchbe}
+@poster Online prediction of the running time of tasks | Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}
+@poster Analyzing robot behavior in e-business sites | Virgílio A. F. Almeida {Virgílio A. F. Almeida Dblpaxvirgilioalmeida}; Daniel A. Menascé {Daniel A. Menascé Dblpmxdamenasce}; Rudolf H. Riedi {Rudolf H. Riedi Dblpegxgffc}; Flávia Peligrinelli {Flávia Peligrinelli Dblpahxghgh}; Rodrigo C. Fonseca {Rodrigo C. Fonseca Dblpfxrfonseca}; Wagner Meira Jr. {Wagner Meira Jr. Dblpmxwagnermeirajr}
+@poster Characterization of user access to streaming media files | Jussara M. Almeida {Jussara M. Almeida Dblpdexfeia}; Jeffrey Krueger {Jeffrey Krueger Dblpfgxdihg}; Mary K. Vernon {Mary K. Vernon Dblpvxmarykvernon}
+@poster Performance modeling of elastic traffic in overload | Thomas Bonald {Thomas Bonald Dblpdbdxhece}; James W. Roberts {James W. Roberts Dblphdxbfai}
+@poster Fast firewall implementations for software-based and hardware-based routers | Lili Qiu {Lili Qiu Dblpfexeadb}; George Varghese {George Varghese Dblpvxgeorgevarghese}; Subhash Suri {Subhash Suri Dblpsxsubhashsuri}
+@session Tutorials | 
+@talk Tutorial: TCP Congestion Controls: Algorithms and Optimization Models | Steven Low {Steven H. Low Dblplxstevenhlow}
+@talk Tutorial: Internet Traffic -- Characteristics and Models | Joachim Charzinski {Joachim Charzinski Dblpafxbeff}
+@talk Tutorial: An Introduction to Control Theory and Its Application to Computer Science | Joe Hellerstein {Joseph L. Hellerstein Dblpdcxcefj}; Sujay Parekh {Sujay S. Parekh Dblphixfeba}
+@talk Tutorial: Modeling and Analyzing CPU Power and Performance: Metrics, Methods, and Abstractions | Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}; David Brooks {David Brooks Dblpdaxbdf}; Pradip Bose {Pradip Bose Dblpcbxegbc}
+@talk Tutorial: Performance Tradeoffs in Priority Scheduling | Jeffrey P. Buzen {Jeffrey P. Buzen Dblpfexbibb}
+@talk Tutorial: Performance and Modeling Issues in Disk Array Systems | Eitan Bachmat {Eitan Bachmat Dblpbxeitanbachmat}

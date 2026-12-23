@@ -1,0 +1,30 @@
+# SIGMETRICS 1982
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Optimal Control of Thrashing | Russ Blake {Russ Blake Dblpfbxbehi}
+Hierarchical Replacement Decisions in Hierarchical Stores | Özalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu}
+Program Page Reference Patterns | Robert B. Hagmann {Robert B. Hagmann Dblpbcxchge}; Robert S. Fabry {Robert S. Fabry Dblpdbxfafd}
+The Effective Management of Paging Storage Hierarchies | Richard B. Bunt {Richard B. Bunt Dblpcfxdaid}; R. S. Harbus {R. S. Harbus Dblpbjxbdei}; S. J. Plumb {S. J. Plumb Dblpgdxgcac}
+Workload Characterization and Performance Evaluation in a Research Environment | Larry F. Hodges {Larry F. Hodges Dblpfaxechc}; William J. Stewart {William J. Stewart Dblpiixeijd}
+On State-Dependent Workload Characterization by Software Resources | Günter Haring {Günter Haring Dblphxgunterharing}
+A Package for the Implementation of Static Workload Models | M. L. Bolzoni {M. L. Bolzoni Dblpbjxbcj}; Maria Calzarossa {Maria Calzarossa Dblpjjxfgib}; P. Mapelli {P. Mapelli Dblphexffec}; Giuseppe Serazzi {Giuseppe Serazzi Dblpdbxcihi}
+The Mesa Spy: An Interactive Tool for Performance Debugging | Gene McDaniel {Gene McDaniel Dblpghxgfa}
+Measuring Simultaneous Events in a Multiprocessor System | Uwe Hercksen {Uwe Hercksen Dblpgixeeeg}; Rainer Klar {Rainer Klar Dblpifxddgh}; Wolfgang Kleinöder {Wolfgang Kleinöder Dblpeexddad}; Franz Kneißl {Franz Kneißl Dblpfaxeiad}
+Stationary Deterministic Flows in Discrete Systems : I | Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}
+A Data Base Replication Analysis Using an M/M/m Queue with Service Interruptions | François Baccelli {François Baccelli Dblpbxfrancoisbaccelli}; Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}
+Modelling of the Parallel Resolution of a Numerical Problem on a Locally Distributed Computing System | Brigitte Plateau {Brigitte Plateau Dblpcbxefff}; Andreas Stafylopatis {Andreas Stafylopatis Dblpcjxjeh}
+Modeling I/O Systems with Dynamic Path Selection, and General Transmission Networks | Yonathan Bard {Yonathan Bard Dblpeixeddd}
+Multiple Class Memory Constrained Queueing Networks | Edward D. Lazowska {Edward D. Lazowska Dblplxedlazowska}; John Zahorjan {John Zahorjan Dblpzxjzahorjan}
+Fast Approximate Solution of Multiprogramming Models | Alexandre Brandwajn {Alexandre Brandwajn Dblpbcxcfjb}
+The Aggregate Server Method for Analyzing Serialization Delays in Computer Systems | Subhash C. Agrawal {Subhash C. Agrawal Dblpedxbggi}; Jeffrey P. Buzen {Jeffrey P. Buzen Dblpfexbibb}
+Performance Analysis of Software for an MIMD Computer | Connie U. Smith {Connie U. Smith Dblpicxgeef}; David D. Loendorf {David D. Loendorf Dblpcbxbhgf}
+Modeling Reentrant and Nonreentrant Software | Jonathan R. Agre {Jonathan R. Agre Dblpibxdjjf}; Satish K. Tripathi {Satish K. Tripathi Dblptxsatishktripathi}
+Operational Models for the Evaluation of Degradable Computing Systems | L. T. Wu {L. T. Wu Dblpicxcgia}
+Extensions and Computational Aspects of an Iterative Method | Raymond A. Marie {Raymond A. Marie Dblpgjxcjhh}; Patricia M. Snyder {Patricia M. Snyder Dblphjxgdie}; William J. Stewart {William J. Stewart Dblpiixeijd}
+HAM: The Heuristic Aggregation Method | Doug Neuse {Doug Neuse Dblpjfxegca}; K. Mani Chandy {K. Mani Chandy Dblpcxkmanichandy}
+Performance Bound Hierarchies for Queueing Networks | Derek L. Eager {Derek L. Eager Dblpfaxfdbe}; Kenneth C. Sevcik {Kenneth C. Sevcik Dblpsxkennethcsevcik}
+Error Analysis of Homogeneous Mean Queue and Response Time Estimatiors | Jeffrey A. Brumfield {Jeffrey A. Brumfield Dblpgixgbdh}; Peter J. Denning {Peter J. Denning Dblpdxpjdenning}
+A Model of Transport Level Flow Control | Alan Harbitter {Alan Harbitter Dblpaaxbdcf}; Satish K. Tripathi {Satish K. Tripathi Dblptxsatishktripathi}
+Control Policies in CSMA Local Area Networks: Ethernet Controls | Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}; Isi Mitrani {Isi Mitrani Dblpjcxbcg}
+An Analysis of Two Flow Control Techniques | Satish K. Tripathi {Satish K. Tripathi Dblptxsatishktripathi}; Alan Harbitter {Alan Harbitter Dblpaaxbdcf}
+Modelling the Cambridge Ring | Peter J. B. King {Peter J. B. King Dblpefxficc}; Isi Mitrani {Isi Mitrani Dblpjcxbcg}

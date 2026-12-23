@@ -1,0 +1,79 @@
+# SIGMETRICS 2023
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://www.sigmetrics.org/sigmetrics2023/program.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 54 papers of the proceedings placed in their sessions, 2 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes and award talks | 
+@invited Fast Distributed Optimization with Asynchrony and Time Delays (Achievement Award talk) | Laurent Massoulié {Laurent Massoulié Dblpfixebda}
+@invited Large Stochastic Systems: Many to One and One to Many (Rising Star Award talk) | Weina Wang {Weina Wang Dblpiixccaa}
+@session Cloud and Datacenter 1 (Disaggregation and Emerging Infrastructure) | Anshul Gandhi {Anshul Gandhi Dblpgcxcead}
+Memtrade: Marketplace for Disaggregated Memory Clouds | Hasan Al Maruf {Hasan Al Maruf Dblpbhbxccce}; Yuhong Zhong {Yuhong Zhong Dblpchexjgjd}; Hongyi Wang {Hongyi Wang Dblpbfxidcyh}; Mosharaf Chowdhury {Mosharaf Chowdhury Dblpecxbfbi}; Asaf Cidon {Asaf Cidon Dblpdfxbaiaf}; Carl A. Waldspurger {Carl A. Waldspurger Dblpeaxbbbi}
+Mars: Near-Optimal Throughput with Shallow Buffers in Reconfigurable Datacenter Networks | Vamsi Addanki {Vamsi Addanki Dblpccexcbgh}; Chen Avin {Chen Avin Dblpaexfjbb}; Stefan Schmid {Stefan Schmid Dblpfixdcijyb}
+Architectural Support for Efficient Data Movement in Fully Disaggregated Systems | Christina Giannoula {Christina Giannoula Dblpccaxghhd}; Kailong Huang {Kailong Huang Dblpddhxccfd}; Jonathan Tang {Jonathan Tang Dblpcfxegci}; Nectarios Koziris {Nectarios Koziris Dblpcexegch}; Georgios I. Goumas {Georgios I. Goumas Dblphexdceg}; Zeshan Chishti {Zeshan Chishti Dblpiaxehij}; Nandita Vijaykumar {Nandita Vijaykumar Dblpbgdxaach}
+Duo: A High-Throughput Reconfigurable Datacenter Network Using Local Routing and Control | Johannes Zerwas {Johannes Zerwas Dblpbihxbabe}; Csaba Györgyi {Csaba Györgyi Dblpcjixdcgg}; Andreas Blenk {Andreas Blenk Dblpbehxbaic}; Stefan Schmid {Stefan Schmid Dblpfixdcijyb}; Chen Avin {Chen Avin Dblpaexfjbb}
+@session Online Optimization 1 | Lili Su {Lili Su Dblpihxccb}
+Online Fair Allocation of Perishable Resources | Siddhartha Banerjee {Siddhartha Banerjee Dblpiixjbie}; Chamsi Hssaine {Chamsi Hssaine Dblpcchxdahf}; Sean R. Sinclair {Sean R. Sinclair Dblpcfbxdchd}
+Dynamic Bin Packing with Predictions | Mozhengfu Liu {Mozhengfu Liu Dblpcjcxicdg}; Xueyan Tang {Xueyan Tang Dblpcdxcega}
+The Online Knapsack Problem with Departures | Bo Sun {Bo Sun Dblpdfxijcye}; Lin Yang {Lin Yang Dblpcaxcjhaybd}; Mohammad H. Hajiesmaili {Mohammad Hajiesmaili Dblpejxhjbb}; Adam Wierman {Adam Wierman Dblpfgxeeeh}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}; Don Towsley {Donald F. Towsley Dblptxdonaldftowsley}; Danny H. K. Tsang {Danny H. K. Tsang Dblphcxfcdb}
+@session Cloud & Datacenter 2 (Efficient IO) | Shaolei Ren {Shaolei Ren Dblpgaxefei}
+Towards Accelerating Data Intensive Application's Shuffle Process Using SmartNICs | Jiaxin Lin {Jiaxin Lin Dblpbhjxfbcg}; Tao Ji {Tao Ji Dblphgxbhheyc}; Xiangpeng Hao {Xiangpeng Hao Dblpcffxjcie}; Hokeun Cha {Hokeun Cha Dblpcdhxahbi}; Yanfang Le {Yanfang Le Dblpbeixbjed}; Xiangyao Yu {Xiangyao Yu Dblpbcgxgabf}; Aditya Akella {Aditya Akella Dblpaxadityaakella}
+DiffForward: On Balancing Forwarding Traffic for Modern Cloud Block Services via Differentiated Forwarding | Wenzhe Zhu {Wenzhe Zhu Dblpcidxibfc}; Yongkun Li {Yongkun Li Dblpijxgjhiyb}; Erci Xu {Erci Xu Dblpidxbagjf}; Fei Li {Fei Li Dblpihxdfdeyea}; Yinlong Xu {Yinlong Xu Dblpeaxgijyb}; John C. S. Lui {John C. S. Lui Dblplxjohncslui}
+SplitRPC: A {Control + Data} Path Splitting RPC Stack for ML Inference Serving | Adithya Kumar {Adithya Kumar Dblpbcgxgege}; Anand Sivasubramaniam {Anand Sivasubramaniam Dblphcxddfg}; Timothy Zhu {Timothy Zhu Dblpbcbxbidi}
+@session Stochastic Scheduling | Celine Comte {Céline Comte Dblpbhjxcbhd}
+Power-of-d Choices Load Balancing in the Sub-Halfin Whitt Regime | Sushil Mahavir Varma {Sushil Mahavir Varma Dblpcfgxfcid}; Francisco Castro {Francisco Castro Dblpghxheecyd}; Siva Theja Maguluri {Siva Theja Maguluri Dblpeaxbbaef}
+On the Stochastic and Asymptotic Improvement of First-Come First-Served and Nudge Scheduling | Benny Van Houdt {Benny Van Houdt Dblphxbennyvanhoudt}
+Optimal Scheduling in the Multiserver-job Model under Heavy Traffic | Isaac Grosof {Isaac Grosof Dblpbghxfbaa}; Ziv Scully {Ziv Scully Dblpbccxdaha}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}; Alan Scheller-Wolf {Alan Scheller-Wolf Dblpebxbgji}
+@session Cloud & Datacenter 3 (Performance and Resource Management) | Daniel Ratton Figueiredo {Daniel R. Figueiredo Dblpegxeehd}
+Go-to-Controller is Better: Efficient and Optimal LPM Caching with Splicing | Itamar Gozlan {Itamar Gozlan Dblpchjxdfji}; Chen Avin {Chen Avin Dblpaexfjbb}; Gil Einziger {Gil Einziger Dblpbdjxhaja}; Gabriel Scalosub {Gabriel Scalosub Dblpbaxidd}
+Noise in the Clouds: Influence of Network Performance Variability on Application Scalability | Daniele De Sensi {Daniele De Sensi Dblpbdaxahch}; Tiziano De Matteis {Tiziano De Matteis Dblpbeexedfe}; Konstantin Taranov {Konstantin Taranov Dblpcagxhbbi}; Salvatore Di Girolamo {Salvatore Di Girolamo Dblpbgfxhdac}; Tobias Rahn {Tobias Rahn Dblpddcxajgj}; Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}
+Smash: Flexible, Fast, and Resource-efficient Placement and Lookup of Distributed Storage | Yi Liu {Yi Liu Dblpjhxegcgybbf}; Shouqian Shi {Shouqian Shi Dblpcdhxhfjh}; Minghao Xie {Minghao Xie Dblpchgxcdhd}; Heiner Litz {Heiner Litz Dblpijxfedc}; Chen Qian {Chen Qian Dblphaxdgaeyb}
+@session Online Optimization 2 | Mohammad Hajiesmaili {Mohammad Hajiesmaili Dblpejxhjbb}
+(Private) Kernelized Bandits with Distributed Biased Feedback | Fengjiao Li {Fengjiao Li Dblpbigxigai}; Xingyu Zhou {Xingyu Zhou Dblpahxbadfcyb}; Bo Ji {Bo Ji Dblpghxiefeyb}
+Online Resource Allocation under Horizon Uncertainty | Santiago R. Balseiro {Santiago R. Balseiro Dblpiexiicb}; Christian Kroer {Christian Kroer Dblpgexbagga}; Rachitesh Kumar {Rachitesh Kumar Dblpcefxjacd}
+Streaming Algorithms for Constrained Submodular Maximization | Shuang Cui {Shuang Cui Dblpigxjcgg}; Kai Han {Kai Han Dblpfbxehfhyd}; Jing Tang {Jing Tang Dblpidxggdye}; He Huang {He Huang Dblphfxejehyb}; Xueying Li {Xueying Li Dblpacxbbadgye}; Zhiyu Li {Zhiyu Li Dblpbdhxeief}
+@session ML for Systems | Adwait Jog {Adwait Jog Dblpgexbbegh}
+PEACH: Proactive and Environment Aware Channel State Information Prediction with Depth Images | Serkut Ayvasik {Serkut Ayvasik Dblpcfexgdfe}; Fidan Mehmeti {Fidan Mehmeti Dblpbdhxacfgyb}; Edwin Babaians {Edwin Babaians Dblpcicxhfad}; Wolfgang Kellerer {Wolfgang Kellerer Dblpdcxdcad}
+FuncPipe: A Pipelined Serverless Framework for Fast and Cost-efficient Training of Deep Learning Models | Yunzhuo Liu {Yunzhuo Liu Dblpchgxdbjg}; Bo Jiang {Bo Jiang Dblpdexcaafyd}; Tian Guo {Tian Guo Dblpffxdfcdyb}; Zimeng Huang {Zimeng Huang Dblpcijxefgd}; Wenhao Ma {Wenhao Ma Dblpbdcxdbgj}; Xinbing Wang {Xinbing Wang Dblpjgxbbej}; Chenghu Zhou {Chenghu Zhou Dblpifxbdce}
+Characterizing the Performance of Accelerated Jetson Edge Devices for Training Deep Learning Models | Prashanthi S. K {Prashanthi S. K Dblpdcgxacca}; Sai Anuroop Kesanapalli {Sai Anuroop Kesanapalli Dblpcjgxefcj}; Yogesh Simmhan {Yogesh Simmhan Dblpsxyogeshsimmhan}
+Malcolm: Multi-agent Learning for Cooperative Load Management at Rack Scale | Ali Hossein Abbasi Abyaneh {Ali Hossein Abbasi Abyaneh Dblpddgxibea}; Maizi Liao {Maizi Liao Dblpddgxiaaj}; Seyed Majid Zahedi {Seyed Majid Zahedi Dblpbecxdcbc}
+@session Online Optimization 3 | Danilo Ardagna {Danilo Ardagna Dblpbdxbjjb}
+Robust Multi-Agent Bandits Over Undirected Graphs | Daniel Vial {Daniel Vial Dblpbjfxbahe}; Sanjay Shakkottai {Sanjay Shakkottai Dblpgbxefjg}; R. Srikant {R. Srikant Dblpsxrsrikant}
+Optimistic No-regret Algorithms for Discrete Caching | Naram Mhaisen {Naram Mhaisen Dblpcgfxhiej}; Abhishek Sinha {Abhishek Sinha Dblpehxjbhf}; Georgios S. Paschos {Georgios S. Paschos Dblpbhxdefg}; George Iosifidis {George Iosifidis Dblpiaxhehf}
+Smoothed Online Optimization with Unreliable Predictions | Daan Rutten {Daan Rutten Dblpchcxijhh}; Nicolas Christianson {Nicolas Christianson Dblpdccxigei}; Debankur Mukherjee {Debankur Mukherjee Dblpbidxbbfj}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+Online Adversarial Stabilization of Unknown Networked Systems | Jing Yu {Jing Yu Dblpecxgeggyba}; Dimitar Ho {Dimitar Ho Dblpbggxdgje}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+@session Game theory, Pricing & Mean-field Analysis | Benny Van Houdt {Benny Van Houdt Dblphxbennyvanhoudt}
+Gacha Game Analysis and Design | Canhui Chen {Canhui Chen Dblpbffxgieh}; Zhixuan Fang {Zhixuan Fang Dblpbhjxcced}
+Mean-field Analysis for Load Balancing on Spatial Graphs | Daan Rutten {Daan Rutten Dblpchcxijhh}; Debankur Mukherjee {Debankur Mukherjee Dblpbidxbbfj}
+Bias and Refinement of Multiscale Mean Field Models | Sebastian Allmeier {Sebastian Allmeier Dblpdafxedhb}; Nicolas Gast {Nicolas Gast Dblpgexedgh}
+Enabling Long-term Fairness in Dynamic Resource Allocation | Tareq Si Salem {Tareq Si Salem Dblpciexcgde}; Georgios Iosifidis {George Iosifidis Dblpiaxhehf}; Giovanni Neglia {Giovanni Neglia Dblpgfxdigi}
+@session Network Measurement 1 | Florin Ciucu {Florin Ciucu Dblpgdxebfd}
+A Comparative Analysis of Ookla Speedtest and Measurement Labs Network Diagnostic Test (NDT7) | Kyle MacMillan {Kyle MacMillan Dblpchcxecca}; Tarun Mangla {Tarun Mangla Dblpbdgxiaaa}; James Saxon {James Saxon Dblpcjdxjabd}; Nicole P. Marwell {Nicole P. Marwell Dblpdcbxbbah}; Nick Feamster {Nick Feamster Dblpihxiea}
+Each at its Own Pace: Third-Party Dependency and Centralization Around the World | Rashna Kumar {Rashna Kumar Dblpciaxjhhg}; Sana Asif {Sana Asif Dblpcehxgjje}; Elise Lee {Elise Lee Dblpcjexhahb}; Fabián E. Bustamante {Fabián E. Bustamante Dblpbxfabianebustamante}
+Detecting and Measuring Aggressive Location Harvesting in Mobile Apps via Data-flow Path Embedding | Haoran Lu {Haoran Lu Dblpbccxedff}; Qingchuan Zhao {Qingchuan Zhao Dblpbfgxbadd}; Yongliang Chen {Yongliang Chen Dblpbbgxigfb}; Xiaojing Liao {Xiaojing Liao Dblpbcjxbbbd}; Zhiqiang Lin {Zhiqiang Lin Dblpejxebacyb}
+Fiat Lux: Illuminating IPv6 Apportionment with Different Datasets | Amanda Hsu {Amanda Hsu Dblpcehxhdjb}; Frank Li {Frank Li Dblpfdxbaicf}; Paul Pearce {Paul Pearce Dblpgbxbhej}
+@session Reinforcement Learning | Qiaomin Xie {Qiaomin Xie Dblpdhxbacgj}
+Bias and Extrapolation in Markovian Linear Stochastic Approximation with Constant Stepsizes | Dongyan Lucy Huo {Dongyan Lucy Huo Dblpddaxfdii}; Yudong Chen {Yudong Chen Dblpbfxbjhfyb}; Qiaomin Xie {Qiaomin Xie Dblpdhxbacgj}
+Global Convergence of Localized Policy Iteration in Networked Multi-Agent Reinforcement Learning | Yizhou Zhang {Yizhou Zhang Dblpbcaxchea}; Guannan Qu {Guannan Qu Dblpajxbfc}; Pan Xu {Pan Xu Dblpbbxjhbiyc}; Yiheng Lin {Yiheng Lin Dblpcebxjejg}; Zaiwei Chen {Zaiwei Chen Dblpcebxjiea}; Adam Wierman {Adam Wierman Dblpfgxeeeh}
+Overcoming the Long Horizon Barrier for Sample-Efficient Reinforcement Learning with Latent Low-Rank Structure | Tyler Sam {Tyler Sam Dblpcfgxbhcd}; Yudong Chen {Yudong Chen Dblpbfxbjhfyb}; Christina Lee Yu {Christina Lee Yu Dblpcegxehge}
+@session Network Measurement 2 | Eytan Modiano {Eytan H. Modiano Dblpmxeytanmodiano}
+Network Monitoring on Multi-Pipe Switches | Marco Chiesa {Marco Chiesa Dblphixjicg}; Fábio L. Verdi {Fábio L. Verdi Dblpeaxgfe}
+Real-time Spread Burst Detection in Data Streaming | Haibo Wang {Haibo Wang Dblphbxdfidye}; Dimitrios Melissourgos {Dimitrios Melissourgos Dblpchcxfeej}; Chaoyi Ma {Chaoyi Ma Dblpcbjxgcca}; Shigang Chen {Shigang Chen Dblpcxshigangchen}
+JS Capsules: A Framework for Capturing Fine-grained JavaScript Memory Measurements for the Mobile Web | Usama Naseer {Usama Naseer Dblpcadxbiea}; Theophilus A. Benson {Theophilus A. Benson Dblpejxhfdi}
+@session Emerging Architectures | Tian Guo {Tian Guo Dblpffxdfcdyb}
+SLITS: Sparsity-Lightened Intelligent Thread Scheduling | Wangkai Jin {Wangkai Jin Dblpchexhjjd}; Xiangjun Peng {Xiangjun Peng Dblpbcdxfcfg}
+Asynchronous Automata Processing on GPUs | Hongyuan Liu {Hongyuan Liu Dblpbixjegcyc}; Sreepathi Pai {Sreepathi Pai Dblpbbixijhf}; Adwait Jog {Adwait Jog Dblpgexbbegh}
+Detecting and Measuring Security Risks of Hosting-Based Dangling Domains | Mingming Zhang {Mingming Zhang Dblpcjxdjfjyba}; Xiang Li {Xiang Li Dblpeaxbejbybai}; Baojun Liu {Baojun Liu Dblpijxbahfeyc}; Jianyu Lu {Jianyu Lu Dblpbiaxfbjh}; Yiming Zhang {Yiming Zhang Dblphgxfebgyj}; Jianjun Chen {Jianjun Chen Dblpcaxbadgyf}; Haixin Duan {Hai-Xin Duan Dblpdgxfbed}; Shuang Hao {Shuang Hao Dblpahxghbdyb}; Xiaofeng Zheng {Xiaofeng Zheng Dblpbbxbbaaf}
+@session Queueing Theory | Weina Wang {Weina Wang Dblpiixccaa}
+The M/M/k with Deterministic Setup Times | Jalani K. Williams {Jalani K. Williams Dblpcggxhibe}; Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}; Weina Wang {Weina Wang Dblpiixccaa}
+Joint Learning and Control in Stochastic Queueing Networks with Unknown Utilities | Xinzhe Fu {Xinzhe Fu Dblpbjcxghci}; Eytan H. Modiano {Eytan H. Modiano Dblpmxeytanmodiano}
+Constant Regret Primal-Dual Policy for Multi-way Dynamic Matching | Yehua Wei {Yehua Wei Dblpcexiadi}; Jiaming Xu {Jiaming Xu Dblpdhxifecyc}; Sophie H. Yu {Sophie H. Yu Dblpciexijae}
+@session Student Research Competition: Undergraduate Posters | Y. C. Tay {Y. C. Tay Dblptxyctay}
+@session Student Research Competition: Graduate Posters | Sara Alouf {Sara Alouf Dblpaxsaraalouf}
+@session Security & Privacy | Lishan Yang {Lishan Yang Dblpbicxgigiyb}
+Batching of Tasks by Users of Pseudonymous Forums: Anonymity Compromise and Protection | Alexander Goldberg {Alexander Goldberg Dblpihxdifi}; Giulia Fanti {Giulia Fanti Dblpbebxjjba}; Nihar B. Shah {Nihar B. Shah Dblphexhbbd}
+Characterizing Cryptocurrency-themed Malicious Browser Extensions | Kailong Wang {Kailong Wang Dblpbhbxbcfi}; Yuxi Ling {Yuxi Ling Dblpddgxiafb}; Yanjun Zhang {Yanjun Zhang Dblpcexgfehyc}; Zhou Yu {Zhou Yu Dblpidxdcafyc}; Haoyu Wang {Haoyu Wang Dblpfaxiejjyb}; Guangdong Bai {Guangdong Bai Dblpigxjghd}; Beng Chin Ooi {Beng Chin Ooi Dblpoxbengchinooi}; Jin Song Dong {Jin Song Dong Dblpgexhgjfyb}
+Strategic Latency Reduction in Blockchain Peer-to-Peer Networks | Weizhao Tang {Weizhao Tang Dblpccgxddjg}; Lucianna Kiffer {Lucianna Kiffer Dblpcajxigej}; Giulia Fanti {Giulia Fanti Dblpbebxjjba}; Ari Juels {Ari Juels Dblpjxarijuels}
+@session Wireless Networks | Daniel Ratton Figueiredo {Daniel R. Figueiredo Dblpegxeehd}
+Switching in the Rain: Predictive Wireless x-haul Network Reconfiguration | Igor Kadota {Igor Kadota Dblpbebxdjfd}; Dror Jacoby {Dror Jacoby Dblpcicxefia}; Hagit Messer {Hagit Messer Dblpmxhagitmesser}; Gil Zussman {Gil Zussman Dblpbixgjba}; Jonatan Ostrometzky {Jonatan Ostrometzky Dblpbcxbaihf}
+A First Look at Wi-Fi 6 in Action: Throughput, Latency, Energy Efficiency, and Security | Ruofeng Liu {Ruofeng Liu Dblpcahxbhji}; Nakjung Choi {Nakjung Choi Dblpecxbcfh}
+CoBF: Coordinated Beamforming in Dense mmWave Networks | Ding Zhang {Ding Zhang Dblpdgxfaia}; Panneer Selvam Santhalingam {Panneer Selvam Santhalingam Dblpcejxfheb}; Parth H. Pathak {Parth H. Pathak Dblpgcxiddd}; Zizhan Zheng {Zizhan Zheng Dblpcdxcig}
+Leveraging the Properties of mmWave Signals for 3D Finger Motion Tracking for Interactive IoT Applications | Yilin Liu {Yilin Liu Dblpaixchf}; Shijia Zhang {Shijia Zhang Dblpahxciij}; Mahanth Gowda {Mahanth Gowda Dblpbbgxagjb}; Srihari Nelakuditi {Srihari Nelakuditi Dblpnxsriharinelakuditi}

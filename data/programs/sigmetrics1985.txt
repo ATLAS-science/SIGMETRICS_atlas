@@ -1,0 +1,27 @@
+# SIGMETRICS 1985
+# source: https://dblp.org/db/conf/sigmetrics/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A Comparison of Receiver-Initiated and Sender-Initiated Adaptive Load Sharing | Derek L. Eager {Derek L. Eager Dblpfaxfdbe}; Edward D. Lazowska {Edward D. Lazowska Dblplxedlazowska}; John Zahorjan {John Zahorjan Dblpzxjzahorjan}
+An Adaptive Communications Protocol for Network Computers | Hussein G. Badr {Hussein G. Badr Dblpijxejha}; David Gelernter {David Gelernter Dblpgxdavidgelernter}; Sunil Podar {Sunil Podar Dblpicxhdh}
+On the Availability of a Distributed Computer System with Failing Components | Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}; David Finkel {David Finkel Dblpfxdavidfinkel}; Satish K. Tripathi {Satish K. Tripathi Dblptxsatishktripathi}
+RECAL - A New Efficient Algorithm for the Exact Analysis of Multiple-Chain Closed Queueing Networks | Adrian E. Conway {Adrian E. Conway Dblphfxcijg}; Nicolas D. Georganas {Nicolas D. Georganas Dblpgxndgeorganas}
+Modeling Priority Schemes | Gianfranco Balbo {Gianfranco Balbo Dblphaxegbh}; Steven C. Bruell {Steven C. Bruell Dblpjgxfhea}; Subbarao Ghanta {Subbarao Ghanta Dblpjbxcgbi}
+Nonexponential Networks of Queues: A Maximum Entropy Analysis | Robbe J. Walstra {Robbe J. Walstra Dblpaixdfff}
+A Sensitivity Study of the Clustering Approach to Workload Modeling | Maria Calzarossa {Maria Calzarossa Dblpjjxfgib}; Domenico Ferrari {Domenico Ferrari Dblpjixcfia}
+On the Classification of Interactive Users Based on User Bahavior Indices | S. V. Raghavan {S. V. Raghavan Dblpfgxbicc}; R. Kalyanakrishnan {R. Kalyanakrishnan Dblpcfxcgea}
+Empirical Results on Locality in Database Referencing | A. Inkeri Verkamo {A. Inkeri Verkamo Dblpvxinkeriaverkamo}
+Degradable Computer Systems with Dependent Subsystems | Halim M. Khelalfa {Halim M. Khelalfa Dblpeexgbgc}; Anneliese von Mayrhauser {Anneliese von Mayrhauser Dblpaxannelieseamschlerandrews}
+The Effect of System Workload on Error Latency: An Experimental Study | Ram Chillarege {Ram Chillarege Dblpfixfcej}; Ravishankar K. Iyer {Ravishankar K. Iyer Dblpixravishankarkiyer}
+Performance Characteristics of Two Ethernets: An Experimental Study | Timothy A. Gonsalves {Timothy A. Gonsalves Dblpbcxghae}
+Performance of Integrated Services (Voice/Data) CSMA/CD Networks | Imrich Chlamtac {Imrich Chlamtac Dblpcximrichchlamtac}; Marc Eisinger {Marc Eisinger Dblpbjbxdhif}
+An Analytic Model of the Hyperchannel Network Using Multiple Channel Architecture | Imrich Chlamtac {Imrich Chlamtac Dblpcximrichchlamtac}; Ora Ganz {Aura Ganz Dblpbhxccda}
+Analytic Performance Model of the U.S. En Route Air Traffic Control Computer Systems | Sandra Bleistein {Sandra Bleistein Dblpedxchde}; Shin-Sun Chow {Shin-Sun Chow Dblpibxeedd}; Robert T. Goettge {Robert T. Goettge Dblpfhxfef}
+On the Applicability of Using Multiprogramming Level Distributions | Lawrence W. Dowdy {Lawrence W. Dowdy Dblpdxlwdowdy}; Manvinder S. Chopra {Manvinder S. Chopra Dblpacxgggi}
+Multiclass Queueing Networks with Population Constrained Subnetworks | Anthony E. Krzesinski {Anthony E. Krzesinski Dblpjcxcgie}; Peter Teunissen {Peter Teunissen Dblpgdxdjaa}
+A Note on Service Interruptions | Alexandre Brandwajn {Alexandre Brandwajn Dblpbcxcfjb}; Yung-Li Lily Jow {Yung-Li Lily Jow Dblpcixcffh}
+On the Stochastic Structure of Parallelism and Synchronization Models for Distributed Algorithms | Brigitte Plateau {Brigitte Plateau Dblpcbxefff}
+An Approximate Numerical Solution for Multiclass Preemtive Priority Queues with General Service Time Distributions | Patricia M. Snyder {Patricia M. Snyder Dblphjxgdie}; William J. Stewart {William J. Stewart Dblpiixeijd}
+Evaluation of Optical Disk Systems for Very Large Database Applications | Alan R. Hevner {Alan R. Hevner Dblphbxbaae}
+The Local Disk Controller | Gilbert E. Houtekamer {Gilbert E. Houtekamer Dblpejxecif}
+Modelling of Centralized Concurrency Control in a Multi-System Environment | Philip S. Yu {Philip S. Yu Dblpyxphilipsyu}; Daniel M. Dias {Daniel M. Dias Dblpedxgedc}; John T. Robinson {John T. Robinson Dblprxjohntrobinson}; Balakrishna R. Iyer {Balakrishna R. Iyer Dblpjaxfedj}; Douglas W. Cornell {Douglas W. Cornell Dblpiixgijh}
+Analysis of Some Optimistic Concurrency Control Schemes Based on Certification | Alexander Thomasian {Alexander Thomasian Dblptxalexanderthomasian}; In Kyung Ryu {In Kyung Ryu Dblpcexbhai}

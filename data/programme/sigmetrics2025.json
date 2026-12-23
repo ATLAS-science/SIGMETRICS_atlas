@@ -1,0 +1,680 @@
+{
+ "year": 2025,
+ "source": "https://sigmetrics.org/sigmetrics2025/program.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes and award talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Scaling AI Computing Sustainably",
+     "authors": [
+      "Carole-Jean Wu {Carole-Jean Wu Dblpcgxjgff}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "From Principles to Practice: Responsibly improving advanced AI with privacy-sensitive data",
+     "authors": [
+      "Brendan McMahan {H. Brendan McMahan Dblpgexiji}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Incarnations of Matrix Completion (Achievement Award talk)",
+     "authors": [
+      "Devavrat Shah {Devavrat Shah Dblphdxdiib}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Mean-Field Methods for Constrained Systems: Revisiting Load Balancing Under Data Locality (Rising Star Award talk)",
+     "authors": [
+      "Debankur Mukherjee {Debankur Mukherjee Dblpbidxbbfj}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "SIGMETRICS whitebox wisdom in an AI blackbox era",
+     "authors": [
+      "Y. C. Tay {Y. C. Tay Dblptxyctay} [moderator]",
+      "Carole-Jean Wu {Carole-Jean Wu Dblpcgxjgff}",
+      "Siddhartha Sen {Siddhartha Sen Dblpfixjgi}",
+      "Ramesh K. Sitaraman {Ramesh K. Sitaraman Dblpsxrameshksitaraman}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Queueing Theory",
+   "chairs": [
+    "Benjamin Berg {Benjamin Berg Dblpcadxigeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Steady-State Convergence of the Continuous-Time Routing System with General Distributions in Heavy Traffic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finite-Time Behavior of Erlang-C Model: Mixing Time, Mean Queue Length and Tail Bounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Multiresource Job Scheduling with Markovian Service Rate Policies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Distribution of Sojourn Times in Tandem Queues",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Game Theory",
+   "chairs": [
+    "Giulia Fanti {Giulia Fanti Dblpbebxjjba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online Allocation with Multi-Class Arrivals: Group Fairness vs Individual Welfare",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Game Theoretic Liquidity Provisioning in Concentrated Liquidity Market Makers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Two Choice Behavioral Game Dynamics with Myopic-Rational and Herding Players",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Allocating Public Goods via Dynamic Max-Min Fairness: Long-Run Behavior and Competitive Equilibria",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Security",
+   "chairs": [
+    "Adam Wierman {Adam Wierman Dblpfgxeeeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MUDGUARD: Taming Malicious Majorities in Federated Learning using Privacy-preserving Byzantine-robust Clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Application-driven Reexamination of Datacenter Microbursts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VESTA: A Secure and Efficient FHE-based Three-Party Vectorized Evaluation System for Tree Aggregation Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Confidential VMs Explained: An Empirical Analysis of AMD SEV-SNP and Intel TDX",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep Learning",
+   "chairs": [
+    "Y.C. Tay {Y. C. Tay Dblptxyctay}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DiskAdapt: Hard Disk Failure Prediction based on Pre-Training and Fine-Tuning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PROPHET: PRediction Of 5G bandwidtH using Event-driven causal Transformer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Diffusion-Based Generative System Surrogates for Scalable Learning-Driven Optimization in Virtual Playgrounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FastFlow: Early Yet Robust Network Flow Classification using the Minimal Number of Time-Series Packets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Theory I",
+   "chairs": [
+    "Anirudh Sabnis {Anirudh Sabnis Dblpbjexcdih}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Lock-Free Design for Throughput-Optimized Cache Eviction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal SSD Management with Predictions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adversarial Network Optimization under Bandit Feedback: Maximizing Utility in Non-Stationary Multi-Hop Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing Sensor Requirements by Relaxing the Network Metric Dimension",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reliable Systems",
+   "chairs": [
+    "Lishan Yang {Lishan Yang Dblpbicxgigiyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Tale of Errors in Microservices: Extended Abstract",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum Computing in the RAN with Qu4Fec: Closing Gaps Towards Quantum-based FEC Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and Modeling of a New File Transfer Architecture to Reduce Undetected Errors Evaluated in the FABRIC Testbed",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beaver: A High-Performance and Crash-Consistent File System Cache via PM-DRAM Collaborative Memory Tiering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data Centers",
+   "chairs": [
+    "Izzy Grosof {Isaac Grosof Dblpbghxfbaa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tiered Cloud Routing: Methodology, Latency, and Improvement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring Function Granularity for Serverless Machine Learning Application with GPU Sharing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "UniContainer: Unlocking the Potential of Unikernel for Secure and Efficient Containerization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Microns: Connection Subsetting for Microservices in Shared Clusters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Theory II",
+   "chairs": [
+    "Nicolas Gast {Nicolas Gast Dblpgexedgh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Piecewise Lyapunov Analysis of Sub-quadratic SGD: Applications to Robust and Quantile Regression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Aggregation via Overlay Trees: Delay-MSE Tradeoffs under Failures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Power of Migrations in Dynamic Bin Packing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tight Bounds for Dynamic Bin Packing with Predictions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Measurement I",
+   "chairs": [
+    "Sewoong Oh {Sewoong Oh Dblpiaxedgg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Uncovering BGP Action Communities and Community Squatters in the Wild",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beyond App Markets: Demystifying Underground Mobile App Distribution Via Telegram",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "INT-MC: Low-Overhead In-Band Network-Wide Telemetry Based on Matrix Completion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beyond Data Points: Regionalizing Crowdsourced Latency Measurements",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Online Learning I",
+   "chairs": [
+    "Lili Su {Lili Su Dblpihxccb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Asynchronous Multi-Agent Bandits: Fully Distributed vs. Leader-Coordinated Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combinatorial Logistic Bandits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Fair Allocation of Reusable Resources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Universal and Tight Bounds on Counting Errors of Count-Min Sketch with Conservative Updates",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance I",
+   "chairs": [
+    "Lingda Li {Lingda Li Dblpbbixijff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Internet Service Usage and Delivery As Seen From a Residential Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Last Survivor of PoS Pools: Staker's Dilemma",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding Intel User Interrupts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Case Study for Ray Tracing Cores: Performance Insights with Breadth-First Search and Triangle Counting in Graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Quantum",
+   "chairs": [
+    "Sushil Varma {Sushil Mahavir Varma Dblpcfgxfcid}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Peer-to-Peer Distribution of Graph States Across Spacetime Quantum Networks of Arbitrary Topology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling and Simulating Rydberg Atom Quantum Computers for Hardware-Software Co-design with PachinQo",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Scheduling in a Quantum Switch: Capacity and Throughput Optimality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum Network Optimization: From Optimal Routing to Fair Resource Allocation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Systems I",
+   "chairs": [
+    "Benny Van Houdt {Benny Van Houdt Dblphxbennyvanhoudt}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "NetJIT: Bridging the Gap from Traffic Prediction to Preknowledge for Distributed Machine Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ScaleOPT: A Scalable Optimal Page Replacement Policy Simulator",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Systems II",
+   "chairs": [
+    "Vijay Subramanian {Vijay G. Subramanian Dblpdgxdjhc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PipeCo: Pipelining Cold Start of Deep Learning Inference Services on Serverless Platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PyGim: An Efficient Graph Neural Network Library for Real Processing-In-Memory Architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance II",
+   "chairs": [
+    "Ziv Scully {Ziv Scully Dblpbccxdaha}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CertainSync: Rateless Set Reconciliation with Certainty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CHash: A High Cost-Performance Hash Design for CXL-based Disaggregated Memory System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Online Learning II",
+   "chairs": [
+    "Weina Wang {Weina Wang Dblpiixccaa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning-Augmented Decentralized Online Convex Optimization in Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Gittins for Stochastic Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning-Augmented Competitive Algorithms for Spatiotemporal Online Allocation with Deadline Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Gittins Policy for Optimizing Tail Latency",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Measurement II",
+   "chairs": [
+    "Timothy Zhu {Timothy Zhu Dblpbcbxbidi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Revisiting Traffic Splitting for Software Switch in Datacenter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Kubernetes Autoscaling for Economic Denial of Sustainability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Global Perspective on the Past, Present, and Future of Video Streaming over Starlink",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ForgetMeNot: Understanding and Modeling the Impact of Forever Chemicals Toward Sustainable Large-Scale Computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Blockchains",
+   "chairs": [
+    "Florin Ciucu {Florin Ciucu Dblpgdxebfd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Phishing Tactics Are Evolving: An Empirical Study of Phishing Contracts on Ethereum",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Blockchain Amplification Attack",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Piecing Together the Jigsaw Puzzle of Transactions on Heterogeneous Blockchain Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Understanding and Analyzing Instant Cryptocurrency Exchanges",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Quantum Communications and Networking",
+     "authors": [
+      "Saikat Guha {Saikat Guha Dblpecxfefjyb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: PerfVec: Generalizable Performance Modeling using Learned Program and Architecture Representations",
+     "authors": [
+      "Lingda Li {Lingda Li Dblpbbixijff}",
+      "Sairam Sri Vatsavai {Sairam Sri Vatsavai Dblpcgcxaahc}",
+      "Kuan-Chieh Hsu {Kuan-Chieh Hsu Dblpbiexeccb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Algorithms with Predictions in Queueing: Challenges and Open Problems (Especially for LLMs)",
+     "authors": [
+      "Michael Mitzenmacher {Michael Mitzenmacher Dblphexidi}",
+      "Rana Shahout {Rana Shahout Dblpcbixgaei}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Distributional Analysis of Stochastic Algorithms",
+     "authors": [
+      "Lucy Huo {Lucy Huo Dblpdacxegcd}",
+      "Yixuan Zhang {Yixuan Zhang Dblpfhxbcea}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Maximizing LLM Throughput in PyTorch: Optimized Pipelines for Modern Deep Learning Workloads",
+     "authors": [
+      "Davis Wertheimer {Davis Wertheimer Dblpcdjxfgcb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Utilizing Underlying Data Statistics in Mitigating Heterogeneity and Client Faults in Federated and Collaborative Learning",
+     "authors": [
+      "Lili Su {Lili Su Dblpihxccb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Recent Advances of Reinforcement Learning in Dynamic Games",
+     "authors": [
+      "Zaiwei Chen {Zaiwei Chen Dblpcebxjiea}",
+      "Kaiqing Zhang {Kaiqing Zhang Dblpbfexgdhg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Recent Theoretical Advances in Private Reinforcement Learning",
+     "authors": [
+      "Xingyu Zhou {Xingyu Zhou Dblpahxbadfcyb}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Best of the Rest",
+   "chairs": [
+    "Ramesh K. Sitaraman {Ramesh K. Sitaraman Dblpsxrameshksitaraman}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Understanding the Host Network",
+     "authors": [
+      "Rachit Agarwal {Rachit Agarwal Dblpebxfeehyb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "FBDetect and ServiceLab: detecting tiny performance regressions at hyperscale",
+     "authors": [
+      "Yang Wang"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Tracking, Profiling, and Ad Targeting in the Alexa Echo Smart Speaker Ecosystem",
+     "authors": [
+      "Umar Iqbal {Umar Iqbal Dblpaixigaeyc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "AWQ: Activation-aware Weight Quantization",
+     "authors": [
+      "Wei-Chen Wang"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcgxjgff": "26/9655",
+  "Dblpgexiji": "64/898",
+  "Dblphdxdiib": "73/3881",
+  "Dblpbidxbbfj": "183/1159",
+  "Dblptxyctay": "t/YCTay",
+  "Dblpfixjgi": "58/968",
+  "Dblpsxrameshksitaraman": "s/RameshKSitaraman",
+  "Dblpcadxigeh": "203/8647",
+  "Dblpbebxjjba": "141/9910",
+  "Dblpfgxeeeh": "56/4447",
+  "Dblpbjexcdih": "194/2387",
+  "Dblpbicxgigiyb": "182/6868-1",
+  "Dblpbghxfbaa": "167/5100",
+  "Dblpgexedgh": "64/4367",
+  "Dblpiaxedgg": "80/4366",
+  "Dblpihxccb": "87/221",
+  "Dblpbbixijff": "118/8955",
+  "Dblpcfgxfcid": "256/5283",
+  "Dblphxbennyvanhoudt": "h/BennyVanHoudt",
+  "Dblpdgxdjhc": "36/3972",
+  "Dblpbccxdaha": "122/3070",
+  "Dblpiixccaa": "88/2200",
+  "Dblpbcbxbidi": "121/1838",
+  "Dblpgdxebfd": "63/4153",
+  "Dblpecxfefjyb": "42/5459-1",
+  "Dblpcgcxaahc": "262/0072",
+  "Dblpbiexeccb": "184/4221",
+  "Dblphexidi": "74/838",
+  "Dblpcbixgaei": "218/6048",
+  "Dblpdacxegcd": "302/4623",
+  "Dblpfhxbcea": "57/1240",
+  "Dblpcdjxfgcb": "239/5621",
+  "Dblpcebxjiea": "241/9840",
+  "Dblpbfexgdhg": "154/6376",
+  "Dblpahxbadfcyb": "07/10352-1",
+  "Dblpebxfeehyb": "41/5447-1",
+  "Dblpaixigaeyc": "08/8604-2"
+ }
+}
