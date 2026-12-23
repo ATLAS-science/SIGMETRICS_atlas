@@ -1,6 +1,8 @@
 # HotMetrics 2009 (2nd HotMetrics), held with SIGMETRICS 2009
 # source: https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_hotmetrics.shtml; https://dblp.org/rec/journals/sigmetrics/Kant09.html; https://dblp.org/rec/journals/sigmetrics/PanTKGN09.html; https://dblp.org/rec/journals/sigmetrics/AnandA09.html; https://dblp.org/rec/journals/sigmetrics/CroceML09.html; https://dblp.org/rec/journals/sigmetrics/KeetonMW09.html; https://dblp.org/rec/journals/sigmetrics/CasaleKKR09.html; https://dblp.org/rec/journals/sigmetrics/HellersteinME09.html; https://dblp.org/rec/journals/sigmetrics/RiskaMSC09.html; https://dblp.org/rec/journals/sigmetrics/WillingerRTVM09.html; https://dblp.org/rec/journals/sigmetrics/TickooIIN09.html (read 2026-12-22)
 # Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Leana Golubchik {Leana Golubchik Dblpgxleanagolubchik} [organizer]; Arif Merchant {Arif Merchant Dblpeaxdcje} [organizer]
 @session Papers | 
 Challenges in distributed energy adaptive computing | Krishna Kant {Krishna Kant Dblpcfxcfheyb}
 Ganesha: blackBox diagnosis of MapReduce systems | Xinghao Pan {Xinghao Pan Dblpfaxccib}; Jiaqi Tan {Jiaqi Tan Dblpiaxdcdyb}; Soila Kavulya {Soila Kavulya Dblpcaxcaeg}; Rajeev Gandhi {Rajeev Gandhi Dblpbaxdjfe}; Priya Narasimhan {Priya Narasimhan Dblpnxpriyanarasimhan}

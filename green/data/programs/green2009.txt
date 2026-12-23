@@ -1,6 +1,8 @@
 # GreenMetrics 2009 (1st GreenMetrics), held with SIGMETRICS 2009
 # source: https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_greenmetrics.shtml; https://dblp.org/rec/journals/sigmetrics/ChenJHSS10.html; https://dblp.org/rec/journals/sigmetrics/MarwahMSSCAASCSGP10.html; https://dblp.org/rec/journals/sigmetrics/MarsanM10.html; https://dblp.org/rec/journals/sigmetrics/TsiaflakisYCM10.html; https://dblp.org/rec/journals/sigmetrics/OrdCCS10.html; https://dblp.org/rec/journals/sigmetrics/CayzerP10.html (read 2026-12-22)
 # Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Martin F. Arlitt {Martin F. Arlitt Dblphgxgddj} [organizer]; Niklas Carlsson {Niklas Carlsson Dblpebxffgb} [organizer]; Jerome A. Rolia {Jerome A. Rolia Dblprxjerryrolia} [organizer]
 @session Programme | 
 @keynote Selling the Value of Green Metrics | Charles Kalko
 @session Papers | 

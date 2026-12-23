@@ -21,7 +21,7 @@
 - {n: 7, year: 2005, dates: "June 6-10, 2005", place: "Banff, Canada", web: "https://www.sigmetrics.org/mama/history.shtml", program: "mama2005.txt", checked: true, host: sigmetrics}   # 7th MAMA
 - {n: 8, year: 2006, dates: "June 26-30, 2006", place: "Saint-Malo, France", web: "https://www.sigmetrics.org/mama/history.shtml", program: "mama2006.txt", checked: true, host: sigmetrics}   # 8th MAMA
 - {n: 9, year: 2007, dates: "June 12-16, 2007", place: "San Diego, CA, USA", web: "https://www.sigmetrics.org/mama/history.shtml", program: "mama2007.txt", checked: true, host: sigmetrics}   # 9th MAMA
-- {n: 10, year: 2008, dates: "June 2-6, 2008", place: "Annapolis, MD, USA", web: "https://www.sigmetrics.org/mama/history.shtml", program: "mama2008.txt", checked: true, host: sigmetrics}   # 10th MAMA
+- {n: 10, year: 2008, dates: "June 2, 2008", place: "Annapolis, MD, USA", web: "https://www.sigmetrics.org/mama/history.shtml", program: "mama2008.txt", checked: true, host: sigmetrics}   # 10th MAMA
 - {n: 11, year: 2009, dates: "June 15, 2009", place: "Seattle, WA, USA", web: "https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_mama.shtml", program: "mama2009.txt", checked: true, host: sigmetrics}   # 11th MAMA
 - {n: 12, year: 2010, dates: "June 18, 2010", place: "New York, NY, USA", web: "https://www.sigmetrics.org/sigmetrics2010/mama_schedule.shtml", program: "mama2010.txt", checked: true, host: sigmetrics}   # 12th MAMA
 - {n: 13, year: 2011, dates: "June 8, 2011", place: "San Jose, CA, USA", web: "https://www.sigmetrics.org/sigmetrics2011/mama_schedule.shtml", program: "mama2011.txt", checked: true, host: sigmetrics}   # 13th MAMA

@@ -1,6 +1,9 @@
 # PADE 2012, held with SIGMETRICS 2012
 # source: http://pade12.mytestbed.net/; https://dblp.org/rec/journals/sigmetrics/MahmoodD13.html; https://dblp.org/rec/journals/sigmetrics/HuttonH13.html; https://dblp.org/rec/journals/sigmetrics/GuptaWJTNI13.html; https://dblp.org/rec/journals/sigmetrics/TschorschS13.html (read 2026-12-22)
 # Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Programme | 
+@keynote Keynote talk | Krishna P. Gummadi {Krishna P. Gummadi Dblpgxpkrishnagummadi}
+@keynote Keynote talk (2) | Malcolm Crompton {Malcolm Crompton Dblpafxfef}
 @session Papers | 
 Two new economic models for privacy | Shah Mahmood {Shah Mahmood Dblpcbxbafef}; Yvo Desmedt {Yvo Desmedt Dblpdxyvodesmedt}
 An architecture for ethical and privacy-sensitive social network experiments | Luke Hutton {Luke Hutton Dblpbdaxfecd}; Tristan Henderson {Tristan Henderson Dblpeexgebf}

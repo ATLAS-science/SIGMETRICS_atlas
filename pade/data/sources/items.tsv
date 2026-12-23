@@ -1,5 +1,8 @@
 # One row per programme item of PADE. Read by tools/import_items.py.
 year	kind	title	people	source
+2012	session	Programme		http://pade12.mytestbed.net/
+2012	keynote	Keynote talk	Krishna P. Gummadi#g/PKrishnaGummadi	http://pade12.mytestbed.net/
+2012	keynote	Keynote talk (2)	Malcolm Crompton#05/545	http://pade12.mytestbed.net/
 2012	session	Papers		http://pade12.mytestbed.net/
 2012	paper	Two new economic models for privacy	Shah Mahmood#21/10545;Yvo Desmedt#d/YvoDesmedt	https://dblp.org/rec/journals/sigmetrics/MahmoodD13.html
 2012	paper	An architecture for ethical and privacy-sensitive social network experiments	Luke Hutton#130/5423;Tristan Henderson#44/6415	https://dblp.org/rec/journals/sigmetrics/HuttonH13.html

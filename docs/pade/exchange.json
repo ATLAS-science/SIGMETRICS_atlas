@@ -164,6 +164,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:krishna-p-gummadi-dblpgxpkrishnagummadi",
+   "name": "Krishna P. Gummadi",
+   "aliases": [],
+   "dblp": [
+    "g/PKrishnaGummadi"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:malcolm-crompton-dblpafxfef",
+   "name": "Malcolm Crompton",
+   "aliases": [],
+   "dblp": [
+    "05/545"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -172,12 +196,49 @@
    "edition": 1,
    "year": 2012,
    "kind": "session",
-   "title": "Papers",
+   "title": "Programme",
    "session": "",
    "people": []
   },
   {
    "id": "pade2012:001",
+   "edition": 1,
+   "year": 2012,
+   "kind": "keynote",
+   "title": "Keynote talk",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:krishna-p-gummadi-dblpgxpkrishnagummadi",
+     "as_printed": "Krishna P. Gummadi"
+    }
+   ]
+  },
+  {
+   "id": "pade2012:002",
+   "edition": 1,
+   "year": 2012,
+   "kind": "keynote",
+   "title": "Keynote talk (2)",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:malcolm-crompton-dblpafxfef",
+     "as_printed": "Malcolm Crompton"
+    }
+   ]
+  },
+  {
+   "id": "pade2012:003",
+   "edition": 1,
+   "year": 2012,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "pade2012:004",
    "edition": 1,
    "year": 2012,
    "kind": "paper",
@@ -195,7 +256,7 @@
    ]
   },
   {
-   "id": "pade2012:002",
+   "id": "pade2012:005",
    "edition": 1,
    "year": 2012,
    "kind": "paper",
@@ -213,7 +274,7 @@
    ]
   },
   {
-   "id": "pade2012:003",
+   "id": "pade2012:006",
    "edition": 1,
    "year": 2012,
    "kind": "paper",
@@ -247,7 +308,7 @@
    ]
   },
   {
-   "id": "pade2012:004",
+   "id": "pade2012:007",
    "edition": 1,
    "year": 2012,
    "kind": "paper",

@@ -124,6 +124,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:leana-golubchik-dblpgxleanagolubchik",
+   "name": "Leana Golubchik",
+   "aliases": [],
+   "dblp": [
+    "g/LeanaGolubchik"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:abhishek-b-sharma-dblpbdhxihdc",
    "name": "Abhishek B. Sharma",
    "aliases": [],
@@ -621,18 +633,6 @@
    "aliases": [],
    "dblp": [
     "25/2574-1"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:leana-golubchik-dblpgxleanagolubchik",
-   "name": "Leana Golubchik",
-   "aliases": [],
-   "dblp": [
-    "g/LeanaGolubchik"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1166,6 +1166,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:arif-merchant-dblpeaxdcje",
+   "name": "Arif Merchant",
+   "aliases": [],
+   "dblp": [
+    "40/3294"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -1423,12 +1435,41 @@
    "edition": 2,
    "year": 2009,
    "kind": "session",
-   "title": "Papers",
+   "title": "Organizers",
    "session": "",
    "people": []
   },
   {
    "id": "hot2009:001",
+   "edition": 2,
+   "year": 2009,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:leana-golubchik-dblpgxleanagolubchik",
+     "as_printed": "Leana Golubchik",
+     "role": "organizer"
+    },
+    {
+     "id": "name:arif-merchant-dblpeaxdcje",
+     "as_printed": "Arif Merchant",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "hot2009:002",
+   "edition": 2,
+   "year": 2009,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hot2009:003",
    "edition": 2,
    "year": 2009,
    "kind": "paper",
@@ -1442,7 +1483,7 @@
    ]
   },
   {
-   "id": "hot2009:002",
+   "id": "hot2009:004",
    "edition": 2,
    "year": 2009,
    "kind": "paper",
@@ -1472,7 +1513,7 @@
    ]
   },
   {
-   "id": "hot2009:003",
+   "id": "hot2009:005",
    "edition": 2,
    "year": 2009,
    "kind": "paper",
@@ -1490,7 +1531,7 @@
    ]
   },
   {
-   "id": "hot2009:004",
+   "id": "hot2009:006",
    "edition": 2,
    "year": 2009,
    "kind": "paper",
@@ -1512,7 +1553,7 @@
    ]
   },
   {
-   "id": "hot2009:005",
+   "id": "hot2009:007",
    "edition": 2,
    "year": 2009,
    "kind": "paper",
@@ -1534,7 +1575,7 @@
    ]
   },
   {
-   "id": "hot2009:006",
+   "id": "hot2009:008",
    "edition": 2,
    "year": 2009,
    "kind": "paper",
@@ -1560,7 +1601,7 @@
    ]
   },
   {
-   "id": "hot2009:007",
+   "id": "hot2009:009",
    "edition": 2,
    "year": 2009,
    "kind": "paper",
@@ -1582,7 +1623,7 @@
    ]
   },
   {
-   "id": "hot2009:008",
+   "id": "hot2009:010",
    "edition": 2,
    "year": 2009,
    "kind": "paper",
@@ -1608,7 +1649,7 @@
    ]
   },
   {
-   "id": "hot2009:009",
+   "id": "hot2009:011",
    "edition": 2,
    "year": 2009,
    "kind": "paper",
@@ -1638,7 +1679,7 @@
    ]
   },
   {
-   "id": "hot2009:010",
+   "id": "hot2009:012",
    "edition": 2,
    "year": 2009,
    "kind": "paper",

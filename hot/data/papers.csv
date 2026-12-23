@@ -10,6 +10,8 @@ edition,year,kind,title,people,session,track,programme
 1,2008,paper,Towards realistic file-system benchmarks with CodeMRI,Nitin Agrawal; Andrea C. Arpaci-Dusseau; Remzi H. Arpaci-Dusseau,Papers,,hot2008.txt
 1,2008,paper,Synchronized network emulation: matching prototypes with complex simulations,Elias Weingärtner; Florian Schmidt; Tobias Heer; Klaus Wehrle,Papers,,hot2008.txt
 1,2008,paper,What are our standards for validation of measurement-based networking research?,Balachander Krishnamurthy; Walter Willinger,Papers,,hot2008.txt
+2,2009,session,Organizers,,,,hot2009.txt
+2,2009,talk,Organizing committee,Leana Golubchik (organizer); Arif Merchant (organizer),Organizers,,hot2009.txt
 2,2009,session,Papers,,,,hot2009.txt
 2,2009,paper,Challenges in distributed energy adaptive computing,Krishna Kant,Papers,,hot2009.txt
 2,2009,paper,Ganesha: blackBox diagnosis of MapReduce systems,Xinghao Pan; Jiaqi Tan; Soila Kavulya; Rajeev Gandhi; Priya Narasimhan,Papers,,hot2009.txt

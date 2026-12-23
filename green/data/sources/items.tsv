@@ -1,5 +1,7 @@
 # One row per programme item of GreenMetrics. Read by tools/import_items.py.
 year	kind	title	people	source
+2009	session	Organizers		https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_greenmetrics.shtml
+2009	talk	Organizing committee	Martin F. Arlitt [organizer]#76/6339;Niklas Carlsson [organizer]#41/5561;Jerome A. Rolia [organizer]#r/JerryRolia	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_greenmetrics.shtml
 2009	session	Programme		https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_greenmetrics.shtml
 2009	keynote	Selling the Value of Green Metrics	Charles Kalko#	https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_greenmetrics.shtml
 2009	session	Papers		https://www.sigmetrics.org/conferences/sigmetrics/2009/workshops/schedule_greenmetrics.shtml

@@ -1,5 +1,7 @@
 # One row per programme item of ExpCS. Read by tools/import_items.py.
 year	kind	title	people	source
+2007	session	Programme		https://doi.org/10.1145/1281700
+2007	panel	Education Roundtable	Dror G. Feitelson#f/DGFeitelson;Daniel A. Menascé#m/DAMenasce;Fabián E. Bustamante#b/FabianEBustamante;Catherine C. McGeoch#m/CatherineCMcGeoch;Ethan L. Miller#m/EthanLMiller	https://doi.org/10.1145/1281700
 2007	session	Papers		https://doi.org/10.1145/1281700
 2007	paper	What is the science in experimental computer science?	David S. Johnson#j/DavidSJohnson	https://dblp.org/rec/conf/expcs/Johnson07.html
 2007	paper	Quantifying the cost of context switch	Chuanpeng Li#28/3076;Chen Ding#83/2822-1;Kai Shen#80/1422	https://dblp.org/rec/conf/expcs/LiDS07.html
