@@ -2689,6 +2689,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:jerome-a-rolia-dblprxjerryrolia",
+   "name": "Jerome A. Rolia",
+   "aliases": [],
+   "dblp": [
+    "r/JerryRolia"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:nidhi-hegde-dblpbfxgbfi",
    "name": "Nidhi Hegde",
    "aliases": [],
@@ -2706,18 +2718,6 @@
    "aliases": [],
    "dblp": [
     "n/ThuDNguyen"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
-   "id": "name:jerome-a-rolia-dblprxjerryrolia",
-   "name": "Jerome A. Rolia",
-   "aliases": [],
-   "dblp": [
-    "r/JerryRolia"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2813,12 +2813,46 @@
    "edition": 1,
    "year": 2009,
    "kind": "session",
-   "title": "Programme",
+   "title": "Organizers",
    "session": "",
    "people": []
   },
   {
    "id": "green2009:001",
+   "edition": 1,
+   "year": 2009,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:martin-f-arlitt-dblphgxgddj",
+     "as_printed": "Martin F. Arlitt",
+     "role": "organizer"
+    },
+    {
+     "id": "name:niklas-carlsson-dblpebxffgb",
+     "as_printed": "Niklas Carlsson",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jerome-a-rolia-dblprxjerryrolia",
+     "as_printed": "Jerome A. Rolia",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "green2009:002",
+   "edition": 1,
+   "year": 2009,
+   "kind": "session",
+   "title": "Programme",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "green2009:003",
    "edition": 1,
    "year": 2009,
    "kind": "keynote",
@@ -2832,7 +2866,7 @@
    ]
   },
   {
-   "id": "green2009:002",
+   "id": "green2009:004",
    "edition": 1,
    "year": 2009,
    "kind": "session",
@@ -2841,7 +2875,7 @@
    "people": []
   },
   {
-   "id": "green2009:003",
+   "id": "green2009:005",
    "edition": 1,
    "year": 2009,
    "kind": "paper",
@@ -2871,7 +2905,7 @@
    ]
   },
   {
-   "id": "green2009:004",
+   "id": "green2009:006",
    "edition": 1,
    "year": 2009,
    "kind": "paper",
@@ -2929,7 +2963,7 @@
    ]
   },
   {
-   "id": "green2009:005",
+   "id": "green2009:007",
    "edition": 1,
    "year": 2009,
    "kind": "paper",
@@ -2947,7 +2981,7 @@
    ]
   },
   {
-   "id": "green2009:006",
+   "id": "green2009:008",
    "edition": 1,
    "year": 2009,
    "kind": "paper",
@@ -2973,7 +3007,7 @@
    ]
   },
   {
-   "id": "green2009:007",
+   "id": "green2009:009",
    "edition": 1,
    "year": 2009,
    "kind": "paper",
@@ -2999,7 +3033,7 @@
    ]
   },
   {
-   "id": "green2009:008",
+   "id": "green2009:010",
    "edition": 1,
    "year": 2009,
    "kind": "paper",

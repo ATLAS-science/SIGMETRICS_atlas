@@ -1,4 +1,6 @@
 edition,year,kind,title,people,session,track,programme
+1,2007,session,Programme,,,,expcs2007.txt
+1,2007,panel,Education Roundtable,Dror G. Feitelson; Daniel A. Menascé; Fabián E. Bustamante; Catherine C. McGeoch; Ethan L. Miller,Programme,,expcs2007.txt
 1,2007,session,Papers,,,,expcs2007.txt
 1,2007,paper,What is the science in experimental computer science?,David S. Johnson,Papers,,expcs2007.txt
 1,2007,paper,Quantifying the cost of context switch,Chuanpeng Li; Chen Ding; Kai Shen,Papers,,expcs2007.txt

@@ -46,6 +46,54 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:catherine-c-mcgeoch-dblpmxcatherinecmcgeoch",
+   "name": "Catherine C. McGeoch",
+   "aliases": [],
+   "dblp": [
+    "m/CatherineCMcGeoch"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:daniel-a-menasce-dblpmxdamenasce",
+   "name": "Daniel A. Menascé",
+   "aliases": [],
+   "dblp": [
+    "m/DAMenasce"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ethan-l-miller-dblpmxethanlmiller",
+   "name": "Ethan L. Miller",
+   "aliases": [],
+   "dblp": [
+    "m/EthanLMiller"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:fabian-e-bustamante-dblpbxfabianebustamante",
+   "name": "Fabián E. Bustamante",
+   "aliases": [],
+   "dblp": [
+    "b/FabianEBustamante"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:adam-j-oliner-dblpcjxfcdb",
    "name": "Adam J. Oliner",
    "aliases": [],
@@ -154,18 +202,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:catherine-c-mcgeoch-dblpmxcatherinecmcgeoch",
-   "name": "Catherine C. McGeoch",
-   "aliases": [],
-   "dblp": [
-    "m/CatherineCMcGeoch"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:charles-p-wright-dblpfbxfcbe",
    "name": "Charles P. Wright",
    "aliases": [],
@@ -238,18 +274,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:daniel-a-menasce-dblpmxdamenasce",
-   "name": "Daniel A. Menascé",
-   "aliases": [],
-   "dblp": [
-    "m/DAMenasce"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:daniel-ramage-dblpehxfadg",
    "name": "Daniel Ramage",
    "aliases": [],
@@ -303,30 +327,6 @@
    "aliases": [],
    "dblp": [
     "71/1341"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:ethan-l-miller-dblpmxethanlmiller",
-   "name": "Ethan L. Miller",
-   "aliases": [],
-   "dblp": [
-    "m/EthanLMiller"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:fabian-e-bustamante-dblpbxfabianebustamante",
-   "name": "Fabián E. Bustamante",
-   "aliases": [],
-   "dblp": [
-    "b/FabianEBustamante"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1016,6 +1016,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dror-g-feitelson-dblpfxdgfeitelson",
+   "name": "Dror G. Feitelson",
+   "aliases": [],
+   "dblp": [
+    "f/DGFeitelson"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -1024,12 +1036,51 @@
    "edition": 1,
    "year": 2007,
    "kind": "session",
-   "title": "Papers",
+   "title": "Programme",
    "session": "",
    "people": []
   },
   {
    "id": "expcs2007:001",
+   "edition": 1,
+   "year": 2007,
+   "kind": "panel",
+   "title": "Education Roundtable",
+   "session": "Programme",
+   "people": [
+    {
+     "id": "name:dror-g-feitelson-dblpfxdgfeitelson",
+     "as_printed": "Dror G. Feitelson"
+    },
+    {
+     "id": "name:daniel-a-menasce-dblpmxdamenasce",
+     "as_printed": "Daniel A. Menascé"
+    },
+    {
+     "id": "name:fabian-e-bustamante-dblpbxfabianebustamante",
+     "as_printed": "Fabián E. Bustamante"
+    },
+    {
+     "id": "name:catherine-c-mcgeoch-dblpmxcatherinecmcgeoch",
+     "as_printed": "Catherine C. McGeoch"
+    },
+    {
+     "id": "name:ethan-l-miller-dblpmxethanlmiller",
+     "as_printed": "Ethan L. Miller"
+    }
+   ]
+  },
+  {
+   "id": "expcs2007:002",
+   "edition": 1,
+   "year": 2007,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "expcs2007:003",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1043,7 +1094,7 @@
    ]
   },
   {
-   "id": "expcs2007:002",
+   "id": "expcs2007:004",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1065,7 +1116,7 @@
    ]
   },
   {
-   "id": "expcs2007:003",
+   "id": "expcs2007:005",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1087,7 +1138,7 @@
    ]
   },
   {
-   "id": "expcs2007:004",
+   "id": "expcs2007:006",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1101,7 +1152,7 @@
    ]
   },
   {
-   "id": "expcs2007:005",
+   "id": "expcs2007:007",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1135,7 +1186,7 @@
    ]
   },
   {
-   "id": "expcs2007:006",
+   "id": "expcs2007:008",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1177,7 +1228,7 @@
    ]
   },
   {
-   "id": "expcs2007:007",
+   "id": "expcs2007:009",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1207,7 +1258,7 @@
    ]
   },
   {
-   "id": "expcs2007:008",
+   "id": "expcs2007:010",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1249,7 +1300,7 @@
    ]
   },
   {
-   "id": "expcs2007:009",
+   "id": "expcs2007:011",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1279,7 +1330,7 @@
    ]
   },
   {
-   "id": "expcs2007:010",
+   "id": "expcs2007:012",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1317,7 +1368,7 @@
    ]
   },
   {
-   "id": "expcs2007:011",
+   "id": "expcs2007:013",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1331,7 +1382,7 @@
    ]
   },
   {
-   "id": "expcs2007:012",
+   "id": "expcs2007:014",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1349,7 +1400,7 @@
    ]
   },
   {
-   "id": "expcs2007:013",
+   "id": "expcs2007:015",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1367,7 +1418,7 @@
    ]
   },
   {
-   "id": "expcs2007:014",
+   "id": "expcs2007:016",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1393,7 +1444,7 @@
    ]
   },
   {
-   "id": "expcs2007:015",
+   "id": "expcs2007:017",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1423,7 +1474,7 @@
    ]
   },
   {
-   "id": "expcs2007:016",
+   "id": "expcs2007:018",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1449,7 +1500,7 @@
    ]
   },
   {
-   "id": "expcs2007:017",
+   "id": "expcs2007:019",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1471,7 +1522,7 @@
    ]
   },
   {
-   "id": "expcs2007:018",
+   "id": "expcs2007:020",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1505,7 +1556,7 @@
    ]
   },
   {
-   "id": "expcs2007:019",
+   "id": "expcs2007:021",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1523,7 +1574,7 @@
    ]
   },
   {
-   "id": "expcs2007:020",
+   "id": "expcs2007:022",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1545,7 +1596,7 @@
    ]
   },
   {
-   "id": "expcs2007:021",
+   "id": "expcs2007:023",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
@@ -1563,7 +1614,7 @@
    ]
   },
   {
-   "id": "expcs2007:022",
+   "id": "expcs2007:024",
    "edition": 1,
    "year": 2007,
    "kind": "paper",
